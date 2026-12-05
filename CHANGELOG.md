@@ -18,3 +18,12 @@
 - 初始化獨立公開題庫倉庫骨架（`README.md`、`CHANGELOG.md`、`.gitignore`）。
 - 建立 `tools/RULES.md` 轉錄與裁圖規範、Python 依賴鎖定檔 `tools/requirements.txt` 及三份 JSON Schema（`manifest.schema.json`、`curriculum.schema.json`、`questions.schema.json`）。
 - 建置 `tools/` 轉檔、300 DPI WebP 裁圖、Manifest 建置與嚴格驗證腳本，並啟用 GitHub Actions CI 驗證閘門（`.github/workflows/validate.yml`）。
+
+---
+
+## [v2026.12.06.1] - 2026-12-06
+
+### Added
+- 登錄商管群 5 科索引（`data/subjects.json`）與依 108 課綱＋歷屆學習內容代碼細化之 `ba-prof-2` 13 章節知識點（`data/curriculum/ba-prof-2.json`）。
+- 完成 `ba-prof-2` 113 學年度（`113-4y-09-2`，50 題＋4 張 300 DPI 白底 WebP 圖檔）與 114 學年度（`114-4y-09-2`，50 題＋3 張 300 DPI 白底 WebP 圖檔）PoC 數位化，全數通過 `validate_qbank.py --strict --require-tcte` 標準答案與雜湊驗證。
+- 新增 `tools/poc_metrics.csv` 記錄兩卷 5 階段實測轉檔工時與產出體積。

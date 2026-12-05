@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "2026.12.06.1",
+  "generatedAt": "2026-12-05T23:26:57Z",
+  "minAppSchemaVersion": 2,
+  "subjects": [
+    {
+      "slug": "chinese",
+      "nameZh": "國文",
+      "shortNameZh": "國文",
+      "tcteCode": "0-01",
+      "sortOrder": 1,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "english",
+      "nameZh": "英文",
+      "shortNameZh": "英文",
+      "tcteCode": "0-02",
+      "sortOrder": 2,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "math-b",
+      "nameZh": "數學(B)",
+      "shortNameZh": "數學 B",
+      "tcteCode": "0-04",
+      "sortOrder": 3,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "ba-prof-1",
+      "nameZh": "專業科目(一)：商業概論、數位科技概論、數位科技應用",
+      "shortNameZh": "專一（商概・數科）",
+      "tcteCode": "4-09-1",
+      "sortOrder": 4,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "ba-prof-2",
+      "nameZh": "專業科目(二)：會計學、經濟學",
+      "shortNameZh": "專二（會計・經濟）",
+      "tcteCode": "4-09-2",
+      "sortOrder": 5,
+      "availableYears": [
+        113,
+        114
+      ],
+      "questionCount": 100
+    }
+  ],
+  "files": {
+    "assets/images/ba-prof-2/113/ba-prof-2-113-31-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 113,
+      "sha256": "11b7dbf7ab9cede4d95f6fc54423a0c09b38c82450802a0c9281902fe17e220d",
+      "bytes": 13102
+    },
+    "assets/images/ba-prof-2/113/ba-prof-2-113-32-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 113,
+      "sha256": "ad4094eb0147416f1fb24ef5db36c81802da44d346ee177d379902706c865615",
+      "bytes": 26868
+    },
+    "assets/images/ba-prof-2/113/ba-prof-2-113-42-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 113,
+      "sha256": "bae2a19ff4f6ae898f845f6cf656f4d23354c558975045600320506ddfa59b52",
+      "bytes": 17060
+    },
+    "assets/images/ba-prof-2/113/ba-prof-2-113-46-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 113,
+      "sha256": "aca74fc3b93cbeaa8875d50bbbf6829a2cbf299d06da9ffec2b35191d2f0e7e3",
+      "bytes": 14166
+    },
+    "assets/images/ba-prof-2/114/ba-prof-2-114-25-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 114,
+      "sha256": "0a8ad455669a7ac8eb109d8608aae3ab0c714d8ac440da2697d1941dfc821cb8",
+      "bytes": 6964
+    },
+    "assets/images/ba-prof-2/114/ba-prof-2-114-26-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 114,
+      "sha256": "10adda6d8f86db0e2acdc0af705b4b9c84378ee806e34cb3f45e9c39f49cbdc2",
+      "bytes": 4150
+    },
+    "assets/images/ba-prof-2/114/ba-prof-2-114-33-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-2",
+      "year": 114,
+      "sha256": "3e7e421e220a9b2b1f90c08a619c8ac1045c30f20dc217d6a581fd34d00733f4",
+      "bytes": 9330
+    },
+    "data/curriculum/ba-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "ba-prof-2",
+      "sha256": "d11ac26af261cb7fdd144cab76da6a997041ddf0880f917c18e81e14dd784230",
+      "bytes": 38413
+    },
+    "data/questions/ba-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "ba-prof-2",
+      "year": 113,
+      "sha256": "b8c50ebfe932df5d8a04c885a923d89c639d1e4c83c22fea8e0fe1ea65be1b67",
+      "bytes": 95798
+    },
+    "data/questions/ba-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "ba-prof-2",
+      "year": 114,
+      "sha256": "fb4150fe18dd3853933a20a18ba70d01add61f3a2b65fdc7552e2a340ca2e878",
+      "bytes": 92816
+    },
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "fc3ae13bb806aa7217013d9bfd0228110cfc06c4780800de35a055c84a9bc30d",
+      "bytes": 1216
+    }
+  }
+}
