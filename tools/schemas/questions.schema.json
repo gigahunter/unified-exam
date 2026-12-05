@@ -1,0 +1,334 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/gigahunter/unified-exam/main/tools/schemas/questions.schema.json",
+  "title": "UnifiedExam Qbank Questions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "subject",
+    "year",
+    "questions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "subject": {
+      "$ref": "#/definitions/subjectSlug"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 999
+    },
+    "tctePaperCode": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/questionGroup"
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/question"
+      }
+    }
+  },
+  "definitions": {
+    "subjectSlug": {
+      "type": "string",
+      "enum": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2"
+      ]
+    },
+    "optionKey": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "imageRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "role",
+        "path",
+        "sha256",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "stem",
+            "option",
+            "context"
+          ]
+        },
+        "optionKey": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/optionKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^assets/[a-z0-9\\-_/]+\\.webp$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "caption": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "option"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "optionKey"
+            ],
+            "properties": {
+              "optionKey": {
+                "$ref": "#/definitions/optionKey"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "questionGroup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "contextMd"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(chinese|english|math-b|ba-prof-1|ba-prof-2)-(\\d{3})-g(\\d+)$"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 999
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "contextMd": {
+          "type": "string"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/imageRef"
+          }
+        },
+        "questionIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(chinese|english|math-b|ba-prof-1|ba-prof-2)-(\\d{3})-(\\d+)-s(\\d+)$"
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "questionOption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "textMd"
+      ],
+      "properties": {
+        "key": {
+          "$ref": "#/definitions/optionKey"
+        },
+        "textMd": {
+          "type": "string"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/imageRef"
+          }
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "questionNumber",
+        "chapterId",
+        "stemMd",
+        "options",
+        "answer",
+        "explanationMd"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(chinese|english|math-b|ba-prof-1|ba-prof-2)-(\\d{3})-(\\d+)(?:-s(\\d+))?$"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 999
+        },
+        "questionNumber": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "groupId": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^(chinese|english|math-b|ba-prof-1|ba-prof-2)-(\\d{3})-g(\\d+)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "groupOrder": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "single_choice"
+          ]
+        },
+        "chapterId": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "topicTags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "tcteLearningCodes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "stemMd": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/definitions/questionOption"
+          }
+        },
+        "answer": {
+          "$ref": "#/definitions/optionKey"
+        },
+        "explanationMd": {
+          "type": "string"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/imageRef"
+          }
+        },
+        "isDeprecated": {
+          "type": "boolean"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "errataNote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

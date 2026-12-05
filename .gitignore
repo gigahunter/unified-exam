@@ -1,0 +1,22 @@
+# TCTE 原始 PDF 暫存目錄（禁止推入公開 Git 倉庫）
+tools/.cache_pdfs/
+*.pdf
+*.docx
+
+# Python 快取與虛擬環境
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# 作業系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp

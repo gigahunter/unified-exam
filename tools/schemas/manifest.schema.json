@@ -1,0 +1,180 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/gigahunter/unified-exam/main/tools/schemas/manifest.schema.json",
+  "title": "UnifiedExam Qbank Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "bundleVersion",
+    "generatedAt",
+    "minAppSchemaVersion",
+    "subjects",
+    "files"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "bundleVersion": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "generatedAt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "minAppSchemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/subjectSummary"
+      }
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "data/subjects.json"
+      ],
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^(data|assets)/[a-z0-9\\-_/]+\\.(json|webp)$"
+      },
+      "additionalProperties": {
+        "$ref": "#/definitions/fileEntry"
+      }
+    }
+  },
+  "definitions": {
+    "subjectSlug": {
+      "type": "string",
+      "enum": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2"
+      ]
+    },
+    "subjectSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "nameZh",
+        "shortNameZh",
+        "tcteCode"
+      ],
+      "properties": {
+        "slug": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "nameZh": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "shortNameZh": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "tcteCode": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sortOrder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "availableYears": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 999
+          }
+        },
+        "questionCount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "fileEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "sha256",
+        "bytes"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "subjects",
+            "curriculum",
+            "questions",
+            "image"
+          ]
+        },
+        "subject": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/subjectSlug"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "year": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 999
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10485760
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "image"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "bytes": {
+                "maximum": 5242880
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
