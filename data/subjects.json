@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "subjects": [
+    {
+      "slug": "chinese",
+      "nameZh": "國文",
+      "shortNameZh": "國文",
+      "tcteCode": "0-01",
+      "sortOrder": 1,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "english",
+      "nameZh": "英文",
+      "shortNameZh": "英文",
+      "tcteCode": "0-02",
+      "sortOrder": 2,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "math-b",
+      "nameZh": "數學(B)",
+      "shortNameZh": "數學 B",
+      "tcteCode": "0-04",
+      "sortOrder": 3,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "ba-prof-1",
+      "nameZh": "專業科目(一)：商業概論、數位科技概論、數位科技應用",
+      "shortNameZh": "專一（商概・數科）",
+      "tcteCode": "4-09-1",
+      "sortOrder": 4,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "ba-prof-2",
+      "nameZh": "專業科目(二)：會計學、經濟學",
+      "shortNameZh": "專二（會計・經濟）",
+      "tcteCode": "4-09-2",
+      "sortOrder": 5,
+      "availableYears": [
+        113,
+        114
+      ],
+      "questionCount": 100
+    }
+  ]
+}
