@@ -1,0 +1,309 @@
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import re
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+from pypdf import PdfReader
+
+TCTE_EXAM_URL_TEMPLATE = (
+    "https://web1.tcte.edu.tw/EXAM/{year}_4y/downloader.php?obj={obj}"
+)
+
+DEFAULT_PAPER_CODES = {
+    "chinese": "{year}-4y-00-ch",
+    "english": "{year}-4y-00-en",
+    "math-b": "{year}-4y-00-mb",
+    "ba-prof-1": "{year}-4y-09-1",
+    "ba-prof-2": "{year}-4y-09-2",
+}
+
+SAFE_FILENAME_RE = re.compile(r"^[A-Za-z0-9._-]+\.pdf$")
+
+
+def validate_safe_pdf_filename(filename: str) -> str:
+    if not filename or ".." in filename or "/" in filename or "\\" in filename:
+        raise ValueError(f"Unsafe PDF filename: {filename}")
+    if not SAFE_FILENAME_RE.match(filename):
+        raise ValueError(f"Filename does not match TCTE PDF whitelist: {filename}")
+    return filename
+
+
+def resolve_cache_path(cache_root: Path, year: int, filename: str) -> Path:
+    validate_safe_pdf_filename(filename)
+    root_resolved = cache_root.resolve()
+    target = (root_resolved / str(year) / filename).resolve()
+    if root_resolved not in target.parents:
+        raise ValueError(f"Resolved path escapes cache directory: {target}")
+    return target
+
+
+def build_tcte_download_url(year: int, filename: str) -> str:
+    if year < 100 or year > 999:
+        raise ValueError(f"Invalid ROC exam year: {year}")
+    validate_safe_pdf_filename(filename)
+    encoded = base64.b64encode(filename.encode("ascii")).decode("ascii")
+    return TCTE_EXAM_URL_TEMPLATE.format(year=year, obj=encoded)
+
+
+def download_tcte_pdf(
+    year: int,
+    filename: str,
+    cache_root: Path,
+    *,
+    optional: bool = False,
+    timeout: int = 30,
+) -> Path | None:
+    target = resolve_cache_path(cache_root, year, filename)
+    if target.exists() and target.stat().st_size > 0:
+        if target.read_bytes()[:4] == b"%PDF":
+            return target
+
+    url = build_tcte_download_url(year, filename)
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "UnifiedExam-QbankTools/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = resp.read()
+    except urllib.error.HTTPError as exc:
+        if optional and exc.code in (404, 410):
+            return None
+        raise RuntimeError(f"Failed downloading {url}: HTTP {exc.code}") from exc
+    except urllib.error.URLError as exc:
+        if optional:
+            return None
+        raise RuntimeError(f"Failed downloading {url}: {exc.reason}") from exc
+
+    if not data.startswith(b"%PDF"):
+        if optional:
+            return None
+        raise RuntimeError(
+            f"Downloaded payload from {url} is not a valid PDF ({len(data)} bytes)"
+        )
+
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(data)
+    return target
+
+
+def parse_standard_answers(pdf_path: Path) -> dict[int, list[str]]:
+    reader = PdfReader(str(pdf_path))
+    full_text = "\n".join((page.extract_text() or "") for page in reader.pages)
+    answers: dict[int, list[str]] = {}
+
+    pair_re = re.compile(r"\b([1-9]\d?)\s+([A-D](?:\s*[,、或/]\s*[A-D])*)\b")
+    for match in pair_re.finditer(full_text):
+        q_num = int(match.group(1))
+        if not 1 <= q_num <= 60:
+            continue
+        raw_opts = re.findall(r"[A-D]", match.group(2))
+        if raw_opts and q_num not in answers:
+            answers[q_num] = raw_opts
+
+    return dict(sorted(answers.items()))
+
+
+def parse_confirm_errata(pdf_path: Path) -> dict[str, Any]:
+    reader = PdfReader(str(pdf_path))
+    pages = [(page.extract_text() or "").strip() for page in reader.pages]
+    text = "\n".join(pages).strip()
+    overrides: dict[int, list[str]] = {}
+    notes: list[str] = []
+
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if any(k in stripped for k in ("更正", "送分", "均給分", "一律給分", "無異議")):
+            notes.append(stripped)
+        q_match = re.search(r"第\s*(\d+)\s*題.*?(?:更正為|答案為)\s*([A-D](?:\s*[,、或/]\s*[A-D])*)", stripped)
+        if q_match:
+            q_num = int(q_match.group(1))
+            overrides[q_num] = re.findall(r"[A-D]", q_match.group(2))
+
+    return {
+        "rawText": text,
+        "notes": notes,
+        "answerOverrides": {str(k): v for k, v in sorted(overrides.items())},
+    }
+
+
+def parse_guide_pdf(pdf_path: Path) -> dict[int, dict[str, Any]]:
+    reader = PdfReader(str(pdf_path))
+    guides: dict[int, dict[str, Any]] = {}
+    code_re = re.compile(r"([一-龥A-Za-z0-9]+-[一-龥A-Za-z0-9]+-[一-龥A-Za-z0-9]+-[A-Za-z]-[a-z0-9]+)")
+    q_header_re = re.compile(r"第\s*(\d+)\s*題")
+
+    for idx, page in enumerate(reader.pages, start=1):
+        text = (page.extract_text() or "").strip()
+        if not text:
+            continue
+        q_match = q_header_re.search(text)
+        q_num = int(q_match.group(1)) if q_match else idx
+        codes = list(dict.fromkeys(code_re.findall(text)))
+        guides[q_num] = {
+            "page": idx,
+            "learningCodes": codes,
+            "rawText": text,
+        }
+
+    return dict(sorted(guides.items()))
+
+
+def parse_paper_pages(pdf_path: Path) -> list[dict[str, Any]]:
+    reader = PdfReader(str(pdf_path))
+    pages: list[dict[str, Any]] = []
+    for idx, page in enumerate(reader.pages, start=1):
+        pages.append(
+            {
+                "page": idx,
+                "text": (page.extract_text() or "").strip(),
+            }
+        )
+    return pages
+
+
+def extract_exam(
+    subject: str,
+    year: int,
+    cache_root: Path,
+    *,
+    paper_code: str | None = None,
+    download: bool = True,
+) -> dict[str, Any]:
+    resolved_code = paper_code or DEFAULT_PAPER_CODES[subject].format(year=year)
+    files = {
+        "paper": f"{resolved_code}.pdf",
+        "standard": f"{resolved_code}-standard.pdf",
+        "guide": f"{resolved_code}-guide.pdf",
+        "confirm": f"{resolved_code}-confirm.pdf",
+    }
+
+    paths: dict[str, Path | None] = {}
+    for kind, fname in files.items():
+        if download:
+            paths[kind] = download_tcte_pdf(
+                year,
+                fname,
+                cache_root,
+                optional=(kind in ("guide", "confirm")),
+            )
+        else:
+            candidate = resolve_cache_path(cache_root, year, fname)
+            paths[kind] = candidate if candidate.exists() else None
+
+    if paths["standard"] is None:
+        raise FileNotFoundError(f"Missing standard answer PDF: {files['standard']}")
+    if paths["paper"] is None:
+        raise FileNotFoundError(f"Missing exam paper PDF: {files['paper']}")
+
+    standard_answers = parse_standard_answers(paths["standard"])
+    confirm_data = (
+        parse_confirm_errata(paths["confirm"])
+        if paths["confirm"] is not None
+        else {"rawText": "", "notes": [], "answerOverrides": {}}
+    )
+    guide_data = (
+        parse_guide_pdf(paths["guide"])
+        if paths["guide"] is not None
+        else {}
+    )
+    paper_pages = parse_paper_pages(paths["paper"])
+
+    return {
+        "subject": subject,
+        "year": year,
+        "tctePaperCode": resolved_code,
+        "files": {k: (str(v) if v else None) for k, v in paths.items()},
+        "standardAnswers": {str(k): v for k, v in standard_answers.items()},
+        "confirm": confirm_data,
+        "guides": {str(k): v for k, v in guide_data.items()},
+        "paperPages": paper_pages,
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="下載並解析 TCTE 歷屆統測試題、標準答案、學習指引與疑義確認 PDF。"
+    )
+    parser.add_argument(
+        "--subject",
+        required=True,
+        choices=sorted(DEFAULT_PAPER_CODES.keys()),
+        help="科目代碼 slug",
+    )
+    parser.add_argument(
+        "--year",
+        required=True,
+        type=int,
+        help="三位數統測學年度（例如 113、114）",
+    )
+    parser.add_argument(
+        "--paper-code",
+        default=None,
+        help="覆寫 TCTE 試題檔名前綴（預設依 subject 與 year 推算，例如 114-4y-09-2）",
+    )
+    parser.add_argument(
+        "--cache-dir",
+        type=Path,
+        default=Path(__file__).resolve().parent / ".cache_pdfs",
+        help="暫存原始 PDF 目錄（預設 tools/.cache_pdfs）",
+    )
+    parser.add_argument(
+        "--no-download",
+        action="store_true",
+        help="僅解析已存在於快取目錄的 PDF，不進行網路下載",
+    )
+    parser.add_argument(
+        "--out",
+        type=Path,
+        default=None,
+        help="輸出解析草稿 JSON 路徑（預設寫入快取目錄 {paper_code}.extracted.json）",
+    )
+    args = parser.parse_args(argv)
+
+    result = extract_exam(
+        args.subject,
+        args.year,
+        args.cache_dir,
+        paper_code=args.paper_code,
+        download=not args.no_download,
+    )
+
+    out_path = args.out or (
+        resolve_cache_path(
+            args.cache_dir,
+            args.year,
+            f"{result['tctePaperCode']}.pdf",
+        ).with_suffix(".extracted.json")
+    )
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(
+        json.dumps(result, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    print(
+        json.dumps(
+            {
+                "output": str(out_path),
+                "paperCode": result["tctePaperCode"],
+                "standardCount": len(result["standardAnswers"]),
+                "guideCount": len(result["guides"]),
+                "pageCount": len(result["paperPages"]),
+            },
+            ensure_ascii=False,
+        )
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,179 @@
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
+CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
+QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
+ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\-_]+\.webp$")
+
+
+def sha256_file(path: Path) -> tuple[str, int]:
+    raw = path.read_bytes()
+    return hashlib.sha256(raw).hexdigest(), len(raw)
+
+
+def classify_file(rel_path: str) -> dict[str, Any]:
+    if not SAFE_REL_PATH_RE.match(rel_path):
+        raise ValueError(f"Unsafe relative path: {rel_path}")
+
+    if rel_path == "data/subjects.json":
+        return {"kind": "subjects"}
+
+    m_curr = CURRICULUM_FILE_RE.match(rel_path)
+    if m_curr:
+        return {"kind": "curriculum", "subject": m_curr.group(1)}
+
+    m_q = QUESTIONS_FILE_RE.match(rel_path)
+    if m_q:
+        return {
+            "kind": "questions",
+            "subject": m_q.group(1),
+            "year": int(m_q.group(2)),
+        }
+
+    m_img = ASSET_IMAGE_FILE_RE.match(rel_path)
+    if m_img:
+        return {
+            "kind": "image",
+            "subject": m_img.group(1),
+            "year": int(m_img.group(2)),
+        }
+
+    raise ValueError(f"Unrecognized qbank file path layout: {rel_path}")
+
+
+def build_manifest(
+    repo_root: Path,
+    *,
+    bundle_version: str,
+    min_app_schema_version: int = 2,
+    generated_at: str | None = None,
+) -> dict[str, Any]:
+    root = repo_root.resolve()
+    subjects_path = root / "data" / "subjects.json"
+    if not subjects_path.exists():
+        raise FileNotFoundError(f"Missing required index: {subjects_path}")
+
+    subjects_doc = json.loads(subjects_path.read_text(encoding="utf-8"))
+    years_by_subject: dict[str, set[int]] = {}
+    counts_by_subject: dict[str, int] = {}
+    files: dict[str, dict[str, Any]] = {}
+
+    candidate_paths: list[Path] = []
+    for folder in ("data", "assets"):
+        base = root / folder
+        if base.exists():
+            for p in base.rglob("*"):
+                if p.is_file():
+                    candidate_paths.append(p)
+
+    for file_path in sorted(candidate_paths, key=lambda p: p.relative_to(root).as_posix()):
+        rel = file_path.relative_to(root).as_posix()
+        meta = classify_file(rel)
+        digest, size = sha256_file(file_path)
+        entry: dict[str, Any] = {"kind": meta["kind"]}
+        if "subject" in meta:
+            entry["subject"] = meta["subject"]
+        if "year" in meta:
+            entry["year"] = meta["year"]
+        entry["sha256"] = digest
+        entry["bytes"] = size
+        files[rel] = entry
+
+        if meta["kind"] == "questions":
+            q_doc = json.loads(file_path.read_text(encoding="utf-8"))
+            subj = q_doc["subject"]
+            yr = int(q_doc["year"])
+            years_by_subject.setdefault(subj, set()).add(yr)
+            active_count = sum(
+                1 for q in q_doc.get("questions", []) if not q.get("isDeprecated", False)
+            )
+            counts_by_subject[subj] = counts_by_subject.get(subj, 0) + active_count
+
+    subjects_summary: list[dict[str, Any]] = []
+    for subj in subjects_doc.get("subjects", []):
+        slug = subj["slug"]
+        summary = {
+            "slug": slug,
+            "nameZh": subj["nameZh"],
+            "shortNameZh": subj["shortNameZh"],
+            "tcteCode": subj["tcteCode"],
+            "sortOrder": subj.get("sortOrder", len(subjects_summary) + 1),
+            "availableYears": sorted(years_by_subject.get(slug, set())),
+            "questionCount": counts_by_subject.get(slug, 0),
+        }
+        subjects_summary.append(summary)
+
+    timestamp = generated_at or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return {
+        "schemaVersion": 1,
+        "bundleVersion": bundle_version,
+        "generatedAt": timestamp,
+        "minAppSchemaVersion": min_app_schema_version,
+        "subjects": subjects_summary,
+        "files": files,
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="掃描 data/ 與 assets/ 計算 SHA-256 與檔案大小並產出 manifest.json。"
+    )
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=Path(__file__).resolve().parent.parent,
+        help="題庫倉庫根目錄",
+    )
+    parser.add_argument(
+        "--bundle-version",
+        default=datetime.now(timezone.utc).strftime("%Y.%m.%d.1"),
+        help="manifest bundleVersion（例如 2026.12.05.1）",
+    )
+    parser.add_argument(
+        "--min-app-schema-version",
+        type=int,
+        default=2,
+        help="最低需求 App Drift schemaVersion（預設 2）",
+    )
+    parser.add_argument(
+        "--out",
+        type=Path,
+        default=None,
+        help="輸出 manifest 路徑（預設寫入 {root}/manifest.json）",
+    )
+    args = parser.parse_args(argv)
+
+    manifest = build_manifest(
+        args.root,
+        bundle_version=args.bundle_version,
+        min_app_schema_version=args.min_app_schema_version,
+    )
+    out_path = args.out or (args.root / "manifest.json")
+    out_path.write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(
+        json.dumps(
+            {
+                "output": str(out_path),
+                "bundleVersion": manifest["bundleVersion"],
+                "fileCount": len(manifest["files"]),
+            },
+            ensure_ascii=False,
+        )
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
