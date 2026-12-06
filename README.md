@@ -1,6 +1,6 @@
-# UnifiedExam 公開題庫資料倉庫（統測商管群）
+# UnifiedExam 統測公開題庫資料倉庫
 
-本倉庫存放 **UnifiedExam** 應用程式所使用之離線／增量更新題庫資料（JSON 結構化試題、課綱章節要點與題附圖表 WebP），透過 GitHub Raw（`raw.githubusercontent.com`）提供公開、免認證之增量同步來源。
+本倉庫存放 **UnifiedExam** 應用程式所使用之統測全群類離線／增量更新題庫資料（JSON 結構化試題、課綱章節要點與題附圖表 WebP；目前首波收錄商管群，後續將陸續擴充至統測全部群類），透過 GitHub Raw（`raw.githubusercontent.com`）提供公開、免認證之增量同步來源。
 
 - **倉庫首頁：** `https://github.com/gigahunter/unified-exam`
 - **App 預設 Raw 基底網址：** `https://raw.githubusercontent.com/gigahunter/unified-exam/main/`
@@ -21,7 +21,7 @@
 ├── .gitignore                             # 忽略暫存 TCTE 原始 PDF 與 Python 快取
 ├── manifest.json                          # 全庫總索引（版本、科目摘要與各檔 SHA-256 / bytes）
 ├── data/
-│   ├── subjects.json                      # 商管群五科固定 slug 與 TCTE 代碼對照
+│   ├── subjects.json                      # 已登錄科目 slug 與 TCTE 代碼對照（支援擴充統測全群類）
 │   ├── curriculum/{subject}.json          # 三層結構：科目 → 章 → 知識點要點
 │   └── questions/{subject}/{year}.json    # 單科單年度試題（含單選與題組）
 ├── assets/
@@ -38,7 +38,7 @@
     └── validate.yml                       # Push / PR 自動執行 validate_qbank.py --strict
 ```
 
-## 收錄科目代碼（商管群 v1）
+## 已登錄科目代碼（首波：商管群；後續擴充統測全群類）
 
 | Slug | 科目名稱 | 簡稱 |
 |---|---|---|

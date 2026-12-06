@@ -27,13 +27,7 @@
   "definitions": {
     "subjectSlug": {
       "type": "string",
-      "enum": [
-        "chinese",
-        "english",
-        "math-b",
-        "ba-prof-1",
-        "ba-prof-2"
-      ]
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
     },
     "chapter": {
       "type": "object",

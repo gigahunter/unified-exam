@@ -44,12 +44,14 @@ TCTE 歷屆試題本內文圖表大多為 PDF 向量路徑繪圖（無內嵌光�
 
 1. **支援題型（v1）：** 僅收錄 `single_choice`（單選題，含題組子題）。
 2. **選項規則：** 每題必須恰好 4 個選項，且順序嚴格固定為 `A`、`B`、`C`、`D`（**不可亂序**，以維持數字遞增、時間序與會計科目語義）。
-3. **五科固定代碼（Slug）：**
-   - `chinese`（國文）
-   - `english`（英文）
-   - `math-b`（數學(B)）
-   - `ba-prof-1`（專業科目(一)）
-   - `ba-prof-2`（專業科目(二)）
+3. **科目代碼（Slug）命名規範：**
+   - 採用小寫 kebab-case 格式 `^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$`，並以 `data/subjects.json` 作為統測各群類之動態權威科目清單。
+   - 首波（商管群）已登錄代碼：
+     - `chinese`（國文）
+     - `english`（英文）
+     - `math-b`（數學(B)）
+     - `ba-prof-1`（專業科目(一)）
+     - `ba-prof-2`（專業科目(二)）
 4. **確定性 ID 命名：**
    - 單題：`{subject}-{year}-{questionNumber}`（例：`ba-prof-2-114-25`）
    - 題組情境：`{subject}-{year}-g{firstQuestionNumber}`（例：`ba-prof-2-114-g49`）
@@ -62,7 +64,7 @@ TCTE 歷屆試題本內文圖表大多為 PDF 向量路徑繪圖（無內嵌光�
 
 ## 四、`tools/poc_metrics.csv` 實測工時紀錄規範
 
-每次執行年度試卷轉檔（尤其 PoC 階段 `ba-prof-2` 113 與 114 學年度），須於 `tools/poc_metrics.csv` 新增一列紀錄實際耗時與產出體積，作為後續五科擴充估工依據：
+每次執行年度試卷轉檔（尤其 PoC 階段 `ba-prof-2` 113 與 114 學年度），須於 `tools/poc_metrics.csv` 新增一列紀錄實際耗時與產出體積，作為後續各群類科目擴充估工依據：
 
 - **CSV 標頭：**
   `subject,year,paper_code,question_count,image_count,extract_minutes,crop_minutes,author_minutes,verify_minutes,total_minutes,json_bytes,images_bytes,notes`

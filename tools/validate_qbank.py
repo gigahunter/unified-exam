@@ -13,7 +13,7 @@ from PIL import Image
 
 from extract_tcte import parse_confirm_errata, parse_standard_answers
 
-ALLOWED_SUBJECTS = ("chinese", "english", "math-b", "ba-prof-1", "ba-prof-2")
+SUBJECT_SLUG_RE = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$")
 EXPECTED_OPTION_ORDER = ["A", "B", "C", "D"]
 MAX_JSON_BYTES = 10 * 1024 * 1024
 MAX_IMAGE_BYTES = 5 * 1024 * 1024
@@ -21,10 +21,10 @@ MAX_IMAGE_BYTES = 5 * 1024 * 1024
 SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
 SHA256_RE = re.compile(r"^[a-f0-9]{64}$")
 QUESTION_ID_RE = re.compile(
-    r"^(chinese|english|math-b|ba-prof-1|ba-prof-2)-(\d{3})-(\d+)(?:-s(\d+))?$"
+    r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(\d+)(?:-s(\d+))?$"
 )
 GROUP_ID_RE = re.compile(
-    r"^(chinese|english|math-b|ba-prof-1|ba-prof-2)-(\d{3})-g(\d+)$"
+    r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-g(\d+)$"
 )
 
 
@@ -101,6 +101,7 @@ def validate_image_ref(
 def validate_manifest_and_files(
     repo_root: Path,
     manifest_schema: dict[str, Any],
+    known_subjects: set[str],
     *,
     strict: bool,
     errors: list[str],
@@ -119,6 +120,8 @@ def validate_manifest_and_files(
     seen_slugs: set[str] = set()
     for subj in manifest.get("subjects", []):
         slug = subj.get("slug")
+        if known_subjects and slug not in known_subjects:
+            errors.append(f"[manifest.json] 科目 {slug} 未登錄於 data/subjects.json")
         if slug in seen_slugs:
             errors.append(f"[manifest.json] 重複科目代碼：{slug}")
         seen_slugs.add(slug)
@@ -129,6 +132,11 @@ def validate_manifest_and_files(
 
     for rel_path, entry in files_map.items():
         validate_safe_path(rel_path, errors, f"manifest.files[{rel_path}]")
+        entry_subject = entry.get("subject")
+        if entry_subject is not None and known_subjects and entry_subject not in known_subjects:
+            errors.append(
+                f"[manifest.files[{rel_path}]] 科目 {entry_subject} 未登錄於 data/subjects.json"
+            )
         kind = entry.get("kind")
         if kind == "image" and not rel_path.endswith(".webp"):
             errors.append(f"[manifest.files[{rel_path}]] image 類型必須為 .webp")
@@ -169,12 +177,14 @@ def validate_manifest_and_files(
     return manifest
 
 
-def validate_subjects_file(repo_root: Path, *, strict: bool, errors: list[str]) -> None:
+def validate_subjects_file(
+    repo_root: Path, *, strict: bool, errors: list[str]
+) -> set[str]:
     subjects_path = repo_root / "data" / "subjects.json"
     if not subjects_path.exists():
         if strict:
             errors.append("[data/subjects.json] 缺少必要索引 data/subjects.json")
-        return
+        return set()
 
     doc = load_json(subjects_path)
     if doc.get("schemaVersion") != 1:
@@ -182,25 +192,28 @@ def validate_subjects_file(repo_root: Path, *, strict: bool, errors: list[str]) 
     subjects = doc.get("subjects")
     if not isinstance(subjects, list) or len(subjects) == 0:
         errors.append("[data/subjects.json] subjects 不可為空")
-        return
+        return set()
 
     seen: set[str] = set()
     for idx, subj in enumerate(subjects):
         slug = subj.get("slug")
-        if slug not in ALLOWED_SUBJECTS:
+        if not isinstance(slug, str) or not SUBJECT_SLUG_RE.match(slug):
             errors.append(f"[data/subjects.json] subjects[{idx}] 不合法科目代碼：{slug}")
         elif slug in seen:
             errors.append(f"[data/subjects.json] 重複科目代碼：{slug}")
-        seen.add(slug)
+        else:
+            seen.add(slug)
         for req_key in ("nameZh", "shortNameZh", "tcteCode"):
             val = subj.get(req_key, "")
             if not isinstance(val, str) or not val.strip():
                 errors.append(f"[data/subjects.json] {slug} 缺少非空欄位 {req_key}")
+    return seen
 
 
 def validate_curriculums(
     repo_root: Path,
     curriculum_schema: dict[str, Any],
+    known_subjects: set[str],
     errors: list[str],
 ) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
     chapters_by_subject: dict[str, set[str]] = {}
@@ -218,6 +231,8 @@ def validate_curriculums(
         check_no_double_dollar(doc, rel, errors)
 
         subject = doc.get("subject", "")
+        if known_subjects and subject not in known_subjects:
+            errors.append(f"[{rel}] 科目 {subject} 未登錄於 data/subjects.json")
         if path.stem != subject:
             errors.append(f"[{rel}] 檔名 {path.stem} 與內容 subject ({subject}) 不符")
 
@@ -292,6 +307,7 @@ def verify_tcte_answers(
 def validate_questions(
     repo_root: Path,
     questions_schema: dict[str, Any],
+    known_subjects: set[str],
     chapters_by_subject: dict[str, set[str]],
     kps_by_subject: dict[str, set[str]],
     pdf_cache: Path,
@@ -313,6 +329,8 @@ def validate_questions(
         check_no_double_dollar(doc, rel, errors)
 
         subject = doc.get("subject", "")
+        if known_subjects and subject not in known_subjects:
+            errors.append(f"[{rel}] 科目 {subject} 未登錄於 data/subjects.json")
         year = doc.get("year")
         known_chapters = chapters_by_subject.get(subject)
         known_kps = kps_by_subject.get(subject)
@@ -411,14 +429,17 @@ def run_validation(
     questions_schema = load_json(schemas_dir / "questions.schema.json")
 
     errors: list[str] = []
-    validate_manifest_and_files(root, manifest_schema, strict=strict, errors=errors)
-    validate_subjects_file(root, strict=strict, errors=errors)
+    known_subjects = validate_subjects_file(root, strict=strict, errors=errors)
+    validate_manifest_and_files(
+        root, manifest_schema, known_subjects, strict=strict, errors=errors
+    )
     chapters_by_subject, kps_by_subject = validate_curriculums(
-        root, curriculum_schema, errors
+        root, curriculum_schema, known_subjects, errors
     )
     validate_questions(
         root,
         questions_schema,
+        known_subjects,
         chapters_by_subject,
         kps_by_subject,
         pdf_cache or (root / "tools" / ".cache_pdfs"),
