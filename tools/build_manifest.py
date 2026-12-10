@@ -12,6 +12,7 @@ from typing import Any
 SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
 CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
 QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
+WRITING_FILE_RE = re.compile(r"^data/writing/([a-z0-9\-]+)\.json$")
 ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\-_]+\.webp$")
 
 # repo-only 資產目錄：不進 App manifest（D-07/D-11/D-37；Pitfall 1）。
@@ -42,6 +43,12 @@ def classify_file(rel_path: str) -> dict[str, Any]:
             "subject": m_q.group(1),
             "year": int(m_q.group(2)),
         }
+
+    # 寫作題庫檔（QBANK-10）：單科一檔（如 data/writing/chinese.json）。
+    # writing 檔不計入 questionCount／availableYears 聚合（見下方 kind == "questions" 分支）。
+    m_writing = WRITING_FILE_RE.match(rel_path)
+    if m_writing:
+        return {"kind": "writing", "subject": m_writing.group(1)}
 
     m_img = ASSET_IMAGE_FILE_RE.match(rel_path)
     if m_img:

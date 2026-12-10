@@ -116,8 +116,18 @@
             "subjects",
             "curriculum",
             "questions",
+            "writing",
             "image"
           ]
+        },
+        "source": {
+          "description": "D-25 預留（Phase 11 AI 題發布時使用）：檔案級來源標記；現行 App parser 忽略此欄，向前相容。",
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "pattern": "\\S"
         },
         "subject": {
           "oneOf": [

@@ -597,6 +597,103 @@ def validate_provenance(
             )
 
 
+def load_writing_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
+    """{rel_path: doc}：data/writing/*.json 全載入（寫作題庫驗證用）。"""
+    docs: dict[str, dict[str, Any]] = {}
+    writing_root = repo_root / "data" / "writing"
+    if not writing_root.exists():
+        return docs
+    for path in sorted(writing_root.glob("*.json")):
+        rel = path.relative_to(repo_root).as_posix()
+        docs[rel] = load_json(path)
+    return docs
+
+
+# 寫作題庫（QBANK-10，D-17～D-23/D-34）：
+# topic kind 與 paper 級 source 白名單（schema enum 之外的雙保險）；
+# exemplar 版權聲明逐字文本（T-10-12，schema const 之外的攔截面）。
+WRITING_TOPIC_KINDS = {"guided", "info_integration"}
+WRITING_ALLOWED_SOURCES = {"official"}
+WRITING_COPYRIGHT_NOTE = "版權歸原作者／TCTE，僅供個人備考參考"
+
+
+def validate_writing_topics(
+    repo_root: Path,
+    writing_schema: dict[str, Any],
+    codes_by_subject: dict[str, set[str]],
+    errors: list[str],
+) -> None:
+    """寫作題庫驗證（D-17～D-23/D-34/T-10-12）：Draft7 schema、$$ 禁令、
+    provenance（Gate3 樣式）、kind／source 值驗證、tcteCodes 對該科課綱 index
+    codes 的 referential integrity（Gate1 擴及 writing，D-34 留空合法）、
+    exemplars[].fullTextMd 非空且 provenance.copyrightNote 存在且逐字。"""
+    for rel, doc in sorted(load_writing_docs(repo_root).items()):
+        validator = jsonschema.Draft7Validator(writing_schema)
+        for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+            errors.append(f"[{rel}] Schema 錯誤 ({'/'.join(map(str, err.path))}): {err.message}")
+        check_no_double_dollar(doc, rel, errors)
+        validate_provenance(doc, rel, errors)
+
+        subject = doc.get("subject", "")
+        stem = Path(rel).stem
+        if stem != subject:
+            errors.append(f"[{rel}] 檔名 {stem} 與內容 subject ({subject}) 不符")
+        known_codes = codes_by_subject.get(subject)
+
+        topics = doc.get("topics", [])
+        for idx, topic in enumerate(topics):
+            ctx = f"{rel}#topics[{idx}]"
+            kind = topic.get("kind")
+            if kind not in WRITING_TOPIC_KINDS:
+                errors.append(
+                    f"[{ctx}] writing topic kind 不合法"
+                    f"（須為 {'/'.join(sorted(WRITING_TOPIC_KINDS))}）：{kind}"
+                )
+            source = topic.get("source")
+            if source is not None and source not in WRITING_ALLOWED_SOURCES:
+                errors.append(
+                    f"[{ctx}] writing topic source 非官方白名單值"
+                    f"（{'/'.join(sorted(WRITING_ALLOWED_SOURCES))}）：{source}"
+                )
+
+            codes = topic.get("tcteCodes", []) or []
+            if codes:
+                if known_codes is None:
+                    errors.append(
+                        f"[{ctx}] 缺少課綱 index 檔 data/curriculum-index/{subject}.json，"
+                        "無法驗證 writing tcteCodes 參照"
+                    )
+                else:
+                    for code in sorted(set(codes) - known_codes):
+                        errors.append(f"[{ctx}] 未知課綱 code：{code}")
+
+            payload = topic.get("payload")
+            if not isinstance(payload, dict):
+                continue  # schema 已報缺 payload 錯誤
+            prompt_md = payload.get("promptMd")
+            if not isinstance(prompt_md, str) or not prompt_md.strip():
+                errors.append(f"[{ctx}] writing topic 缺少非空 payload.promptMd")
+
+            exemplars = payload.get("exemplars", []) or []
+            for ex_idx, exemplar in enumerate(exemplars):
+                ex_ctx = f"{ctx}.exemplars[{ex_idx}]"
+                full_text = exemplar.get("fullTextMd")
+                if not isinstance(full_text, str) or not full_text.strip():
+                    errors.append(f"[{ex_ctx}] exemplar fullTextMd 不可為空")
+                prov = exemplar.get("provenance")
+                copyright_note = prov.get("copyrightNote") if isinstance(prov, dict) else None
+                if not isinstance(copyright_note, str) or not copyright_note.strip():
+                    errors.append(
+                        f"[{ex_ctx}] exemplar 缺少 provenance.copyrightNote"
+                        f"（D-17/D-21 版權聲明 mandatory）"
+                    )
+                elif copyright_note != WRITING_COPYRIGHT_NOTE:
+                    errors.append(
+                        f"[{ex_ctx}] exemplar copyrightNote 須為逐字官方聲明："
+                        f"「{WRITING_COPYRIGHT_NOTE}」"
+                    )
+
+
 def load_answer_key_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
     """{rel_path: doc}：data/answer-keys/**/*.json 全載入（Gate2／coverage 用）。"""
     docs: dict[str, dict[str, Any]] = {}
@@ -846,6 +943,7 @@ def run_validation_with_context(
     questions_schema = load_json(schemas / "questions.schema.json")
     index_schema = load_json(schemas / "curriculum-index.schema.json")
     answer_key_schema = load_json(schemas / "answer-key.schema.json")
+    writing_schema = load_json(schemas / "writing.schema.json")
 
     errors: list[str] = []
     known_subjects = validate_subjects_file(root, strict=strict, errors=errors)
@@ -889,6 +987,10 @@ def run_validation_with_context(
     for rel, doc in sorted(load_answer_key_docs(root).items()):
         if "__load_error__" not in doc:
             validate_provenance(doc, rel, errors)
+
+    # 寫作題庫（QBANK-10）：schema／provenance／kind／tcteCodes（Gate1 擴及
+    # writing，D-34）／exemplars 版權聲明（T-10-12）——掛在 Gate3 之後。
+    validate_writing_topics(root, writing_schema, codes_by_subject, errors)
     return {
         "errors": errors,
         "codes_by_subject": codes_by_subject,

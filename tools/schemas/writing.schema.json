@@ -1,0 +1,296 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/gigahunter/unified-exam/main/tools/schemas/writing.schema.json",
+  "title": "UnifiedExam Writing Topics",
+  "description": "寫作題庫（D-17～D-23/D-34）：單科一檔（首批 data/writing/chinese.json）。kind 為獨立 topic 分類（guided／info_integration）；exemplar 為掛題下 payload 資料形非獨立 topic（D-19/D-20）。閱讀文本全文獨立完整收錄（D-22 冗餘換自包含）；exemplars 版權聲明 mandatory（T-10-12）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "subject",
+    "provenance",
+    "topics"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "subject": {
+      "description": "首批僅國文（統測寫作測驗為共同科目國文題型）；擴科時以 enum 演進。",
+      "type": "string",
+      "const": "chinese"
+    },
+    "provenance": {
+      "$ref": "#/definitions/provenance"
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/topic"
+      }
+    }
+  },
+  "definitions": {
+    "subjectSlug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "provenance": {
+      "description": "共用 provenance 結構（D-35/D-36）：來源 URL 與抓取日期；CI 驗存在與格式，不 fetch 內容。note 為選用補註（readingPack 必載，D-22）。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "readingPackProvenance": {
+      "description": "閱讀文本 provenance（D-18/D-22）：必含 note 註明與該學年度歷屆選擇題題組同源。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt",
+        "note"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "note": {
+          "description": "註明「與該學年度歷屆選擇題題組同源」（D-22 勘誤須兩處同步）。",
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "exemplarProvenance": {
+      "description": "佳作 provenance（D-17/D-21/T-10-12）：copyrightNote 逐字聲明 mandatory——佳作為學生作品，不享試題免責。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt",
+        "copyrightNote"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "copyrightNote": {
+          "type": "string",
+          "const": "版權歸原作者／TCTE，僅供個人備考參考"
+        }
+      }
+    },
+    "topic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "year",
+        "title",
+        "kind",
+        "payload"
+      ],
+      "properties": {
+        "id": {
+          "description": "確定性 ID：{subject}-writing-{學年度三位碼}（比照題目 slug 慣例）。",
+          "type": "string",
+          "pattern": "^chinese-writing-\\d{3}$"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 999
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "description": "D-20 對齊官方分類：guided（題意引導寫作）／info_integration（資訊整合寫作）；exemplar 為掛題下 payload 資料形，非獨立 topic。",
+          "type": "string",
+          "enum": [
+            "guided",
+            "info_integration"
+          ]
+        },
+        "payload": {
+          "$ref": "#/definitions/payload"
+        },
+        "source": {
+          "description": "D-25 預留：現行全池官方（ai_generated Phase 11 才開放）。",
+          "type": "string",
+          "enum": [
+            "official"
+          ]
+        },
+        "tcteCodes": {
+          "description": "D-34：對應國文課綱 index codes，對不上留空不硬塞（空陣列合法）。",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "isDeprecated": {
+          "type": "boolean"
+        }
+      }
+    },
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "promptMd"
+      ],
+      "properties": {
+        "promptMd": {
+          "description": "完整題幹（Markdown，LaTeX 用 \\(...\\) 禁 $$）。",
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "readingPack": {
+          "description": "113 起閱讀包題型的閱讀文本（D-18/D-22）：全文獨立完整收錄，不可引用 questions 題組指標代替全文。",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "textMd",
+            "provenance"
+          ],
+          "properties": {
+            "textMd": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "provenance": {
+              "$ref": "#/definitions/readingPackProvenance"
+            }
+          }
+        },
+        "scoringGuide": {
+          "description": "D-23：該學年度《寫作測驗評分說明》要點——寫作方向要點＋內容／組織／語言三向度描述。",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "directions",
+            "dimensions",
+            "provenance"
+          ],
+          "properties": {
+            "directions": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "dimensions": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "內容",
+                "組織",
+                "語言"
+              ],
+              "properties": {
+                "內容": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "組織": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "語言": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "provenance": {
+              "$ref": "#/definitions/provenance"
+            }
+          }
+        },
+        "exemplars": {
+          "description": "D-17/D-19/D-21：官方佳作文字轉錄全文，掛對應寫作題下；版權聲明逐字 mandatory。",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "fullTextMd",
+              "transcribed",
+              "provenance"
+            ],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "fullTextMd": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "transcribed": {
+                "const": true
+              },
+              "provenance": {
+                "$ref": "#/definitions/exemplarProvenance"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
