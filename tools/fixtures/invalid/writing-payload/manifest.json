@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "fixture-writing-payload-1",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "minAppSchemaVersion": 2,
+  "subjects": [
+    {
+      "slug": "chinese",
+      "nameZh": "國文",
+      "shortNameZh": "國文",
+      "tcteCode": "1-00",
+      "sortOrder": 1,
+      "availableYears": [
+        114
+      ],
+      "questionCount": 0
+    }
+  ],
+  "files": {
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "d3b79fcc4167b1c0b15414da25f17107762ef0f45c4d0808abda617ee7d2cadd",
+      "bytes": 260
+    },
+    "data/writing/chinese.json": {
+      "kind": "writing",
+      "subject": "chinese",
+      "sha256": "561b60c55b178f9bf8ed9b24b5d5ba8192020a1d4e23077e6043e43bcce574b3",
+      "bytes": 1047
+    }
+  }
+}

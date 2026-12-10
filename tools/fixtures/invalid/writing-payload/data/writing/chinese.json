@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "subject": "chinese",
+  "provenance": {
+    "sourceUrl": "https://www.tcte.edu.tw/index.php?mod=TVETest/desel/yt/114",
+    "retrievedAt": "2026-12-10"
+  },
+  "topics": [
+    {
+      "id": "chinese-writing-114",
+      "year": 114,
+      "title": "114 學年度寫作測驗（題意引導寫作）",
+      "kind": "guided",
+      "source": "official",
+      "tcteCodes": [
+        "chinese-1-1"
+      ],
+      "revision": 1,
+      "isDeprecated": false,
+      "payload": {
+        "promptMd": "請依題意引導，完成一篇結構完整、文詞通順的文章（鏈路測試字串）。",
+        "exemplars": [
+          {
+            "title": "佳作範例 1",
+            "fullTextMd": "佳作轉錄全文（鏈路測試字串），但 provenance 缺版權聲明。",
+            "transcribed": true,
+            "provenance": {
+              "sourceUrl": "https://www.tcte.edu.tw/index.php?mod=TVETest/desel/yt/114",
+              "retrievedAt": "2026-12-10"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
