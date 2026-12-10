@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.10.1",
-  "generatedAt": "2026-12-10T12:40:45Z",
+  "generatedAt": "2026-12-10T17:10:34Z",
   "minAppSchemaVersion": 2,
   "subjects": [
     {
@@ -108,6 +108,18 @@
       "subject": "ba-prof-2",
       "sha256": "8ebba6612693d80131d5fffef96eb43b091e1cce1e5ee23a73fa53aea88e208d",
       "bytes": 38528
+    },
+    "data/curriculum/chinese.json": {
+      "kind": "curriculum",
+      "subject": "chinese",
+      "sha256": "0ea14d97998090946248c785ada5ee941538e0a97924e626171f8c35f145fe41",
+      "bytes": 62580
+    },
+    "data/curriculum/english.json": {
+      "kind": "curriculum",
+      "subject": "english",
+      "sha256": "51a58482c067dfbe993ad9d2a0f7b67c91e2ef5f00ba2529a50dbc4426623fcb",
+      "bytes": 52375
     },
     "data/questions/ba-prof-2/113.json": {
       "kind": "questions",
