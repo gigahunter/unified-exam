@@ -2,18 +2,20 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://raw.githubusercontent.com/gigahunter/unified-exam/main/tools/schemas/questions.schema.json",
   "title": "UnifiedExam Qbank Questions",
+  "description": "questions schema v2 雙軌（D-09/D-31）：schemaVersion 1 維持 single_choice 舊規則；schemaVersion 2 接受 fill_blank/reorder/translate 非選題型別＋nc-form ID＋payload。provenance 對 v1/v2 檔皆 required（D-35）。分批並存：純選擇題批次以 v1 發布、非選題首發宣告 v2（D-32）。",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "schemaVersion",
     "subject",
     "year",
+    "provenance",
     "questions"
   ],
   "properties": {
     "schemaVersion": {
       "type": "integer",
-      "const": 1
+      "enum": [1, 2]
     },
     "subject": {
       "$ref": "#/definitions/subjectSlug"
@@ -29,6 +31,43 @@
         "null"
       ]
     },
+    "source": {
+      "description": "D-25：paper 級來源標記，預設語意 official；ai_generated 白名單 Phase 11 才開放（Gate3 另驗）。",
+      "type": "string",
+      "enum": ["official", "ai_generated"]
+    },
+    "provenance": {
+      "description": "D-35：內容檔 provenance mandatory（共用結構：官方來源 URL＋抓取日期）。",
+      "$ref": "#/definitions/provenance"
+    },
+    "curriculumGeneration": {
+      "description": "D-06/D-16：課綱世代註記（如 \"99\"、\"108\"），coverage report 分世代聚合；缺欄預設 108。",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "scopeAdjustment": {
+      "description": "D-16：110 學年度 COVID 縮減範圍等官方調整說明（paper 級頂層註記）。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["note", "sourceUrl", "retrievedAt"],
+      "properties": {
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
     "groups": {
       "type": "array",
       "items": {
@@ -42,6 +81,33 @@
       }
     }
   },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "questions": {
+            "items": {
+              "properties": {
+                "type": {
+                  "const": "single_choice"
+                },
+                "id": {
+                  "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(\\d+)(?:-s(\\d+))?$"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
   "definitions": {
     "subjectSlug": {
       "type": "string",
@@ -55,6 +121,56 @@
         "C",
         "D"
       ]
+    },
+    "provenance": {
+      "description": "共用 provenance 結構（D-35/D-36）：來源 URL 與抓取日期；CI 驗存在與格式（Gate3 另驗 tcte.edu.tw 官方樣式），不 fetch 內容。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "payload": {
+      "description": "D-14/D-31：非選題 payload（經 importer 語意擴充承載於 optionsJson）。",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "acceptableAnswers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "segments": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "referenceAnswer": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
     },
     "imageRef": {
       "type": "object",
@@ -178,7 +294,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(\\d+)-s(\\d+)$"
+            "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(nc\\d+-)?(\\d+)-s(\\d+)$"
           }
         },
         "revision": {
@@ -223,8 +339,9 @@
       ],
       "properties": {
         "id": {
+          "description": "v1：{subject}-{year}-{n}（-s{n}）；v2 擴充 nc-form：{subject}-{year}-nc{sectionNumber}-{n}（-s{n}），D-14。",
           "type": "string",
-          "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(\\d+)(?:-s(\\d+))?$"
+          "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(nc\\d+-)?(\\d+)(?:-s(\\d+))?$"
         },
         "subject": {
           "$ref": "#/definitions/subjectSlug"
@@ -235,6 +352,11 @@
           "maximum": 999
         },
         "questionNumber": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sectionNumber": {
+          "description": "D-14：官方大題號（非選題必填）。",
           "type": "integer",
           "minimum": 1
         },
@@ -263,7 +385,10 @@
         "type": {
           "type": "string",
           "enum": [
-            "single_choice"
+            "single_choice",
+            "fill_blank",
+            "reorder",
+            "translate"
           ]
         },
         "chapterId": {
@@ -285,20 +410,27 @@
             "minLength": 1
           }
         },
+        "outOfScope": {
+          "description": "D-06：題目內容不對應現行課綱 index 時標記（110 舊課綱年等）。",
+          "type": "boolean"
+        },
         "stemMd": {
           "type": "string",
           "minLength": 1
         },
         "options": {
           "type": "array",
-          "minItems": 4,
-          "maxItems": 4,
           "items": {
             "$ref": "#/definitions/questionOption"
           }
         },
+        "payload": {
+          "$ref": "#/definitions/payload"
+        },
         "answer": {
-          "$ref": "#/definitions/optionKey"
+          "description": "single_choice：optionKey A–D；非選型別：非空正規化主答案字串（drift 欄位 NOT NULL）。",
+          "type": "string",
+          "minLength": 1
         },
         "explanationMd": {
           "type": "string"
@@ -322,7 +454,137 @@
             "null"
           ]
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "single_choice"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "options": {
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "answer": {
+                "$ref": "#/definitions/optionKey"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": ["fill_blank", "reorder", "translate"]
+              }
+            }
+          },
+          "then": {
+            "required": ["sectionNumber", "payload"],
+            "properties": {
+              "sectionNumber": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "options": {
+                "maxItems": 0
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "fill_blank"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "required": ["acceptableAnswers"],
+                "properties": {
+                  "acceptableAnswers": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "reorder"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "required": ["segments", "referenceAnswer"],
+                "properties": {
+                  "segments": {
+                    "type": "array",
+                    "minItems": 2,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    }
+                  },
+                  "referenceAnswer": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "translate"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "required": ["referenceAnswer"],
+                "properties": {
+                  "referenceAnswer": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

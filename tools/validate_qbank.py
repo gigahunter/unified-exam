@@ -31,9 +31,18 @@ SHA256_RE = re.compile(r"^[a-f0-9]{64}$")
 QUESTION_ID_RE = re.compile(
     r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(\d+)(?:-s(\d+))?$"
 )
+# v2（D-14）：擴充 nc-form（官方大題＋子號），如 english-113-nc1-1
+QUESTION_ID_V2_RE = re.compile(
+    r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(nc(\d+)-)?(\d+)(?:-s(\d+))?$"
+)
 GROUP_ID_RE = re.compile(
     r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-g(\d+)$"
 )
+# Gate3（D-36）：官方來源 URL 樣式與 ISO 日期
+OFFICIAL_SOURCE_URL_RE = re.compile(r"^https://([a-z0-9-]+\.)*tcte\.edu\.tw/")
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# D-35：questions paper 級 source 白名單（ai_generated Phase 11 才開放）
+OFFICIAL_SOURCE_WHITELIST = {"official"}
 
 
 def load_json(path: Path) -> Any:
@@ -315,6 +324,9 @@ def verify_tcte_answers(
     for q in doc.get("questions", []):
         if q.get("isDeprecated", False):
             continue
+        if q.get("type", "single_choice") != "single_choice":
+            # 非選題型別（fill_blank/reorder/translate）無標準答案字母，不入 PDF 對配
+            continue
         q_num = q.get("questionNumber")
         q_id = q.get("id")
         if q_num not in expected_answers:
@@ -380,14 +392,18 @@ def validate_questions(
             for img in grp.get("images", []):
                 validate_image_ref(img, repo_root, f"{rel}#{gid}", errors)
 
+        schema_version = doc.get("schemaVersion", 1)
+        id_re = QUESTION_ID_RE if schema_version == 1 else QUESTION_ID_V2_RE
+
         seen_qids: set[str] = set()
+        nc_numbers_by_section: dict[int, list[int]] = {}
         for q in doc.get("questions", []):
             qid = q.get("id", "")
             if qid in seen_qids:
                 errors.append(f"[{rel}] 題目 ID 重複：{qid}")
             seen_qids.add(qid)
 
-            q_match = QUESTION_ID_RE.match(qid)
+            q_match = id_re.match(qid)
             if not q_match:
                 errors.append(f"[{rel}] 題目 ID 格式不合法：{qid}")
             else:
@@ -396,14 +412,31 @@ def validate_questions(
                 q_num = q.get("questionNumber")
                 if q_subj != subject or q_yr != year:
                     errors.append(f"[{rel}] 題目 {qid} subject/year 與檔案不符")
+
+                if schema_version == 1:
+                    id_number_ok = int(q_match.group(3)) == q_num
+                    sub_suffix = q_match.group(4)
+                else:
+                    nc_form = q_match.group(3)
+                    nc_section = int(q_match.group(4)) if nc_form else None
+                    id_number_ok = int(q_match.group(5)) == q_num
+                    sub_suffix = q_match.group(6)
+                    if nc_form:
+                        section_number = q.get("sectionNumber")
+                        if section_number is None or nc_section != section_number:
+                            errors.append(
+                                f"[{rel}] 題目 {qid} nc 大題號與 sectionNumber 不一致"
+                            )
+                        else:
+                            nc_numbers_by_section.setdefault(nc_section, []).append(q_num)
+
                 if (
                     q_match.group(1) != q_subj
                     or int(q_match.group(2)) != q_yr
-                    or int(q_match.group(3)) != q_num
+                    or not id_number_ok
                 ):
                     errors.append(f"[{rel}] 題目 ID {qid} 與 subject/year/questionNumber 不一致")
 
-                sub_suffix = q_match.group(4)
                 gid = q.get("groupId")
                 g_order = q.get("groupOrder")
                 if gid is not None:
@@ -423,15 +456,24 @@ def validate_questions(
                         errors.append(f"[{rel}] 題目 {qid} 引用孤兒 topicTag：{tag}")
             q_codes.update(q.get("tcteLearningCodes", []) or [])
 
+            q_type = q.get("type", "single_choice")
             options = q.get("options", [])
-            keys = [opt.get("key") for opt in options]
-            if keys != EXPECTED_OPTION_ORDER:
-                errors.append(f"[{rel}] 題目 {qid} 選項順序必須為 {EXPECTED_OPTION_ORDER}，目前為 {keys}")
+            if q_type == "single_choice":
+                keys = [opt.get("key") for opt in options]
+                if keys != EXPECTED_OPTION_ORDER:
+                    errors.append(f"[{rel}] 題目 {qid} 選項順序必須為 {EXPECTED_OPTION_ORDER}，目前為 {keys}")
             for opt in options:
                 for img in opt.get("images", []):
                     validate_image_ref(img, repo_root, f"{rel}#{qid}.option({opt.get('key')})", errors)
             for img in q.get("images", []):
                 validate_image_ref(img, repo_root, f"{rel}#{qid}", errors)
+
+        # v2 非選題（D-14）：同一大題內子號須 1-based 連續
+        for sec_num, nums in sorted(nc_numbers_by_section.items()):
+            if sorted(nums) != list(range(1, len(nums) + 1)):
+                errors.append(
+                    f"[{rel}] 非選題大題 {sec_num} 子號不連續（須 1-based 連續）：{sorted(nums)}"
+                )
 
         tcte_codes_by_rel[rel] = q_codes
 
@@ -516,6 +558,43 @@ def check_index_referential_integrity(
             continue
         for code in sorted(codes - known):
             errors.append(f"[{rel}] 未知課綱 code：{code}")
+
+
+def validate_provenance(
+    doc: dict[str, Any],
+    rel: str,
+    errors: list[str],
+    *,
+    kinds: frozenset[str] = frozenset(),
+) -> None:
+    """Gate3（D-35/D-36）：內容檔 provenance 存在＋非空＋sourceUrl 匹配 tcte.edu.tw
+    官方樣式＋retrievedAt 為 ISO 日期。CI 只驗存在與格式，不 fetch 官方 PDF 比對內容。
+    kinds 內含 'questions' 時另驗 paper 級 source 白名單（ai_generated Phase 11 開放）。"""
+    provenance = doc.get("provenance")
+    if not isinstance(provenance, dict):
+        errors.append(f"[{rel}] 缺少 provenance（D-35 mandatory）")
+        return
+
+    source_url = provenance.get("sourceUrl")
+    if not isinstance(source_url, str) or not source_url.strip():
+        errors.append(f"[{rel}] provenance.sourceUrl 缺失或空白")
+    elif not OFFICIAL_SOURCE_URL_RE.match(source_url):
+        errors.append(
+            f"[{rel}] provenance.sourceUrl 非官方來源樣式（須為 tcte.edu.tw 網域）：{source_url}"
+        )
+
+    retrieved_at = provenance.get("retrievedAt")
+    if not isinstance(retrieved_at, str) or not ISO_DATE_RE.match(retrieved_at or ""):
+        errors.append(
+            f"[{rel}] provenance.retrievedAt 須為 ISO 日期（YYYY-MM-DD）：{retrieved_at}"
+        )
+
+    if "questions" in kinds:
+        source = doc.get("source")
+        if source is not None and source not in OFFICIAL_SOURCE_WHITELIST:
+            errors.append(
+                f"[{rel}] paper 級 source 非官方白名單值（{'/'.join(sorted(OFFICIAL_SOURCE_WHITELIST))}）：{source}"
+            )
 
 
 def load_answer_key_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
@@ -794,13 +873,29 @@ def run_validation_with_context(
         codes_by_subject, curr_codes_by_rel, q_codes_by_rel, errors
     )
     validate_answer_keys(root, answer_key_schema, questions_by_path, errors)
+
+    # Gate3（D-35/D-36）：四類內容檔 provenance 統一驗證
+    index_docs_loaded = load_index_docs(root)
+    for rel in sorted(questions_by_path):
+        validate_provenance(
+            questions_by_path[rel], rel, errors, kinds=frozenset({"questions"})
+        )
+    for rel in sorted(curr_codes_by_rel):
+        doc = curriculum_docs.get(Path(rel).stem)
+        if doc is not None:
+            validate_provenance(doc, rel, errors)
+    for stem, doc in sorted(index_docs_loaded.items()):
+        validate_provenance(doc, f"data/curriculum-index/{stem}.json", errors)
+    for rel, doc in sorted(load_answer_key_docs(root).items()):
+        if "__load_error__" not in doc:
+            validate_provenance(doc, rel, errors)
     return {
         "errors": errors,
         "codes_by_subject": codes_by_subject,
         "kps_by_subject": kps_by_subject,
         "questions_by_path": questions_by_path,
         "curriculum_docs": curriculum_docs,
-        "index_docs": load_index_docs(root),
+        "index_docs": index_docs_loaded,
     }
 
 

@@ -14,6 +14,10 @@ CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
 QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
 ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\-_]+\.webp$")
 
+# repo-only 資產目錄：不進 App manifest（D-07/D-11/D-37；Pitfall 1）。
+# data/papers 為試題本 PDF 副本（manifest 檔案樣式僅 json|webp，永不收錄）。
+REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
+
 
 def sha256_file(path: Path) -> tuple[str, int]:
     raw = path.read_bytes()
@@ -77,6 +81,8 @@ def build_manifest(
 
     for file_path in sorted(candidate_paths, key=lambda p: p.relative_to(root).as_posix()):
         rel = file_path.relative_to(root).as_posix()
+        if any(rel == d or rel.startswith(d + "/") for d in REPO_ONLY_DIRS):
+            continue
         meta = classify_file(rel)
         digest, size = sha256_file(file_path)
         entry: dict[str, Any] = {"kind": meta["kind"]}

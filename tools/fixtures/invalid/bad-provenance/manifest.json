@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "fixture-bad-provenance-1",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "minAppSchemaVersion": 1,
+  "subjects": [
+    {
+      "slug": "x",
+      "nameZh": "測資科目",
+      "shortNameZh": "測資",
+      "tcteCode": "9-99"
+    }
+  ],
+  "files": {
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "5c563f608bfdfd28aae677bbf0347de84dfa3ebdcd4dc32ab348a30485dab56f",
+      "bytes": 242
+    },
+    "data/curriculum/x.json": {
+      "kind": "curriculum",
+      "sha256": "7e12199ea516c62632ad9b9125979e3ef22e5e8bcaa3f9150427e9200f95e5f2",
+      "bytes": 663,
+      "subject": "x"
+    }
+  }
+}

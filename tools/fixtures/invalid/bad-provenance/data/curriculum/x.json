@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "subject": "x",
+  "provenance": {
+    "sourceUrl": "https://example.com/not-official",
+    "retrievedAt": "2026-12-10"
+  },
+  "chapters": [
+    {
+      "id": "x:ch-1",
+      "subject": "x",
+      "subSubject": "測資",
+      "title": "測試章節",
+      "sortOrder": 1,
+      "summaryMd": "測試章節摘要。",
+      "knowledgePoints": [
+        {
+          "id": "x:ch-1:kp-1",
+          "chapterId": "x:ch-1",
+          "subject": "x",
+          "title": "測試知識點",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "x-1-1"
+          ],
+          "contentMd": "測試內容。"
+        }
+      ]
+    }
+  ]
+}

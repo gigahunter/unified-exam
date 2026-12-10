@@ -90,6 +90,36 @@ TCTE 歷屆試題本內文圖表大多為 PDF 向量路徑繪圖（無內嵌光�
 
 ---
 
+## 六、非選題型別與 ID 規則（D-14/D-31）
+
+questions schema v2（`schemaVersion: 2`）支援三種非選題型別；建檔時依下列規則：
+
+1. **一格一作答單位粒度：** 填充題每格＝1 個獨立 question（2 格＝2 題）、句子重組 1 題、中譯英 1 題——與選擇題同構，統計／錯題本／SM-2 粒度一致。
+2. **三型別 payload 欄位：**
+   - `fill_blank`：`payload.acceptableAnswers` 為**非空字串陣列**（官方公告多個可接受答案全數列出；`answer` 欄填正規化主答案＝`acceptableAnswers[0]`）。
+   - `reorder`：`payload.segments` 為字串陣列（**minItems 2**，官方提供的重組片段）＋`payload.referenceAnswer`（正確順序完整句）；`answer` 填正規化主答案。
+   - `translate`：`payload.referenceAnswer`（參考翻譯全文）；`answer` 填正規化主答案。
+   - 三型別 `options` 一律為**空陣列**（承載語意移至 `payload`，D-31）。
+3. **大題號（sectionNumber）：** 非選題必填 `sectionNumber`（integer ≥ 1）＝官方卷大題號（如填充＝Ⅰ、重組＝Ⅱ、翻譯＝Ⅲ）。
+4. **nc-form ID 樣式：** `{subject}-{year}-nc{sectionNumber}-{questionNumber}`（例：`english-113-nc1-1`）；`questionNumber` 為**同大題內 1-based 連續子號**（CI 驗連續性；跨大題可重號，ID 全域唯一由 sectionNumber 區隔）。題組子題維持 `-s{n}` 後綴（例：`english-113-nc1-1-s1`）。
+5. **多可接受答案規範：** `acceptableAnswers` 依官方卷公告（或標準答案／疑義更正）全列；判定時正規化比對（trim＋合併連續空白＋英文 casefold）——規則由 App 端實作，建檔端只須照錄官方原文。
+6. **大題引導語：** 官方卷大題引導說明（如「請將答案寫在答案卷之非選擇題作答區…」作答說明不錄）與命題引導（如「依照下列句子重組」）掛題組 `groups[].contextMd` 或首題 `stemMd` 前綴，不另立欄位。
+
+---
+
+## 七、110 學年度特例規則（D-06/D-16）
+
+110 學年度為 99 課綱最後一年（111 起按 108 課綱命題；商管群專一 110 含計算機概論），且受 COVID 疫情縮減考試範圍（110-02-09 官方公告：計概Ⅳ部分、會計Ⅳ部分、國文應用文部分不考）。建檔規則：
+
+1. **照常建檔：** 110 卷為 QBANK-07 正常批次（D-12 排最後），不為 110 建獨立 schema 版本。
+2. **課綱世代註記：** 110 卷 questions 檔頂層加 `curriculumGeneration: "99"`（coverage report 分世代呈現；111 起各卷填 `"108"`，缺欄預設 108）。
+3. **主題映射：** 110 題目 `tcteLearningCodes` 只在主題與 108 課綱 index code **重疊**時映射；對不上的題目掛 **`outOfScope: true`**（question 級欄位，D-06）——不硬塞 code。
+4. **scopeAdjustment 註記：** 110 卷 questions 檔頂層加 `scopeAdjustment` 物件（`note`＋`sourceUrl`＋`retrievedAt`），`sourceUrl` 引用官方「110 學年度調整考試範圍說明」公告頁。
+5. **coverage 誠實呈現：** 110（99 世代）低覆蓋率是**預期結果**，不算建檔失敗——coverage report 分世代呈現，人審不將 110 單獨列為「待補」（Pitfall 8）。
+6. **App 端標示：** 110 卷以「舊課綱年」誠實標示（D-27），不干預練習池。
+
+---
+
 ## 八、答案鍵人審抽查 checklist（D-11）
 
 答案鍵錯位是數位化最高風險項（鍵號↔題號 off-by-one／漏鍵／多鍵會直接污染錯題本與 SM-2）。CI 的 Gate2 精確對配（鍵號集合 == single_choice 題號集合）之上，**每卷 merge 前須完成人工抽查並留下紀錄**：
