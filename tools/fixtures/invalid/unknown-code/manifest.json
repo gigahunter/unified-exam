@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "fixture-unknown-code-1",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "minAppSchemaVersion": 1,
+  "subjects": [
+    {
+      "slug": "chinese",
+      "nameZh": "國文（測資）",
+      "shortNameZh": "國文",
+      "tcteCode": "0-01"
+    }
+  ],
+  "files": {
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "95b2d917a3bbb1b2790b72229a853ebd44dc4918891de46ec04af2169a18d980",
+      "bytes": 253
+    },
+    "data/curriculum/chinese.json": {
+      "kind": "curriculum",
+      "sha256": "e2e83ae284f3b9e81be77890a7575f75da79b55f148feaa640c7ea8291ec49da",
+      "bytes": 628,
+      "subject": "chinese"
+    }
+  }
+}

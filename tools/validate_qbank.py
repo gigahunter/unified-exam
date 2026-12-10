@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -17,6 +18,11 @@ SUBJECT_SLUG_RE = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$")
 EXPECTED_OPTION_ORDER = ["A", "B", "C", "D"]
 MAX_JSON_BYTES = 10 * 1024 * 1024
 MAX_IMAGE_BYTES = 5 * 1024 * 1024
+
+# CI-only 資產目錄（D-07）：不進 App manifest，strict 磁碟全掃須排除（Pitfall 1）。
+CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys"}
+# 專業科目課綱五段式 learning-content code（如 商管-專-會計-A-b）。
+PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]$")
 
 SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
 SHA256_RE = re.compile(r"^[a-f0-9]{64}$")
@@ -169,7 +175,11 @@ def validate_manifest_and_files(
             if base.exists():
                 for p in base.rglob("*"):
                     if p.is_file():
-                        disk_files.add(p.relative_to(repo_root).as_posix())
+                        rel = p.relative_to(repo_root).as_posix()
+                        if any(rel == d or rel.startswith(d + "/") for d in CI_ONLY_DIRS):
+                            # CI-only 資產（課綱 index／答案鍵檔）不收錄於 manifest（D-07）
+                            continue
+                        disk_files.add(rel)
         unlisted = sorted(disk_files - set(files_map.keys()))
         for rel in unlisted:
             errors.append(f"[manifest.json] 磁碟存在未收錄於 manifest.files 之檔案：{rel}")
@@ -215,12 +225,19 @@ def validate_curriculums(
     curriculum_schema: dict[str, Any],
     known_subjects: set[str],
     errors: list[str],
-) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
+) -> tuple[
+    dict[str, set[str]],
+    dict[str, set[str]],
+    dict[str, set[str]],
+    dict[str, dict[str, Any]],
+]:
     chapters_by_subject: dict[str, set[str]] = {}
     kps_by_subject: dict[str, set[str]] = {}
+    tcte_codes_by_rel: dict[str, set[str]] = {}
+    curriculum_docs: dict[str, dict[str, Any]] = {}
     curr_dir = repo_root / "data" / "curriculum"
     if not curr_dir.exists():
-        return chapters_by_subject, kps_by_subject
+        return chapters_by_subject, kps_by_subject, tcte_codes_by_rel, curriculum_docs
 
     validator = jsonschema.Draft7Validator(curriculum_schema)
     for path in sorted(curr_dir.glob("*.json")):
@@ -238,6 +255,7 @@ def validate_curriculums(
 
         ch_ids: set[str] = set()
         kp_ids: set[str] = set()
+        curr_codes: set[str] = set()
         for ch in doc.get("chapters", []):
             ch_id = ch.get("id", "")
             if ch_id in ch_ids:
@@ -254,11 +272,14 @@ def validate_curriculums(
                     errors.append(f"[{rel}] 知識點 {kp_id} 的 chapterId 與所屬章節 {ch_id} 不符")
                 if kp.get("subject", subject) != subject:
                     errors.append(f"[{rel}] 知識點 {kp_id} 的 subject 與檔案不符")
+                curr_codes.update(kp.get("tcteCodes", []) or [])
 
         chapters_by_subject[subject] = ch_ids
         kps_by_subject[subject] = kp_ids
+        tcte_codes_by_rel[rel] = curr_codes
+        curriculum_docs[subject] = doc
 
-    return chapters_by_subject, kps_by_subject
+    return chapters_by_subject, kps_by_subject, tcte_codes_by_rel, curriculum_docs
 
 
 def verify_tcte_answers(
@@ -315,15 +336,19 @@ def validate_questions(
     strict: bool,
     require_tcte: bool,
     errors: list[str],
-) -> None:
+) -> tuple[dict[str, set[str]], dict[str, dict[str, Any]]]:
     q_root = repo_root / "data" / "questions"
+    tcte_codes_by_rel: dict[str, set[str]] = {}
+    questions_by_path: dict[str, dict[str, Any]] = {}
     if not q_root.exists():
-        return
+        return tcte_codes_by_rel, questions_by_path
 
     validator = jsonschema.Draft7Validator(questions_schema)
     for path in sorted(q_root.rglob("*.json")):
         rel = path.relative_to(repo_root).as_posix()
         doc = load_json(path)
+        questions_by_path[rel] = doc
+        q_codes: set[str] = set()
         for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
             errors.append(f"[{rel}] Schema 錯誤 ({'/'.join(map(str, err.path))}): {err.message}")
         check_no_double_dollar(doc, rel, errors)
@@ -394,6 +419,7 @@ def validate_questions(
                 for tag in q.get("topicTags", []):
                     if tag not in known_kps:
                         errors.append(f"[{rel}] 題目 {qid} 引用孤兒 topicTag：{tag}")
+            q_codes.update(q.get("tcteLearningCodes", []) or [])
 
             options = q.get("options", [])
             keys = [opt.get("key") for opt in options]
@@ -405,6 +431,8 @@ def validate_questions(
             for img in q.get("images", []):
                 validate_image_ref(img, repo_root, f"{rel}#{qid}", errors)
 
+        tcte_codes_by_rel[rel] = q_codes
+
         if strict:
             verify_tcte_answers(
                 doc,
@@ -414,6 +442,185 @@ def validate_questions(
                 errors=errors,
             )
 
+    return tcte_codes_by_rel, questions_by_path
+
+
+def validate_curriculum_index(
+    repo_root: Path,
+    index_schema: dict[str, Any],
+    known_subjects: set[str],
+    errors: list[str],
+) -> dict[str, set[str]]:
+    """課綱 index（D-05/D-07/D-08）schema 與 code 樣式驗證；回傳 {subject: set(codes)}。"""
+    codes_by_subject: dict[str, set[str]] = {}
+    index_dir = repo_root / "data" / "curriculum-index"
+    if not index_dir.exists():
+        return codes_by_subject
+
+    validator = jsonschema.Draft7Validator(index_schema)
+    for path in sorted(index_dir.glob("*.json")):
+        rel = path.relative_to(repo_root).as_posix()
+        doc = load_json(path)
+        for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+            errors.append(f"[{rel}] Schema 錯誤 ({'/'.join(map(str, err.path))}): {err.message}")
+
+        subject = doc.get("subject", "")
+        if known_subjects and subject not in known_subjects:
+            errors.append(f"[{rel}] 科目 {subject} 未登錄於 data/subjects.json")
+        if path.stem != subject:
+            errors.append(f"[{rel}] 檔名 {path.stem} 與內容 subject ({subject}) 不符")
+
+        codes: set[str] = set()
+        for entry in doc.get("entries", []):
+            code = entry.get("code", "")
+            if code in codes:
+                errors.append(f"[{rel}] 課綱 index code 重複：{code}")
+                continue
+            codes.add(code)
+            if not (SUBJECT_SLUG_RE.match(code) or PROFESSIONAL_TCTE_CODE_RE.match(code)):
+                errors.append(f"[{rel}] 課綱 index code 樣式不合法：{code}")
+
+        codes_by_subject[subject] = codes
+
+    return codes_by_subject
+
+
+def check_index_referential_integrity(
+    codes_by_subject: dict[str, set[str]],
+    curriculum_codes_by_rel: dict[str, set[str]],
+    question_codes_by_rel: dict[str, set[str]],
+    errors: list[str],
+) -> None:
+    """Gate1（D-03）：curriculum KP.tcteCodes 與 questions.tcteLearningCodes 中任何 code
+    不在該科課綱 index codes 集合即硬擋（未知課綱 code）。coverage 缺口不在此列。"""
+    subject_by_rel: dict[str, str] = {}
+    for rel in sorted(curriculum_codes_by_rel):
+        subject_by_rel[rel] = Path(rel).stem
+    for rel in sorted(question_codes_by_rel):
+        subject_by_rel[rel] = Path(rel).parent.name
+
+    for rel, codes in sorted(
+        {**curriculum_codes_by_rel, **question_codes_by_rel}.items()
+    ):
+        if not codes:
+            continue
+        subject = subject_by_rel.get(rel, "")
+        known = codes_by_subject.get(subject)
+        if known is None:
+            errors.append(
+                f"[{rel}] 缺少課綱 index 檔 data/curriculum-index/{subject}.json，"
+                "無法驗證課綱 code 參照"
+            )
+            continue
+        for code in sorted(codes - known):
+            errors.append(f"[{rel}] 未知課綱 code：{code}")
+
+
+def load_index_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
+    """讀取 data/curriculum-index/*.json 供 coverage report 取官方條目摘要。"""
+    docs: dict[str, dict[str, Any]] = {}
+    index_dir = repo_root / "data" / "curriculum-index"
+    if not index_dir.exists():
+        return docs
+    for path in sorted(index_dir.glob("*.json")):
+        try:
+            docs[path.stem] = load_json(path)
+        except (OSError, json.JSONDecodeError):
+            continue
+    return docs
+
+
+def build_coverage_report(
+    codes_by_subject: dict[str, set[str]],
+    kps_by_subject: dict[str, set[str]],
+    questions_codes_by_subject: dict[str, Any],
+    questions_by_path: dict[str, dict[str, Any]],
+    curriculum_docs: dict[str, dict[str, Any]],
+    index_docs: dict[str, dict[str, Any]],
+) -> str:
+    """Coverage report（D-03/D-06）：每 code 有無筆記（KP 引用）與題數，分課綱世代呈現。
+    純報告輸出，絕不進 errors、不擋 merge。"""
+    entry_text: dict[tuple[str, str], str] = {}
+    entry_path: dict[tuple[str, str], list[str]] = {}
+    index_generation: dict[str, str] = {}
+    for subject, doc in index_docs.items():
+        index_generation[subject] = str(doc.get("curriculumGeneration") or "108")
+        for entry in doc.get("entries", []):
+            key = (subject, entry.get("code", ""))
+            entry_text[key] = entry.get("officialText", "")
+            entry_path[key] = entry.get("hierarchyPath", [])
+
+    # 有無筆記：curriculum KP 對 code 的引用數（一章多 KP 皆計）
+    kp_refs: dict[tuple[str, str], int] = {}
+    for subject, doc in curriculum_docs.items():
+        for ch in doc.get("chapters", []):
+            for kp in ch.get("knowledgePoints", []):
+                for code in kp.get("tcteCodes", []) or []:
+                    key = (subject, code)
+                    kp_refs[key] = kp_refs.get(key, 0) + 1
+
+    # 題數：依題目檔 curriculumGeneration 分世代（D-06，缺欄預設 108）
+    q_counts: dict[tuple[str, str, str], int] = {}
+    for rel in sorted(questions_by_path):
+        doc = questions_by_path[rel]
+        subject = doc.get("subject", "")
+        generation = str(doc.get("curriculumGeneration") or "108")
+        for q in doc.get("questions", []):
+            if q.get("isDeprecated", False):
+                continue
+            for code in q.get("tcteLearningCodes", []) or []:
+                key = (subject, generation, code)
+                q_counts[key] = q_counts.get(key, 0) + 1
+
+    generations_by_subject: dict[str, set[str]] = {}
+    for (subject, generation, _code), _n in q_counts.items():
+        generations_by_subject.setdefault(subject, set()).add(generation)
+
+    lines: list[str] = [
+        "# 題庫覆蓋率報告（Coverage Report）",
+        "",
+        "> 本報告僅供人審檢視缺口，不做 merge 阻擋（D-03/D-06）。",
+        "> 「世代」為題目檔 `curriculumGeneration` 欄位（缺欄預設 108）。",
+        "",
+    ]
+    subjects = sorted(set(codes_by_subject) | set(curriculum_docs))
+    for subject in subjects:
+        subject_codes = codes_by_subject.get(subject, set())
+        lines.append(f"## {subject}")
+        lines.append("")
+        if not subject_codes:
+            lines.append(
+                f"- 課綱 index 檔 `data/curriculum-index/{subject}.json` 不存在，無覆蓋資料。"
+            )
+            lines.append("")
+            continue
+        generations = generations_by_subject.get(subject) or {"108"}
+        for generation in sorted(generations):
+            lines.append(f"### 世代 {generation}")
+            lines.append("")
+            lines.append("| Code | 官方條目 | 有無筆記 | 題數 |")
+            lines.append("|---|---|---|---|")
+            covered = 0
+            for code in sorted(subject_codes):
+                text = entry_text.get((subject, code), "")
+                path_label = " / ".join(entry_path.get((subject, code), []))
+                refs = kp_refs.get((subject, code), 0)
+                notes = f"✅ {refs} 個知識點" if refs else "❌ 無筆記"
+                count = q_counts.get((subject, generation, code), 0)
+                if refs and count:
+                    covered += 1
+                lines.append(
+                    f"| `{code}` | {path_label or text} | {notes} | {count} |"
+                )
+            total = len(subject_codes)
+            lines.append("")
+            lines.append(
+                f"覆蓋摘要：{covered}/{total} 個 code 同時有筆記與題目；"
+                f"index 世代 {index_generation.get(subject, '108')}。"
+            )
+            lines.append("")
+    return "\n".join(lines)
+
 
 def run_validation(
     repo_root: Path,
@@ -421,22 +628,42 @@ def run_validation(
     strict: bool = False,
     require_tcte: bool = False,
     pdf_cache: Path | None = None,
+    schemas_dir: Path | None = None,
 ) -> list[str]:
+    context = run_validation_with_context(
+        repo_root,
+        strict=strict,
+        require_tcte=require_tcte,
+        pdf_cache=pdf_cache,
+        schemas_dir=schemas_dir,
+    )
+    return context["errors"]
+
+
+def run_validation_with_context(
+    repo_root: Path,
+    *,
+    strict: bool = False,
+    require_tcte: bool = False,
+    pdf_cache: Path | None = None,
+    schemas_dir: Path | None = None,
+) -> dict[str, Any]:
     root = repo_root.resolve()
-    schemas_dir = root / "tools" / "schemas"
-    manifest_schema = load_json(schemas_dir / "manifest.schema.json")
-    curriculum_schema = load_json(schemas_dir / "curriculum.schema.json")
-    questions_schema = load_json(schemas_dir / "questions.schema.json")
+    schemas = Path(schemas_dir) if schemas_dir else root / "tools" / "schemas"
+    manifest_schema = load_json(schemas / "manifest.schema.json")
+    curriculum_schema = load_json(schemas / "curriculum.schema.json")
+    questions_schema = load_json(schemas / "questions.schema.json")
+    index_schema = load_json(schemas / "curriculum-index.schema.json")
 
     errors: list[str] = []
     known_subjects = validate_subjects_file(root, strict=strict, errors=errors)
     validate_manifest_and_files(
         root, manifest_schema, known_subjects, strict=strict, errors=errors
     )
-    chapters_by_subject, kps_by_subject = validate_curriculums(
-        root, curriculum_schema, known_subjects, errors
+    chapters_by_subject, kps_by_subject, curr_codes_by_rel, curriculum_docs = (
+        validate_curriculums(root, curriculum_schema, known_subjects, errors)
     )
-    validate_questions(
+    q_codes_by_rel, questions_by_path = validate_questions(
         root,
         questions_schema,
         known_subjects,
@@ -447,12 +674,44 @@ def run_validation(
         require_tcte=require_tcte,
         errors=errors,
     )
-    return errors
+    codes_by_subject = validate_curriculum_index(
+        root, index_schema, known_subjects, errors
+    )
+    check_index_referential_integrity(
+        codes_by_subject, curr_codes_by_rel, q_codes_by_rel, errors
+    )
+    return {
+        "errors": errors,
+        "codes_by_subject": codes_by_subject,
+        "kps_by_subject": kps_by_subject,
+        "questions_by_path": questions_by_path,
+        "curriculum_docs": curriculum_docs,
+        "index_docs": load_index_docs(root),
+    }
+
+
+def questions_codes_by_subject(
+    questions_by_path: dict[str, dict[str, Any]],
+) -> dict[str, set[str]]:
+    """{subject: set(tcteLearningCodes)} 聚合（供外部檢視用）。"""
+    result: dict[str, set[str]] = {}
+    for doc in questions_by_path.values():
+        subject = doc.get("subject", "")
+        result.setdefault(subject, set())
+        for q in doc.get("questions", []):
+            result[subject].update(q.get("tcteLearningCodes", []) or [])
+    return result
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Windows 主控台預設 cp950 無法編碼報告中的 ✅／❌ 等符號，統一以 UTF-8 輸出。
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, OSError):
+            pass
     parser = argparse.ArgumentParser(
-        description="驗證 unified-exam 題庫 Schema、確定性 ID、答案鍵、孤兒知識點 tag、圖片 SHA-256/尺寸與禁止 $$。"
+        description="驗證 unified-exam 題庫 Schema、確定性 ID、答案鍵、孤兒知識點 tag、課綱 code 參照、圖片 SHA-256/尺寸與禁止 $$。"
     )
     parser.add_argument(
         "--root",
@@ -476,14 +735,36 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="TCTE PDF 快取目錄（預設 {root}/tools/.cache_pdfs）",
     )
+    parser.add_argument(
+        "--validate-fixture",
+        type=Path,
+        default=None,
+        metavar="PATH",
+        help="以 PATH 為 repo root 驗證負向／正向測資（schema 一律取自本腳本之 tools/schemas，strict 強制開啟）",
+    )
+    parser.add_argument(
+        "--coverage-report",
+        action="store_true",
+        help="驗證通過後輸出課綱 coverage Markdown 報告（不影響結束碼）；若設有 GITHUB_STEP_SUMMARY 則附加寫入",
+    )
     args = parser.parse_args(argv)
 
-    errors = run_validation(
-        args.root,
-        strict=args.strict,
+    strict = args.strict
+    root = args.root
+    schemas_dir = None
+    if args.validate_fixture is not None:
+        root = args.validate_fixture
+        strict = True
+        schemas_dir = Path(__file__).resolve().parent / "schemas"
+
+    context = run_validation_with_context(
+        root,
+        strict=strict,
         require_tcte=args.require_tcte,
         pdf_cache=args.pdf_cache,
+        schemas_dir=schemas_dir,
     )
+    errors = context["errors"]
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
@@ -491,6 +772,21 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     print("VALIDATION PASSED: all checks succeeded.")
+    if args.coverage_report:
+        report = build_coverage_report(
+            context["codes_by_subject"],
+            context["kps_by_subject"],
+            questions_codes_by_subject(context["questions_by_path"]),
+            context["questions_by_path"],
+            context["curriculum_docs"],
+            context["index_docs"],
+        )
+        print(report)
+        summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary_path:
+            with open(summary_path, "a", encoding="utf-8") as fh:
+                fh.write(report)
+                fh.write("\n")
     return 0
 
 

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "subject": "x",
+  "year": 113,
+  "tctePaperCode": null,
+  "groups": [],
+  "questions": [
+    {
+      "id": "x-113-1",
+      "subject": "x",
+      "year": 113,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "x:ch-1",
+      "topicTags": [
+        "x:ch-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "x-1-1"
+      ],
+      "stemMd": "測試題幹？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丙",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "丁",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "測試解析。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

@@ -27,3 +27,6 @@ jobs:
 
       - name: Run strict qbank validation
         run: python tools/validate_qbank.py --strict
+
+      - name: Generate coverage report
+        run: python tools/validate_qbank.py --strict --coverage-report

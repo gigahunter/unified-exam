@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "subject": "chinese",
+  "chapters": [
+    {
+      "id": "chinese:ch-1",
+      "subject": "chinese",
+      "subSubject": "測資",
+      "title": "測試章節",
+      "sortOrder": 1,
+      "summaryMd": "測試章節摘要。",
+      "knowledgePoints": [
+        {
+          "id": "chinese:ch-1:kp-1",
+          "chapterId": "chinese:ch-1",
+          "subject": "chinese",
+          "title": "測試知識點",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "chinese-1-1-1",
+            "chinese-9-9-9"
+          ],
+          "contentMd": "測試內容。"
+        }
+      ]
+    }
+  ]
+}
