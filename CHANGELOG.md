@@ -27,3 +27,13 @@
 - 登錄商管群 5 科索引（`data/subjects.json`）與依 108 課綱＋歷屆學習內容代碼細化之 `ba-prof-2` 13 章節知識點（`data/curriculum/ba-prof-2.json`）。
 - 完成 `ba-prof-2` 113 學年度（`113-4y-09-2`，50 題＋4 張 300 DPI 白底 WebP 圖檔）與 114 學年度（`114-4y-09-2`，50 題＋3 張 300 DPI 白底 WebP 圖檔）PoC 數位化，全數通過 `validate_qbank.py --strict --require-tcte` 標準答案與雜湊驗證。
 - 新增 `tools/poc_metrics.csv` 記錄兩卷 5 階段實測轉檔工時與產出體積。
+
+---
+
+## [v2026.12.11.1] - 2026-12-11
+
+### Added
+- 新增國文與英文章節要點課綱：`data/curriculum/chinese.json`（14 章 42 知識點）與 `data/curriculum/english.json`（11 章 34 知識點）。章節依教材內容組織（D-33，不遷就共同科目大綱主題邊界）；每章 `summaryMd` 要點、每知識點 `contentMd` 含定義／要點表格／常見考法／易錯警示，遵守 RULES.md 格式規則。
+- 知識點 `tcteCodes` 全數對齊課綱 index codes（chinese 23/23、english 45/45 有筆記，Gate1 referential integrity 硬擋）；統測寫作測驗與英文非選作答技巧等內容型知識點無單一對應大綱條目，依 D-34 原則 `tcteCodes` 留空。
+- 兩檔收錄 manifest（`kind: curriculum`）；`minAppSchemaVersion` 維持 2（純 curriculum 批次，D-32——舊版 App 無需更新即可於 /study 瀏覽章節要點）。
+- 新增人工校對工作表 `tools/fixtures/proofread/curriculum-proofread-10-07.md`（逐章 KP 數／tcteCodes 引用／內容摘要＋5 項校對旗標＋executor 複核修正紀錄；人工逐章校對為最終閘，T-10-17）。
