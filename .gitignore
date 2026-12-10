@@ -3,6 +3,15 @@ tools/.cache_pdfs/
 *.pdf
 *.docx
 
+# 試題本 PDF 副本可入 repo（著作權法 9(1)(5)：依法令舉行之考試試題不受著作權保護，D-37）。
+# gitignore negation 需父目錄逐層 re-include（Pitfall 3），三層缺一不可：
+!data/papers/
+!data/papers/**/
+!data/papers/**/*.pdf
+# 標準答案 PDF 副本絕不入 repo（答案不在著作權法 9(1)(5) 免責內，D-37/T-10-03）——
+# 即便誤置於 data/papers/ 亦維持忽略（本地留存於 tools/.cache_pdfs/＋SHA-256 記建檔紀錄）：
+data/papers/**/*-standard.pdf
+
 # Python 快取與虛擬環境
 __pycache__/
 *.py[cod]

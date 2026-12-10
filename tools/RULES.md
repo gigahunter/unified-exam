@@ -75,3 +75,34 @@ TCTE 歷屆試題本內文圖表大多為 PDF 向量路徑繪圖（無內嵌光�
   - `verify_minutes`：執行 `validate_qbank.py --strict` 與人工抽核時間（分鐘）
   - `total_minutes`：單卷總工時（分鐘）
   - `json_bytes` / `images_bytes`：該卷對應 JSON 檔與 WebP 圖檔總位元組數
+
+---
+
+## 五、跨頁題組縫合規則（D-13）
+
+統測試題本中，同一題組（閱讀情境／圖表共用）常跨頁排版，轉錄時依下列規則縫合進既有 `groups[]` 機制（**不動 schema**——縫合是建檔流程層工作）：
+
+1. **共同文本整併：** 題組跨頁的共同情境文本（含表格、引文）一律整併進 `groups[].contextMd`，依官方卷原始順序接續，不重排、不刪減內文。
+2. **跨頁頁首頁尾清理：** 縫合時刪除頁面邊界產物——頁碼列（如「- 1 -」「第 2 頁」）、卷首標題列（「113 學年度四技二專統一入學測驗」整列重複出現者）、卷尾／欄外浮水印與注意事項殘行。清理僅限版面產物，**不得**誤刪與題幹內文連續的段落。
+3. **連接點排版：** 跨頁斷點若為段落續接，直接合併文字，**不**加入任何人為標記（如「（續上頁）」「[接下頁]」）；若斷點為 Markdown 表格中斷，合併為單一完整表格（表頭以第一頁為準）。
+4. **附圖掛載：** 題組共同附圖掛 `groups[].images`（`role: "context"`）；僅單一子題使用的附圖掛該子題 `question.images`。
+5. **子題對應：** 各子題以 `-s{n}` 後綴維持既有 ID 規則（`{subject}-{year}-{questionNumber}-s{n}`），`groupOrder` 依官方卷題號順序遞增。
+
+---
+
+## 八、答案鍵人審抽查 checklist（D-11）
+
+答案鍵錯位是數位化最高風險項（鍵號↔題號 off-by-one／漏鍵／多鍵會直接污染錯題本與 SM-2）。CI 的 Gate2 精確對配（鍵號集合 == single_choice 題號集合）之上，**每卷 merge 前須完成人工抽查並留下紀錄**：
+
+1. **抽查流程：**
+   - 每卷 merge 前隨機抽 **N = 5** 題（含題幹↔選項↔鍵檔答案三方對照官方標準答案 PDF）。
+   - 抽樣題號以隨機方式選取（避免固定取頭尾）；發現任何一題不符即視為整卷不合格，逐題全卷核對後重新鍵入、重新抽查。
+   - 抽查者不得為同一 session 內以腳本自動產生鍵檔的直接執行者（避免同源盲點）。
+2. **紀錄檔 `tools/key_audit_log.csv`**（欄位定義，固定順序）：
+   - `subject,year,sampled_numbers,result,auditor,date`
+   - `sampled_numbers`：抽查題號（`-` 分隔，如 `3-17-29-41-50`）；`result`：`pass` 或 `fail`；`auditor`：執行者；`date`：抽查日期（YYYY-MM-DD）。
+3. **標準答案 PDF 副本不入 repo（gitignore 機械保證，D-37）：**
+   - 官方標準答案 PDF 僅本地留存於 `tools/.cache_pdfs/`（全域 gitignore）；
+   - 即使誤置於 `data/papers/`，`.gitignore` 的 `data/papers/**/*-standard.pdf` 規則仍維持忽略；
+   - 鍵檔 `provenance` 記官方標準答案頁 URL＋抓取日期；本地 PDF 以 **SHA-256 記於本紀錄**（於 `result` 欄後以備註或 PR 描述留檔），供日後對版本溯源。
+4. **勘誤連動：** 抽查或考後官方答案更正（疑義會議）發現錯誤時，照第三節勘誤規則——原 ID 遞增 `revision`、填 `errataNote`、同步 `CHANGELOG.md`，並新增一列 `key_audit_log.csv` 紀錄（`result` 填 `fail→fixed`）。

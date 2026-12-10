@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "fixture-orphan-key-1",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "minAppSchemaVersion": 1,
+  "subjects": [
+    {
+      "slug": "x",
+      "nameZh": "測資科目",
+      "shortNameZh": "測資",
+      "tcteCode": "9-99"
+    }
+  ],
+  "files": {
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "a9b7dbadf5ba3b9967a63d062c9729cc5c9164f5f8d2bf1be179f479dcc5ef21",
+      "bytes": 261
+    },
+    "data/curriculum/x.json": {
+      "kind": "curriculum",
+      "sha256": "3088ca6d0b5808d3418c8c9f0977b8f64b9a782d6fff3d23b5bee50a931543ed",
+      "bytes": 555,
+      "subject": "x"
+    },
+    "data/questions/x/113.json": {
+      "kind": "questions",
+      "sha256": "37bb0505594928d2f92dd96e4dd4845cc43462fcb2f417bbeba66bf0582151f5",
+      "bytes": 1031,
+      "subject": "x",
+      "year": 113
+    }
+  }
+}

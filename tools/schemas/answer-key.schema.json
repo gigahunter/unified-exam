@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/gigahunter/unified-exam/main/tools/schemas/answer-key.schema.json",
+  "title": "UnifiedExam Answer Key",
+  "description": "獨立答案鍵檔（D-11）：自官方標準答案 PDF 獨立鍵入，與 data/questions 的 answer 欄分開產生；CI 題數↔鍵數精確對配（Gate2）。CI-only 資產（不進 App manifest）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "subject",
+    "year",
+    "provenance",
+    "answers"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "subject": {
+      "$ref": "#/definitions/subjectSlug"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 999
+    },
+    "tctePaperCode": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provenance": {
+      "description": "共用 provenance 結構（D-35/D-36）：官方標準答案頁 URL＋抓取日期。",
+      "$ref": "#/definitions/provenance"
+    },
+    "answers": {
+      "description": "題號字串 → 官方答案（單一字串，或官方公告多可接受答案時的字串陣列，對齊 extract_tcte.parse_standard_answers 回傳形）。僅收錄 single_choice 題號。",
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^\\d+$"
+      },
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "subjectSlug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    }
+  }
+}

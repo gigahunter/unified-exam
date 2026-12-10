@@ -19,8 +19,10 @@ EXPECTED_OPTION_ORDER = ["A", "B", "C", "D"]
 MAX_JSON_BYTES = 10 * 1024 * 1024
 MAX_IMAGE_BYTES = 5 * 1024 * 1024
 
-# CI-only 資產目錄（D-07）：不進 App manifest，strict 磁碟全掃須排除（Pitfall 1）。
-CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys"}
+# CI-only 資產目錄（D-07/D-11/D-37）：不進 App manifest，strict 磁碟全掃須排除（Pitfall 1）。
+# data/papers 收錄試題本 PDF 副本（著作權法 9(1)(5)，D-37）——manifest 檔案樣式僅 json|webp，
+# PDF 永不收錄，故 strict 全掃同樣排除（標準答案 PDF 另由 .gitignore 機械擋在 repo 外）。
+CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
 # 專業科目課綱五段式 learning-content code（如 商管-專-會計-A-b）。
 PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]$")
 
@@ -516,6 +518,116 @@ def check_index_referential_integrity(
             errors.append(f"[{rel}] 未知課綱 code：{code}")
 
 
+def load_answer_key_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
+    """{rel_path: doc}：data/answer-keys/**/*.json 全載入（Gate2／coverage 用）。"""
+    docs: dict[str, dict[str, Any]] = {}
+    keys_root = repo_root / "data" / "answer-keys"
+    if not keys_root.exists():
+        return docs
+    for path in sorted(keys_root.rglob("*.json")):
+        rel = path.relative_to(repo_root).as_posix()
+        try:
+            docs[rel] = load_json(path)
+        except (OSError, json.JSONDecodeError) as exc:
+            errors_skip = f"[{rel}] 無法解析答案鍵檔：{exc}"
+            docs[rel] = {"__load_error__": errors_skip}
+    return docs
+
+
+def validate_answer_keys(
+    repo_root: Path,
+    key_schema: dict[str, Any],
+    questions_by_path: dict[str, dict[str, Any]],
+    errors: list[str],
+) -> None:
+    """Gate2（D-11）：data/answer-keys/{subject}/{year}.json 與該卷 single_choice 題號
+    精確對配——鍵號集合相等、無孤兒鍵、questions.answer ∈ answers[n]（允許多可接受
+    答案陣列）；questions 檔存在但鍵檔缺席亦報錯。"""
+    keys_root = repo_root / "data" / "answer-keys"
+    key_docs = load_answer_key_docs(repo_root)
+    validator = jsonschema.Draft7Validator(key_schema)
+
+    keyed_paper_rels: set[str] = set()
+    for rel, doc in sorted(key_docs.items()):
+        if "__load_error__" in doc:
+            errors.append(doc["__load_error__"])
+            continue
+        keyed_paper_rels.add(rel)
+        for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+            errors.append(f"[{rel}] Schema 錯誤 ({'/'.join(map(str, err.path))}): {err.message}")
+
+        subject = doc.get("subject", "")
+        year = doc.get("year")
+        expected_rel = f"data/questions/{subject}/{year}.json"
+        qdoc = questions_by_path.get(expected_rel)
+        if qdoc is None:
+            errors.append(f"[{rel}] 找不到對應試題檔 {expected_rel}")
+            continue
+        if rel != f"data/answer-keys/{subject}/{year}.json":
+            errors.append(
+                f"[{rel}] 檔案路徑與內容 subject/year ({subject}/{year}) 不符"
+            )
+
+        answers: dict[str, Any] = doc.get("answers", {})
+        key_numbers = set()
+        for k in answers:
+            try:
+                key_numbers.add(int(k))
+            except (TypeError, ValueError):
+                continue
+
+        sc_numbers = {
+            q.get("questionNumber")
+            for q in qdoc.get("questions", [])
+            if q.get("type") == "single_choice" and not q.get("isDeprecated", False)
+        }
+        sc_numbers.discard(None)
+
+        missing = sorted(sc_numbers - key_numbers)
+        if missing:
+            errors.append(
+                f"[{rel}] 題號在鍵檔無對應（鍵數不符）：{missing}"
+            )
+        orphans = sorted(key_numbers - sc_numbers)
+        if orphans:
+            errors.append(f"[{rel}] 鍵檔含孤兒題號（試題無此題）：{orphans}")
+
+        q_answers = {
+            q.get("questionNumber"): q.get("answer")
+            for q in qdoc.get("questions", [])
+            if q.get("type") == "single_choice"
+        }
+        for num in sorted(key_numbers & sc_numbers):
+            expected = q_answers.get(num)
+            allowed = answers.get(str(num))
+            if isinstance(allowed, str):
+                allowed_list = [allowed]
+            elif isinstance(allowed, list):
+                allowed_list = allowed
+            else:
+                allowed_list = []
+            if expected not in allowed_list:
+                errors.append(
+                    f"[{rel}] 題號 {num} 答案與鍵檔不符：questions={expected}, key={allowed_list}"
+                )
+
+    # 反向（D-11 缺席面）：questions 檔存在且含 single_choice 題，但鍵檔缺席
+    for q_rel, qdoc in sorted(questions_by_path.items()):
+        subject = qdoc.get("subject", "")
+        year = qdoc.get("year")
+        key_rel = f"data/answer-keys/{subject}/{year}.json"
+        if key_rel in keyed_paper_rels:
+            continue
+        has_choice = any(
+            q.get("type") == "single_choice" and not q.get("isDeprecated", False)
+            for q in qdoc.get("questions", [])
+        )
+        if has_choice:
+            errors.append(
+                f"[{q_rel}] 試題檔含 single_choice 題但缺少答案鍵檔 {key_rel}"
+            )
+
+
 def load_index_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
     """讀取 data/curriculum-index/*.json 供 coverage report 取官方條目摘要。"""
     docs: dict[str, dict[str, Any]] = {}
@@ -654,6 +766,7 @@ def run_validation_with_context(
     curriculum_schema = load_json(schemas / "curriculum.schema.json")
     questions_schema = load_json(schemas / "questions.schema.json")
     index_schema = load_json(schemas / "curriculum-index.schema.json")
+    answer_key_schema = load_json(schemas / "answer-key.schema.json")
 
     errors: list[str] = []
     known_subjects = validate_subjects_file(root, strict=strict, errors=errors)
@@ -680,6 +793,7 @@ def run_validation_with_context(
     check_index_referential_integrity(
         codes_by_subject, curr_codes_by_rel, q_codes_by_rel, errors
     )
+    validate_answer_keys(root, answer_key_schema, questions_by_path, errors)
     return {
         "errors": errors,
         "codes_by_subject": codes_by_subject,
