@@ -12,6 +12,25 @@
 
 ---
 
+## [v2026.12.11.6] - 2026-12-11
+
+### Added
+- 新增英文（english）111–114 學年度四卷歷屆試題結構化建檔（QBANK-07 D-12 國英數輪流第四批）：`data/questions/english/{111,112,113,114}.json`，各卷 **questions schema v2**——選擇題 42 題（每題 2 分共 84 分，single_choice）＋**非選擇題三大題 16 分**（第Ⅰ題填充 1 題 2 格＝2 個 fill_blank 作答單位、第Ⅱ題句子重組 1 個 reorder、第Ⅲ題中譯英 1 個 translate，D-14 一格一作答單位粒度；nc-form ID 如 `english-113-nc1-1`）。四卷共 168 題選擇＋16 個非選作答單位，為 **questions schema v2 的第一個真實內容批次**。
+- 非選題 payload：fill_blank `acceptableAnswers`（官方公告可接受答案，answer 欄＝acceptableAnswers[0]）、reorder `segments`（官方 5 段提示詞）＋`referenceAnswer`、translate `referenceAnswer`。113/114 參考答案採官方《試題學習指引》非選擇題「公告答案」逐字收錄（113：prefer/wallet、It is good to see that more people work on solving pollution problems.、Some experts say (that) this year will be hotter and wetter than last year.；114：concerts/sold、Knives or scissors are a bad gift choice…、If you receive calls from unknown numbers…）；111/112 無指引之年由 executor 對照官方卷草擬（卷內解析註記，待人審抽查核對，T-10-29）。
+- `tcteLearningCodes`：113/114 逐題依官方《試題學習指引》（各 35 頁）之 108 課綱英語文碼（Ac-V-3／B-V-1／C-V-6／D-V-7 式）經 index officialText **逐字對應**為 english-X-Y-Z index code（學習指引公告答案 42×2 題與標準答案 PDF 交叉核對全數一致）；111/112 無指引卷由 executor 對照 index 45 碼映射。
+- 選擇題答案對配：四卷 168 題與官方標準答案 PDF 機器抽取**零漂移首次全綠**（建檔當中攔截並修正 112 Q21 連接詞 for 表原因、113 Q30 時刻表條件判讀、114 Q31 對話主客歸屬共 3 處初判錯誤）。
+- 新增 9 張 300 DPI 純白底 WebP 附圖：111 Diamond Hotel 住房折線圖（題組 context）＋Jim/Molly 電子郵件 UI mock 裁圖 2 張；112 Monthly Expenses 分組長條圖；113 Hotelcomparison 瀏覽器視窗（兩旅館比較表）UI mock；114 Q35 颱風年份圖 (A)-(D) **逐選項裁圖**（role=option＋optionKey，比照 math-b 114 Q4 慣例）。時刻表、運動社團表、藥品標籤、求職防詐公告、颱風資料表、資費表、女科學家海報等資料面板全數轉 Markdown（RULES 一.3）。
+- 新增獨立答案鍵 `data/answer-keys/english/{111,112,113,114}.json`（自官方標準答案 PDF 獨立鍵入，D-11；僅收錄選擇題 1–42——非選三大題為評閱制不進鍵檔）。Gate2 精確對配（鍵號集合＝single_choice 題號集合、無孤兒鍵）全綠。
+- 新增 `tools/key_audit_log.csv` english 四卷抽查列：每卷隨機抽 5 題（seed 20261211+year）＋標準答案 PDF SHA-256 留檔；`result=pending` 待人審抽查（抽查者不得為鍵檔產出者，同源盲點防護——人工抽查為 end-of-phase UAT 最終閘；抽查時一併目視非選題參考答案合理性，T-10-29）。
+- 試題本 PDF 副本入庫 `data/papers/english/{year}/`（著作權法 9(1)(5)，D-37）；標準答案 PDF 不入 repo（gitignore 機械保證）。
+- `tools/extract_tcte.py` 修正：`DEFAULT_PAPER_CODES["english"]` 由 `00-en` 改為 `00-e`（TCTE 下載頁實名，`00-en` 回 HTTP 404——四卷下載全數被擋後經探測釐正）。
+- `tools/poc_metrics.csv` 追加 english 四列實測工時（68/63/67/71 分/卷——對話題逐句轉錄與非選題 payload 建檔工時高於字彙題；官方指引碼逐題核實加計 113/114 各約 4 分）。
+
+### Changed
+- `manifest.json` bundleVersion bump 至 `2026.12.11.6`（118 files：4 questions＋9 images 收錄），**`minAppSchemaVersion` 由 2 升至 7**（D-32 版本時序——非選題內容首發批次一次宣告：questions schema v2 內容須 App 端 schema v7 方可匯入。v6 舊版 App 經既有 minApp guard 正確拒載並提示升級，避免「不支援的題型」造成整包匯入失敗（Pitfall 2）；v7 App 端 validator 對 questions schemaVersion 1/2 雙接受，bundled seed（v1）不受影響）。
+
+---
+
 ## [v2026.12.05.1] - 2026-12-05
 
 ### Added
