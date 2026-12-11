@@ -1,0 +1,1176 @@
+{
+ "schemaVersion": 1,
+ "subject": "math-b",
+ "year": 111,
+ "tctePaperCode": "111-4y-00-mb",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+  "retrievedAt": "2026-12-11"
+ },
+ "curriculumGeneration": "108",
+ "groups": [],
+ "questions": [
+  {
+   "id": "math-b-111-1",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:coordinate-and-graphing"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-1"
+   ],
+   "stemMd": "下列哪一個向量**不是**單位向量？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\left( \\dfrac{1}{3}, \\dfrac{2}{3} \\right)\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\((-1, 0)\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\left( \\dfrac{3}{5}, -\\dfrac{4}{5} \\right)\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\((\\cos 30^\\circ, \\sin 30^\\circ)\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 單位向量的長度為 \\(1\\)，即 \\(\\sqrt{x^2+y^2}=1\\)。\n\n1. (A) \\(\\sqrt{\\left(\\frac{1}{3}\\right)^2+\\left(\\frac{2}{3}\\right)^2}=\\sqrt{\\frac{5}{9}}=\\frac{\\sqrt{5}}{3}\\neq 1\\)，不是單位向量。\n2. (B) \\(\\sqrt{(-1)^2+0^2}=1\\)、(C) \\(\\sqrt{\\frac{9}{25}+\\frac{16}{25}}=1\\)、(D) \\(\\cos^2 30^\\circ+\\sin^2 30^\\circ=1\\)，皆為單位向量。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-2",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:sequences-and-series",
+   "topicTags": [
+    "math-b:sequences-and-series:arithmetic"
+   ],
+   "tcteLearningCodes": [
+    "math-b-7-1"
+   ],
+   "stemMd": "已知等差數列 \\(\\langle a_n \\rangle\\) 的首項為 \\(-1\\)，公差為 \\(3\\)，試求等差級數 \\(a_1+a_3+a_5+\\cdots+a_{21}=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "154",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "319",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "580",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "609",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** \\(a_1,a_3,a_5,\\ldots,a_{21}\\) 共 11 項，且公差為 \\(2\\times 3=6\\)。\n\n1. \\(a_1=-1\\)，\\(a_{21}=-1+20\\times 3=59\\)。\n2. 級數和 \\(=\\dfrac{11(-1+59)}{2}=11\\times 29=319\\)。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-3",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:number-line-absolute-value"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-2"
+   ],
+   "stemMd": "若不等式 \\(|7x-a|<28\\) 之解為 \\(b<x<5\\)，則點 \\((b,a)\\) 屬於哪一象限？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "第一象限",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "第二象限",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "第三象限",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "第四象限",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** \\(|7x-a|<28 \\iff -28<7x-a<28\\)，即 \\(\\dfrac{a-28}{7}<x<\\dfrac{a+28}{7}\\)。\n\n1. 上界 \\(\\dfrac{a+28}{7}=5 \\Rightarrow a=7\\)。\n2. 下界 \\(\\dfrac{7-28}{7}=-3 \\Rightarrow b=-3\\)。\n3. 點 \\((-3,7)\\)：\\(x<0\\)、\\(y>0\\)，屬第二象限。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-4",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:slope"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-1"
+   ],
+   "stemMd": "若過 \\(A(3,-a)\\)、\\(B(1,10)\\) 兩點之直線與直線 \\(L: y=2ax+7\\) 平行，則 \\(a=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "2",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "-2",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "-4",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 兩直線平行 ⇒ 斜率相等。\n\n1. \\(\\overline{AB}\\) 斜率 \\(=\\dfrac{10-(-a)}{1-3}=-\\dfrac{10+a}{2}\\)；直線 \\(L\\) 斜率 \\(=2a\\)。\n2. \\(-\\dfrac{10+a}{2}=2a \\Rightarrow 10+a=-4a \\Rightarrow a=-2\\)。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-5",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:line-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-1",
+    "math-b-2-2"
+   ],
+   "stemMd": "若直線 \\(L_1: ax+2y+12=0\\) 與直線 \\(L_2: 2x-8y-6=0\\) 垂直，則點 \\((1,-9)\\) 到直線 \\(L_1\\) 的距離為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\dfrac{\\sqrt{23}}{23}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\dfrac{\\sqrt{21}}{21}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{\\sqrt{19}}{19}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\dfrac{\\sqrt{17}}{17}\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 垂直條件 \\(m_1 m_2=-1\\)＋點到直線距離公式 \\(d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}\\)。\n\n1. \\(L_2\\) 斜率 \\(=\\dfrac{2}{8}=\\dfrac{1}{4}\\)；\\(L_1\\) 斜率 \\(=-\\dfrac{a}{2}\\)。垂直：\\(-\\dfrac{a}{2}\\times\\dfrac{1}{4}=-1 \\Rightarrow a=8\\)。\n2. \\(L_1: 8x+2y+12=0\\)，距離 \\(=\\dfrac{|8\\times 1+2\\times(-9)+12|}{\\sqrt{8^2+2^2}}=\\dfrac{2}{\\sqrt{68}}=\\dfrac{1}{\\sqrt{17}}=\\dfrac{\\sqrt{17}}{17}\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-6",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:division-remainder-theorem"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-5"
+   ],
+   "stemMd": "已知 \\(f(x)\\) 是一個二次多項式，且 \\(f(1)=f(-2)=0\\)，\\(f(2)=8\\)，則 \\(x+3\\) 除 \\(f(x)\\) 的餘式為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-8",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-2",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "8",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 因式定理＋餘式定理。\n\n1. \\(f(1)=f(-2)=0\\Rightarrow f(x)=k(x-1)(x+2)\\)。\n2. \\(f(2)=k\\cdot 1\\cdot 4=8 \\Rightarrow k=2\\)，\\(f(x)=2(x-1)(x+2)\\)。\n3. \\(x+3\\) 除 \\(f(x)\\) 的餘式 \\(=f(-3)=2(-4)(-1)=8\\)。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-7",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:circle-and-lines",
+   "topicTags": [
+    "math-b:circle-and-lines:circle-equation"
+   ],
+   "tcteLearningCodes": [
+    "math-b-6-1"
+   ],
+   "stemMd": "若圓 \\(x^2+y^2-6x+2ay-7=0\\) 的圓心在 \\(x\\) 軸上，則此圓的面積為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(4\\pi\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(16\\pi\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(49\\pi\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(64\\pi\\)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 圓心 \\((3,-a)\\) 在 \\(x\\) 軸上 ⇒ 縱坐標為 0。\n\n1. \\(-a=0 \\Rightarrow a=0\\)，圓方程式 \\(x^2+y^2-6x-7=0\\)。\n2. \\(r^2=3^2+7=16 \\Rightarrow r=4\\)，面積 \\(=\\pi r^2=16\\pi\\)。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-8",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:dot-product"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-2"
+   ],
+   "stemMd": "已知直角三角形的三個頂點為 \\(A(1,2)\\)、\\(B(4,7)\\)、\\(C(a,5)\\)，且 \\(\\overline{BC}\\) 為斜邊，則 \\(a=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-4",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-3",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "3",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "4",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** \\(\\overline{BC}\\) 為斜邊 ⇒ 直角在 \\(A\\)，即 \\(\\overrightarrow{AB}\\perp\\overrightarrow{AC}\\)。\n\n1. \\(\\overrightarrow{AB}=(3,5)\\)、\\(\\overrightarrow{AC}=(a-1,3)\\)。\n2. 內積為 0：\\(3(a-1)+15=0 \\Rightarrow a=-4\\)。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-9",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:any-angle-trig"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-4"
+   ],
+   "stemMd": "若 \\(P(-99,87)\\) 是標準位置角 \\(\\theta\\) 終邊上的點，則點 \\(Q(5\\sin\\theta-6\\cos\\theta, 7\\cos\\theta+8\\tan\\theta)\\) 落在第幾象限？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "第一象限",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "第二象限",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "第三象限",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "第四象限",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 由終邊上點的象限決定各三角函數值的正負。\n\n1. \\(P(-99,87)\\) 在第二象限：\\(\\sin\\theta>0\\)、\\(\\cos\\theta<0\\)、\\(\\tan\\theta<0\\)。\n2. \\(Q\\) 的 \\(x\\) 坐標 \\(=5\\sin\\theta-6\\cos\\theta>0\\)；\\(y\\) 坐標 \\(=7\\cos\\theta+8\\tan\\theta<0\\)。\n3. \\((+, -)\\) 落在第四象限。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-10",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:logarithms"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-2"
+   ],
+   "stemMd": "設 \\(f(x)=\\log_3 x\\)。若 \\(f(a)=6\\)、\\(f(b)=2\\) 且 \\(f(c)=5\\)，則 \\(f\\left(\\dfrac{\\sqrt[3]{a}\\times b^2}{c}\\right)=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "5",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "2",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "1",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 對數與指數互換：\\(a=3^6\\)、\\(b=3^2\\)、\\(c=3^5\\)。\n\n1. \\(\\dfrac{\\sqrt[3]{a}\\times b^2}{c}=\\dfrac{3^2\\times 3^4}{3^5}=3^{2+4-5}=3\\)。\n2. \\(f(3)=\\log_3 3=1\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-11",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:quadratic-function"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-5"
+   ],
+   "stemMd": "若函數 \\(f(x)=x^2+ax+4\\) 之圖形頂點為 \\((3,b)\\)，則函數 \\(f(x)\\) 之最小值為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-6",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-5",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "-4",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "-3",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 頂點橫坐標 \\(=-\\dfrac{a}{2}\\)。\n\n1. \\(-\\dfrac{a}{2}=3 \\Rightarrow a=-6\\)，\\(f(x)=x^2-6x+4\\)。\n2. 最小值 \\(=f(3)=9-18+4=-5\\)。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-12",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-1"
+   ],
+   "stemMd": "若一元一次方程式 \\(2k^2x+k^2=(1-k)x+1\\) 無解，則 \\(4k^3+k+1=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-4",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "2",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "6",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** \\(Ax=B\\) 無解 ⇔ \\(A=0\\) 且 \\(B\\neq 0\\)。\n\n1. 整理：\\((2k^2+k-1)x=1-k^2\\)。無解：\\(2k^2+k-1=0\\) 且 \\(1-k^2\\neq 0\\)。\n2. \\((2k-1)(k+1)=0\\Rightarrow k=\\dfrac{1}{2}\\) 或 \\(-1\\)；\\(k=-1\\) 使右式 \\(1-k^2=0\\)（變成無限多解）舍去，故 \\(k=\\dfrac{1}{2}\\)。\n3. \\(4k^3+k+1=4\\times\\dfrac{1}{8}+\\dfrac{1}{2}+1=2\\)。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-13",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:sine-cosine-laws"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-6"
+   ],
+   "stemMd": "在 \\(\\Delta ABC\\) 中，已知 \\(\\overline{AB}=2\\)、\\(\\overline{AC}=2\\sqrt{3}\\) 且其面積為 \\(3\\)，則 \\(\\overline{BC}\\) 可能之值為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\sqrt{16-4\\sqrt{3}}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\sqrt{16-2\\sqrt{3}}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\sqrt{16+2\\sqrt{3}}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\sqrt{16+3\\sqrt{3}}\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 面積公式 \\(\\dfrac{1}{2}ab\\sin C\\)＋餘弦定理。\n\n1. 面積 \\(=\\dfrac{1}{2}\\cdot 2\\cdot 2\\sqrt{3}\\sin A=2\\sqrt{3}\\sin A=3 \\Rightarrow \\sin A=\\dfrac{\\sqrt{3}}{2}\\)，\\(A=60^\\circ\\) 或 \\(120^\\circ\\)。\n2. 餘弦定理：\\(BC^2=4+12-2\\cdot 2\\cdot 2\\sqrt{3}\\cos A=16\\mp 4\\sqrt{3}\\)。\n3. 選項中僅 \\(\\sqrt{16-4\\sqrt{3}}\\)（\\(A=60^\\circ\\)）出現。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-14",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:periodic-phenomena"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-7"
+   ],
+   "stemMd": "甲生在某次實驗中描繪出下圖（一），是 \\(y=a\\sin(bx)+c, 0\\le x\\le 4\\pi\\) 的曲線圖形，圖中所示 \\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 四點分別是左端點、最高點、最低點、右端點。若它們的坐標分別為 \\(A(0,3)\\)、\\(B(\\pi,5)\\)、\\(C(3\\pi,1)\\)、\\(D(4\\pi,3)\\)，則 \\(a+2b+c=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "5",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "7",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 由最高點與最低點求振幅、中線與週期。\n\n1. \\(a=\\dfrac{5-1}{2}=2\\)、\\(c=\\dfrac{5+1}{2}=3\\)。\n2. 最高點 \\(\\pi\\) 與最低點 \\(3\\pi\\) 相距半週期 \\(2\\pi\\) ⇒ 週期 \\(=4\\pi\\)，\\(b=\\dfrac{2\\pi}{4\\pi}=\\dfrac{1}{2}\\)。\n3. \\(a+2b+c=2+1+3=6\\)。故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-111-14-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/111/math-b-111-14-fig1.webp",
+     "sha256": "c58b716e84d76c56b544afef06bb15d3cd19a034ab26b4d4f0989e3175b25ddb",
+     "width": 844,
+     "height": 648,
+     "caption": "圖（一）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-15",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:division-remainder-theorem"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-5"
+   ],
+   "stemMd": "已知多項式 \\(f(x)\\) 除以 \\(2x+3\\)，得商式為 \\(x^3-x\\)，餘式為 \\(6\\)。若 \\(f(x)\\) 除以 \\(x^2+3\\) 的商式為 \\(q(x)\\)，餘式為 \\(r(x)\\)，則 \\(q(x)-r(x)=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(2x^2+15x-38\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(2x^2-9x-38\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(2x^2+15x+22\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(2x^2-9x+22\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 由被除式＝除式×商式＋餘式重建 \\(f(x)\\) 再長除。\n\n1. \\(f(x)=(2x+3)(x^3-x)+6=2x^4+3x^3-2x^2-3x+6\\)。\n2. 除以 \\(x^2+3\\)：\\(q(x)=2x^2+3x-8\\)、\\(r(x)=-12x+30\\)。\n3. \\(q(x)-r(x)=2x^2+3x-8+12x-30=2x^2+15x-38\\)。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-16",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-1",
+   "topicTags": [
+    "math-b:trig-1:ratio-and-proportion"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-1"
+   ],
+   "stemMd": "依公職人員選舉罷免法第 90 條之規定略以：「罷免案投票結果，有效同意票數多於不同意票數，且同意票數達原選舉區選舉人總數四分之一以上，即為通過」。已知某選區選舉人總數為 10000 人，試問下列哪一個投票結果表示此罷免案通過？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "有效同意票數 1500 票，不同意票 1200 票",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "有效同意票數 2800 票，不同意票 3000 票",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "有效同意票數 3000 票，不同意票 2800 票",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "有效同意票數 3000 票，不同意票 3500 票",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 通過門檻＝同意票多於不同意票**且**同意票 \\(\\ge 10000\\times\\dfrac{1}{4}=2500\\) 票。\n\n1. (A) 1500<2500 不達門檻 ✗；(B) 2800<3000 同意未過半 ✗。\n2. (C) 3000>2800 且 \\(\\dfrac{3000}{10000}=30\\%\\ge 25\\%\\) ✓；(D) 3000<3500 ✗。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-17",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:statistical-measures"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-6"
+   ],
+   "stemMd": "已知有 7 位同學修讀某進階課程，表（一）為此 7 位同學的期中及期末考試成績。關於該表的統計量敘述，下列何者正確？\n\n**表（一）**\n\n|  | 甲 | 乙 | 丙 | 丁 | 戊 | 己 | 庚 |\n|---|---|---|---|---|---|---|---|\n| 期中考 | 84 | 82 | 81 | 80 | 78 | 74 | 81 |\n| 期末考 | 88 | 84 | 85 | 82 | 82 | 77 | 83 |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "期中考成績的平均數大於 81",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "期末考成績的全距為 5",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "期中考成績的母體標準差大於 5",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "期末考成績的母體標準差小於 6",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 平均數、全距與母體標準差 \\(\\sigma=\\sqrt{\\dfrac{\\sum (x_i-\\mu)^2}{N}}\\)。\n\n1. 期中考平均 \\(=\\dfrac{560}{7}=80\\)（A ✗）；期末考全距 \\(=88-77=11\\)（B ✗）。\n2. 期中考偏差平方和 \\(=16+4+1+0+4+36+1=62\\)，\\(\\sigma\\approx\\sqrt{\\frac{62}{7}}\\approx 2.98<5\\)（C ✗）。\n3. 期末考平均 83，偏差平方和 \\(=25+1+4+1+1+36+0=68\\)，\\(\\sigma\\approx\\sqrt{\\frac{68}{7}}\\approx 3.12<6\\)（D ✓）。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-18",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:exponents"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-1"
+   ],
+   "stemMd": "某日課堂上，老師對學生勉勵：「若每天增加百分之一的功力，則一年後至少會增加三十六倍的可觀效應；反之，每天減少百分之一的功力，則一年後至少流失現今功力的九成七」，這段勉勵運用了指數函數成長及衰退的概念，其數學上的表達最貼切下列哪一個選項？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(1.01^{365}\\ge 37\\) 且 \\(0.99^{365}\\le 0.03\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(365^{1.01}\\le 37\\) 且 \\(365^{0.99}\\ge 0.03\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(1.01^{365}\\ge 63\\) 且 \\(0.99^{365}\\le 0.97\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(365^{1.01}\\le 63\\) 且 \\(365^{0.99}\\ge 0.97\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 每日乘 \\(1.01\\)（或 \\(0.99\\)），一年 365 天後為原來的 \\(1.01^{365}\\)（或 \\(0.99^{365}\\)）倍。\n\n1. 「增加三十六倍」＝變成原來的 37 倍以上：\\(1.01^{365}\\ge 37\\)。\n2. 「流失九成七」＝剩下不到原來的 0.03：\\(0.99^{365}\\le 0.03\\)。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-19",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "小蘇為了瘦身，每餐攝取的熱量及糖量均不能超過 400 大卡及 20 克。今天小蘇去便利商店打算購買 A 食品或 B 食品各若干份，其中 A 食品標示一份 100 大卡及 8 克的糖量，B 食品標示一份 150 大卡及 6 克的糖量。試問小蘇這一餐可以怎麼搭配，來符合所設定的每餐攝取量？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "A 食品 3 份，B 食品 0 份",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "A 食品 2 份，B 食品 1 份",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "A 食品 0 份，B 食品 3 份",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "A 食品 1 份，B 食品 2 份",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 逐項檢驗熱量與糖量是否皆不超過上限。\n\n1. (A) 300 大卡、24 克糖 ✗；(B) 350 大卡、22 克糖 ✗；(C) 450 大卡 ✗。\n2. (D) 熱量 \\(100+2\\times 150=400\\) 大卡、糖 \\(8+2\\times 6=20\\) 克，恰好皆符合 ✓。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-20",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:sine-cosine-laws"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-6"
+   ],
+   "stemMd": "一圓形時鐘上的分針是 8 公分，時針是 5 公分，兩針的一端點固定在圓心上。試問 2 點的時候，時鐘上分針與時針的端點（如示意圖（二）中的 \\(\\overline{HM}\\)）間距離為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "5 公分",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "6 公分",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "7 公分",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "8 公分",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 時針與分針夾角＋餘弦定理。\n\n1. 2 點時分針指 12、時針指 2，夾角 \\(=2\\times 30^\\circ=60^\\circ\\)。\n2. 餘弦定理：\\(HM^2=8^2+5^2-2\\times 8\\times 5\\cos 60^\\circ=64+25-40=49\\)。\n3. \\(HM=7\\) 公分。故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-111-20-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/111/math-b-111-20-fig1.webp",
+     "sha256": "366d2758c9d2c119a55cdf2e749aa687794e8c405f5025d31319369df7a12ac5",
+     "width": 379,
+     "height": 378,
+     "caption": "圖（二）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-21",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-1"
+   ],
+   "stemMd": "身高 170 公分的小游去做健康檢查，醫師說：「你的 BMI 要介於 18.5 (kg/m\\(^2\\)) 到 24 (kg/m\\(^2\\)) 之間才符合健康體位，你現在的體重太重了，必須再減 5 公斤才會符合健康體位」。已知計算公式為 \\(\\mbox{BMI}=\\dfrac{\\mbox{體重}\\,(\\mbox{kg})}{\\mbox{身高}^2\\,(\\mbox{m}^2)}\\)，則小游現在體重可能為幾公斤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "74",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "75",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "76",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "77",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 以 BMI 上下界建立體重的範圍。\n\n1. 身高 \\(1.7\\) 公尺，\\(1.7^2=2.89\\)。減 5 公斤後符合健康體位上限：\\(\\dfrac{W-5}{2.89}\\le 24 \\Rightarrow W\\le 74.36\\)。\n2. 目前體重太重（超過上限）：\\(\\dfrac{W}{2.89}>24 \\Rightarrow W>69.36\\)。\n3. 故 \\(69.36<W\\le 74.36\\)，選項中僅 74 符合。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-22",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:permutations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-2"
+   ],
+   "stemMd": "「心公司」想要找設計公司製作招牌，而招牌設計中要先選擇底色，中間則是心公司的單色商標，商標下放上一排單色文字寫上心公司，如圖（三）。已知底色、商標顏色以及文字顏色的選擇有黑、藍、白、黃、紅等五種顏色，且底色不能跟商標顏色相同，也不能跟文字顏色相同，除此之外，並無其他限制。試問這個招牌的顏色設計有幾種選擇？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "60",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "80",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "100",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "120",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 乘法原理逐層計數。\n\n1. 底色 5 種；商標顏色不得與底色同：4 種；文字顏色僅不得與底色同（可與商標同）：4 種。\n2. \\(5\\times 4\\times 4=80\\) 種。\n3. 故選 (B)。",
+   "images": [
+    {
+     "id": "math-b-111-22-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/111/math-b-111-22-fig1.webp",
+     "sha256": "e4962936557c4014caf2cd16d518195e137557372745668156b05434c984daf4",
+     "width": 349,
+     "height": 333,
+     "caption": "圖（三）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-23",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:sets-and-probability"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-1"
+   ],
+   "stemMd": "某密碼系統是透過 \\((p,q)\\) 兩數字進行加解密，若系統要求 \\(p\\times q\\) 除以 8 餘 1，其中 \\(p\\)、\\(q\\) 均為比 1 大且比 8 小的正整數，試問 \\((p,q)\\) 共有幾種組合？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "2",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "3",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "4",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 列舉樣本空間中滿足餘數條件的有序對。\n\n1. \\(p,q\\in\\{2,3,4,5,6,7\\}\\)。\\(pq\\equiv 1\\pmod 8\\) 需 \\(pq\\) 為奇數，故 \\(p,q\\) 皆奇數（\\(3,5,7\\)）。\n2. 檢驗：\\(3\\times 3=9\\)、\\(5\\times 5=25\\)、\\(7\\times 7=49\\) 皆餘 1；\\(3\\times 5=15\\)、\\(3\\times 7=21\\)、\\(5\\times 7=35\\) 分別餘 7、5、3。\n3. 共 \\((3,3)、(5,5)、(7,7)\\) 3 種。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-24",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 24,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-3"
+   ],
+   "stemMd": "一家具公司有 60 個書櫃，存放於桃園 20 個及雲林 40 個。從桃園送到台北及台南的運費各為每個書櫃 200 元及 400 元，而雲林送到台北及台南的運費各為每個書櫃 600 元及 300 元。該公司收到兩筆訂單，要送到台北 30 個以及台南 20 個。試問該公司運送書櫃的最少運費為多少元？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "12000",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "16000",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "18000",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "20000",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 線性規劃——設運量變數、目標函數在可行區域頂點取極值。\n\n1. 設桃園→台北 \\(x\\) 個、雲林→台北 \\(y\\) 個、雲林→台南 \\(b\\) 個：\\(x+y=30\\)、\\(b=20\\)、\\(x\\le 20\\)、\\(y+b\\le 40\\)。\n2. 運費 \\(=200x+600y+300b=200x+600(30-x)+6000=24000-400x\\)，於 \\(x=20\\)（桃園 20 個全送台北）最小。\n3. 此時雲林送台北 10 個、送台南 20 個：\\(20\\times 200+10\\times 600+20\\times 300=4000+6000+6000=16000\\) 元。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-111-25",
+   "subject": "math-b",
+   "year": 111,
+   "questionNumber": 25,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-1",
+   "topicTags": [
+    "math-b:trig-1:ratio-and-proportion"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-1"
+   ],
+   "stemMd": "若將「人生不如意之事十之八九」解讀為「做某件事情 N 次，不成功的次數剛好在 \\(\\dfrac{8N}{10}\\) 到 \\(\\dfrac{9N}{10}\\) 之間」。下列選項中，哪一個最符合「人生不如意之事十之八九」？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "某人想要中彩券，但買了彩券 10 次，沒有一次中的",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "學生想要猜對是非題答案，猜了 20 題，只猜對 3 題",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "某人想要丟骰子丟出 6 點，丟了 60 次出現 13 次 6 點",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "同學想要抽中金色卡牌，抽了 100 張，抽中金色卡牌 80 張",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 檢驗各選項「不成功次數」是否落在 \\([0.8N, 0.9N]\\)。\n\n1. (A) \\(N=10\\)，不成功 10 次，區間 \\([8,9]\\) ✗；(B) \\(N=20\\)，不成功 17 次，區間 \\([16,18]\\) ✓。\n2. (C) \\(N=60\\)，不成功 47 次，區間 \\([48,54]\\) ✗；(D) \\(N=100\\)，不成功 20 次，區間 \\([80,90]\\) ✗。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}

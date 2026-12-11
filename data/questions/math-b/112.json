@@ -1,0 +1,1168 @@
+{
+ "schemaVersion": 1,
+ "subject": "math-b",
+ "year": 112,
+ "tctePaperCode": "112-4y-00-mb",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+  "retrievedAt": "2026-12-11"
+ },
+ "curriculumGeneration": "108",
+ "groups": [],
+ "questions": [
+  {
+   "id": "math-b-112-1",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:coordinate-and-graphing"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-1",
+    "math-b-5-2"
+   ],
+   "stemMd": "下列哪一個向量和向量 \\((2,1)\\) 不平行也不垂直？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\left(-1, \\dfrac{1}{2}\\right)\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\left(1, \\dfrac{1}{2}\\right)\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\left(-\\dfrac{1}{2}, 1\\right)\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\left(-1, -\\dfrac{1}{2}\\right)\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 與 \\((2,1)\\) 平行 ⇔ 對應成比例（\\(2y-x=0\\)）；垂直 ⇔ 內積為 0（\\(2x+y=0\\)）。\n\n1. (A) \\(2\\times\\frac{1}{2}-(-1)=2\\neq 0\\) 不平行；\\(2\\times(-1)+\\frac{1}{2}=-\\frac{3}{2}\\neq 0\\) 不垂直 ✓。\n2. (B) \\(2\\times\\frac{1}{2}-1=0\\) 平行 ✗；(C) \\(2\\times(-\\frac{1}{2})+1=0\\) 垂直 ✗；(D) \\(2\\times(-\\frac{1}{2})-(-1)=0\\) 平行 ✗。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-2",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:binomial-theorem"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-1"
+   ],
+   "stemMd": "在 \\((2x^2-3)^5+3(x-1)^2\\) 的展開式中，各項係數的總和為多少？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-240",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-1",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "11",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 多項式各項係數總和＝\\(x=1\\) 代入值。\n\n1. 代入 \\(x=1\\)：\\((2-3)^5+3(1-1)^2=(-1)^5+0=-1\\)。\n2. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-3",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-2"
+   ],
+   "stemMd": "已知一元二次方程式 \\(3x^2-kx+h=0\\) 沒有實根，則數對 \\((k,h)\\) 可能為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\((-4, 1)\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\((12, 12)\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\((5, 2)\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\((10, 9)\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 無實根 ⇔ 判別式 \\(k^2-12h<0\\)。\n\n1. (A) \\(16-12=4>0\\) ✗；(B) \\(144-144=0\\)（重根）✗；(C) \\(25-24=1>0\\) ✗。\n2. (D) \\(100-108=-8<0\\) ✓。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-4",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:slope"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-1"
+   ],
+   "stemMd": "已知 \\(m_1\\) 與 \\(m_2\\) 分別為直線 \\(L_1\\) 與直線 \\(L_2\\) 的斜率，且 \\(m_1\\)、\\(m_2\\) 皆不為 0。若直線 \\(L_1\\) 通過第一、三象限，而直線 \\(L_2\\) 與直線 \\(L_1\\) 垂直，則點 \\((m_1, m_2)\\) 落在第幾象限？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "一",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "二",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "三",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "四",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 直線通過一、三象限 ⇔ 斜率為正；垂直時 \\(m_1 m_2=-1\\)。\n\n1. \\(L_1\\) 通過第一、三象限 ⇒ \\(m_1>0\\)。\n2. \\(m_2=-\\dfrac{1}{m_1}<0\\)。\\((m_1,m_2)\\) 為（正，負），落在第四象限。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-5",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:plane-coords-linear-function"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-4"
+   ],
+   "stemMd": "若一次函數 \\(f(x)\\) 的圖形通過 \\(A(a,0)\\) 與 \\(B(0,b)\\) 兩點，且 \\(\\overline{AB}\\) 之中點坐標為 \\((-2,3)\\)，則 \\(a+b+f(2)=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "11",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "12",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "13",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "14",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 中點坐標公式＋一次函數圖形。\n\n1. 中點 \\(\\left(\\dfrac{a}{2}, \\dfrac{b}{2}\\right)=(-2,3) \\Rightarrow a=-4, b=6\\)。\n2. 直線過 \\((-4,0)\\)、\\((0,6)\\)：\\(f(x)=\\dfrac{3}{2}x+6\\)，\\(f(2)=9\\)。\n3. \\(a+b+f(2)=-4+6+9=11\\)。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-6",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:circle-and-lines",
+   "topicTags": [
+    "math-b:circle-and-lines:circle-equation"
+   ],
+   "tcteLearningCodes": [
+    "math-b-6-1"
+   ],
+   "stemMd": "龔同學想要求出一個圓方程式的圓心與直徑，但他將方程式中 \\(x\\) 誤看成 \\(y\\)，\\(y\\) 誤看成 \\(x\\)，結果得到圓心坐標為 \\((1,2)\\)，直徑為 4。試問原本題目的圓方程式為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(x^2+y^2-2x-4y-11=0\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(x^2+y^2-4x-2y-11=0\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(x^2+y^2-2x-4y+1=0\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(x^2+y^2-4x-2y+1=0\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 交換 \\(x\\)、\\(y\\) 後圓心坐標跟著對調，半徑不變。\n\n1. 誤換後圓心 \\((1,2)\\) ⇒ 原圓心 \\((2,1)\\)；直徑 4 ⇒ 半徑 \\(r=2\\)。\n2. \\((x-2)^2+(y-1)^2=4\\) 展開：\\(x^2+y^2-4x-2y+1=0\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-7",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:dot-product"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-2"
+   ],
+   "stemMd": "已知 \\(\\vec{u}\\)、\\(\\vec{w}\\) 兩向量的長度皆等於 2。若 \\(\\vec{u}+\\vec{w}\\) 與 \\(\\vec{u}\\) 的夾角為 \\(75^\\circ\\)，試問 \\(\\vec{w}\\) 與 \\(-\\vec{u}-\\vec{w}\\) 的夾角為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(75^\\circ\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(77^\\circ\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(105^\\circ\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(150^\\circ\\)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 等長兩向量的和向量平分其夾角；夾角用內積定義求。\n\n1. 設 \\(\\vec{u}\\)、\\(\\vec{w}\\) 夾角 \\(\\theta\\)。\\(|\\vec{u}|=|\\vec{w}|=2\\) 時 \\(\\vec{u}+\\vec{w}\\) 平分夾角：\\(\\dfrac{\\theta}{2}=75^\\circ \\Rightarrow \\theta=150^\\circ\\)。\n2. \\(\\cos\\phi=\\dfrac{\\vec{w}\\cdot(-\\vec{u}-\\vec{w})}{|\\vec{w}||\\vec{u}+\\vec{w}|}=\\dfrac{-4\\cos 150^\\circ-4}{2\\sqrt{8+8\\cos 150^\\circ}}=\\dfrac{2\\sqrt{3}-4}{4\\sqrt{2-\\sqrt{3}}}\\approx -0.2588\\)。\n3. \\(\\phi=105^\\circ\\)。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-8",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:sequences-and-series",
+   "topicTags": [
+    "math-b:sequences-and-series:geometric"
+   ],
+   "tcteLearningCodes": [
+    "math-b-7-2",
+    "math-b-8-1"
+   ],
+   "stemMd": "試求不等式 \\(\\left(\\dfrac{1}{2}+\\dfrac{1}{2^2}x\\right)+\\left(\\dfrac{1}{2^2}+\\dfrac{1}{2^3}x\\right)+\\left(\\dfrac{1}{2^3}+\\dfrac{1}{2^4}x\\right)+\\left(\\dfrac{1}{2^4}+\\dfrac{1}{2^5}x\\right)+\\left(\\dfrac{1}{2^5}+\\dfrac{1}{2^6}x\\right)>0\\) 解的範圍為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(x<2\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(x>2\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(x<-2\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(x>-2\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 常數項與 \\(x\\) 係數分別求和（等比級數）。\n\n1. 常數和 \\(=\\dfrac{1}{2}+\\dfrac{1}{4}+\\dfrac{1}{8}+\\dfrac{1}{16}+\\dfrac{1}{32}=\\dfrac{31}{32}\\)；\\(x\\) 係數和 \\(=\\dfrac{1}{4}+\\dfrac{1}{8}+\\dfrac{1}{16}+\\dfrac{1}{32}+\\dfrac{1}{64}=\\dfrac{31}{64}\\)。\n2. \\(\\dfrac{31}{32}+\\dfrac{31}{64}x>0 \\Rightarrow x>-2\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-9",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:line-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-2"
+   ],
+   "stemMd": "已知 \\(k>0\\)。若直線 \\(L: ax+4y+k=0\\) 的斜率為 \\(\\dfrac{1}{2}\\)，且點 \\((0,0)\\) 到直線 \\(L\\) 的距離為 \\(\\sqrt{5}\\)，則 \\(a+k=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "8",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "10",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "12",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 斜率 \\(-\\dfrac{a}{b}\\)＋點到直線距離公式。\n\n1. \\(-\\dfrac{a}{4}=\\dfrac{1}{2} \\Rightarrow a=-2\\)。\n2. 距離 \\(=\\dfrac{|k|}{\\sqrt{(-2)^2+4^2}}=\\dfrac{k}{2\\sqrt{5}}=\\sqrt{5} \\Rightarrow k=10\\)。\n3. \\(a+k=-2+10=8\\)。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-10",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:division-remainder-theorem"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-5"
+   ],
+   "stemMd": "已知多項式 \\(f(x)\\) 除以 \\((x+2)(x-7)\\) 的餘式為 \\(ax+3\\)。若 \\((x-7)\\) 為 \\(f(x)\\) 的因式，則 \\(f(-2)=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\dfrac{27}{7}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\dfrac{29}{7}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{31}{7}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\dfrac{33}{7}\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 餘式定理：\\(f(x)\\) 除以 \\((x+2)(x-7)\\) 的餘式在 \\(x=\\pm 2, 7\\) 處等於 \\(f\\) 的函數值。\n\n1. \\(f(x)=(x+2)(x-7)g(x)+ax+3\\)。\n2. \\((x-7)\\) 為因式 ⇒ \\(f(7)=7a+3=0 \\Rightarrow a=-\\dfrac{3}{7}\\)。\n3. \\(f(-2)=-2a+3=\\dfrac{6}{7}+3=\\dfrac{27}{7}\\)。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-11",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:quadratic-function"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-5",
+    "math-b-3-2"
+   ],
+   "stemMd": "若 \\(n\\) 為整數且二次函數 \\(f(x)=(n^2-n-12)x^2+6x-3\\) 之圖形為開口向下的拋物線，則 \\(n\\) 有幾個解？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "5",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "7",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 開口向下 ⇔ 首項係數 \\(n^2-n-12<0\\)。\n\n1. \\((n-4)(n+3)<0 \\Rightarrow -3<n<4\\)。\n2. 整數 \\(n=-2,-1,0,1,2,3\\) 共 6 個。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-12",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:fractions"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-3",
+    "math-b-3-6"
+   ],
+   "stemMd": "已知多項式 \\(Q(x)=ax+b\\)，\\(f(x)=(2a-b)x^2+ax-1\\)，\\(g(x)=3x^2+x-1\\)，且 \\(f(x)=g(x)\\)。若分式方程式 \\(\\dfrac{x}{Q(x)}+\\dfrac{5}{x-2}=\\dfrac{-1}{(x-2)Q(x)}\\) 的解為 \\(x=c\\)，則 \\(a^2+b^2+c^2=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "3",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "10",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "18",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "27",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 多項式相等 ⇒ 對應係數相等；分式方程需檢驗分母不為 0。\n\n1. \\(a=1\\)、\\(2a-b=3 \\Rightarrow b=-1\\)，\\(Q(x)=x-1\\)。\n2. 兩邊乘 \\((x-1)(x-2)\\)：\\(x(x-2)+5(x-1)=-1 \\Rightarrow x^2+3x-4=0 \\Rightarrow x=-4\\) 或 \\(1\\)。\n3. \\(x=1\\) 使 \\(Q(1)=0\\) 舍去，\\(c=-4\\)。\\(a^2+b^2+c^2=1+1+16=18\\)。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-13",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "在坐標平面上，二元一次聯立不等式 \\(\\begin{cases} x+y\\le 8 \\\\ -x+2y\\ge 10 \\\\ x\\ge 0, \\; y\\ge 0 \\end{cases}\\) 的圖解區域描述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "四邊形",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "三角形",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "二個點",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "一條線",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 畫出各半平面交集並找頂點。\n\n1. \\(-x+2y\\ge 10 \\Rightarrow y\\ge\\dfrac{x}{2}+5\\)；\\(x+y\\le 8 \\Rightarrow y\\le 8-x\\)。\n2. 兩界線交點：\\(\\dfrac{x}{2}+5=8-x \\Rightarrow x=2, y=6\\)。可行區域頂點為 \\((0,5)\\)、\\((0,8)\\)、\\((2,6)\\)。\n3. 三頂點圍成三角形。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-14",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:any-angle-trig"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-4"
+   ],
+   "stemMd": "試求 \\(\\cos 39^\\circ\\tan 39^\\circ+\\sin 30^\\circ\\tan 45^\\circ\\cos 60^\\circ+\\sin 129^\\circ\\tan 141^\\circ=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\dfrac{1}{4}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\dfrac{\\sqrt{3}}{4}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{1}{2}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 化簡各項——\\(\\cos\\theta\\tan\\theta=\\sin\\theta\\)、廣角化銳角。\n\n1. 第一項 \\(=\\sin 39^\\circ\\)；第二項 \\(=\\dfrac{1}{2}\\times 1\\times\\dfrac{1}{2}=\\dfrac{1}{4}\\)。\n2. \\(\\sin 129^\\circ=\\sin(180^\\circ-51^\\circ)=\\sin 51^\\circ=\\cos 39^\\circ\\)；\\(\\tan 141^\\circ=-\\tan 39^\\circ\\)，第三項 \\(=-\\cos 39^\\circ\\times\\dfrac{\\sin 39^\\circ}{\\cos 39^\\circ}=-\\sin 39^\\circ\\)。\n3. 總和 \\(=\\sin 39^\\circ+\\dfrac{1}{4}-\\sin 39^\\circ=\\dfrac{1}{4}\\)。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-15",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:sequences-and-series",
+   "topicTags": [
+    "math-b:sequences-and-series:arithmetic"
+   ],
+   "tcteLearningCodes": [
+    "math-b-7-1"
+   ],
+   "stemMd": "已知馬拉松總長為 42.195 公里。小拉為了參加馬拉松進行跑步訓練，訓練計畫為每週訓練長度比前一週增加 3 公里。若小拉第一週跑 8 公里，則最快到第幾週時，該週的訓練長度才能超過馬拉松總長？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "12",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "13",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "14",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "15",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 等差數列第 \\(n\\) 項 \\(a_n=a_1+(n-1)d\\)。\n\n1. 第 \\(n\\) 週訓練長度 \\(=8+3(n-1)>42.195 \\Rightarrow n-1>\\dfrac{34.195}{3}\\approx 11.4\\)。\n2. \\(n-1=12 \\Rightarrow n=13\\)。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-16",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-2",
+    "math-b-9-3"
+   ],
+   "stemMd": "已知 \\(\\vec{u}=(x,y)\\)，\\(x\\ge 0\\)，\\(y\\ge 0\\)。若 \\(\\vec{u}\\) 與向量 \\((1,3)\\) 和向量 \\((2,-1)\\) 的內積值皆不超過 14，試問 \\(\\vec{u}\\) 與向量 \\((1,1)\\) 的內積最大值為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "10",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "14",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 內積條件化為線性限制，目標函數在可行區域頂點取最大值。\n\n1. 限制：\\(x+3y\\le 14\\)、\\(2x-y\\le 14\\)、\\(x\\ge 0\\)、\\(y\\ge 0\\)。\n2. 可行區域頂點：\\((0,0)\\)、\\((7,0)\\)、\\((8,2)\\)（兩直線交點）、\\(\\left(0,\\dfrac{14}{3}\\right)\\)。\n3. \\(x+y\\) 值：\\(0, 7, 10, \\dfrac{14}{3}\\)，最大值 \\(10\\)。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-17",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-1",
+   "topicTags": [
+    "math-b:trig-1:acute-trig-functions"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-3"
+   ],
+   "stemMd": "有一款可調節角度的倒 V 型平板架，放置於平坦的桌面上，如示意圖（一）所示。若 \\(\\overline{EA}=\\overline{ED}=25\\) cm、\\(\\overline{AB}=\\overline{CD}=18\\) cm 且 \\(\\angle AED=120^\\circ\\)，則長方形 \\(ABCD\\) 面積之值最接近下列哪一個選項（支柱厚度忽略不計）？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(450\\,\\mbox{cm}^2\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(450\\sqrt{2}\\,\\mbox{cm}^2\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(450\\sqrt{3}\\,\\mbox{cm}^2\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(900\\,\\mbox{cm}^2\\)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 等腰三角形底長 \\(=2\\times\\) 邊長 \\(\\times\\sin\\dfrac{\\mbox{頂角}}{2}\\)。\n\n1. \\(\\Delta EAD\\) 中 \\(\\overline{EA}=\\overline{ED}=25\\)、\\(\\angle AED=120^\\circ\\)：\\(\\overline{AD}=2\\times 25\\times\\sin 60^\\circ=25\\sqrt{3}\\)。\n2. 長方形 \\(ABCD\\) 面積 \\(=\\overline{AD}\\times\\overline{AB}=25\\sqrt{3}\\times 18=450\\sqrt{3}\\) cm\\(^2\\)。\n3. 故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-112-17-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/112/math-b-112-17-fig1.webp",
+     "sha256": "1a35e4f151b2efd2e4b525f1dda3164ea24dd01b2f371312d95719a3dc95cb3b",
+     "width": 1087,
+     "height": 583,
+     "caption": "圖（一）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-18",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:common-log-applications"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-3"
+   ],
+   "stemMd": "根據研究指出，若 \\(x\\) 為犬隻年齡（單位：歲），犬隻與人類的年齡換算公式可寫成：犬隻等同的人類年齡（單位：歲）約為 \\(37\\times\\log_{10}(x)+31\\)。若我們稱呼「犬瑞」乃指犬隻年齡換算為人類年齡後達 70 歲以上，則下列哪一個選項的犬隻年齡最接近且跨過「犬瑞」的門檻？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "9 歲",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "10 歲",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "12 歲",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "15 歲",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 解對數不等式求門檻年齡。\n\n1. \\(37\\log_{10}x+31\\ge 70 \\Rightarrow \\log_{10}x\\ge\\dfrac{39}{37}\\approx 1.054 \\Rightarrow x\\ge 10^{1.054}\\approx 11.3\\)。\n2. 選項中 12 歲最接近且跨過門檻（\\(37\\log_{10}12+31\\approx 37\\times 1.079+31\\approx 70.9\\ge 70\\)）。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-19",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:data-organization"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-4"
+   ],
+   "stemMd": "已知下表為小楓跟小逍兩人在多場比賽中的戰績紀錄。若投球命中率＝（兩分球入球數＋三分球入球數）／（兩分球總投球數＋三分球總投球數），關於兩人投球命中率高低之比較，下列敘述何者正確？\n\n|  | 小楓 | 小逍 |\n|---|---|---|\n| （兩分球入球數，兩分球總投球數） | (50,100) | (90,200) |\n| （三分球入球數，三分球總投球數） | (40,200) | (15,100) |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "小逍比較高",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "小楓比較高",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "小楓跟小逍一樣",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "資訊不足無法比較",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 命中率＝總入球數／總投球數（合併計算，不可分項平均）。\n\n1. 小楓：\\(\\dfrac{50+40}{100+200}=\\dfrac{90}{300}=0.30\\)。\n2. 小逍：\\(\\dfrac{90+15}{200+100}=\\dfrac{105}{300}=0.35\\)。\n3. 小逍比較高。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-20",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "公司給小虹最多 50 萬元的預算來採買 \\(x\\)、\\(y\\) 兩種貨品。但小虹一時疏忽，無法確定 \\(x\\) 貨品跟 \\(y\\) 貨品的單價哪一個是 100 元、哪一個是 200 元。下列數對（\\(x\\) 貨品購買數量，\\(y\\) 貨品購買數量）中，試問哪一組**不會**超過預算？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "(1400, 1900)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "(1600, 1700)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "(1700, 1800)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "(1800, 1500)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 兩種單價假設都必須不超過預算，即較貴的那種組合也要 \\(\\le 500000\\)。\n\n1. 花費為 \\(100(x+y)+100\\max(x,y)\\)（單價 200 元的那種貨品數量較多時最貴），需 \\((x+y)+\\max(x,y)\\le 5000\\)（百元單位）。\n2. (A) \\(3300+1900=5200\\) ✗；(B) \\(3300+1700=5000\\) ✓；(C) \\(3500+1800=5300\\) ✗；(D) \\(3300+1800=5100\\) ✗。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-21",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:permutations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-2"
+   ],
+   "stemMd": "已知某一考試，每題都是從 A、B、C、D 四個選項中選一個最適當答案，答案卷如圖（二）所示。小華在考試時間快結束時，還剩下第 21 到 25 題來不及寫。小華希望在猜答案時，這五題連續三格的答案不要出現 BAD。根據上述規則，試問第 21 到 25 題的答案，小華有多少種猜法？\n\n**圖（二）**\n\n| 21 | 22 | 23 | 24 | 25 |\n|---|---|---|---|---|\n|  |  |  |  |  |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "384",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "625",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "976",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "1024",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 排容原理扣除含「BAD」連續三格的情形。\n\n1. 全部 \\(4^5=1024\\) 種。「BAD」出現在第 1–3、2–4、3–5 格各定住 3 格、其餘 2 格自由：各 \\(4^2=16\\) 種。\n2. 任兩個位置不能同時出現（重疊格字母衝突：如第 1–3 與 2–4 同時要求第 2 格為 A 與 B），交集皆為空。\n3. \\(1024-3\\times 16=976\\) 種。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-22",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:periodic-phenomena"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-7"
+   ],
+   "stemMd": "阿青想了解港口 A 及港口 B 的潮汐變化，於某日凌晨 12 點整開始，經歷 \\(t\\) 小時後，測量港口 A 跟港口 B 的各特定點水深變化 \\(y\\)（單位：公尺），分別得到了：\n\n港口 A：\\(y=4\\sin\\left(\\dfrac{2\\pi}{11}t\\right)+16\\;,\\; t\\ge 0\\)\n\n港口 B：\\(y=-5\\cos\\left(\\dfrac{2\\pi}{13}t\\right)+17\\;,\\; t\\ge 0\\)\n\n若滿潮代表水深升到最高以及乾潮代表水深降到最低，根據上述兩個函數，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "港口 A 的滿潮高度為 20 公尺",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "港口 A 的乾潮高度為 16 公尺",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "港口 B 的滿潮高度為 17 公尺",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "港口 B 的乾潮高度為 13 公尺",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** \\(y=k\\sin(\\omega t)+h\\)（或 \\(k\\cos\\)）的最高點 \\(h+|k|\\)、最低點 \\(h-|k|\\)。\n\n1. 港口 A：最高 \\(16+4=20\\)、最低 \\(16-4=12\\) 公尺。\n2. 港口 B：最高 \\(-5(-1)+17=22\\)、最低 \\(-5(1)+17=12\\) 公尺。\n3. 僅 (A) 正確；港口 A 乾潮為 12 公尺（B ✗）、港口 B 滿潮為 22 公尺（C ✗）、乾潮為 12 公尺（D ✗）。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-23",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:exponents"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-1"
+   ],
+   "stemMd": "根據報導，全球人口數在 2022 年底已經達到 80 億，為了因應人口成長對環境帶來的衝擊，某城市預估在年份 \\(t\\)（西元紀年）的人口概數為 \\(y(t)=\\dfrac{600000}{1+2\\times 2.7^{-0.01\\,(t-2022)}}\\)，其中 \\(t\\ge 2022\\)。以下敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "該城市在 2100 年人口概數將大於 60 萬",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "該城市在 2022 年人口概數為 20 萬",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "該城市在 2070 年人口概數小於 2060 年人口概數",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "該城市在 2080 年人口概數大於 2090 年人口概數",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 代入 \\(t=2022\\) 求初始值；\\(2.7^{-0.01(t-2022)}\\) 隨 \\(t\\) 增加而遞減，分母遞減 ⇒ \\(y(t)\\) 遞增。\n\n1. \\(y(2022)=\\dfrac{600000}{1+2\\times 2.7^0}=\\dfrac{600000}{3}=200000=20\\) 萬（B ✓）。\n2. (A) \\(t=2100\\)：\\(2.7^{-0.78}\\approx 0.46\\)，\\(y\\approx\\dfrac{600000}{1.92}\\approx 31\\) 萬 ＜ 60 萬 ✗。\n3. \\(y(t)\\) 隨 \\(t\\) 遞增 ⇒ 2070 年 > 2060 年（C ✗）、2080 年 < 2090 年（D ✗）。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-24",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 24,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:sets-and-probability"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-2"
+   ],
+   "stemMd": "某舊商場原有 4 間相同男廁以及 4 間相同女廁，規劃任選幾間男廁改建為性別友善廁所（不分性別），且每間男廁是否被改建的機會均等。已知改建後性別友善廁所加上女廁的間數為男廁間數的 3 倍（含）以上，且至少保留 1 間男廁。試問改建後剩下 2 間男廁的機率為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\dfrac{1}{8}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\dfrac{1}{4}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{1}{2}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\dfrac{3}{5}\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 條件機率 \\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\)。\n\n1. 設改建 \\(k\\) 間（每間獨立、機率 \\(\\dfrac{1}{2}\\)）：\\(P(k)=\\dfrac{\\binom{4}{k}}{16}\\)。條件 \\(k+4\\ge 3(4-k)\\) 且 \\(4-k\\ge 1 \\Rightarrow k\\in\\{2,3\\}\\)。\n2. \\(P(\\text{條件})=\\dfrac{6+4}{16}=\\dfrac{5}{8}\\)；其中「剩 2 間男廁」即 \\(k=2\\)：\\(P=\\dfrac{6}{16}\\)。\n3. 條件機率 \\(=\\dfrac{6/16}{10/16}=\\dfrac{3}{5}\\)。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-112-25",
+   "subject": "math-b",
+   "year": 112,
+   "questionNumber": 25,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:triangulation",
+   "topicTags": [
+    "math-b:triangulation:angle-measurement"
+   ],
+   "tcteLearningCodes": [
+    "math-b-11-1"
+   ],
+   "stemMd": "某天小奇行經一條筆直大橋時，發現其正前方有一座小山，山上有一處涼亭，涼亭恰好在小奇的正前方，如示意圖（三）所示。小奇希望估計此涼亭頂端所在位置的海拔高度。已知此橋全長約 870 公尺，橋面在同一海拔高度，在橋起點處（離山較遠的一端）測量得出涼亭頂端仰角為 \\(30^\\circ\\)，在橋的終點（離山較近的一端）測量涼亭頂端仰角為 \\(60^\\circ\\)，試求出此涼亭的海拔高度最有可能是下列何者？（假設此橋海拔高度為 3 公尺）",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "435 公尺",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(3+438\\sqrt{3}\\) 公尺",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "438 公尺",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(3+435\\sqrt{3}\\) 公尺",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 仰角測量——兩個直角三角形共用塔高。\n\n1. 設涼亭頂端高出橋面 \\(h\\) 公尺、山腳離橋終點水平距離 \\(d\\) 公尺：\\(\\tan 60^\\circ=\\dfrac{h}{d}\\)、\\(\\tan 30^\\circ=\\dfrac{h}{d+870}\\)。\n2. 由 \\(d=\\dfrac{h}{\\sqrt{3}}\\) 代入第二式：\\(\\dfrac{1}{\\sqrt{3}}=\\dfrac{h}{\\frac{h}{\\sqrt{3}}+870} \\Rightarrow \\dfrac{h}{\\sqrt{3}}+870=\\sqrt{3}h \\Rightarrow 870=\\dfrac{2h}{\\sqrt{3}} \\Rightarrow h=435\\sqrt{3}\\)。\n3. 海拔 \\(=3+435\\sqrt{3}\\) 公尺。故選 (D)。",
+   "images": [
+    {
+     "id": "math-b-112-25-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/112/math-b-112-25-fig1.webp",
+     "sha256": "a544ca79f0eadcc7024727e486de78c41b058196b611e14a49a87a8c3c113839",
+     "width": 1038,
+     "height": 621,
+     "caption": "圖（三）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}

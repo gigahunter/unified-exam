@@ -1,0 +1,1244 @@
+{
+ "schemaVersion": 1,
+ "subject": "math-b",
+ "year": 114,
+ "tctePaperCode": "114-4y-00-mb",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+  "retrievedAt": "2026-12-11"
+ },
+ "curriculumGeneration": "108",
+ "groups": [],
+ "questions": [
+  {
+   "id": "math-b-114-1",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:division-remainder-theorem"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-5",
+    "math-b-10-1"
+   ],
+   "stemMd": "已知 \\(n\\) 為正整數。若多項式 \\(x^n-2x-3\\) 除以 \\(x-2\\) 的餘式為 1，則 \\(n=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "2",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "3",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "5",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 餘式定理：除以 \\(x-2\\) 的餘式 \\(=f(2)\\)。\n\n1. \\(f(2)=2^n-4-3=2^n-7=1 \\Rightarrow 2^n=8\\)。\n2. \\(n=3\\)。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-2",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-1",
+   "topicTags": [
+    "math-b:trig-1:angles-and-radians"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-2"
+   ],
+   "stemMd": "標準位置角 \\(\\theta=3.1\\) 是第幾象限角？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "第四象限角",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "第三象限角",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "第二象限角",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "第一象限角",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 弧度與象限界限：\\(\\dfrac{\\pi}{2}\\approx 1.57\\)、\\(\\pi\\approx 3.14\\)。\n\n1. \\(\\dfrac{\\pi}{2}<3.1<\\pi\\)，落於第二象限。\n2. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-3",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:dot-product"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-2"
+   ],
+   "stemMd": "已知平面上兩向量 \\(\\overrightarrow{AB}=(2,3)\\)，\\(\\overrightarrow{AC}=(3,y)\\)。若 \\(-2\\le y\\le 2\\)，則 \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}\\) 的最大值為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-6",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "0",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "12",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 內積的坐標表示 \\(x_1x_2+y_1y_2\\)。\n\n1. \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=2\\times 3+3y=6+3y\\)。\n2. \\(y\\le 2\\) ⇒ 最大值在 \\(y=2\\)：\\(6+6=12\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-4",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:coordinate-and-graphing"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-3"
+   ],
+   "stemMd": "黑板上，老師用一張圖來說明「平面向量中的 \\(\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{PQ}\\)」，但老師說明完之後，把 \\(A\\)、\\(B\\)、\\(C\\)、\\(P\\)、\\(Q\\) 都擦掉了，如圖（一）。老師要小明重新寫上去，試問下列哪一個圖形所標記的五個點，可以說明 \\(\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{PQ}\\)？（其中陰影部分是平行四邊形）",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "",
+     "images": [
+      {
+       "id": "math-b-114-4-opt-a",
+       "role": "option",
+       "optionKey": "A",
+       "path": "assets/images/math-b/114/math-b-114-4-opt-a.webp",
+       "sha256": "22659c70d9949d1f39313df4dc35185033d0476e5b6016b760d2d1e386a2b505",
+       "width": 492,
+       "height": 396,
+       "caption": null,
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "textMd": "",
+     "images": [
+      {
+       "id": "math-b-114-4-opt-b",
+       "role": "option",
+       "optionKey": "B",
+       "path": "assets/images/math-b/114/math-b-114-4-opt-b.webp",
+       "sha256": "1f42fba304a6dd2c02385942186274b3178d2a269e94b17ceea1103a7fb6a81d",
+       "width": 491,
+       "height": 396,
+       "caption": null,
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "textMd": "",
+     "images": [
+      {
+       "id": "math-b-114-4-opt-c",
+       "role": "option",
+       "optionKey": "C",
+       "path": "assets/images/math-b/114/math-b-114-4-opt-c.webp",
+       "sha256": "d89d13e48b709a067d7487b2780c91531c060710cb934375bb4d24697aba0cfd",
+       "width": 504,
+       "height": 396,
+       "caption": null,
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "textMd": "",
+     "images": [
+      {
+       "id": "math-b-114-4-opt-d",
+       "role": "option",
+       "optionKey": "D",
+       "path": "assets/images/math-b/114/math-b-114-4-opt-d.webp",
+       "sha256": "defb70ac2ff6073fb233df5d607ed00d28ab4568a810a1f996759f47f4228529",
+       "width": 508,
+       "height": 396,
+       "caption": null,
+       "required": true
+      }
+     ]
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** \\(\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}\\)（三角形加法），故需 \\(\\overrightarrow{PQ}=\\overrightarrow{AC}\\)。\n\n1. (A) 陰影平行四邊形頂點依序為 \\(P\\to Q\\to C\\to A\\)：對邊 \\(\\overrightarrow{PQ}\\) 與 \\(\\overrightarrow{AC}\\)（即 \\(\\overrightarrow{CA}\\) 的反向）平行且等長同向，\\(\\overrightarrow{PQ}=\\overrightarrow{AC}\\) ✓；\\(B\\) 在 \\(\\overline{AC}\\) 路徑上使 \\(\\overrightarrow{AB}+\\overrightarrow{BC}\\) 有意義。\n2. (B) 平行四邊形 \\(P,Q,B,A\\)：\\(\\overrightarrow{PQ}=\\overrightarrow{AB}\\neq\\overrightarrow{AC}\\) ✗；(C)(D) 標記位置皆無法使 \\(\\overrightarrow{PQ}=\\overrightarrow{AC}\\) ✗。\n3. 故選 (A)。",
+   "images": [
+    {
+     "id": "math-b-114-4-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/114/math-b-114-4-fig1.webp",
+     "sha256": "60d9e4b667af1dfc08e4afd302392d09834199673f7786da53b665bd2320d7b8",
+     "width": 416,
+     "height": 287,
+     "caption": "圖（一）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-5",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:quadratic-function"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-5",
+    "math-b-8-2"
+   ],
+   "stemMd": "在坐標平面上，兩函數 \\(f(x)=x^2-2x-3\\) 與 \\(g(x)=x^2-x-6\\) 的圖形交點為下列哪一個點？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\((-3, 6)\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\((-1, 0)\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\((1, -4)\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\((3, 0)\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 交點滿足兩方程式，聯立求解。\n\n1. \\(f(x)=g(x)\\)：\\(-2x-3=-x-6 \\Rightarrow x=3\\)。\n2. \\(f(3)=9-6-3=0\\)，交點 \\((3,0)\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-6",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:completing-square-quadratic-inequality"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-1",
+    "math-b-1-5"
+   ],
+   "stemMd": "已知二次函數 \\(y=ax^2+bx+c\\) 經過配方之後得到 \\(y=\\dfrac{1}{2}\\left(x-\\dfrac{1}{2}\\right)^2+\\dfrac{1}{8}\\)，試問 \\(\\dfrac{a}{4}+\\dfrac{b}{2}+c=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\dfrac{1}{2}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{1}{4}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\dfrac{1}{8}\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 配方法展開後比較係數。\n\n1. 展開：\\(y=\\dfrac{1}{2}x^2-\\dfrac{1}{2}x+\\dfrac{1}{8}+\\dfrac{1}{8}=\\dfrac{1}{2}x^2-\\dfrac{1}{2}x+\\dfrac{1}{4}\\)，得 \\(a=\\dfrac{1}{2}\\)、\\(b=-\\dfrac{1}{2}\\)、\\(c=\\dfrac{1}{4}\\)。\n2. \\(\\dfrac{a}{4}+\\dfrac{b}{2}+c=\\dfrac{1}{8}-\\dfrac{1}{4}+\\dfrac{1}{4}=\\dfrac{1}{8}\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-7",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-1",
+   "topicTags": [
+    "math-b:trig-1:acute-trig-functions"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-3"
+   ],
+   "stemMd": "試求 \\(\\sin^2 10^\\circ+2\\sin^2 20^\\circ+4\\sin^2 30^\\circ+2\\sin^2 70^\\circ+\\sin^2 80^\\circ=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "7",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "5",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "4",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 互餘角關係 \\(\\sin^2\\theta+\\cos^2\\theta=1\\)。\n\n1. \\(\\sin^2 80^\\circ=\\cos^2 10^\\circ\\)：\\(\\sin^2 10^\\circ+\\sin^2 80^\\circ=1\\)。\n2. \\(\\sin^2 70^\\circ=\\cos^2 20^\\circ\\)：\\(2\\sin^2 20^\\circ+2\\sin^2 70^\\circ=2\\)。\n3. \\(4\\sin^2 30^\\circ=4\\times\\dfrac{1}{4}=1\\)。總和 \\(=1+2+1=4\\)。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-8",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:line-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-2"
+   ],
+   "stemMd": "在坐標平面上，若直線 \\(L_1\\) 跟其平行線 \\(L_2: \\dfrac{x}{5}-\\dfrac{y}{12}=1\\) 的距離為 1，則 \\(L_1\\) 的直線方程式可為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(y=\\dfrac{12}{5}x-\\dfrac{47}{5}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(y=\\dfrac{12}{5}x+\\dfrac{47}{5}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(12x-5y+73=0\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(5x-12y+73=0\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 截距式化一般式；平行線距離 \\(=\\dfrac{|c_1-c_2|}{\\sqrt{a^2+b^2}}\\)。\n\n1. \\(L_2: \\dfrac{x}{5}-\\dfrac{y}{12}=1 \\Rightarrow 12x-5y-60=0\\)。與 \\(L_1\\) 平行：\\(12x-5y+c=0\\)，\\(|c+60|/13=1 \\Rightarrow c=-47\\) 或 \\(-73\\)。\n2. (A) \\(12x-5y-47=0\\)（\\(c=-47\\)）✓；(B) \\(c=47\\) ✗；(C) \\(c=73\\) ✗；(D) 不平行 ✗。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-9",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:exponents"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-1"
+   ],
+   "stemMd": "已知一根頭髮的直徑是 0.017 毫米，而晶圓製程是以奈米為單位。若某半導體大廠採用 3 奈米製程，試問 3 奈米約為一根頭髮直徑的幾倍？（一毫米＝\\(10^{-3}\\) 公尺，1 奈米＝\\(10^{-9}\\) 公尺）",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(6\\times 10^{3}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(6\\times 10^{4}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(1.8\\times 10^{-4}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(1.8\\times 10^{-5}\\)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 單位換算成相同尺度後取比值。\n\n1. 3 奈米 \\(=3\\times 10^{-9}\\) 公尺；頭髮直徑 \\(=0.017\\times 10^{-3}=1.7\\times 10^{-5}\\) 公尺。\n2. 比值 \\(=\\dfrac{3\\times 10^{-9}}{1.7\\times 10^{-5}}\\approx 1.76\\times 10^{-4}\\approx 1.8\\times 10^{-4}\\)。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-10",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "在坐標平面上，已知直線 \\(L\\) 及其右側半平面為 \\(4x-3y+a\\ge 0\\) 的圖形，直線 \\(L\\) 及其左側半平面為 \\(8x+by+4\\le 0\\) 的圖形，則 \\(a+b=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-4",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-1",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "2",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "5",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 兩半平面的界線是同一條直線 \\(L\\)。\n\n1. \\(8x+by+4=2(4x-3y+a) \\Rightarrow b=-6\\)、\\(4=2a \\Rightarrow a=2\\)。\n2. 檢驗方向：\\(4x-3y+2\\ge 0\\)（右側）與 \\(8x-6y+4\\le 0\\iff 4x-3y+2\\le 0\\)（左側），一致 ✓。\n3. \\(a+b=2+(-6)=-4\\)。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-11",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:exponents"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-1",
+    "math-b-10-2"
+   ],
+   "stemMd": "若 \\(\\log_{25} 2=a\\) 且 \\(\\log_{25} 3=b\\)，則 \\(5^{\\,3a+2b+1}=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "30",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(30\\sqrt{2}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "45",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(45\\sqrt{2}\\)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 對數與指數互換：\\(25^a=2 \\Rightarrow 5^a=\\sqrt{2}\\)、\\(5^b=\\sqrt{3}\\)。\n\n1. \\(5^{3a+2b+1}=(5^a)^3\\times(5^b)^2\\times 5=(\\sqrt{2})^3\\times 3\\times 5\\)。\n2. \\(=2\\sqrt{2}\\times 15=30\\sqrt{2}\\)。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-12",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "真心高中某委員會的委員總數為 \\(x\\) 人，其中 \\(6\\le x\\le 8\\)。若這 \\(x\\) 人中有 \\(y\\) 人為學生委員，且學生委員人數占了委員總數的二分之一以上（含），則 \\((x,y)\\) 的可能性共有幾種？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "9",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "13",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "17",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "20",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 列舉整數解 \\(y\\ge\\dfrac{x}{2}\\)。\n\n1. \\(x=6\\)：\\(y=3,4,5,6\\)（4 組）；\\(x=7\\)：\\(y=4,5,6,7\\)（4 組）；\\(x=8\\)：\\(y=4,5,6,7,8\\)（5 組）。\n2. 共 \\(4+4+5=13\\) 組。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-13",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:statistical-measures"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-6"
+   ],
+   "stemMd": "從某職棒球員歷年的全壘打數紀錄中，隨機抽選 5 年的紀錄，把這 5 年的全壘打數由小到大排列如下：3、4、\\(\\alpha\\)、10、\\(\\beta\\)。若此組數據資料的中位數為 6，全距為 9，算術平均數為 7，樣本標準差為 \\(\\gamma\\)，則 \\(\\alpha+\\beta+\\gamma=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(18+\\sqrt{8}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(18+\\sqrt{15}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(20+\\sqrt{8}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(20+\\sqrt{15}\\)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 樣本標準差分母為 \\(n-1\\)。\n\n1. 中位數 \\(\\alpha=6\\)；全距 \\(\\beta-3=9 \\Rightarrow \\beta=12\\)（平均 \\(\\frac{3+4+6+10+12}{5}=7\\) 一致）。\n2. 偏差：\\(-4,-3,-1,3,5\\)，平方和 \\(=16+9+1+9+25=60\\)；樣本變異數 \\(=\\dfrac{60}{4}=15\\)，\\(\\gamma=\\sqrt{15}\\)。\n3. \\(\\alpha+\\beta+\\gamma=18+\\sqrt{15}\\)。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-14",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:expected-value"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-3"
+   ],
+   "stemMd": "某便利店推出一項優惠活動：來店消費的顧客，在結帳時，可抽籤一次，讓結帳金額套用籤上的折扣。已知籤筒裡共有 50 支籤，其中折扣與籤的數量關係如表（一）。若每支籤被抽中的機率皆相同，則每抽籤一次獲得折扣的期望值最接近下列哪個選項？\n\n**表（一）**\n\n| 折扣 | 9 折 | 8 折 | 6 折 | 3 折 | 1 折 |\n|---|---|---|---|---|---|\n| 籤的數量（支） | 32 | 10 | 5 | 2 | 1 |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "5 折",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "6 折",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "8 折",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "9 折",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 期望值 \\(=\\sum\\)（值 \\(\\times\\) 機率）。\n\n1. \\(E=\\dfrac{32\\times 0.9+10\\times 0.8+5\\times 0.6+2\\times 0.3+1\\times 0.1}{50}=\\dfrac{28.8+8+3+0.6+0.1}{50}=\\dfrac{40.5}{50}=0.81\\)。\n2. 期望折扣約 8.1 折，最接近 8 折。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-15",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:plane-coords-linear-function"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-3"
+   ],
+   "stemMd": "在坐標平面上，一位遊戲角色以 \\((1,4)\\) 為起點。每按一次 A 鍵後，該角色就會往右走 3 個單位長，再往下走 1 個單位長，走完之後才可以再按 A 鍵。已知第一次按 A 鍵之後，角色的路徑就會經過 \\((2,4)\\)、\\((3,4)\\)、\\((4,4)\\)，最後走到 \\((4,3)\\)，若接著繼續一直按 A 鍵四次以上，試問下列的哪一個點是角色**不會**經過的點？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "(5,3)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "(7,2)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "(10,0)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "(16,-1)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 逐步列出每次按鍵的路徑。\n\n1. 第 2 次：\\((5,3)\\to(6,3)\\to(7,3)\\to(7,2)\\)；第 3 次：\\((8,2)\\to(9,2)\\to(10,2)\\to(10,1)\\)。\n2. 第 4 次：\\((11,1)\\to(12,1)\\to(13,1)\\to(13,0)\\)；第 5 次：\\((14,0)\\to(15,0)\\to(16,0)\\to(16,-1)\\)。\n3. (A)、(B)、(D) 皆在路徑上；\\((10,0)\\) 不在任何路徑。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-16",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:triangulation",
+   "topicTags": [
+    "math-b:triangulation:angle-measurement"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-6",
+    "math-b-11-1"
+   ],
+   "stemMd": "某活動需要找 6 個人在廣場舉牌「TAIWAN」6 個字母，若 6 人排成一直線且相鄰兩個人距離均為 \\(x\\) 公尺。今在廣場某處觀測點測得與 T 字母舉牌者相距 20 公尺，與 N 字母舉牌者相距 \\(20\\sqrt{3}\\) 公尺，且觀測點與 T 字母舉牌者、N 字母舉牌者所形成的夾角為 \\(30^\\circ\\)，如圖（二）所示，則 \\(x=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\dfrac{10}{3}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{10}{3}\\sqrt{3}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(4\\sqrt{3}\\)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 餘弦定理求 \\(\\overline{TN}\\)，\\(\\overline{TN}=5x\\)。\n\n1. \\(TN^2=20^2+(20\\sqrt{3})^2-2\\times 20\\times 20\\sqrt{3}\\cos 30^\\circ=400+1200-1200=400\\)，\\(TN=20\\) 公尺。\n2. T 到 N 相隔 5 個間距：\\(5x=20 \\Rightarrow x=4\\)。\n3. 故選 (B)。",
+   "images": [
+    {
+     "id": "math-b-114-16-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/114/math-b-114-16-fig1.webp",
+     "sha256": "609e85a22331dcebbf8c6918e73f5bf527261851e7e3b552dad9341053c8e417",
+     "width": 624,
+     "height": 399,
+     "caption": "圖（二）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-17",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:permutations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-2",
+    "math-b-12-4"
+   ],
+   "stemMd": "小諺到火鍋餐廳點了一份海陸套餐（包含湯底、菜盤、肉盤、海鮮盤與副餐）。此套餐的湯底與菜盤已固定，小諺需從 4 類肉品（牛肉、雞肉、豬肉、羊肉）任選一種做為肉盤，從 5 類海鮮（鯛魚、蛤蠣、鮮蚵、草蝦、小卷）任選三種不同的海鮮做為海鮮盤，從 4 類餐點（白飯、王子麵、烏龍麵、冬粉）任選一種做為副餐。試問此海陸套餐的搭配共有幾種可能性？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "13",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "80",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "120",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "160",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 乘法原理＋組合。\n\n1. 肉盤 4 種；海鮮盤 \\(\\binom{5}{3}=10\\) 種；副餐 4 種。\n2. \\(4\\times 10\\times 4=160\\) 種。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-18",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-2",
+    "math-b-9-1"
+   ],
+   "stemMd": "若 \\((x,y)=(p,q)\\) 為二元一次聯立方程式 \\(\\begin{cases} 35x+46y=2025 \\\\ 65x+54y=-25 \\end{cases}\\) 的唯一解，則一元二次方程式 \\(20x^2+(p+q)x-114=0\\) 的兩根和為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-1000",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-1",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "1000",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 解聯立方程組求 \\(p+q\\)；兩根和 \\(=-\\dfrac{p+q}{20}\\)。\n\n1. 由 \\(35x+46y=2025\\)、\\(65x+54y=-25\\)（判別式 \\(35\\times 54-46\\times 65=-1100\\)）解得 \\(x=-\\dfrac{1105}{11}\\)、\\(y=\\dfrac{1325}{11}\\)。\n2. \\(p+q=\\dfrac{-1105+1325}{11}=\\dfrac{220}{11}=20\\)。\n3. 兩根和 \\(=-\\dfrac{20}{20}=-1\\)。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-19",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:circle-and-lines",
+   "topicTags": [
+    "math-b:circle-and-lines:circle-line-relation"
+   ],
+   "tcteLearningCodes": [
+    "math-b-6-2"
+   ],
+   "stemMd": "在坐標平面上，已知有三個圓分別為 \\(C_1: x^2+(y-1)^2=1\\)、\\(C_2: x^2+(y-2)^2=4\\)、\\(C_3: x^2+(y-3)^2=9\\)，如圖（三）所示。試問下列哪一條直線同時跟 \\(C_1\\) 相離、\\(C_2\\) 相切以及 \\(C_3\\) 相割？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(5x+12y+1=0\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(7x-24y-1=0\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(3x+4y+2=0\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(8x-15y-5=0\\)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 圓心到直線距離與半徑比較：距離大於半徑相離、等於相切、小於相割。\n\n1. (C) 圓心 \\((0,1),(0,2),(0,3)\\)：\\(d_1=\\dfrac{|4+2|}{5}=1.2>1\\) 相離 ✓、\\(d_2=\\dfrac{|8+2|}{5}=2=\\) 半徑相切 ✓、\\(d_3=\\dfrac{|12+2|}{5}=2.8<3\\) 相割 ✓。\n2. (A) \\(d_1=1=\\) 半徑（相切）✗；(B) \\(d_1=1\\)（相切）✗；(D) \\(d_2=\\dfrac{35}{17}>2\\)（相離）✗。\n3. 故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-114-19-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/114/math-b-114-19-fig1.webp",
+     "sha256": "e3f3d44137d2d7e979a297a27461ad0d3f619d3c639779fb9d6177239d0e1a78",
+     "width": 578,
+     "height": 633,
+     "caption": "圖（三）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-20",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:slope"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-1"
+   ],
+   "stemMd": "在坐標平面上，已知三條直線 \\(L_1\\)、\\(L_2\\) 與 \\(L_3\\) 圍成一個直角三角形。若 \\(L_1\\) 的斜率為 \\(-2\\)，\\(L_2\\) 的斜率為 \\(\\dfrac{1}{3}\\)，且 \\(L_3\\) 的 \\(x\\) 截距與 \\(y\\) 截距都是負數，則 \\(L_3\\) 的斜率為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-3",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(-\\dfrac{1}{3}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{1}{2}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "2",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 直角位置由斜率乘積 \\(-1\\) 判定；截距皆負 ⇒ 斜率為負。\n\n1. \\(m_1 m_2=-2\\times\\dfrac{1}{3}\\neq -1\\) ⇒ 直角在 \\(L_3\\) 與 \\(L_1\\) 或 \\(L_2\\) 之間。\n2. \\(L_3\\) 截距皆負 ⇒ \\(L_3\\) 斜率為負（候選 (A)、(B)）。與 \\(L_2\\) 垂直：\\(m_3\\times\\dfrac{1}{3}=-1 \\Rightarrow m_3=-3\\)（與 \\(L_1\\) 垂直需 \\(m_3=\\dfrac{1}{2}\\) 為正，不合）。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-21",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:permutations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-2"
+   ],
+   "stemMd": "某幼兒園規劃在畢業典禮時，安排即將畢業的西瓜班表演 3 個不同節目，中班鳳梨班與小班蘋果班則各表演 2 個不同節目。由於西瓜班的所有演出都需要換裝，所以西瓜班表演 3 個的節目中，任意兩個都不會連著表演。試問這 7 個節目的安排順序共有幾種可能性？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "240",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "720",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "1440",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "5040",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 先排不相鄰限制以外的節目，再插入空隙。\n\n1. 鳳梨班 2 個＋蘋果班 2 個（共 4 個互異節目）先排：\\(4!=24\\) 種，產生 5 個空隙。\n2. 西瓜班 3 個互異節目選 3 個空隙排入：\\(\\binom{5}{3}\\times 3!=10\\times 6=60\\) 種。\n3. \\(24\\times 60=1440\\) 種。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-22",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-3"
+   ],
+   "stemMd": "某甜品店提供兩款盒裝甜品，如表（二）所示。小銘舉辦活動，需要至少 48 個焦糖布丁與至少 72 個芒果奶酪。若小銘只跟這間甜品店訂購盒裝甜品，在符合小銘的需求下，所需的最低花費為多少元？\n\n**表（二）**\n\n| 品項 | 內容物 | 每盒價格 |\n|---|---|---|\n| 盒裝 A | 3 個焦糖布丁、3 個芒果奶酪 | 200 元 |\n| 盒裝 B | 2 個焦糖布丁、4 個芒果奶酪 | 210 元 |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "4120",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "4800",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "5040",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "5480",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 整數線性規劃——頂點與鄰近可行點檢驗。\n\n1. 設買 A 盒 \\(a\\) 個、B 盒 \\(b\\) 個：\\(3a+2b\\ge 48\\)、\\(3a+4b\\ge 72\\)、\\(a,b\\ge 0\\)，花費 \\(=200a+210b\\)。\n2. 可行區域頂點：\\((24,0)\\) 花 4800、\\((8,12)\\)（兩限制線交點）花 \\(1600+2520=4120\\)、\\((4,18)\\) 花 4580、\\((0,24)\\) 花 5040。\n3. 最低花費 4120 元。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-23",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:triangulation",
+   "topicTags": [
+    "math-b:triangulation:angle-measurement"
+   ],
+   "tcteLearningCodes": [
+    "math-b-11-1"
+   ],
+   "stemMd": "道路法規規定道路上停等紅燈時不可佔用黃色網狀線。已知在道路旁有消防局，前方有紅綠燈 \\(T\\)，今畫設一長方形黃色網狀線區域 \\(ABCD\\)，且消防局門口 \\(F\\) 為 \\(\\overline{AB}\\) 中點，如圖（四）所示。若 \\(\\overline{CD}=40\\) 公尺，\\(\\angle FDA=30^\\circ\\)，且 \\(\\overline{TD}=40\\sqrt{3}\\) 公尺，則 \\(\\overline{BT}=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "10 公尺",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(10\\sqrt{3}\\) 公尺",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "20 公尺",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(20\\sqrt{3}\\) 公尺",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 長方形對邊相等＋直角三角形三角比。\n\n1. \\(\\overline{AB}=\\overline{CD}=40\\)，\\(F\\) 為 \\(\\overline{AB}\\) 中點 ⇒ \\(\\overline{AF}=20\\)。\\(\\tan 30^\\circ=\\dfrac{\\overline{AF}}{\\overline{DA}} \\Rightarrow \\overline{DA}=\\dfrac{20}{1/\\sqrt{3}}=20\\sqrt{3}\\)。\n2. \\(T\\) 在 \\(\\overline{AB}\\) 延長線上，\\(\\Delta TDA\\) 為直角三角形：\\(\\overline{TA}^2=\\overline{TD}^2-\\overline{DA}^2=(40\\sqrt{3})^2-(20\\sqrt{3})^2=4800-1200=3600\\)，\\(\\overline{TA}=60\\)。\n3. \\(\\overline{BT}=\\overline{TA}-\\overline{AB}=60-40=20\\) 公尺。故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-114-23-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/114/math-b-114-23-fig1.webp",
+     "sha256": "4414971589c6f17f9b0ab468274e38b6f141e75a1787175625cac633b7f6ab01",
+     "width": 545,
+     "height": 860,
+     "caption": "圖（四）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-24",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 24,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-1",
+    "math-b-13-6"
+   ],
+   "stemMd": "某次高三數學模擬考有 1000 位同學應考，老師在甲班提及：「我們全班 50 位同學這次數學考得真不錯，平均為 80 分。而且其他班共 950 位同學的平均分數，比所有 1000 位應考同學的平均分數少 1 分。」依據老師的提示，1000 位同學的總平均為幾分？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "61",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "66",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "71",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "76",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 總分守恆建立一次方程。\n\n1. 設總平均 \\(M\\)，其他 950 位平均 \\(M-1\\)：\\(50\\times 80+950\\times(M-1)=1000M\\)。\n2. \\(4000+950M-950=1000M \\Rightarrow 50M=3050 \\Rightarrow M=61\\)。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-114-25",
+   "subject": "math-b",
+   "year": 114,
+   "questionNumber": 25,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:sequences-and-series",
+   "topicTags": [
+    "math-b:sequences-and-series:arithmetic"
+   ],
+   "tcteLearningCodes": [
+    "math-b-7-1",
+    "math-b-7-2"
+   ],
+   "stemMd": "已知數列 \\(\\langle a_n \\rangle\\) 的奇數項為一個公比為 \\(-3\\) 的等比數列，偶數項為一個公差為 3 的等差數列。若 \\(a_{99}=5\\times 3^{49}\\)、\\(a_{100}=202\\)，則 \\(a_1+a_2+\\cdots+a_9+a_{10}=\\)？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(3^5+5\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(3^5-5\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "610",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "0",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 奇偶項分開處理：奇數項等比、偶數項等差。\n\n1. 奇數項：\\(a_{99}=a_1(-3)^{49}=-a_1 3^{49}=5\\times 3^{49} \\Rightarrow a_1=-5\\)。\n2. 偶數項：\\(a_{100}=a_2+49\\times 3=202 \\Rightarrow a_2=55\\)。\n3. \\(a_1+a_3+a_5+a_7+a_9=-5+15-45+135-405=-305\\)；\\(a_2+a_4+a_6+a_8+a_{10}=55+58+61+64+67=305\\)。總和 \\(=0\\)。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}

@@ -1,0 +1,1222 @@
+{
+ "schemaVersion": 1,
+ "subject": "math-b",
+ "year": 113,
+ "tctePaperCode": "113-4y-00-mb",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+  "retrievedAt": "2026-12-11"
+ },
+ "curriculumGeneration": "108",
+ "groups": [],
+ "questions": [
+  {
+   "id": "math-b-113-1",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:dot-product"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-1",
+    "math-b-5-2"
+   ],
+   "stemMd": "已知兩向量 \\(\\vec{a}\\) 與 \\(\\vec{b}\\) 的內積為 10。若 \\(\\vec{a}=(x,1)\\)，\\(\\vec{b}=(2,y)\\)，則 \\(x\\) 與 \\(y\\) 滿足下列何種關係式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(2x+y=10\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(x+2y=10\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(xy+2=10\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(xy-2=10\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 內積的坐標表示法 \\(\\vec{a}\\cdot\\vec{b}=x_1x_2+y_1y_2\\)。\n\n1. \\(\\vec{a}\\cdot\\vec{b}=x\\times 2+1\\times y=2x+y\\)。\n2. 內積為 10：\\(2x+y=10\\)。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-2",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:number-line-absolute-value"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-2"
+   ],
+   "stemMd": "「我們與惡的距離」是一部公視推出的社會寫實電視劇。假設放在數線上來看，「我們」的坐標為 \\(x\\)，「惡」的坐標為 2，「善」的坐標為 3；請以數學上的絕對值來表示以下這句話：「我們與惡的距離小於善與惡的距離」。",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(|x-2|<|3-2|\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(|x-2|<|x-3|\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(|3-2|<|x-2|\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(|x-3|<|x-2|\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 數線上兩點距離＝坐標差的絕對值。\n\n1. 「我們」與「惡」的距離：\\(|x-2|\\)；「善」與「惡」的距離：\\(|3-2|\\)。\n2. 前者小於後者：\\(|x-2|<|3-2|\\)。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-3",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:periodic-phenomena"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-7",
+    "math-b-4-4"
+   ],
+   "stemMd": "當角度 \\(\\theta\\) 由 \\(50^\\circ\\) 增加到 \\(100^\\circ\\)，關於 \\(\\sin\\,(2\\theta-360^\\circ)\\) 之值的正負變化，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "從正遞減到負",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "從負遞增到正",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "遞減但全為正",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "遞增但全為負",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 令 \\(\\alpha=2\\theta-360^\\circ\\)，\\(\\theta\\) 由 \\(50^\\circ\\) 到 \\(100^\\circ\\) 時 \\(\\alpha\\) 由 \\(-260^\\circ\\) 到 \\(-160^\\circ\\)。\n\n1. \\(-260^\\circ\\equiv 100^\\circ\\)、\\(-220^\\circ\\equiv 140^\\circ\\)、\\(-180^\\circ\\equiv 180^\\circ\\)、\\(-160^\\circ\\equiv 200^\\circ\\)。\n2. \\(\\sin 100^\\circ>0\\)，隨角度遞增經過 \\(180^\\circ\\)（\\(\\sin=0\\)）後變負，且函數值一路遞減。\n3. 故從正遞減到負，選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-4",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:line-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-1",
+    "math-b-2-2"
+   ],
+   "stemMd": "在坐標平面上，已知直線 \\(L_1: x+y+115=0\\)，直線 \\(L_2\\) 與直線 \\(L_1\\) 互相平行且與直線 \\(L_3\\) 互相垂直。若直線 \\(L_3\\) 過點 \\((113,114)\\)，則直線 \\(L_3\\) 的 \\(x\\) 截距為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "-113",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "-1",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "113",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 平行 ⇒ 斜率相等；垂直 ⇒ 斜率相乘為 \\(-1\\)。\n\n1. \\(L_1\\) 斜率 \\(-1\\) ⇒ \\(L_2\\) 斜率 \\(-1\\) ⇒ \\(L_3\\) 斜率 \\(1\\)。\n2. \\(L_3\\) 過 \\((113,114)\\)：\\(y-114=x-113\\)，即 \\(y=x+1\\)。\n3. \\(x\\) 截距：\\(y=0 \\Rightarrow x=-1\\)。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-5",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:polynomials",
+   "topicTags": [
+    "math-b:polynomials:division-remainder-theorem"
+   ],
+   "tcteLearningCodes": [
+    "math-b-3-5"
+   ],
+   "stemMd": "已知一個多項式除以 \\((x-1)\\) 餘 2，且除以 \\((x-2)\\) 餘 1，試問該多項式有可能是下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(2024(x-1)(x-2)-2(x-2)+1\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(2024(x-1)(x-2)-3(x-1)+2\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(2024(x-1)(x-2)+(x-1)+2\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(2024(x-1)(x-2)-(x-2)+1\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 餘式定理——除以 \\((x-c)\\) 的餘數 \\(=f(c)\\)。\n\n1. 條件：\\(f(1)=2\\)、\\(f(2)=1\\)。\n2. (A) \\(f(1)=0-2(-1)+1=3\\) ✗；(B) \\(f(1)=2\\) ✓ 但 \\(f(2)=-3+2=-1\\) ✗；(C) \\(f(1)=2\\) ✓ 但 \\(f(2)=1+2=3\\) ✗。\n3. (D) \\(f(1)=0-(-1)+1=2\\) ✓、\\(f(2)=0-0+1=1\\) ✓。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-6",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-2",
+   "topicTags": [
+    "math-b:trig-2:sine-cosine-laws"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-5"
+   ],
+   "stemMd": "阿強在一圓形噴水池邊上任意找三個點 \\(A\\)、\\(B\\)、\\(C\\)，經測量發現 \\(B\\)、\\(C\\) 兩點間的直線距離 \\(\\overline{BC}\\) 為 5 公尺，且 \\(\\overline{AB}\\) 與 \\(\\overline{AC}\\) 的夾角為 \\(30^\\circ\\)，試問噴水池的面積為多少平方公尺？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(9\\pi\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(16\\pi\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(25\\pi\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(36\\pi\\)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 圓周角＝對應圓心角的一半；弦長 \\(=2r\\sin\\dfrac{\\mbox{圓心角}}{2}\\)。\n\n1. 圓周角 \\(\\angle BAC=30^\\circ\\) 對弧 \\(BC\\) ⇒ 圓心角 \\(=60^\\circ\\)。\n2. 弦長 \\(5=2r\\sin 30^\\circ=r \\Rightarrow r=5\\)。\n3. 面積 \\(=\\pi r^2=25\\pi\\) 平方公尺。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-7",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:sequences-and-series",
+   "topicTags": [
+    "math-b:sequences-and-series:geometric"
+   ],
+   "tcteLearningCodes": [
+    "math-b-7-2",
+    "math-b-10-2"
+   ],
+   "stemMd": "小倩在一家營運穩定的公司上班。若小倩的起薪為每個月 4 萬元，且每年會調薪 \\(2\\,\\%\\)，即一年後為 \\(40000\\times 1.02\\) 元，兩年後為 \\(40000\\times(1.02)^2\\) 元，以此類推。試問幾年後小倩的月薪最接近 8 萬元？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "29",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "31",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "33",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "35",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 等比數列 \\((1.02)^n\\approx 2\\) 用對數求解。\n\n1. \\(40000\\times(1.02)^n\\approx 80000 \\Rightarrow (1.02)^n\\approx 2\\)。\n2. \\(n\\log 1.02\\approx\\log 2 \\Rightarrow n\\approx\\dfrac{0.3010}{0.0086}\\approx 35\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-8",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:sets-and-probability"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-1",
+    "math-b-8-1"
+   ],
+   "stemMd": "某單位對 100 位擁有汽車或機車車主做調查，調查結果顯示僅有機車者比僅有汽車者多了 10 位，且兩種都有的為 20 位，則調查結果僅有汽車者的車主有幾位？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "10",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "20",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "35",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "40",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 集合計數——「僅有」＝不含交集。\n\n1. 設僅有汽車 \\(c\\) 位、僅有機車 \\(m\\) 位：\\(m=c+10\\)。\n2. \\(c+m+20=100 \\Rightarrow 2c+10=80 \\Rightarrow c=35\\)。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-9",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-2"
+   ],
+   "stemMd": "已知一元二次方程式 \\(x^2+3x+c=0\\) 的兩相異實根為 \\(\\alpha\\)、\\(\\beta\\)，滿足 \\(\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=1\\)，則 \\(c\\) 之值為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "3",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "-1",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "-3",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 根與係數關係 \\(\\alpha+\\beta=-\\dfrac{b}{a}\\)、\\(\\alpha\\beta=\\dfrac{c}{a}\\)。\n\n1. \\(\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{-3}{c}=1\\)。\n2. \\(c=-3\\)（\\(\\Delta=9+12>0\\)，兩相異實根成立）。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-10",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "設直線 \\(L: 2x-3y-6=0\\) 及 \\(A(a_1, a_2)\\)、\\(B(b_1, b_2)\\)、\\(C(1,3)\\) 三點。若 \\(A\\) 與 \\(C\\) 落在直線 \\(L\\) 的同側，而 \\(B\\) 與 \\(C\\) 落在直線 \\(L\\) 的異側，則點 \\((2a_1-3a_2-6\\;,\\; 2b_1-3b_2-6)\\) 落在第幾象限？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "一",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "二",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "三",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "四",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** \\(2x-3y-6\\) 的正負號決定點相對直線 \\(L\\) 的側邊。\n\n1. \\(L(C)=2-9-6=-13<0\\)。\n2. \\(A\\) 與 \\(C\\) 同側 ⇒ \\(2a_1-3a_2-6<0\\)；\\(B\\) 與 \\(C\\) 異側 ⇒ \\(2b_1-3b_2-6>0\\)。\n3. 點（負，正）落在第二象限。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-11",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-quadratic-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-8-1"
+   ],
+   "stemMd": "便利店舉行飲料任選第二件 7 折的活動，若兩罐飲料價格不同時，則價格高者原價，價格低者打 7 折。小麥先在便利店拿了價格 \\(x\\) 元的飲料一罐，再拿了另一罐價格比第一罐少 10 元的飲料，試問搭配活動的結帳金額是多少元？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(x+0.7x-10\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(0.7(x+x-10)\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(0.7(x+x)-10\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(x+0.7(x-10)\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 價格高者原價、低者 7 折。\n\n1. 第一罐 \\(x\\) 元為價格高者（另一罐 \\(x-10\\) 元），原價計。\n2. 第二罐 \\((x-10)\\) 元打 7 折：\\(0.7(x-10)\\)。結帳 \\(=x+0.7(x-10)\\) 元。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-12",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-2"
+   ],
+   "stemMd": "小明到便利店購買奶茶與紅茶，奶茶與紅茶的價格分別為每瓶 20 元與 12 元。已知小明兩者都要買，而且花費又不想超過 70 元。若小明買了 \\(x\\) 瓶奶茶與 \\(y\\) 瓶紅茶，則數對 \\((x,y)\\) 的可能性有幾種？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "5",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "6",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "7",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "8",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 整數解列舉 \\(20x+12y\\le 70\\)，\\(x\\ge 1\\)、\\(y\\ge 1\\)。\n\n1. \\(x=1\\)：\\(12y\\le 50 \\Rightarrow y=1,2,3,4\\)（4 組）。\n2. \\(x=2\\)：\\(12y\\le 30 \\Rightarrow y=1,2\\)（2 組）。\\(x\\ge 3\\)：\\(12y\\le 10\\) 無解。\n3. 共 \\(4+2=6\\) 組。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-13",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:sequences-and-series",
+   "topicTags": [
+    "math-b:sequences-and-series:arithmetic"
+   ],
+   "tcteLearningCodes": [
+    "math-b-7-1"
+   ],
+   "stemMd": "某高中將三年級學生依體適能成績分成十一組。已知此十一組人數由小到大為一個等差數列 \\(a_1\\)、\\(a_2\\)、\\(\\cdots\\)、\\(a_{11}\\)，且 \\(a_6=88\\)，則該校三年級學生人數為多少人？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "638",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "726",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "880",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "968",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 等差數列奇數項個數時，總和 \\(=\\) 項數 \\(\\times\\) 中位項。\n\n1. 11 項的中位項為 \\(a_6=88\\)。\n2. 總和 \\(=11\\times 88=968\\) 人。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-14",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:trig-1",
+   "topicTags": [
+    "math-b:trig-1:angles-and-radians"
+   ],
+   "tcteLearningCodes": [
+    "math-b-4-2",
+    "math-b-8-1"
+   ],
+   "stemMd": "圖（一）是一個半徑為 100 公尺、圓心角為 \\(240^\\circ\\) 的扇形公園，\\(A\\)、\\(B\\) 兩點間的弧線即為步道。從步道一端（\\(A\\) 點）出發到另一端（\\(B\\) 點）後，再原路折返回起點（\\(A\\) 點），稱為一趟。若小簡要走 \\(x\\) 趟才會超過 8 公里，則 \\(x\\) 最小是多少？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "12",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "11",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "10",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "9",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 弧長 \\(S=r\\theta\\)（\\(\\theta\\) 為弧度）。\n\n1. 弧長 \\(=100\\times\\dfrac{240^\\circ}{180^\\circ}\\pi=\\dfrac{400\\pi}{3}\\approx 418.9\\) 公尺；一趟往返 \\(\\approx 837.8\\) 公尺。\n2. \\(x\\) 趙總長 \\(837.8x>8000 \\Rightarrow x>9.55\\)，最小 \\(x=10\\)。\n3. 故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-113-14-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/113/math-b-113-14-fig1.webp",
+     "sha256": "84cf8c65a7409b1e4eae00f3671244463747fa6170196125c363b11400afd4bf",
+     "width": 333,
+     "height": 351,
+     "caption": "圖（一）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-15",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:combinations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-4"
+   ],
+   "stemMd": "小鈺到某間甜品店購買綜合豆花（甜湯加配料），小鈺先從三種甜湯（糖水、豆漿與紅豆湯）任選一種當作湯底，然後再從五種配料（粉圓、薏仁、芋圓、粉粿、花生）中任選兩種不同的配料。試問此綜合豆花的搭配有幾種可能性？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "15",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "30",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "40",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "55",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 乘法原理＋組合 \\(\\binom{5}{2}\\)。\n\n1. 湯底 3 種；配料 \\(\\binom{5}{2}=10\\) 種。\n2. \\(3\\times 10=30\\) 種。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-16",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:lines",
+   "topicTags": [
+    "math-b:lines:line-equations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-2-2"
+   ],
+   "stemMd": "已知 \\(A\\) 跟 \\(B\\) 兩點落在直線 \\(L_1: 3x+4y-6=0\\) 上，\\(C\\) 跟 \\(D\\) 兩點落在直線 \\(L_2: 3x+4y-11=0\\) 上，如圖（二）所示。若四邊形 \\(ABCD\\) 為正方形，則其邊長為多少？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "1",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "3",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "4",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "5",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 兩平行線間距離 \\(=\\dfrac{|c_1-c_2|}{\\sqrt{a^2+b^2}}\\)；正方形邊長即兩平行線的距離（\\(\\overline{AD}\\)、\\(\\overline{BC}\\) 垂直於兩線）。\n\n1. 距離 \\(=\\dfrac{|-6-(-11)|}{\\sqrt{3^2+4^2}}=\\dfrac{5}{5}=1\\)。\n2. 故選 (A)。",
+   "images": [
+    {
+     "id": "math-b-113-16-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/113/math-b-113-16-fig1.webp",
+     "sha256": "c24e7b215b050a0198311ebd7cfb4cd67ae8d5c8d764655767d0ec8b8df14931",
+     "width": 853,
+     "height": 641,
+     "caption": "圖（二）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-17",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:coordinates-and-functions",
+   "topicTags": [
+    "math-b:coordinates-and-functions:quadratic-function"
+   ],
+   "tcteLearningCodes": [
+    "math-b-1-3",
+    "math-b-1-5"
+   ],
+   "stemMd": "已知三個二次函數 \\(y=ax^2+1\\)，\\(y=bx^2\\)，\\(y=cx^2-1\\)，其中 \\(a\\)、\\(b\\)、\\(c\\) 為實數，如圖（三）所示，請判斷 \\(a\\)、\\(b\\)、\\(c\\) 的大小關係。",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(a<b<c\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(a>b>c\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(b<a<c\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(b>a>c\\)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 二次函數圖形——開口方向由係數正負決定、開口寬窄由係數大小決定。\n\n1. 圖形中開口向上的兩條拋物線，其中頂點在 \\((0,1)\\) 的內側拋物線為 \\(y=ax^2+1\\)，過原點的外側拋物線為 \\(y=bx^2\\)；開口向下的拋物線為 \\(y=cx^2-1\\)（\\(c<0\\)）。\n2. 內側拋物線較窄 ⇒ \\(a>b>0\\)。\n3. \\(a>b>c\\)。故選 (B)。",
+   "images": [
+    {
+     "id": "math-b-113-17-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/113/math-b-113-17-fig1.webp",
+     "sha256": "c2dd4543f7c1cdb431f661887f3287895b6d1cc468328d08cdc6b19609fc74a7",
+     "width": 411,
+     "height": 396,
+     "caption": "圖（三）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-18",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:triangulation",
+   "topicTags": [
+    "math-b:triangulation:angle-measurement"
+   ],
+   "tcteLearningCodes": [
+    "math-b-11-1",
+    "math-b-4-6"
+   ],
+   "stemMd": "小仲規劃從 \\(A\\) 地直線出發到 \\(C\\) 地，但 \\(AC\\) 路段在重鋪馬路，無法通行，只好先繞到 \\(B\\) 地再到 \\(C\\) 地。已知 \\(AC\\) 路段的直線距離為 300 公尺，\\(AB\\) 路段的直線距離為 800 公尺，且 \\(AB\\) 路段與 \\(AC\\) 路段夾角為 \\(60^\\circ\\)，如圖（四）所示。若 \\(BC\\) 路段也是一條直線，試問小仲比原規劃路線多走了多少公尺？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "700",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "1100",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "1200",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "1800",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 餘弦定理求第三邊。\n\n1. \\(BC^2=800^2+300^2-2\\times 800\\times 300\\cos 60^\\circ=640000+90000-240000=490000\\)，\\(BC=700\\) 公尺。\n2. 繞路總長 \\(=800+700=1500\\) 公尺，原規劃 300 公尺。\n3. 多走 \\(1500-300=1200\\) 公尺。故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-113-18-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/113/math-b-113-18-fig1.webp",
+     "sha256": "278953a0c06f5c70ab54837be239453f456d42352a18c0088648b6c8cdc93598",
+     "width": 314,
+     "height": 393,
+     "caption": "圖（四）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-19",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:circle-and-lines",
+   "topicTags": [
+    "math-b:circle-and-lines:circle-line-relation"
+   ],
+   "tcteLearningCodes": [
+    "math-b-6-1",
+    "math-b-6-2",
+    "math-b-9-2"
+   ],
+   "stemMd": "在坐標平面上，二元一次聯立不等式 \\(\\begin{cases} 5x+12y\\le 16 \\\\ 5x+12y\\ge -12 \\end{cases}\\) 的解如圖（五）深色區域，下列選項中哪一個圓，完全落在此深色區域內？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\((x+2)^2+(y-1)^2=1\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\((x-1)^2+(y-1)^2=1\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(x^2+y^2=1\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\((x-3)^2+(y+2)^2=1\\)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 點到直線 \\(5x+12y-k=0\\) 的距離 \\(=\\dfrac{|5x_0+12y_0-k|}{13}\\)；圓完全落於帶狀區域需圓心到兩界線距離皆 \\(\\ge\\) 半徑。\n\n1. (A) 圓心 \\((-2,1)\\)：\\(5(-2)+12(1)=2\\)，到兩界線距離 \\(\\dfrac{|2-16|}{13}=\\dfrac{14}{13}\\)、\\(\\dfrac{|2+12|}{13}=\\dfrac{14}{13}\\)，皆 \\(>1\\) ✓。\n2. (B) 圓心值 17>16，圓心已在區域外 ✗；(C) 圓心 \\((0,0)\\) 到 \\(5x+12y=-12\\) 距離 \\(\\dfrac{12}{13}<1\\) ✗；(D) 圓心值 \\(-9\\)，到下界距離 \\(\\dfrac{3}{13}<1\\) ✗。\n3. 故選 (A)。",
+   "images": [
+    {
+     "id": "math-b-113-19-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/113/math-b-113-19-fig1.webp",
+     "sha256": "7525477980bc3808188e51cf29bf8e5151ecd0484f415be8d2e1dcec6acb6161",
+     "width": 596,
+     "height": 445,
+     "caption": "圖（五）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-20",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:vectors",
+   "topicTags": [
+    "math-b:vectors:coordinate-and-graphing"
+   ],
+   "tcteLearningCodes": [
+    "math-b-5-3"
+   ],
+   "stemMd": "如圖（六）所示，已知文創園區在地圖上是 \\(A\\) 點，公園是 \\(B\\) 點，博物館是 \\(C\\) 點，試問哪一個向量 \\(\\overrightarrow{PQ}\\) 與向量 \\(\\overrightarrow{AB}+\\overrightarrow{BC}\\) 最相近（意即方向與大小最接近）？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(P\\)：古蹟，\\(Q\\)：老街",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(P\\)：文化園區，\\(Q\\)：東夜市",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(P\\)：購物中心，\\(Q\\)：東夜市",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(P\\)：美術館，\\(Q\\)：文化園區",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** \\(\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}\\)（三角形加法）。\n\n1. \\(\\overrightarrow{AC}\\)：由 \\(A\\)（文創園區，地圖中左）指向 \\(C\\)（博物館，地圖左下）——方向朝下偏左、長度較短。\n2. 逐項比較：(A) 古蹟→老街為朝上偏左 ✗；(B) 文化園區→東夜市為朝右 ✗；(D) 美術館→文化園區幾乎垂直向下且更短 ✗。\n3. (C) 購物中心→東夜市方向朝下偏左、長度相近，最接近 \\(\\overrightarrow{AC}\\)。故選 (C)。",
+   "images": [
+    {
+     "id": "math-b-113-20-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/math-b/113/math-b-113-20-fig1.webp",
+     "sha256": "55c5fdb9754794fdd602121133fa19f7e60e9240ebd30286cda726cbc2f995d4",
+     "width": 1039,
+     "height": 614,
+     "caption": "圖（六）",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-21",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:statistical-measures"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-6"
+   ],
+   "stemMd": "某公司在年底時宣布全體員工隔年的月薪皆增加 5000 元。已知調薪前，全體員工月薪的算術平均數為 47500 元、母體標準差為 3000 元。若調薪後，月薪的算術平均數為 \\(x\\) 元、母體標準差為 \\(y\\) 元，則下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(x<47500\\)\\;；\\(y=3000\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(x=47500\\)\\;；\\(y<3000\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(x>47500\\)\\;；\\(y>3000\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(x>47500\\)\\;；\\(y=3000\\)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 資料整體加同一常數 ⇒ 平均數平移、標準差不變（離散程度不變）。\n\n1. \\(x=47500+5000=52500>47500\\)。\n2. 每人加 5000 元不改變彼此差距，\\(y=3000\\)。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-22",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:probability-statistics",
+   "topicTags": [
+    "math-b:probability-statistics:sets-and-probability"
+   ],
+   "tcteLearningCodes": [
+    "math-b-13-2"
+   ],
+   "stemMd": "小慈與小巴各投擲一顆六面的公正骰子一次（即 1 到 6 點出現的機會相等），誰擲出的點數大即為優勝的一方，倘若雙方的點數相同則視為平手。在雙方擲出的點數和為 9 或 10 的條件下，小慈勝出的機率為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "\\(\\dfrac{1}{6}\\)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "\\(\\dfrac{2}{5}\\)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "\\(\\dfrac{3}{7}\\)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "\\(\\dfrac{1}{2}\\)",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 條件機率——先列樣本空間再計數。\n\n1. 和為 9：\\((3,6),(4,5),(5,4),(6,3)\\)（4 種，前為小慈點數）；和為 10：\\((4,6),(5,5),(6,4)\\)（3 種），共 7 種。\n2. 小慈勝出：\\((5,4)\\)、\\((6,3)\\)、\\((6,4)\\) 共 3 種。\n3. 機率 \\(=\\dfrac{3}{7}\\)。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-23",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:permutation-combination",
+   "topicTags": [
+    "math-b:permutation-combination:permutations"
+   ],
+   "tcteLearningCodes": [
+    "math-b-12-2"
+   ],
+   "stemMd": "小安打算到遊樂園完整體驗「海盜船」、「雲霄飛車」、「摩天輪」、「碰碰車」、「小火車」與「旋轉木馬」這六樣設施，每玩完一樣設施就接著玩下一樣，且不重複搭乘。由於小安覺得「海盜船」與「雲霄飛車」較為刺激，因此這兩樣設施不會連續搭乘。試問小安的遊玩行程有幾種安排方式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "240",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "480",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "560",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "720",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 任意排 \\(-\\) 兩特定物相鄰排（視為綁在一起）。\n\n1. 全排列 \\(6!=720\\)。\n2. 海盜船與雲霄飛車相鄰：綁成一體與其餘 4 樣共 5 個單位排列 \\(5!\\times 2=240\\)。\n3. \\(720-240=480\\) 種。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-24",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 24,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:equations-and-lp",
+   "topicTags": [
+    "math-b:equations-and-lp:linear-programming"
+   ],
+   "tcteLearningCodes": [
+    "math-b-9-3"
+   ],
+   "stemMd": "某間中式喜餅店推出 \\(A\\)、\\(B\\) 兩種新口味的糕餅，其製作成本與獲利如表（一）。已知店家想將這兩種糕餅的總數量限制在 28 個（含）以內、總製作成本限制在 3000 元（含）以下。若這兩種新產品最後都銷售一空，則販賣這兩種糕餅所獲得的最大利潤為多少元？\n\n**表（一）**\n\n|  | 製作成本 | 獲利 |\n|---|---|---|\n| \\(A\\) 口味糕餅 1 個 | 100 元 | 80 元 |\n| \\(B\\) 口味糕餅 1 個 | 120 元 | 90 元 |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "2340",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "2360",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "2380",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "2400",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 線性規劃——目標函數在可行區域頂點取最大值。\n\n1. 設做 \\(A\\) \\(x\\) 個、\\(B\\) \\(y\\) 個：\\(x+y\\le 28\\)、\\(100x+120y\\le 3000\\)、\\(x,y\\ge 0\\)。利潤 \\(=80x+90y\\)。\n2. 頂點：\\((0,0)\\)、\\((28,0)\\)、\\((18,10)\\)（\\(x+y=28\\) 與成本線交點）、\\((0,25)\\)；利潤分別 \\(0\\)、\\(2240\\)、\\(1440+900=2340\\)、\\(2250\\)。\n3. 最大利潤 2340 元。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "math-b-113-25",
+   "subject": "math-b",
+   "year": 113,
+   "questionNumber": 25,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "math-b:exponent-log",
+   "topicTags": [
+    "math-b:exponent-log:logarithms"
+   ],
+   "tcteLearningCodes": [
+    "math-b-10-2",
+    "math-b-10-3"
+   ],
+   "stemMd": "某次考試，老師出了一張滿分為 100 分的試卷，但因考後成績不理想，因此進行全班成績調整，若原始成績為 \\(x\\) 分，則調整後成績為 \\(50\\times\\log_{10}x\\) 的整數部分。已知這次考試沒有人缺考且最低分數為 2 分，則下列敘述何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "考 100 分的同學調整前後的分數不變",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "考 10 分的同學調整後的分數不到 60 分",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "調整後全班的最低分是 16 分",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "若某同學的原始成績是 16 分，則其調整後的成績為 60 分",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 整數部分（下高斯函數）的計算。\n\n1. (A) \\(50\\log_{10}100=100\\)（整數部分 100），分數不變 ✓；(B) \\(50\\log_{10}10=50<60\\) ✓。\n2. (C) 最低分 2 分：\\(50\\log_{10}2\\approx 50\\times 0.3010=15.05\\)，整數部分為 15，最低分是 15 分而非 16 分 ✗（即此敘述錯誤）。\n3. (D) \\(50\\log_{10}16\\approx 50\\times 1.2041=60.2\\)，整數部分 60 ✓。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}
