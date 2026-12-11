@@ -315,11 +315,15 @@ def verify_tcte_answers(
         return
 
     expected_answers = parse_standard_answers(standard_pdf)
+    send_credit: set[int] = set()
     confirm_pdf = pdf_cache / str(year) / f"{paper_code}-confirm.pdf"
     if confirm_pdf.exists():
         confirm = parse_confirm_errata(confirm_pdf)
         for q_str, opts in confirm.get("answerOverrides", {}).items():
             expected_answers[int(q_str)] = opts
+        # 官方疑義確認「送分」題（公告答案變更為送分，無 A-D 紀錄）——
+        # 僅在該題 errataNote 註記齊備時放行 TCTE 對配（D-11 勘誤連動）。
+        send_credit = {int(x) for x in confirm.get("sendCreditQuestions", [])}
 
     for q in doc.get("questions", []):
         if q.get("isDeprecated", False):
@@ -330,6 +334,8 @@ def verify_tcte_answers(
         q_num = q.get("questionNumber")
         q_id = q.get("id")
         if q_num not in expected_answers:
+            if q_num in send_credit and q.get("errataNote"):
+                continue
             errors.append(f"[{rel}] {q_id} 題號 {q_num} 在標準答案檔 {standard_pdf.name} 中無對應紀錄")
             continue
         allowed = expected_answers[q_num]

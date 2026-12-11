@@ -126,6 +126,8 @@ def parse_confirm_errata(pdf_path: Path) -> dict[str, Any]:
     text = "\n".join(pages).strip()
     overrides: dict[int, list[str]] = {}
     notes: list[str] = []
+    send_credit: list[int] = []
+    current_q: int | None = None
 
     for line in text.splitlines():
         stripped = line.strip()
@@ -133,15 +135,24 @@ def parse_confirm_errata(pdf_path: Path) -> dict[str, Any]:
             continue
         if any(k in stripped for k in ("更正", "送分", "均給分", "一律給分", "無異議")):
             notes.append(stripped)
-        q_match = re.search(r"第\s*(\d+)\s*題.*?(?:更正為|答案為)\s*([A-D](?:\s*[,、或/]\s*[A-D])*)", stripped)
+        q_match = re.search(r"題號\s*(\d+)", stripped)
         if q_match:
-            q_num = int(q_match.group(1))
-            overrides[q_num] = re.findall(r"[A-D]", q_match.group(2))
+            current_q = int(q_match.group(1))
+        q_match2 = re.search(r"第\s*(\d+)\s*題.*?(?:更正為|答案為)\s*([A-D](?:\s*[,、或/]\s*[A-D])*)", stripped)
+        if q_match2:
+            q_num = int(q_match2.group(1))
+            overrides[q_num] = re.findall(r"[A-D]", q_match2.group(2))
+        # 官方疑義確認之「送分」公告（如 110 專二 Q25：公告答案變更為送分）——
+        # 記錄題號供 validate_qbank TCTE 對配閘在 errataNote 齊備時放行。
+        if current_q is not None and "送分" in stripped and "公告答案" in stripped:
+            if current_q not in send_credit:
+                send_credit.append(current_q)
 
     return {
         "rawText": text,
         "notes": notes,
         "answerOverrides": {str(k): v for k, v in sorted(overrides.items())},
+        "sendCreditQuestions": sorted(send_credit),
     }
 
 
