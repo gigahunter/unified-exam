@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.11.1",
-  "generatedAt": "2026-12-10T17:14:08Z",
+  "generatedAt": "2026-12-11T01:09:38Z",
   "minAppSchemaVersion": 2,
   "subjects": [
     {
@@ -103,6 +103,12 @@
       "sha256": "3e7e421e220a9b2b1f90c08a619c8ac1045c30f20dc217d6a581fd34d00733f4",
       "bytes": 9330
     },
+    "data/curriculum/ba-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "ba-prof-1",
+      "sha256": "748ff99eaf1f05996e8ce9a38fd727ed1d63ed786d9d8660f398ffb7d2f9f1b2",
+      "bytes": 115224
+    },
     "data/curriculum/ba-prof-2.json": {
       "kind": "curriculum",
       "subject": "ba-prof-2",
@@ -120,6 +126,12 @@
       "subject": "english",
       "sha256": "51a58482c067dfbe993ad9d2a0f7b67c91e2ef5f00ba2529a50dbc4426623fcb",
       "bytes": 52375
+    },
+    "data/curriculum/math-b.json": {
+      "kind": "curriculum",
+      "subject": "math-b",
+      "sha256": "2447a3f337ca963105bf0af7f20581e022daa003fee345d3dbe251e754ba0066",
+      "bytes": 64813
     },
     "data/questions/ba-prof-2/113.json": {
       "kind": "questions",
