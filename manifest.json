@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.11.5",
-  "generatedAt": "2026-12-11T12:21:48Z",
+  "generatedAt": "2026-12-11T13:28:43Z",
   "minAppSchemaVersion": 2,
   "subjects": [
     {
@@ -24,8 +24,13 @@
       "shortNameZh": "英文",
       "tcteCode": "0-02",
       "sortOrder": 2,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 184
     },
     {
       "slug": "math-b",
@@ -531,6 +536,69 @@
       "sha256": "ad25497dd039d2f10bc7de502e99d074ffc115ca8ee527086af3f4311c702eef",
       "bytes": 34920
     },
+    "assets/images/english/111/english-111-31-fig1.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 111,
+      "sha256": "16c6ffdce1ba177c8e8e45ff608a5c159117a8e0ddbc6d81e8be7a2cf78711e1",
+      "bytes": 29316
+    },
+    "assets/images/english/111/english-111-35-fig1.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 111,
+      "sha256": "0f10e1844e62cb21ffa12884701105b260d9bfc290da812bcb66a9bf0126dc8a",
+      "bytes": 177938
+    },
+    "assets/images/english/111/english-111-35-fig2.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 111,
+      "sha256": "e3182cfa47a5fb388630f0bb0fc5246037b0dc8bf548d80fc97652b61995618d",
+      "bytes": 97988
+    },
+    "assets/images/english/112/english-112-31-fig1.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "184c187dc336e25f0621c277f3dc736e4d07f888de8c74efaba16bac07ff17b8",
+      "bytes": 21984
+    },
+    "assets/images/english/113/english-113-33-fig1.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 113,
+      "sha256": "a6e86a2005a7df4c21f0a8f4d64c4ff4025cfc266bc61c0827641f6d9252e136",
+      "bytes": 113248
+    },
+    "assets/images/english/114/english-114-35-opt-a.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 114,
+      "sha256": "5300f99c09dd6af79c1d37ca84e3331a171e2302a94cf02d51345f3096ee238c",
+      "bytes": 12150
+    },
+    "assets/images/english/114/english-114-35-opt-b.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 114,
+      "sha256": "c96b3232d543e7d5c8e64aaa3e53bde090a5e7c5290cd7b85e8560010eead241",
+      "bytes": 7814
+    },
+    "assets/images/english/114/english-114-35-opt-c.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 114,
+      "sha256": "5a29fcb63f642c030bf00d90b2ca9d14dcf0a30da76294c07b6abf8bb8d8790c",
+      "bytes": 7990
+    },
+    "assets/images/english/114/english-114-35-opt-d.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 114,
+      "sha256": "75c7931a77a64a9ad686ebb9b952063c246f6e7f8c9e0af7ac8d6e8e66804c42",
+      "bytes": 10156
+    },
     "assets/images/math-b/111/math-b-111-14-fig1.webp": {
       "kind": "image",
       "subject": "math-b",
@@ -763,6 +831,34 @@
       "year": 114,
       "sha256": "d28e63765d1a68a02d7e9b7ee6a20e273a19de1b9a0794f71fcea71441f8b922",
       "bytes": 84173
+    },
+    "data/questions/english/111.json": {
+      "kind": "questions",
+      "subject": "english",
+      "year": 111,
+      "sha256": "8c0c35e115bab965787546d81c585988d69bbcfa3a0a76bdbe687f29e3a004e0",
+      "bytes": 75850
+    },
+    "data/questions/english/112.json": {
+      "kind": "questions",
+      "subject": "english",
+      "year": 112,
+      "sha256": "24850dc1b0574e29e6de88f2f8194e041a75c02bd5458b8558315a03c7772c91",
+      "bytes": 76388
+    },
+    "data/questions/english/113.json": {
+      "kind": "questions",
+      "subject": "english",
+      "year": 113,
+      "sha256": "2e13e41a6fddd7027dc7aec16d1e2c9d3d92433c109b60fb29ebd8cb2a6647fe",
+      "bytes": 78909
+    },
+    "data/questions/english/114.json": {
+      "kind": "questions",
+      "subject": "english",
+      "year": 114,
+      "sha256": "408ed9c7de7b86bc661822f811a7d36ff3780be2b480fb7d4906e52c3c3b752d",
+      "bytes": 81555
     },
     "data/questions/math-b/111.json": {
       "kind": "questions",

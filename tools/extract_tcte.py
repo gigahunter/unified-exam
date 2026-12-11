@@ -19,7 +19,8 @@ TCTE_EXAM_URL_TEMPLATE = (
 DEFAULT_PAPER_CODES = {
     # 國文試題檔名為 00-c（TCTE 下載頁實名；00-ch 回 HTTP 404）
     "chinese": "{year}-4y-00-c",
-    "english": "{year}-4y-00-en",
+    # 英文試題檔名為 00-e（TCTE 下載頁實名；00-en 回 HTTP 404）
+    "english": "{year}-4y-00-e",
     "math-b": "{year}-4y-00-mb",
     "ba-prof-1": "{year}-4y-09-1",
     "ba-prof-2": "{year}-4y-09-2",
