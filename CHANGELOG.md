@@ -12,6 +12,24 @@
 
 ---
 
+## [v2026.12.11.8] - 2026-12-12
+
+### Added
+- 新增 110 學年度全科四卷歷屆試題結構化建檔（QBANK-07 D-12 **最後批次——99 課綱末年**，D-06/D-16 特例規則全文落地）：`data/questions/{chinese,english,math-b,ba-prof-1}/110.json` 共 **154 題選擇題＋4 個英文非選作答單位**。四卷頂層 `curriculumGeneration: "99"`＋paper 級 `scopeAdjustment`（note 引官方「110 學年度四技二專統一入學測驗調整考試範圍說明」要點——COVID 縮減：國文應用文部分不考、英文選擇題 42→41 題、數學 B 50→25 題、專一計概部分單元不考；sourceUrl 引 TCTE 官方 110 考試頁＋retrievedAt）。
+- 110 題目 tags 依 D-06 主題重疊原則映射：與 108 課綱 index code 明確重疊者照掛（如數學 B 21/25 題、專一商概 25 題全數＋計概 18 題映射數概/數應 codes）；對不上的題目掛 `outOfScope: true`＋空 tcteLearningCodes（數學 B 微分×2／行列式／橢圓／積分共 4 題、專一計概 VB×4／VR／資料處理型態／流程圖共 7 題；chapterId 引最近章節）——**不硬塞 codes**（T-10-33）。coverage report 對 110 卷分「世代 99」獨立區塊呈現，低覆蓋為預期結果非建檔失敗（Pitfall 8）。
+- 英文 110 卷為 **questions schema v2**（110 官方卷含非選三大題：填充 1 題 2 格＝2 個 fill_blank、句子重組 1 個 reorder、中譯英 1 個 translate；41 選擇＋4 非選作答單位）——110 不建獨立 schema 版本（D-16 兌現）；**無官方《試題學習指引》之年**，非選參考答案由 executor 對官方卷草擬並於解析註記（比照 111/112，T-10-29 人審抽查時一併目視）。
+- 選擇題答案對配：四卷 **154 題與官方標準答案 PDF 機器抽取零漂移**（建檔當中 TCTE 對配閘攔截並修正國文 Q6 語詞多義誤解歸屬、Q18「於」字用法、Q32「目成」承接詞、Q33 祭典空間圖示、專一 Q39 Word 並列文字共 5 處初判錯誤）。
+- 新增 17 張 300 DPI 純白底 WebP：國文 Q5 文氏圖／Q8 四格漫畫／Q23 毛豆外銷折線圖／Q33 祭典空間圖示 A–D 逐選項裁圖；數學 B Q1 指數函數圖形 A–D 逐選項裁圖；專一 Q39 Word 文字效果（raster 原生解析）、Q50 物流分揀流程圖＋甲乙元件配對 A–D 逐選項裁圖。資料表格（星座表／溫泉比較表／堂舍營繕上限表／黑熊野放考量表）一律 Markdown（RULES 一.3）。
+- 試題本副本入庫 `data/papers/{english,math-b,ba-prof-1}/110/`（著作權法 9(1)(5)，D-37；國文 110 已於 10-14 入庫）。
+- 新增獨立答案鍵 `data/answer-keys/{chinese,english,math-b,ba-prof-1}/110.json`（自官方標準答案 PDF 獨立鍵入，D-11；英文僅收錄選擇題 1–41）。Gate2 精確對配全綠。
+- `tools/key_audit_log.csv` 追加 110 四卷抽查列：每卷隨機抽 5 題（seed 20261212）＋標準答案 PDF SHA-256 留檔；`result=pending` 待人審抽查（RULES 八.1 同源盲點防護——人工抽查為 end-of-phase UAT 最終閘）。
+- `tools/poc_metrics.csv` 追加 110 四卷工時列（含 99 課綱映射的額外觀察）。
+
+### Notes
+- `bundleVersion` 2026.12.11.7 → **2026.12.11.8**；`minAppSchemaVersion` **維持 7**（110 含英文非選 v2 已於 10-13 宣告，無需再升版；App 端 /quiz 110 chip 已於 10-03 帶「舊課綱」標記與提示條——本批內容入池後自動生效，零 UI 變更）。
+- manifest 兩段式第九輪：Task 1 以現行版本 2026.12.11.7 重算收錄四卷（strict 可輸出）、Task 3 bump 2026.12.11.8 發布。
+- **四科 110–114 共 20 卷歷屆建檔至此全部完成**（ba-prof-2 既有 113/114 前例卷另計）——QBANK-07 內容面收束，Phase 10 內容建檔里程碑。
+
 ## [v2026.12.11.7] - 2026-12-11
 
 ### Added
