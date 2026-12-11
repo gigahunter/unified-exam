@@ -12,6 +12,23 @@
 
 ---
 
+## [v2026.12.12.2] - 2026-12-12
+
+### Added
+- **專二（ba-prof-2）110–112 三卷歷屆建檔**（QBANK-07 專二追加批次收口，比照 ba-prof-1／10-15 做法）：`data/questions/ba-prof-2/{110,111,112}.json` 共 **150 題 single_choice**（各 50 題 schema v1）。**110 卷為 99 課綱特例**：頂層 `curriculumGeneration: "99"`＋paper 級 `scopeAdjustment`（note 引官方「110 學年度四技二專統一入學測驗調整考試範圍說明」——COVID 縮減：會計學部分單元不考）；與 108 課綱 index（10-16 擴充後 143 碼）無明確對應之題目掛 `outOfScope: true`＋空 codes（110 Q6 電腦化會計作業——108 會計學大綱無此單元），其餘照 143 碼映射。111/112 卷頂層 `curriculumGeneration: "108"`。
+- **既有 113/114 補齊** `"curriculumGeneration": "108"` metadata（題目 ID／答案／題號零變更——T-10-41 持續兌現）。
+- **TCTE 對配 150 題零漂移**：三卷答案與官方標準答案 PDF 機器抽取逐題比對一致；建檔當中對配覆檔攔截並修正 4 處初判錯誤（110 Q26 PPC 線內點不具生產效率性、111 Q15 寄銷誤記賒銷之流動資產淨額方向、112 Q8 獨資提取金額之稅額時點、112 Q16 X2–X4 費損含除役負債利息）。
+- **110 Q25 官方疑義確認送分題全鏈處理**：標準答案 PDF 之「25 送分」經 `extract_tcte.parse_confirm_errata` 擴充送分題偵測（`sendCreditQuestions`），`validate_qbank` TCTE 對配閘對 `errataNote` 齊備之送分題放行；題檔主答案記原正確選項 B（官方確認說明「第 25 題原正確選項為 B，因分錄借方科目誤植而有瑕疵，公告答案變更為送分」）＋`errataNote` 註記。
+- 3 張 300 DPI 純白底 WebP：110 Q26 PPC 圖(一)、110 Q31 MP/AP 曲線圖(二)、112 Q31 短期成本曲線圖(一)（光柵嵌入圖 300 DPI 裁切）；會計分錄表／銀行調節項目／勞動力統計表／所得分配五等分表等資料表格一律 Markdown（RULES 一.3）；跨頁題組（110 g24 銀行調節、111 g23/g49、112 g23/g49）縫合進 `groups[].contextMd`（RULES 五）。
+- 新增獨立答案鍵 `data/answer-keys/ba-prof-2/{110,111,112}.json`（自官方標準答案 PDF 獨立鍵入，D-11），Gate2 精確對配全綠（五卷 250 題鍵號集合＝題號集合）。
+- `tools/key_audit_log.csv` 補齊 `ba-prof-2` **110–114 全部五卷**抽查列（含原先缺漏之 113、114）：每卷隨機抽 5 題（seed＝20261212＋該卷標準答案 PDF SHA-256 前 8 碼）＋SHA-256 全碼留檔；`result=pending` 待人審抽查（RULES 八.1 同源盲點防護）。
+- 試題本副本入庫 `data/papers/ba-prof-2/{110,111,112,114}/`（連同既有 113 齊備五年度，D-37；標準答案 PDF 維持 gitignore 雙層機械忽略——`git check-ignore` 復驗通過）。
+- `tools/poc_metrics.csv` 追加 `ba-prof-2` 110–112 三卷實測工時列（D-15）。
+
+### Notes
+- `bundleVersion` 2026.12.12.1 → **2026.12.12.2**；`minAppSchemaVersion` **維持 7**（D-32：純 single_choice 批次——manifest 兩段式第十一輪：驗證用以現行版本重算收錄、發布 bump 2026.12.12.2）。**全五科 110–114 共 25 卷歷屆自此齊備**（chinese/english/math-b/ba-prof-1 各 5＋ba-prof-2 5＝25 卷），Phase 10 內容建檔全面收口。
+- 112 Q17（FVTPL 出售利益）官方公告答案 12,500 之計算基礎與 IFRS 9 一般算法（淨價款 74,900－成本 40,000＝34,900）存在差異，題檔 `errataNote` 註記並列入 key_audit_log 抽查範圍待人審核對（T-10-44 抽查承接）。
+
 ## [v2026.12.12.1] - 2026-12-12
 
 ### Added
