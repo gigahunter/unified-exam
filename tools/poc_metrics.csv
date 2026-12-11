@@ -1,3 +1,7 @@
 subject,year,paper_code,question_count,image_count,extract_minutes,crop_minutes,author_minutes,verify_minutes,total_minutes,json_bytes,images_bytes,notes
 ba-prof-2,113,113-4y-09-2,50,4,0.08,2.50,14.00,0.50,17.08,95798,71196,"含 5 科 subjects.json 與 13 章 108 課綱 ba-prof-2.json 初建、4 張 300 DPI 無損 WebP 圖表裁切及 49-50 跨科題組"
 ba-prof-2,114,114-4y-09-2,50,3,0.06,1.80,12.50,1.20,15.56,92816,20444,"含 3 張 300 DPI 無損 WebP 圖表裁切、多表格轉錄與 49-50 跨科題組；--require-tcte 攔截並修正 Q20 FVTPL 評價誤差"
+ba-prof-1,111,111-4y-09-1,50,3,2,3,9,2,16,80532,39924,"四卷批次首卷；3 張 300 DPI WebP（產品生命週期曲線／Excel 畫面／radio 模擬）；表一二三轉 Markdown；工時含跨卷共用前置分攤"
+ba-prof-1,112,112-4y-09-1,50,10,1,5,9,2,17,90273,266622,"10 張 WebP 含 ABC 柏拉圖／CC 標章／Word 直書／Excel 畫面與 Q46 四選項截圖；HTML/CSS 代碼轉 code block"
+ba-prof-1,113,113-4y-09-1,50,15,1,6,9,2,18,87474,204900,"15 張 WebP（8 题組）；官方學習指引 113 逐題 codes＋公告答案；Q7/Q22 連寫多可接受答案（BC→['B','C']）經 parser 修正支援"
+ba-prof-1,114,114-4y-09-1,50,4,1,3,9,3,16,93968,201372,"官方學習指引 114 逐題 codes；3 處答案漂移經 strict TCTE 對配攔截修正（Q25/Q18/Q112 卷間混淆）；雷達圖裁切較耗工"

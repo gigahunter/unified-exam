@@ -30,6 +30,22 @@
 
 ---
 
+## [v2026.12.11.3] - 2026-12-11
+
+### Added
+- 新增專一（ba-prof-1）111–114 學年度四卷歷屆試題結構化建檔（QBANK-07 D-12 第一批）：`data/questions/ba-prof-1/{111,112,113,114}.json`，各卷 50 題純 single_choice（questions schema v1），跨頁題組縫合進 `groups[].contextMd`（頁碼列／卷首標題清理、表格合併，D-13），每題 `chapterId` 引用 ba-prof-1 24 章課綱、`tcteLearningCodes` ⊆ 專一 index 77 碼（Gate1；113/114 依官方《試題學習指引》逐題核實）。
+- 新增 32 張 300 DPI 純白底 WebP 附圖（111 三張曲線／Excel 格／radio 模擬；112 十張含 ABC 柏拉圖、CC 授權標章、Word 直書示範、Excel 畫面與 Q46 四選項截圖；113 十五張含文繞圖／行距／YouTube 操作示範、影像處理四宫格與檔案結構；114 四張含雷達圖、包裝層次、訂購流程與插入表格對話窗）；純文字資料表格依 RULES.md 一.3 轉錄 Markdown、程式碼轉 code block。
+- 新增獨立答案鍵 `data/answer-keys/ba-prof-1/{111,112,113,114}.json`（自官方標準答案 PDF 獨立鍵入，D-11）；113 第 7、22 題記錄官方多可接受答案 `["B","C"]`（公告答案變更為 B 或 C 皆可）。Gate2 精確對配（鍵號集合＝single_choice 題號集合、無孤兒鍵）全綠。
+- 新增 `tools/key_audit_log.csv` 首批抽查紀錄：每卷隨機抽 5 題（避免固定取頭尾）＋標準答案 PDF SHA-256 留檔；`result=pending` 待人審抽查（抽查者不得為鍵檔產出者，同源盲點防護——人力抽查為 merge 前最終閘）。
+- 試題本 PDF 副本入庫 `data/papers/ba-prof-1/{year}/`（著作權法 9(1)(5)，D-37 三層 negation）；標準答案 PDF 不入 repo（`git check-ignore` 於 `tools/.cache_pdfs` 與 `data/papers/**/*-standard.pdf` 雙層機械驗證，T-10-25）。
+- 新增 `tools/poc_metrics.csv` 四列實測工時（D-15 校準：四卷批次含跨卷 TCTE 對配修正循環）。
+
+### Changed
+- `tools/extract_tcte.py` `parse_standard_answers` 支援官方連寫多可接受答案形式（`7 BC` → `["B","C"]`）——修正後 113 卷 50 題標準答案全數可機器抽取並供 strict TCTE 對配。
+- manifest：`bundleVersion` 2026.12.11.2 → 2026.12.11.3，收錄 4 個 questions 檔（`kind: questions`）＋32 張附圖（`kind: image`）；`minAppSchemaVersion` 維持 2（D-32——純 single_choice 批次，舊版 App 免更新即可於 /quiz 練習專一歷屆）；CI-only 的 answer-keys／curriculum-index／papers 不入 manifest。
+
+---
+
 ## [v2026.12.11.2] - 2026-12-11
 
 ### Added
