@@ -12,6 +12,22 @@
 
 ---
 
+## [v2026.12.11.7] - 2026-12-11
+
+### Added
+- 新增國文寫作題庫首發（QBANK-10 內容面）：`data/writing/chinese.json`（writing schema v1 首個真實內容檔）——110–114 五學年度寫作題幹逐字建檔（含引導說明與資料框／話題紀錄之 Markdown 轉錄），kind 依各學年度《國文科寫作測驗評分說明》官方分類：110/111/112/114 為 guided（題意引導寫作）、113 為 info_integration（資訊整合寫作，閱讀包題型首發）。
+- 每學年度附該年《寫作測驗評分說明》要點 `payload.scoringGuide`（D-23）：寫作方向要點（directions）＋內容／組織／語言三向度描述（dimensions）＋官方評分說明 PDF 逐卷 provenance（TCTE 非選擇題專區 `{year}Review_CHI.pdf`，retrievedAt 2026-12-11）——Phase 12 WRITING-01/02/03 批改的官方依據文本。
+- 113 閱讀包題型 `payload.readingPack`（D-18/D-22）：閱讀文本（IKEA 效應）**全文獨立完整收錄**，provenance.note 註明「與該學年度歷屆選擇題題組同源」（`data/questions/chinese/113.json` chinese-113-37-s1／chinese-113-38-s2 共用文本）＋自用收錄聲明——勘誤須兩處同步（T-10-32）。110–114 實卷核對僅 113 有閱讀包（114 題組 ▲ 標記僅含第 36-38 題，寫作測驗為獨立引導文字；plan must_haves 原述「113／114 閱讀包」經官方卷校正，詳校對工作表）。
+- 114 學年度官方佳作範例 1–10 `payload.exemplars`（D-17/D-19/D-21）：手寫答案卷掃描檔 AI 輔助辨識轉錄全文（每篇 `transcribed: true`＋TCTE 公布連結＋retrievedAt＋版權聲明逐字「版權歸原作者／TCTE，僅供個人備考參考」）；executor 自檢一輪，**human-check 終審為最終閘**（T-10-31）；不附掛原稿掃描圖（A5 決策）。收錄範圍照字面僅 114 十篇（Deferred：113 佳作不收）。
+- `tcteCodes` 對應國文課綱 index codes（D-34）：110/112 掛 chinese-2-4-x（議論）、111/114 掛 chinese-2-1-1＋(2-4-1／2-2-1)、113 掛 chinese-2-3-x＋2-1-1——executor 判斷掛碼，對照表與理由見 `tools/fixtures/proofread/writing-proofread-10-14.md`（人審可翻案）。
+- 試題本副本入庫 `data/papers/chinese/110/110-4y-00-c.pdf`（著作權法 9(1)(5)，D-37；111–114 已於 10-12 入庫）。
+- `tools/poc_metrics.csv` 追加寫作題庫建檔工時列。
+
+### Notes
+- `bundleVersion` 2026.12.11.6 → **2026.12.11.7**；`minAppSchemaVersion` **維持 7**（D-32：寫作檔僅 v7 App 可載，10-13 已宣告，無需再升版）。
+- manifest 兩段式第八輪：Task 1 以現行版本 2026.12.11.6 重算收錄 writing 檔（strict 可輸出）、Task 3 bump 2026.12.11.7 發布。
+- 轉錄校對工作表：`tools/fixtures/proofread/writing-proofread-10-14.md`（題幹／kind 依據／tcteCodes 理由／佳作逐篇轉錄信心與待核點；114 學年度《評分說明》官方引文與 4 篇佳作逐字對照）。
+
 ## [v2026.12.11.6] - 2026-12-11
 
 ### Added
