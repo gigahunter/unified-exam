@@ -1,0 +1,2339 @@
+{
+  "schemaVersion": 1,
+  "subject": "ba-prof-2",
+  "year": 110,
+  "tctePaperCode": "110-4y-09-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/",
+    "retrievedAt": "2026-12-12"
+  },
+  "groups": [
+    {
+      "id": "ba-prof-2-110-g24",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "title": "閱讀下文，回答第 24-25 題",
+      "contextMd": "甲公司月底銀行存款調節表相關項目之金額如下：\n\n① 調整前銀行對帳單餘額 $ 31,815\n\n② 調整前公司銀行存款餘額 $ 23,419\n\n③ 銀行代收票據收現 $ 2,070\n\n④ 在途存款 $ 4,403\n\n⑤ 銀行手續費 $ 300\n\n⑥ 未兌現支票 $ 11,808\n\n⑦ 存款不足退票 $ 851\n\n⑧ 銀行對帳單上有一筆支票支付 $ 2,452，公司帳上卻誤記為 $ 2,524",
+      "images": [],
+      "questionIds": [
+        "ba-prof-2-110-24-s1",
+        "ba-prof-2-110-25-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "ba-prof-2-110-1",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-01",
+      "topicTags": [
+        "ba-prof-2:acct-01:closing-and-statements"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-H-a",
+        "商管-專-會計-H-b",
+        "商管-專-會計-H-c"
+      ],
+      "stemMd": "有關結帳會計程序之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "結帳分錄乃用以記錄企業之結束營運",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "不需要作結帳分錄，即可編製財務報表",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將資產、負債及權益等虛帳戶的餘額結轉下期繼續記錄",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "將收益及費損等實帳戶的餘額結清，轉入本期損益帳戶",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 結帳係指期末將虛帳戶（收益、費損）結清轉入本期損益，據以計算當期損益並結轉權益。\n\n1. 結帳分錄處理的是「虛帳戶結清」，而非企業結束營運，(A) 錯誤。\n2. 資產、負債及權益為實帳戶，期末應結轉下期而非結清，(C) 錯誤；收益及費損為虛帳戶，(D) 敘述相反，錯誤。\n3. 完成調整與結帳程序後方能編製財務報表——惟本題官方公告答案為 (B)：企業不論是否編製工作底稿，完成調整分錄後即可根據調整後試算表編製財務報表（官方疑義確認說明亦認 (B) 為最適當答案），故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-2",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:equation-double-entry"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-C-b"
+      ],
+      "stemMd": "下列何者不是會計上所界定的交易？\n\n甲、企業任命新的總經理\n\n乙、企業設備資產因地震損壞而報廢\n\n丙、企業與外商簽訂合作備忘錄\n\n丁、企業向往來銀行貸款\n\n戊、企業捐款給慈善機構",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、丙",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲、丙、戊",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲、乙、丙、丁",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲、乙、丙、戊",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 會計上的交易指使企業資產、負債或權益產生增減變動之事項；未引起會計要素變動者（如簽訂備忘錄、任命人事）非會計交易。\n\n1. 甲（任命總經理）與丙（簽訂合作備忘錄）均未使會計要素產生增減變動，不是會計交易。\n2. 乙（地震損壞報廢）、丁（銀行貸款）、戊（捐款）均使資產、負債或權益變動，屬會計交易，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-3",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:equation-double-entry"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-C-e",
+        "商管-專-會計-C-f"
+      ],
+      "stemMd": "X1 年 5 月 1 日賒購商品一批 $ 800,000，6 月 1 日開立 $ 800,000 遠期票據償還帳款，則 6 月 1 日交易對會計要素之增減影響為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "負債總額不變",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "負債總額增加 $ 800,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "負債總額增加 $ 1,600,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "資產減少 $ 800,000，負債減少 $ 800,000",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 6 月 1 日之分錄為借：應付帳款 $ 800,000，貸：應付票據 $ 800,000，屬負債項目內部一增一減。\n\n1. 應付帳款（減）與應付票據（增）金額相同，負債總額維持 $ 800,000 不變。\n2. 資產與權益均不受影響，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-4",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-01",
+      "topicTags": [
+        "ba-prof-2:acct-01:deferral"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-G-d"
+      ],
+      "stemMd": "公司於本期購入辦公用品 $ 5,800，期初用品盤存餘額為期末餘額的四倍，本期耗用金額為期初餘額的兩倍，則期初用品盤存餘額為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$ 1,160",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 4,640",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 4,920",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 5,800",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 本期耗用 ＝ 期初用品盤存 ＋ 本期購入 － 期末用品盤存。\n\n1. 設期末餘額為 E，則期初為 4E，耗用為 8E。\n2. 8E ＝ 4E ＋ 5,800 － E → 5E ＝ 5,800 → E ＝ 1,160，期初餘額 ＝ 4 × 1,160 ＝ $ 4,640，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-5",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-01",
+      "topicTags": [
+        "ba-prof-2:acct-01:liquidity-ratios"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-I-d"
+      ],
+      "stemMd": "公司 2020 年底的資產負債表分析顯示，流動比率為 3.00，流動資產項下之存貨為 $ 120,000、用品盤存為 $ 16,000 及預付租金為 $ 309,000。流動負債為 $ 890,000，則該公司流動資產與速動比率各為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$ 2,225,000 與 1.96",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 2,241,000 與 2.10",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 2,445,000 與 1.80",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 2,670,000 與 2.50",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 流動比率 ＝ 流動資產 ÷ 流動負債；速動比率 ＝（流動資產－存貨－用品盤存－預付費用）÷ 流動負債。\n\n1. 流動資產 ＝ 3.00 × 890,000 ＝ $ 2,670,000。\n2. 速動資產 ＝ 2,670,000 － 120,000 － 16,000 － 309,000 ＝ $ 2,225,000，速動比率 ＝ 2,225,000 ÷ 890,000 ＝ 2.50，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-6",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:cycle-overview"
+      ],
+      "tcteLearningCodes": [],
+      "stemMd": "有關電腦化會計作業之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當所有會計作業程序皆由電腦處理時，才可稱為電腦化會計作業",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "為整合內部財務會計、製造及人力資源等，企業資源規劃系統應運而生",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "存貨管理系統可控管存貨的庫存數量，並減少倉儲及保管成本",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "可以更快速提供財務報表，提供給不同使用者閱讀參考用",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 電腦化會計作業係 99 課綱會計學之單元，現行 108 課綱 index（143 碼）無對應之 learning code，依 D-06 掛 outOfScope。\n\n1. 會計作業程序部分由電腦處理即屬電腦化會計作業（可逐項或全部電腦化），不必「所有程序皆由電腦處理」才算，(A) 敘述錯誤，為正確答案。\n2. (B)、(C)、(D) 對 ERP、存貨管理系統與電腦化產出報表之敘述均正確，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null,
+      "outOfScope": true
+    },
+    {
+      "id": "ba-prof-2-110-7",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-02",
+      "topicTags": [
+        "ba-prof-2:acct-02:ppe-cost-and-decommissioning"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-O-b"
+      ],
+      "stemMd": "如表(一)為 X 公司以舊汽車交換 Y 公司舊機器，Y 公司並支付 X 公司 $ 100,000。下列有關資產交換之敘述何者正確？\n\n| 項目 | X 公司汽車 | Y 公司機器 |\n|---|---|---|\n| 歷史成本 | $ 3,000,000 | $ 4,000,000 |\n| 累計折舊 | 1,600,000 | 2,000,000 |\n| 公允價值 | 1,900,000 | 1,800,000 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "假設該交換不具商業價值，X 公司不認列處分利益，Y 公司認列處分損失 $ 200,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "假設該交換不具商業價值，X 公司認列處分利益 $ 500,000，Y 公司不認列處分損失",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "假設該交換具商業價值，X 公司不認列處分利益，Y 公司認列處分損失 $ 200,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "假設該交換具商業價值，X 公司認列處分利益 $ 500,000，Y 公司認列處分損失 $ 200,000",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 具商業價值之資產交換視同出售舊資產再購入新資產，雙方均按公允價值認列處分損益。\n\n1. X 公司汽車帳面價值 ＝ 3,000,000 － 1,600,000 ＝ 1,400,000，公允價值 1,900,000 → 處分利益 500,000。\n2. Y 公司機器帳面價值 ＝ 4,000,000 － 2,000,000 ＝ 2,000,000，公允價值 1,800,000 → 處分損失 200,000。\n3. 交換具商業價值時雙方均認列損益，故選 (D)；不具商業價值時，收到補償金之一方（Y 支付 X $ 100,000，X 收現）按比例認列利益、Y 不認列損失，(A)、(B) 敘述均不合。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-8",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-04",
+      "topicTags": [
+        "ba-prof-2:acct-04:receivables-impairment"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-L-b"
+      ],
+      "stemMd": "公司於 2018 年起，依國際會計準則對應收帳款的規定，進行減損（呆帳）提列。該公司於 2020 年 12 月 31 日，調整前備抵損失－應收帳款（備抵呆帳－應收帳款）為貸餘 $ 110,000。該公司有以下表(二)個別重大客戶之應收帳款金額及預估減損金額：\n\n| 客戶名稱 | 應收帳款金額 | 預估減損金額 |\n|---|---|---|\n| 甲公司 | $ 900,000 | |\n| 乙公司 | 1,200,000 | $ 400,000 |\n| 丙公司 | 700,000 | 50,000 |\n\n其中甲公司之信用經個別評估後，並未發現有減損之客觀證據，故推斷甲公司之信用與以下表(三)非個別重大客戶之信用相接近：\n\n| 客戶名稱 | 應收帳款金額 |\n|---|---|\n| 子公司 | $ 120,000 |\n| 丑公司 | 80,000 |\n| 寅公司 | 100,000 |\n\n公司評估非個別重大客戶之估計呆帳率為 5 %，則該公司年底之備抵損失－應收帳款（備抵呆帳－應收帳款）與預期信用減損損失（呆帳損失）金額應為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$ 110,000 與 $ 450,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 400,000 與 $ 450,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 450,000 與 $ 510,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 510,000 與 $ 400,000",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** IFRS 9 採預期信用損失模式——個別重大客戶逐戶評估，其餘（含信用相接近之甲公司）按組合呆帳率估計；預期信用減損損失 ＝ 期末應有備抵 － 調整前備抵餘額。\n\n1. 乙公司 400,000 ＋ 丙公司 50,000 ＝ 450,000；甲公司信用與非個別重大客戶（子公司、丑公司、寅公司合計 $ 300,000）相接近，一併按 5 % 估計：（900,000 ＋ 300,000）× 5% ＝ 60,000。期末應有備抵 ＝ 450,000 ＋ 60,000 ＝ $ 510,000。\n2. 預期信用減損損失 ＝ 510,000 － 110,000 ＝ $ 400,000，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-9",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:standards-and-elements"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-C-c",
+        "商管-專-會計-C-e"
+      ],
+      "stemMd": "下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "收益及費損為虛帳戶",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "淨值乃指收益減費損",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "費損將造成權益減少",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "業主提取商品自用為對外交易",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 淨值（權益）係指資產減負債之剩餘權益，而非收益減費損（後者為本期損益概念）。\n\n1. 收益及費損屬虛帳戶（期末結清）、費損使權益減少均為正確敘述。\n2. (B) 淨值＝資產－負債，敘述錯誤；官方疑義確認說明亦認 (B) 為最適當答案，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-10",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:posting-and-ledger"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-E-a",
+        "商管-專-會計-E-c"
+      ],
+      "stemMd": "下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "分類帳是由明細帳彙集而成",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "過帳指從分類帳之金額轉記到日記簿",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將日記簿上借貸記錄轉登於分類帳之過程稱為結帳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "從分類帳可以瞭解企業在特定期間內會計項目的增減變化情形及餘額",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 分類帳（總分類帳）按會計項目彙集各帳戶之增減變化與餘額。\n\n1. 總分類帳統馭明細分類帳，係按會計項目設戶，非由明細帳彙集而成，(A) 錯誤。\n2. 過帳係將日記簿分錄轉登至分類帳，方向與 (B) 相反，(B) 錯誤；該過程稱為「過帳」而非結帳，(C) 錯誤。\n3. (D) 正確描述分類帳之功能，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-11",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-01",
+      "topicTags": [
+        "ba-prof-2:acct-01:accrual-and-basis"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-G-c",
+        "商管-專-會計-G-d"
+      ],
+      "stemMd": "下列調整分錄何者不可作回轉分錄？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "借：應收利息，貸：利息收入",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "借：預付廣告費，貸：廣告費",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "借：租金費用，貸：應付租金",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "借：預收佣金，貸：佣金收入",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 回轉分錄於期初將上期調整分錄沖回，適用對象為應計項目（應收收益、應付費用）與「記虛轉實」之預計項目；「記實轉虛」之預計項目不作回轉。\n\n1. (A) 應收利息為應計收益、(C) 應付租金為應付費用、(B) 預付廣告費之調整係「記虛轉實」（平時記費用，調整轉預付），均可回轉。\n2. (D) 預收佣金之調整係「記實轉虛」（平時記負債，調整轉收益），回轉將使下期實際賺得時帳務重複，不可作回轉分錄，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-12",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-03",
+      "topicTags": [
+        "ba-prof-2:acct-03:vat-and-401"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-J-c",
+        "商管-專-會計-J-d"
+      ],
+      "stemMd": "甲公司為適用一般稅率之加值型營業稅營業人，本年度三、四月總計含稅的銷貨總金額為 $ 630,000；與一般營業人交易之進項（未含營業稅）如下：進貨 $ 380,000，進貨訂金 $ 30,000，購買土地 $ 100,000，支付廠商聯誼之宴客餐費 $ 20,000，購入辦公設備 $ 35,000，購入文具 $ 5,000，則該期得扣抵銷項稅額的進項稅額為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$ 20,500",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 21,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 22,500",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 27,500",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 加值型營業稅可扣抵進項稅額＝（進貨＋已開立發票之進貨訂金＋固定資產－免稅及不可扣抵項目）× 5%。\n\n1. 銷項稅額 ＝ 630,000 ÷ 1.05 × 5% ＝ 30,000（選項未問）。\n2. 可扣抵進項：進貨 380,000 ＋ 進貨訂金 30,000（供應商發貨前已先開立發票報繳，買方取得發票即可扣抵）＋ 辦公設備 35,000 ＋ 文具 5,000 ＝ 450,000，進項稅額 ＝ 450,000 × 5% ＝ $ 22,500。\n3. 購買土地免徵營業稅、廠商聯誼宴客餐費屬交際應酬不可扣抵，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-13",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-04",
+      "topicTags": [
+        "ba-prof-2:acct-04:inventory-cost-and-lcm"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-M-b",
+        "商管-專-會計-G-f"
+      ],
+      "stemMd": "甲公司採定期盤存制，期初存貨少計 $ 15,000，本期進貨多計 $ 4,000，期末存貨多計 $ 8,000，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "本期銷貨成本少計 $ 11,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "本期淨利少計 $ 27,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "本期銷貨成本少計 $ 19,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "本期淨利多計 $ 3,000",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 定期盤存制下銷貨成本 ＝ 期初存貨 ＋ 進貨 － 期末存貨，逐項代入錯誤金額求淨影響。\n\n1. 銷貨成本錯誤 ＝ －15,000（期初少計）＋ 4,000（進貨多計）－ 8,000（期末多計）＝ －19,000，即銷貨成本少計 $ 19,000。\n2. 成本少計則淨利多計 $ 19,000，故 (C) 正確，選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-14",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-02",
+      "topicTags": [
+        "ba-prof-2:acct-02:intangible-and-biological"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-O-d",
+        "商管-專-會計-O-c"
+      ],
+      "stemMd": "甲公司於 X1 年 7 月 1 日以現金 $ 200,000 取得可使用 10 年之專利權，X3 年底評估有減損跡象並進行減損測試，已知該專利權的可回收金額為 $ 120,000，且該專利權使用年限僅剩 3 年，則下列有關該專利權的敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "X3 年底應認列減損損失 $ 30,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "截至 X3 年度該專利權的累計攤銷應為 $ 50,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "X3 年底提列攤銷及減損後該專利權的帳面價值為 $ 150,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "X4 年底該專利權的累計攤銷金額為 $ 90,000",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 年攤銷 ＝ 200,000 ÷ 10 ＝ 20,000；X1 年下半至 X3 年底計 2.5 年，累計攤銷 50,000；帳面價值與可回收金額比較認列減損，減損後按剩餘年限重新攤銷。\n\n1. X3 年底減損前帳面價值 ＝ 200,000 － 50,000 ＝ 150,000 ＞ 可回收金額 120,000 → 減損損失 30,000，減損後帳面價值為 $ 120,000（非 150,000），(C) 錯誤。\n2. (A)、(B) 正確；減損後剩餘 3 年，年攤銷 ＝ 120,000 ÷ 3 ＝ 40,000，X4 年底累計攤銷 ＝ 50,000 ＋ 40,000 ＝ 90,000，(D) 正確，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-15",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-06",
+      "topicTags": [
+        "ba-prof-2:acct-06:retained-earnings-and-eps"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-Q-c",
+        "商管-專-會計-Q-b"
+      ],
+      "stemMd": "甲公司在 X1 年初有流通在外面額 $ 10 之普通股 80,000 股，面額 $ 100 之 5 % 非累積特別股 2,000 股，該公司在 X1 年度宣布發放股利 $ 200,000。已知若為完全參加特別股所取得股利比部分參加特別股多 $ 20,000，則下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若為部份參加特別股時，普通股股利為 $ 180,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若為全部參加特別股時，普通股股利為 $ 160,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若為不參加特別股時，普通股股利比若為部份參加特別股時之股利多 $ 10,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若為全部參加特別股時，普通股股利比若為不參加特別股時之股利少 $ 40,000",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 特別股股利：定率股息（200,000 × 5% × 2,000 股 × $ 100... 即 10,000）優先，參與型特別股再與普通股分享餘額；部分參加以上限比率封頂、全部參加不封頂。\n\n1. 特別股定率股息 ＝ 200,000（股本）× 5% ＝ 10,000，餘額 190,000。\n2. 部分參加：特別股參加部分 20,000（受限與普通股同率），普通股 ＝ 190,000 － 20,000 ＋ 10,000 ＝ 180,000，(A) 正確；全部參加：特別股 ＝ 10,000 ＋ 30,000 ＝ 40,000，普通股 ＝ 160,000，(B) 正確；兩者特別股利差 20,000，與題意一致。\n3. 不參加：特別股 10,000、普通股 190,000，比部分參加之 180,000 多 10,000，(C) 正確；全部參加之普通股 160,000 比不參加之 190,000 少 30,000（非 40,000），(D) 錯誤，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-16",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:vouchers-ledgers-purchases"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-B-b",
+        "商管-專-會計-D-c"
+      ],
+      "stemMd": "有關會計帳簿之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "會計憑證至少保存十年",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "財務報表至少保存十五年",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "會計事項應按發生次序逐日登帳，至遲不得超過二個月",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "記帳應以新臺幣「元」為單位，但可因交易性質而以萬元為單位",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 《商業會計法》帳簿記載通則：會計事項應按發生次序逐日登帳，至遲不得超過二個月。\n\n1. 會計憑證（含原始憑證與記帳憑證）至少保存 5 年、會計帳簿與財務報表至少保存 10 年，(A)、(B) 年限錯誤。\n2. 記帳應以新臺幣「元」為單位（遇有零數時得記至分位），不得因交易性質改以萬元為單位，(D) 錯誤。\n3. (C) 為《商業會計法》明文，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-17",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-basics",
+      "topicTags": [
+        "ba-prof-2:acct-basics:trial-balance-errors"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-F-c"
+      ],
+      "stemMd": "試算表無法發現下列哪一種錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "作分錄時應貸記應付帳款 $ 10,000，卻錯誤地貸記應付票據 $ 10,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "作分錄時正確地借記應收帳款 $ 10,000，但卻錯誤地貸記銷貨收入 $ 1,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "過帳時將折舊費用 $ 1,000 錯誤地過入分類帳中該會計項目的貸方金額欄",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "過帳時將薪資費用 $ 5,000 正確地過帳，但卻錯誤地將現金 $ 5,000 重覆過帳",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 試算表僅能發現破壞借貸平衡之錯誤；不影響平衡之錯誤（科目誤用、金額同錯、重複過帳與漏過同額抵銷等）無法由試算表發現。\n\n1. (A) 應貸應付帳款誤貸應付票據：借貸金額正確、僅科目誤用，試算表仍平衡，無法發現。\n2. (B) 借貸金額不等（10,000 對 1,000）、(C) 金額過入錯誤方向、(D) 重複過帳均破壞平衡或造成試算差額可資追查，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-18",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-01",
+      "topicTags": [
+        "ba-prof-2:acct-01:closing-and-statements"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-H-d",
+        "商管-專-會計-H-a"
+      ],
+      "stemMd": "在調整後試算表與結帳後試算表中，哪一個會計項目金額會相同？(假設本期損益非為 0)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "現金",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "業主往來",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "銷貨收入",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "銷貨成本",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 結帳僅結清虛帳戶（收益、費損）並將損益結轉權益，實帳戶金額不受結帳影響。\n\n1. 現金為實帳戶，調整前後與結帳後金額均相同。\n2. 業主往來會因結轉本期損益（及沖轉）而變動；銷貨收入與銷貨成本為虛帳戶，結帳後餘額歸零，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-19",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-02",
+      "topicTags": [
+        "ba-prof-2:acct-02:depreciation"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-O-b"
+      ],
+      "stemMd": "公司於 X3 年 1 月 1 日，以 $ 620,000 購入生產設備一組，估計可用 5 年，殘值 $ 20,000，採直線法提折舊。購入時預付 4 年意外保險費 $ 24,000。X5 年 7 月 1 日因火災而毀損，經確認可獲火險賠償 $ 300,000，則該公司應認列之火災損失金額為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$ 9,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 29,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 320,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 329,000",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 火災損失＝被毀資產帳面價值＋未到期預付費用損失－保險賠償。\n\n1. 年折舊 ＝（620,000 － 20,000）÷ 5 ＝ 120,000；X3.1.1 至 X5.7.1 計 2.5 年，累計折舊 300,000，設備帳面價值 ＝ 620,000 － 300,000 ＝ 320,000。\n2. 預付保險費 24,000 ÷ 4 ＝ 每年 6,000，已耗 2.5 年 15,000，未到期 9,000 亦因火災損失。\n3. 火災損失 ＝ 320,000 ＋ 9,000 － 300,000 ＝ $ 29,000，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-20",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-06",
+      "topicTags": [
+        "ba-prof-2:acct-06:retained-earnings-and-eps"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-Q-d"
+      ],
+      "stemMd": "甲公司 X1 年 1 月 1 日帳列有每股面值 $ 10 之普通股，當年度普通股交易如下：4 月 1 日現金增資發行 100,000 股，8 月 1 日股票分割 1 股分為 2 股，10 月 1 日購入庫藏股票 800,000 股，已知該公司當年度普通股流通在外加權平均股數為 750,000 股，則 1 月 1 日帳列的普通股為多少股？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "250,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "300,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "350,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "400,000",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 計算基本每股盈餘時，股票分割應追溯調整分割前所有流通股數；加權平均股數＝各段股數×流通月數比例。\n\n1. 設 1 月 1 日帳列 X 股，分割追溯因子 2：(X × 12 ＋ 100,000 × 9) × 2 ÷ 12 － 800,000 × 3 ÷ 12 ＝ 750,000。\n2. 2X ＋ 150,000 － 200,000 ＝ 750,000 → 2X ＝ 800,000 → X ＝ 400,000 股，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-21",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-04",
+      "topicTags": [
+        "ba-prof-2:acct-04:inventory-cost-and-lcm"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-M-c"
+      ],
+      "stemMd": "甲公司今年由於受到嚴重特殊傳染性肺炎（COVID-19）的影響，無法對海外分支機構進行盤點，因此擬採毛利率法估計該分支機構的期末存貨，已知該分支機構過去以銷貨為基礎之平均毛利率為 25 %，本年度期初存貨 $ 10,000，進貨 $ 580,000，進貨運費 $ 25,000，進貨折扣 $ 15,000，銷貨 $ 720,000，銷貨退回 $ 20,000，則有關該分支機構之敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "估計銷貨毛利為 $ 180,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "估計銷貨成本為 $ 540,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "估計期末存貨為 $ 75,000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以銷貨成本為基礎之平均毛利率為 30 %",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 毛利率法：銷貨淨額 ×（1－毛利率）＝ 估計銷貨成本；可售商品總額 － 估計銷貨成本 ＝ 估計期末存貨。\n\n1. 銷貨淨額 ＝ 720,000 － 20,000 ＝ 700,000；估計毛利 ＝ 700,000 × 25% ＝ 175,000（(A) 錯誤）。\n2. 估計銷貨成本 ＝ 700,000 × 75% ＝ 525,000（(B) 錯誤）。\n3. 可售商品 ＝ 10,000 ＋ 580,000 ＋ 25,000 － 15,000 ＝ 600,000；估計期末存貨 ＝ 600,000 － 525,000 ＝ $ 75,000，(C) 正確；以成本為基礎之毛利率 ＝ 175,000 ÷ 525,000 ≈ 33.3%（(D) 錯誤），故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-22",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-05",
+      "topicTags": [
+        "ba-prof-2:acct-05:fvtpl-stocks"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-N-b",
+        "商管-專-會計-N-a"
+      ],
+      "stemMd": "下列有關投資之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "「透過其他綜合損益按公允價值衡量之金融資產」及「採用權益法之投資」之下，均將交易成本計入購入投資成本中",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "「透過損益按公允價值衡量之金融資產」及「透過其他綜合損益按公允價值衡量之金融資產」之下，均將收到的非清算股利之現金股利認列為股利收入",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "「透過損益按公允價值衡量之金融資產」及「透過其他綜合損益按公允價值衡量之金融資產」之下，均於後續衡量時採公允價值法",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "「透過其他綜合損益按公允價值衡量之金融資產」及「採用權益法之投資」之下，均將公允價值變動列為其他綜合損益",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** FVOCI 金融資產之公允價值變動列其他綜合損益；權益法投資則按持股比例認列被投資公司損益，公允價值變動不列帳。\n\n1. (A) 交易成本：FVOCI 與權益法均計入投資成本、(C) 兩類金融資產後續均按公允價值衡量、(B) 非清算股利之現金股利均認列股利收入，均正確。\n2. (D) 權益法投資並不將公允價值變動列為其他綜合損益，敘述錯誤，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-23",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-05",
+      "topicTags": [
+        "ba-prof-2:acct-05:bonds-payable"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-P-c"
+      ],
+      "stemMd": "甲公司 X1 年 1 月 1 日發行面額 $ 100,000 的公司債，票面利率為 10 %，每年底付息，期限五年，到期一次還本。有效利率為 8 %，採有效利息法攤銷折溢價，則 X1 年底攤銷後「應付公司債折價」金額為何？（5 期利率 8 % 之 $ 1 的複利現值為 0.680583；5 期利率 10 % 之 $ 1 的複利現值為 0.620921；5 期利率 8 % 每期 $ 1 的年金現值為 3.992710；5 期利率 10 % 每期 $ 1 的年金現值為 3.790787）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 7,346",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 7,361",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 7,985",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 票面利率 10% 高於有效利率 8%，公司債為「溢價」發行，帳上不會出現應付公司債折價科目。\n\n1. 發行價格 ＝ 100,000 × 0.680583 ＋ 10,000 × 3.992710 ＝ 68,058 ＋ 39,927 ＝ 107,985 ＞ 面額 100,000，溢價 7,985。\n2. 「應付公司債折價」帳戶自始不存在，攤銷後金額為 0，故選 (A)。（(D) 之 7,985 為溢價金額之陷阱。）",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-24-s1",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 24,
+      "groupId": "ba-prof-2-110-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-03",
+      "topicTags": [
+        "ba-prof-2:acct-03:bank-reconciliation"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-K-c"
+      ],
+      "stemMd": "除上述項目外，並無其他應調整事項，則現金之正確餘額為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$ 25,261",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "$ 24,410",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "$ 22,340",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "$ 20,007",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 由公司帳面餘額調至正確餘額：加銀行已收未記（代收票據、帳上誤記多減之更正），減銀行已扣未記（手續費、存款不足退票）。\n\n1. 正確餘額 ＝ 23,419 ＋ 2,070（代收票據）－ 300（手續費）－ 851（退票）＋ 72（誤記 2,524 應為 2,452，多記支出 72 應補回）＝ $ 24,410。\n2. 以銀行對帳單餘額驗算：31,815 ＋ 4,403（在途存款）－ 11,808（未兌現支票）＝ 24,410，一致，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-25-s2",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 25,
+      "groupId": "ba-prof-2-110-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:acct-03",
+      "topicTags": [
+        "ba-prof-2:acct-03:bank-reconciliation"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-會計-K-c"
+      ],
+      "stemMd": "甲公司應作之各項調整分錄，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "銀行存款 4,403／應收帳款 4,403",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "利息費用 300／銀行存款 300",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "銀行存款 851／應收帳款 851",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "應付帳款 72／銀行存款 72",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 本題為官方疑義確認「送分」題——原公告正確選項 (B)，惟分錄借貸科目應為「手續費費用／現金（銀行存款）」，官方因誤植為借「利息費用」致答案有瑕疵，公告答案變更為送分。\n\n1. 銀行代收票據 2,070 應借銀行存款貸應收帳款；在途存款 4,403 無須作分錄；存款不足退票 851 應借應收帳款貸銀行存款；誤記更正 72 應借應付帳款貸銀行存款。\n2. (B) 之手續費 300 應借記費用貸記銀行存款，方向與科目因官方誤植（借「利息費用」）而有瑕疵，本題依官方公告以送分處理，題檔主答案記原正確選項 (B) 並以本說明註記。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": "110 官方疑義確認：本題公告答案變更為送分（原正確選項 B，因分錄借方科目誤植「利息費用」而有瑕疵）。"
+    },
+    {
+      "id": "ba-prof-2-110-26",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-01",
+      "topicTags": [
+        "ba-prof-2:econ-01:ppc"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-A-e",
+        "商管-專-經濟-A-d"
+      ],
+      "stemMd": "設甲國僅生產 X、Y 兩財貨，X、Y 的生產可能曲線為 PPC 如圖(一)。已知 A 點生產財貨 X 之機會成本為 2，在技術與資源不變下，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 B 點也在 PPC 線上且 Y 數量為 5，則 B 點生產 X 的機會成本小於 2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "C 點與 A 點相比，Y 數量相同但 X 數量較多，則 C 點具有生產效率性",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "D 點與 A 點相比，Y 數量相同但 X 數量較少，則 D 點不具有生產效率性",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "PPC 線為負斜率是因為機會成本遞增",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** PPC 線上各點皆具生產效率性；線內點不具生產效率性（資源未充分利用）、線外點為不可達之組合；負斜率的根本原因為資源稀少下的取捨（機會成本遞增與否決定的是曲線凹凸形狀）。\n\n1. (C) D 點與 A 點 Y 相同但 X 較少，位於 PPC 線之內側，資源未充分運用，不具生產效率性，正確。\n2. (A) PPC 上由 A（Y＝10）向 Y＝5 之 B 點移動，X 增加、機會成本隨曲線形狀遞增，B 點生產 X 的機會成本大於 2；(B) C 點 Y 相同而 X 較多，位於 PPC 線外，為不可達之組合。\n3. (D) PPC 負斜率源於資源有限之取捨，非因機會成本遞增，故選 (C)。",
+      "images": [
+        {
+          "id": "ba-prof-2-110-26-fig1",
+          "path": "assets/images/ba-prof-2/110/ba-prof-2-110-26-fig1.webp",
+          "width": 870,
+          "height": 595,
+          "sha256": "4eb0562433e2c7b911b542cdf9c8042370bebb8c3e247cddbda46419aef58d12",
+          "role": "stem"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-27",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-01",
+      "topicTags": [
+        "ba-prof-2:econ-01:economic-basics-problems"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-A-d",
+        "商管-專-經濟-A-f",
+        "商管-專-經濟-A-b"
+      ],
+      "stemMd": "下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "消費者行為與物價水準皆是個體經濟學探討的議題",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "社會主義經濟制度下，支配社會資源分配的主要力量是價格機能",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "某廠商導入人工智慧於生產製造過程，此為「生產什麼」的問題",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "探討嚴重特殊傳染性肺炎（COVID-19）疫情對網路遊戲產品銷量的影響，此為實證經濟學的範疇",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 實證經濟學客觀描述與解釋經濟現象「是什麼」，不涉主觀價值判斷。\n\n1. 物價水準（整體物價）屬總體經濟學議題，(A) 錯誤；社會主義制度下資源分配主要靠中央計畫而非價格機能，(B) 錯誤。\n2. 導入人工智慧於製造過程屬「如何生產」的問題，(C) 錯誤。\n3. (D) 探討疫情對銷量的影響屬客觀因果分析，為實證經濟學範疇，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-28",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-01",
+      "topicTags": [
+        "ba-prof-2:econ-01:supply-demand-elasticity"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-B-a",
+        "商管-專-經濟-B-e",
+        "商管-專-經濟-B-g"
+      ],
+      "stemMd": "某財貨之需求線（D）為 P ＝ a ＋ b × Q，P 為價格且 Q 為數量。若 A 點對應之 Q ＝ 10 且 P ＝ 10，B 點對應之 Q ＝ 0 且 P ＝ 20，C 點對應之 Q ＝ 8 且 P ＝ 12，A、B、C 三點皆在需求線上。若正斜率之供給線與需求線交於 A 點，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 點之需求價格彈性等於 1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在 C 點時，廠商若漲價可以增加總收益",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "當均衡價格為 10 時，則消費者剩餘為 100",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當預期未來價格上漲時，新均衡數量必大於 10",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 直線需求線之斜率需求函數為 P ＝ 20 － Q（由 A、B 兩點代入）；需求價格彈性 ＝ |dQ/dP| × P/Q，中點之彈性等於 1。\n\n1. 由 A(10,10) 與 B(0,20) 得需求線 P ＝ 20 － Q。A 點彈性 ＝ 1 × 10/10 ＝ 1，(A) 正確。\n2. (B) C(8,12) 點彈性 ＝ 1 × 12/8 ＝ 1.5 ＞ 1，漲價將使總收益減少；(C) 均衡 P＝10、Q＝10 時，消費者剩餘 ＝ (20 － 10) × 10 ÷ 2 ＝ 50；(D) 預期未來價格上漲雖使需求增加（右移），但生產者亦可能惜售而使供給減少（左移），新均衡數量未必大於 10。官方公告答案為 (A)，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-29",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-01",
+      "topicTags": [
+        "ba-prof-2:econ-01:supply-demand-elasticity"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-B-e",
+        "商管-專-經濟-B-f",
+        "商管-專-經濟-B-a"
+      ],
+      "stemMd": "若財貨 X 之價格為 Px、供給量為 Qx^S、需求量為 Qx^D，財貨 Y 之需求量為 Qy^D。下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當供給線上之 Px 由 80 上升為 120，Qx^S 由 10 提高為 11，則此供給線會通過原點",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 Px 提高 2 % 會使 Qy^D 增加 5 %，則財貨 Y 對財貨 X 之需求交叉彈性為 0.4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "當 Px 由 20 下跌為 15，某廠商所面對之 Qx^D 由 50 提高為 80，則此廠商漲價可增加收入",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "不論 Px 如何變動，消費者對財貨 X 之支出金額不變，則財貨 X 之需求價格彈性為 1",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 需求支出（P × Q）於價格變動下不變，即需求價格彈性等於 1（單一彈性）。\n\n1. (A) 兩點 P/Q 比率為 8 與 10.9，不成比例，供給線不通過原點；(B) 需求交叉彈性 ＝ 5% ÷ 2% ＝ 2.5 ≠ 0.4。\n2. (C) 價格彈性 ＝（30/50）÷（5/20）＝ 2.4 ＞ 1，跌價增加收入、漲價反而減少收入。\n3. (D) 支出 P × Q 不變表示 Q 與 P 呈反向等比例變動，需求價格彈性為 1，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-30",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-02",
+      "topicTags": [
+        "ba-prof-2:econ-02:consumption-foundations"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-C-b"
+      ],
+      "stemMd": "若某乙消費財貨 X 之邊際效用（MU）線為負斜率之直線，且當消費數量 Q 為 95 時 MU ＝ 0 且總效用 TU ＝ 200。下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Q ＝ 90 時，總效用大於 200",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Q ＝ 100 時，邊際效用大於零",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Q ＝ 80 之總效用會小於 Q ＝ 85 之總效用",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Q ＝ 70 之邊際效用會小於 Q ＝ 75 之邊際效用",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** MU 為負斜率直線（邊際效用遞減）：MU＞0 時 TU 遞增，MU＝0 時 TU 最大，MU＜0 時 TU 遞減。\n\n1. TU 於 Q＝95（MU＝0）時達最大 200，故 Q＝90 時 TU＜200，(A) 錯誤；Q＝100 時 MU＜0，(B) 錯誤。\n2. Q＝80 與 85 均在 95 之前，TU 隨消費量遞增，故 TU(80) ＜ TU(85)，(C) 正確；MU 遞減下 MU(70) ＞ MU(75)，(D) 錯誤，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-31",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-02",
+      "topicTags": [
+        "ba-prof-2:econ-02:production-and-cost"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-D-d",
+        "商管-專-經濟-D-c"
+      ],
+      "stemMd": "某廠商的邊際產量（MP）、平均產量（AP）兩曲線如圖(二)所示，圖中 MP 最高點為 A 點，AP 最高點為 B 點，L 為勞動投入量，且 TP 表總產量。下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "L ＝ 30 時，TP 達到最大",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "TP 最大值為 100",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "L ＝ 20 時，廠商處於報酬遞增階段",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "TP 最大值為 2500",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** MP 最高點（A，L＝25）之前 MP 遞增為報酬遞增階段；AP 最高點（B，L＝30）為第一、二階段分界；MP＝0（圖中 L＝40）時 TP 達最大。\n\n1. (A) TP 最大發生於 MP＝0 之 L＝40，非 L＝30（L＝30 僅是 AP 最大）。\n2. (B)、(D) 圖中 100 為 MP 最大值，TP 最大值須由 MP 曲線下方面積衡量，非圖上直接標示之數值。\n3. (C) L＝20 ＜ 25（A 點），MP 仍在遞增，廠商處於報酬遞增階段，故選 (C)。",
+      "images": [
+        {
+          "id": "ba-prof-2-110-31-fig1",
+          "path": "assets/images/ba-prof-2/110/ba-prof-2-110-31-fig1.webp",
+          "width": 1008,
+          "height": 796,
+          "sha256": "29136f5b2d4cde5e2a81b19ac9750935a3bdb2ed7c04e13336dabbec62541484",
+          "role": "stem"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-32",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-02",
+      "topicTags": [
+        "ba-prof-2:econ-02:production-and-cost"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-E-b",
+        "商管-專-經濟-E-a"
+      ],
+      "stemMd": "表(四)為某廠商短期下之各種產量的要素投入數量及成本之變動關係。表中 Q 為產量，L 為勞動投入量，TFC 為總固定成本，TVC 為總變動成本，TC 為總成本，AC 為平均（總）成本，AVC 為平均變動成本，MC 為邊際成本。若變動生產要素只有勞動且其他條件不變下，下列敘述何者錯誤？\n\n| Q | TFC | L | TVC | TC | AC | AVC | MC |\n|---|---|---|---|---|---|---|---|\n| 0 | 4,000 | 0 | 0 | X3 | | | |\n| 100 | | 1 | 1,000 | | X5 | | |\n| 250 | | 2 | | | | X6 | |\n| 420 | X1 | 3 | | | | | |\n| 580 | | 4 | X2 | | | | |\n| 660 | | 5 | | | | | X7 |\n| 720 | | 6 | | X4 | | | |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "X1 ＝ X2 ＝ 4,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "X3 ＝ 4,000，X4 ＝ 10,000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "X5 ＝ 50，X6 ＝ 8，X7 ＝ 12.5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "MC 最低點的產量為 580",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 短期下 TFC 固定；工資 W ＝ TVC ÷ L 固定為 1,000（由 Q＝100、L＝1、TVC＝1,000 得知）。\n\n1. Q＝0 時 TC＝TFC，故 X3 ＝ 4,000；TFC 各產量皆為 4,000，故 X1 ＝ 4,000；Q＝580、L＝4 時 TVC ＝ 4 × 1,000 ＝ 4,000，X2 ＝ 4,000，(A)、(B) 中 X3、X1、X2 均正確。\n2. Q＝720、L＝6：TC ＝ 4,000 ＋ 6,000 ＝ 10,000，X4 正確；Q＝100 時 AC ＝ 5,000 ÷ 100 ＝ 50（X5）、Q＝250 時 AVC ＝ 2,000 ÷ 250 ＝ 8（X6）、Q＝660 之 MC ＝ (7,000 － 6,000) ÷ (660 － 580) ＝ 12.5（X7），(C) 正確。\n3. MC 最低點發生於 Q＝420（第 2 至第 3 單位勞動之 MC ＝ 1,000 ÷ (420 － 250) ≈ 5.88 為全表最低），「MC 最低點的產量為 580」錯誤，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-33",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-03",
+      "topicTags": [
+        "ba-prof-2:econ-03:perfect-competition-and-monopoly"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-G-a",
+        "商管-專-經濟-F-b"
+      ],
+      "stemMd": "若某一完全競爭廠商，當市場價格 P ＝ 15 時之短期均衡下，此廠商之總收益 TR ＝ 750，ATC ＝ 12 且 AVC ＝ 10。若 Q 表數量、ATC 表平均總成本、AVC 表平均變動成本、MR 表邊際收益、AR 表平均收益，則下列有關短期均衡下之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "MR ＞ 15",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Q ＝ 50",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "MR ＞ AR",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "經濟利潤為 250",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 完全競爭廠商為價格接受者：P ＝ MR ＝ AR；短期均衡下 P ＝ MC，Q ＝ TR ÷ P。\n\n1. Q ＝ TR ÷ P ＝ 750 ÷ 15 ＝ 50，(B) 正確。\n2. MR ＝ AR ＝ 15，(A)、(C) 錯誤；經濟利潤 ＝ (P － ATC) × Q ＝ (15 － 12) × 50 ＝ 150 ≠ 250，(D) 錯誤，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-34",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-03",
+      "topicTags": [
+        "ba-prof-2:econ-03:perfect-competition-and-monopoly"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-G-a"
+      ],
+      "stemMd": "假設某一完全競爭廠商，若其邊際成本（MC）、平均總成本（ATC）、平均變動成本（AVC）皆為 U 型曲線。在追求利潤最大或損失最小化的目標下，此廠商在價格 P ＝ 30 時，產量 Q ＝ 400，MC ＝ 30 且處於遞增狀況，ATC ＝ 45，AVC ＝ 25。此廠商在上述條件下應如何決策？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "維持產量為 400",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "讓產量大於 400",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "讓產量小於 400 但不歇業",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "暫時歇業",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 完全競爭短期決策：P ＞ AVC 繼續生產（P＜ATC 承受虧損但可分攤固定成本）、P ＜ AVC 停業；產量決定於 P ＝ MC（MC 遞增段）。\n\n1. P ＝ 30 ＞ AVC ＝ 25，應繼續生產；P ＝ MC ＝ 30 且 MC 遞增，Q ＝ 400 即為最適產量。\n2. 每單位損失 ＝ ATC － P ＝ 15，總損失 ＝ 6,000 為最小損失，擴大或縮小產量均使損失擴大，歇業則損失全部固定成本（(45 － 25) × 400 ＝ 8,000 ＞ 6,000），故維持產量 400，選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-35",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-03",
+      "topicTags": [
+        "ba-prof-2:econ-03:perfect-competition-and-monopoly"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-H-c",
+        "商管-專-經濟-H-a"
+      ],
+      "stemMd": "若某追求利潤最大化之獨占廠商，其面對的需求曲線為負斜率的直線，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若採第二件打七折的差別訂價法，此法的消費者剩餘大於第一級差別訂價法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若此廠商採單一訂價，在總收益最大值之情況下，其需求價格彈性小於一",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "此獨占廠商永遠不會在供給價格彈性小於一的階段進行生產",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若此廠商採單一訂價，長期均衡價格等於邊際成本，且長期平均成本為遞減階段",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 第一級（完全）差別訂價剝奪全部消費者剩餘（CS＝0）；第二級差別訂價（依購買量分段訂價）仍保留部分 CS。\n\n1. 第二件打七折屬第二級差別訂價，消費者剩餘大於第一級差別訂價之 CS＝0，(A) 正確。\n2. (B) 總收益最大時 |需求價格彈性| ＝ 1，非小於一；(C) 獨占廠商生產決策係依需求價格彈性（MR＞0 需 |Ed|＞1），與供給價格彈性無關；(D) P＝MC 是完全競爭之條件而非獨占，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-36",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-03",
+      "topicTags": [
+        "ba-prof-2:econ-03:monopolistic-comp-and-oligopoly"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-I-b"
+      ],
+      "stemMd": "若某寡占廠商的需求線為「拗折需求線」，此線的拗折點對應的價格 P ＝ 10，數量 Q ＝ 300，且「邊際收益缺口」介於 5 至 7 間。此外，當 Q 小於 300 時之需求線為負斜率之直線 D1，而 Q 大於 300 之需求線為負斜率之直線 D2，則下列敘述何者正確？（下列敘述中，MR 為邊際收益、MC 為邊際成本、TR 為總收益）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 MR ＝ MC ＝ 6，TR ＝ 3,000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 MR ＝ MC ＝ 8，則 Q ＞ 300",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 MR ＝ MC ＝ 5.5，則 P ＜ 10",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "D2 的需求價格彈性會大於 D1 的需求價格彈性",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 拗折需求線上段（D1）較平緩（彈性大）、下段（D2）較陡（彈性小）；MC 落於 MR 缺口（5～7）內時，價量維持拗折點不變。\n\n1. MR ＝ MC ＝ 6 落於缺口內，均衡維持 Q ＝ 300、P ＝ 10，TR ＝ 10 × 300 ＝ 3,000，(A) 正確。\n2. (B) MC ＝ 8 高於缺口，均衡點左移，產量將小於 300；(C) MR ＝ 5.5 仍在缺口內，P 維持 10 不變。\n3. (D) D2（Q＞300 段）較陡峭，需求價格彈性小於 D1，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-37",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-04",
+      "topicTags": [
+        "ba-prof-2:econ-04:factor-demand-labor-rent"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-J-d",
+        "商管-專-經濟-J-e"
+      ],
+      "stemMd": "若財貨 A 之生產要素之一為 X，而 Y 為 X 之替代性生產要素。若 MPx 為 X 之邊際產量，Pa 為財貨 A 之價格，而 Px 為生產要素 X 的價格、Py 為生產要素 Y 的價格。下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 X 生產力提高時，不會影響對於 X 之需求",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 MPx ＝ 20，且 Pa ＝ 10，則 X 的邊際產值為 200",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 Pa 上升時，對於 X 的需求會減少",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若 Py 上升時，對於 X 的需求會減少",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 邊際產值（VMP）＝ MP × P；要素需求為引申需求，隨產品價格與要素生產力同向變動，替代要素價格上升亦使本要素需求增加。\n\n1. X 的邊際產值 ＝ 20 × 10 ＝ 200，(B) 正確。\n2. (A) X 生產力（MP）提高會使 VMP 上升、對 X 需求增加；(C) Pa 上升使生產更有利，對 X 需求增加。\n3. (D) 替代要素 Y 價格上升，廠商改用 X，對 X 需求增加，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-38",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-04",
+      "topicTags": [
+        "ba-prof-2:econ-04:factor-demand-labor-rent"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-L-b",
+        "商管-專-經濟-K-b",
+        "商管-專-經濟-L-a"
+      ],
+      "stemMd": "下列有關生產要素的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若預期物價上漲率大於實質利率時，則名目利率為負",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "利潤為不確定所得，且無法由邊際生產力決定",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若某塊土地價格為 2,400 萬、年利率為 2 %，則此土地每個月地租為 48 萬",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若預期物價上漲率由 1 % 提高為 1.5 %，而名目利率調升 2 碼，則實質利率會下跌",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 利潤是企業家承擔不確定性之報酬，屬剩餘所得，無法像工資、地租、利息般由邊際生產力決定。\n\n1. (B) 正確。\n2. (A) 名目利率 ＝ 實質利率 ＋ 預期物價上漲率，兩者比較不決定名目利率正負。\n3. (C) 年地租 ＝ 2,400 萬 × 2% ＝ 48 萬，每月地租應為 4 萬；(D) 名目利率調升 2 碼＝ 0.5%，與預期通膨升幅 0.5% 相抵，實質利率不變，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-39",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-05",
+      "topicTags": [
+        "ba-prof-2:econ-05:national-income-and-welfare"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-M-a",
+        "商管-專-經濟-M-b"
+      ],
+      "stemMd": "在其他條件不變下，下列有關國內生產毛額（GDP）與國民生產毛額（GNP）之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "某甲買入一棟 500 萬舊屋，會使 GDP 與 GNP 皆增加 500 萬",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "A 國勞工大量進入 B 國工作，會使兩國的 GDP 皆增加",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺灣廠商新聘數名臺籍員工赴美國工作，此會使美國的 GDP 與臺灣的 GNP 皆增加",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "某臺商將訂單 5,000 萬由中國移回臺灣生產，臺灣的 GDP 不變但 GNP 增加 5,000 萬",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** GDP 按生產地域計算、GNP 按本國國民生產要素計算；買賣舊屋與證券移轉均不計入當期生產。\n\n1. (A) 舊屋移轉非當期生產，不計入 GDP/GNP；(B) A 國勞工赴 B 國工作，B 國 GDP 增加、A 國 GDP 不變。\n2. (C) 勞務生產發生在美國 → 美國 GDP 增加；報酬歸屬本國國民 → 臺灣 GNP 增加，正確。\n3. (D) 生產移回臺灣境內，臺灣 GDP 應增加 5,000 萬（GNP 亦增加），故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-40",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-05",
+      "topicTags": [
+        "ba-prof-2:econ-05:keynesian-multiplier"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-N-a",
+        "商管-專-經濟-N-b"
+      ],
+      "stemMd": "若消費函數為 C ＝ 10 ＋ 0.9 Y，Y 表所得、C 表消費、MPC 表邊際消費傾向、APC 表平均消費傾向、MPS 表邊際儲蓄傾向、APS 表平均儲蓄傾向，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "MPS ＝ 0.9",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Y ＝ 500 時，則 APS ＝ 0.1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "APC ＝ 0.95 時，則 Y ＝ 200",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若 MPC 下降 0.1 後，當 Y ＝ 150 時，APC ＜ MPC",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** APC ＝ C/Y ＝ a/Y ＋ b；MPC ＝ b、MPS ＝ 1 － b；APC ＞ MPC 恆成立（a＞0）。\n\n1. MPC ＝ 0.9、MPS ＝ 0.1，(A) 錯誤；Y ＝ 500 時 C ＝ 460，APS ＝ 40/500 ＝ 0.08 ≠ 0.1，(B) 錯誤。\n2. APC ＝ 0.95：10/Y ＋ 0.9 ＝ 0.95 → 10/Y ＝ 0.05 → Y ＝ 200，(C) 正確。\n3. MPC 降為 0.8 後，Y ＝ 150 時 C ＝ 10 ＋ 120 ＝ 130，APC ＝ 130/150 ≈ 0.87 ＞ MPC ＝ 0.8，(D) 錯誤，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-41",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-05",
+      "topicTags": [
+        "ba-prof-2:econ-05:national-income-and-welfare"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-M-b"
+      ],
+      "stemMd": "若已知 A 國 2019 年之名目 GDP ＝ 1,400，企業間接稅淨額 ＝ 0、國外要素所得淨額 ＝ 50，C 為消費支出、I 為投資支出、G 為政府支出、X 為出口、M 為進口，下列有關 A 國 2019 年之敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 C ＋ I ＋ G ＝ 1,550，則 X ＞ M",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若折舊 ＝ 150，則國民所得 ＝ 1,300",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 A 國 2019 年的 GDP 平減指數為 110，則實質 GDP ＞ 1,400",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在其他條件相同下，若 A 國 2019 年之休閒價值提高，則名目 GDP 大於 1,400",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** GNP ＝ GDP ＋ 國外要素所得淨額；國民所得（NI）＝ GNP － 折舊 － 企業間接稅淨額；實質 GDP ＝ 名目 GDP ÷ GDP 平減指數 × 100。\n\n1. NI ＝（1,400 ＋ 50）－ 150 － 0 ＝ 1,300，(B) 正確。\n2. (A) C＋I＋G＝1,550 ＞ GDP，表示 X－M ＝ 1,400 － 1,550 ＝ －150 ＜ 0；(C) 實質 GDP ＝ 1,400 ÷ 110 × 100 ≈ 1,273 ＜ 1,400。\n3. (D) 休閒非市場交易活動，不計入名目 GDP，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-42",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-05",
+      "topicTags": [
+        "ba-prof-2:econ-05:keynesian-multiplier"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-N-a",
+        "商管-專-經濟-N-c",
+        "商管-專-經濟-N-d",
+        "商管-專-經濟-N-e"
+      ],
+      "stemMd": "在包含政府部門的凱因斯模型中，若消費函數 C ＝ a ＋ b × Yd，Yd ＝ Y － T，C 為消費、Yd 為可支配所得、Y 為所得、T 為租稅、I 為投資、G 為政府支出、Yf 為充分就業所得、MPC 為邊際消費傾向、MPS 為邊際儲蓄傾向。下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 MPS ＝ 0.2，則投資乘數為 1.25",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "已知 I ＝ 30、G ＝ 10、T ＝ 20 且均衡所得 ＝ 520，若 a ＝ 180，則政府支出乘數為 2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 a ＝ 50、b ＝ 0.8、I ＝ 20、G ＝ 10、T ＝ 10、Yf ＝ 400，則膨脹缺口為 8",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若 Yf ＝ 720、均衡所得 ＝ 800、MPC ＝ 0.8 時，租稅增加 20 可達到充分就業",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 投資／政府支出乘數 ＝ 1/(1－b)；租稅乘數 ＝ －b/(1－b)；所得缺口 ＝ (Yf－Ye)，膨脹（緊縮）缺口 ＝ b ×（Yf － Ye）。\n\n1. MPS ＝ 0.2 → 乘數 ＝ 5（(A) 錯誤）。由 (B) 數值反推：520 ＝ 180 ＋ b(500) ＋ 40 → b ＝ 0.6，政府支出乘數 ＝ 1/0.4 ＝ 2.5 ≠ 2，(B) 錯誤。\n2. (C) 均衡所得 ＝ 50 ＋ 0.8(Y－10) ＋ 30 → Y ＝ 360 ＜ Yf ＝ 400，為緊縮缺口 0.8 × 40 ＝ 32，非膨脹缺口 8。\n3. (D) 超額所得 ＝ 800 － 720 ＝ 80，租稅乘數 ＝ －0.8/0.2 ＝ －4，ΔT ＝ 20 → ΔY ＝ －80，恰達充分就業，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-43",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:money-and-monetary-policy"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-O-d",
+        "商管-專-經濟-L-a"
+      ],
+      "stemMd": "在 A 國若將 100 萬的資金存入銀行一年，可獲得 6 萬的利息，且法定準備率為 10 %；在 B 國同樣的資金與存入期間，可獲得的利息則為 4 萬，而法定準備率為 5 %。若 A 國的實質利率為 4 %，而 B 國預期物價上漲率為 2 %。假設超額準備金為零且沒有現金流失的情形，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "B 國的實質利率小於 4 %",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "A 國預期物價上漲率大於 2 %",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "B 國的貨幣乘數為 25",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "A 國的貨幣乘數大於 B 國的貨幣乘數",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 實質利率 ＝ 名目利率 － 預期物價上漲率；無現金流失且超額準備為零時，貨幣乘數 ＝ 1 ÷ 法定準備率。\n\n1. A 國名目利率 6%、實質利率 4% → 預期通膨 2%；B 國名目利率 4%、預期通膨 2% → 實質利率 2% ＜ 4%，(A) 正確。\n2. (B) A 國預期通膨恰為 2%；(C) B 國貨幣乘數 ＝ 1 ÷ 5% ＝ 20 ≠ 25；(D) A 國乘數 ＝ 1 ÷ 10% ＝ 10 ＜ B 國 20，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-44",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:money-and-monetary-policy"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-O-b",
+        "商管-專-經濟-O-c"
+      ],
+      "stemMd": "下列關於貨幣的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "根據凱因斯對貨幣需求動機的主張，利率下降會增加交易動機之貨幣需求",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "現金餘額說主張在短期下，貨幣供給量與物價水準會反方向同比例變動",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "在流動性陷阱下，貨幣需求的利率彈性為無窮大，此時貨幣政策無效",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "現金交易說主張若貨幣供給與物價水準不變時，貨幣流通速度與產出呈反向變動",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 凱因斯流動性偏好：交易動機貨幣需求取決於所得、投機動機與利率反向；流動性陷阱下貨幣需求利率彈性無窮大，增加貨幣供給無法再壓低利率，貨幣政策失效。\n\n1. 交易動機與所得相關而非利率，(A) 錯誤；現金餘額說主張貨幣數量與物價「同方向」同比例變動，(B) 錯誤。\n2. (C) 正確；現金交易說 MV ＝ PT，M、P 不變時 V 與 T（產出）呈同向變動，(D) 錯誤，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-45",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-01",
+      "topicTags": [
+        "ba-prof-2:econ-01:market-failure-and-gov"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-P-a"
+      ],
+      "stemMd": "下列何者不屬於矯正市場失靈的政府干預行為？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "由政府支付嚴重特殊傳染性肺炎（COVID-19）確診者之治療費用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "為保護本國產業的發展，對於外國進口商品課徵關稅",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "由政府以公營方式經營具有自然獨占特性之自來水廠",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "對噪音超標行為取締並處罰，以降低環境污染",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 矯正市場失靈之政府干預包括提供公共財、處理外部性、管制自然獨占與補貼具外部利益之活動；保護貿易（關稅）屬貿易政策，非矯正市場失靈之手段。\n\n1. (A) 防疫治療具外部利益、(C) 自然獨占管制、(D) 負外部性（噪音污染）之矯正，皆屬市場失靈干預。\n2. (B) 課徵關稅為保護本國產業之貿易障礙，不屬於矯正市場失靈，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-46",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:trade-fx-and-orgs"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-Q-d",
+        "商管-專-經濟-Q-b",
+        "商管-專-經濟-Q-c"
+      ],
+      "stemMd": "下列有關國際貿易與國際金融的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "為緩和台幣相對於美元升值的壓力，中央銀行應賣出美元",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "課徵反傾銷稅與進口配額制皆為關稅型的貿易障礙",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "本國銀行直接貸款給外國企業為跨國間接投資的行為",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在純粹浮動匯率制度下，中央銀行會經常性於外匯市場買賣外匯",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 國際投資分直接投資（取得經營權）與間接投資（金融性資金移動，如貸款、證券投資）；台幣有升值壓力時，央行應「買入」美元以吸收外匯超額供給。\n\n1. (A) 升值壓力表示外匯（美元）超額供給，央行應買入美元而非賣出；(B) 進口配額屬非關稅型貿易障礙。\n2. (C) 銀行貸款屬金融性資金移動，為跨國間接投資，正確；(D) 純粹浮動匯率下匯率由市場供需決定，央行不經常性干預，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-47",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:trade-fx-and-orgs"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-Q-d"
+      ],
+      "stemMd": "若每一英鎊兌換美元之原有匯率為 1.32，若變動後之新匯率為 E，則下列有關此匯率變動的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若英鎊升值幅度為 10 %，則 E ＝ 1.2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 E ＝ 1.2，則美元升值幅度為 10 %",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 E ＝ 1.25，此變動將有利於美國之出口",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若 E ＝ 1.35，此變動將不利於英國之進口",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 匯率（美元/英鎊）上升表示英鎊升值、美元貶值；兩幣升值貶值幅度須以「同一幣別基準」換算。\n\n1. (B) E 由 1.32 降為 1.2：以英鎊計，1 美元價格由 1/1.32 升至 1/1.2 鎊，美元升值幅度 ＝ 1.32 ÷ 1.2 － 1 ＝ 10 %，正確。\n2. (A) 英鎊升值 10% 時 E ＝ 1.32 × 1.1 ＝ 1.452；(C) E＝1.25 表示美元升值，不利美國出口。\n3. (D) E＝1.35 表示英鎊升值，英國進口（以美元計價）更有利，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-48",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:cycles-unemployment-growth"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-R-c",
+        "商管-專-經濟-K-a"
+      ],
+      "stemMd": "下列有關勞動與失業之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "自然失業中包含隱藏性失業",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "某乙在自家商店每週工作 20 小時但不支薪，某乙為失業人口",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若勞動生產力為 8 而勞動投入量 400，則總產量為 50",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當工資率上升時，替代效果會使勞動者的休閒減少",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 工資率上升之替代效果使休閒的相對價格提高，勞動者減少休閒、增加勞動供給。\n\n1. (D) 正確。\n2. (A) 自然失業僅含摩擦性與結構性失業，隱藏性失業者不在勞動力內；(B) 每週工作 15 小時以上之無酬家屬工作者屬就業人口；(C) 總產量 ＝ 8 × 400 ＝ 3,200 ≠ 50，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-49",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:cycles-unemployment-growth"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-R-a",
+        "商管-專-經濟-R-b"
+      ],
+      "stemMd": "下列有關經濟波動的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "自然失業率為 6 % 且勞動力為 100 萬，則摩擦性失業加結構性失業人口為 6 萬",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在充分就業下，總需求曲線向右移動，會使總產出與物價水準同時增加",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "股價指數為景氣落後指標，而失業率為景氣同時指標",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "季節變動為不規則變動之一種",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 自然失業率對應充分就業下之摩擦性＋結構性失業；長期（垂直總供給線）下總需求右移僅推升物價。\n\n1. (A) 摩擦性＋結構性失業 ＝ 100 萬 × 6% ＝ 6 萬人，正確。\n2. (B) 充分就業下產出已達潛能，總需求右移主要使物價上漲，產出不增；(C) 股價指數為領先指標、失業率為落後指標；(D) 季節變動與不規則（偶然）變動屬不同類別，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ba-prof-2-110-50",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-2:econ-06",
+      "topicTags": [
+        "ba-prof-2:econ-06:cycles-unemployment-growth"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-經濟-S-a",
+        "商管-專-經濟-S-b"
+      ],
+      "stemMd": "下列有關經濟成長與經濟發展之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "經濟發展是指一國實質總產出不斷增加之現象",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "物價水準的上升必會使經濟成長率下跌",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "「國富論」之作者為凱因斯，其認為失業為常態",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "新古典成長理論強調勞動成長、資本累積、技術進步三者會影響經濟成長",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 經濟成長指實質總產出（每人實質所得）持續增加；新古典成長理論（Solow 模型）以勞動成長、資本累積與技術進步解釋成長來源。\n\n1. (A) 實質總產出持續增加為「經濟成長」之定義；(B) 物價上升與成長率無必然反向關係。\n2. (C) 《國富論》作者為亞當．斯密，凱因斯認為有效需求不足致失業，敘述錯誤。\n3. (D) 為新古典成長理論之核心主張，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ],
+  "curriculumGeneration": "99",
+  "scopeAdjustment": {
+    "note": "110 學年度統測因應嚴重特殊傳染性肺炎（COVID-19）調整考試範圍（「110 學年度四技二專統一入學測驗調整考試範圍說明」，TCTE 110-02-09 公告）：專業科目(二)會計學部分單元（負債之其他負債等）不考；本卷仍為第一部份會計學 25 題＋第二部份經濟學 25 題（各 2 分、共 100 分）——本卷 50 題全數照卷建檔，99 課綱專屬或與現行 index 無明確對應之題目依 D-06 掛 outOfScope。",
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/",
+    "retrievedAt": "2026-12-12"
+  }
+}
