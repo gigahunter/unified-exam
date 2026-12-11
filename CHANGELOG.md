@@ -30,6 +30,17 @@
 
 ---
 
+## [v2026.12.11.2] - 2026-12-11
+
+### Added
+- 新增數學 B 與專一（商管群）章節要點課綱：`data/curriculum/math-b.json`（13 章 35 知識點，subSubject 分四域：代數與函數／三角函數／幾何與向量／排列組合與機率統計）與 `data/curriculum/ba-prof-1.json`（24 章 57 知識點，subSubject 三分：商業概論 10 章／數位科技概論 7 章／數位科技應用 7 章）。四科章節要點（國文／英文／數學 B／專一）自此全數建檔（QBANK-06 完成點）。
+- 數學 B 知識點 `contentMd` 全程採 `\( \)` LaTeX 行內公式（特殊角值表、正餘弦定理、求和公式、對數律、期望值與標準差等），遵守 RULES.md 一（嚴禁 `$$`）；專一依官方課綱 code 體系以五段式全碼引用（商管-專-商概／商管-專-數概／商管-實-數應）。
+- 知識點 `tcteCodes` 全數對齊課綱 index codes（math-b 46/46、ba-prof-1 77/77 有筆記，Gate1 referential integrity 硬擋）；coverage report 五科（chinese 23、english 45、math-b 46、ba-prof-1 77、ba-prof-2 92）有筆記節齊備，題數節待歷屆 questions 建檔（10-10 起）填充。
+- 兩檔收錄 manifest（`kind: curriculum`）；`minAppSchemaVersion` 維持 2（純 curriculum 批次，D-32——舊版 App 無需更新即可於 /study 瀏覽四科章節要點）。
+- 新增人工校對工作表 `tools/fixtures/proofread/curriculum-proofread-10-09.md`（逐章 KP 數／tcteCodes 引用／內容摘要＋5 項校對旗標＋executor 複核修正紀錄；人工逐章校對為最終閘——數學 B 公式密集科加重抽樣 T-10-21、專一 subSubject 歸屬 T-10-22）。
+
+---
+
 ## [v2026.12.11.1] - 2026-12-11
 
 ### Added
