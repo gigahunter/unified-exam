@@ -30,6 +30,22 @@
 
 ---
 
+## [v2026.12.11.5] - 2026-12-11
+
+### Added
+- 新增國文（chinese）111–114 學年度四卷歷屆試題選擇題結構化建檔（QBANK-07 D-12 國英數輪流第三批）：`data/questions/chinese/{111,112,113,114}.json`，各卷 38 題純 single_choice（questions schema v1，每題 2 分共 76 分），寫作測驗（24 分）不進 questions 檔（QBANK-10 由 10-14 以 writing kind 檔承載）；四卷共 152 題、8+9+8+7=32 個閱讀文本題組（`groups[].contextMd` 整併跨欄／框註文本）。
+- 長文本轉錄：國文卷以長閱讀文本題組為主（111 應用文之教授/鷗堂日記/華德箱/福鈞茶業/諧鐸/手工具留言板/甲乙煤文/唐太宗特雷默/大唐狄公案；112 孔乙己甲乙文/銘福城市礦山/宏道流瓶史/清代罰則/智囊/銅鏡/宋枕/鞋業王國/論吃飯；113 梅花宴/薩賓婦女/望遠鏡拿反/嚴禁自盡圖賴碑/自行車王國/納貓契/擬人化漁獵/IKEA 效應；114 賴和甲乙文/三個燈具/壯夫縛虎/韓國士大夫岳陽樓/臺灣遠洋漁業/蘭芳公司/冷鏈物流）；資料表格全數轉 Markdown（人生態度量表、茶葉貿易表、藏書目錄檢索、銅鏡演變簡圖、經濟部產量表、遠洋漁業產量表等）；版面殘留（頁碼/浮水印/公告啟事欄/【以下空白】）零殘留。
+- 新增 27 張 300 DPI 純白底 WebP 附圖（111 四張：題辭網絡圖、福鈞行程地圖、手工具出口長條圖、彼得原理示意圖；112 七張：李清照／東坡笠屐兩畫、孔乙己觀察圖、宏道流插花圖書影、甲乙插花圖、臺灣人喜歡吃飯的原因圖；113 九張：儒家對聯、五種策略圖、魚骨圖、梅花宴歌詞圖、薩賓雕塑與繪畫、納貓契、IKEA 效應二圖；114 七張：雙氣泡圖、三個燈具圖、世界漁場地圖、漁業產量折線圖、婆羅洲位置圖）；裁圖殘留的選項氣泡指示線與鄰題文字以白底矩形覆蓋清理（比照 math-b 殘留字元清理慣例）。
+- 新增獨立答案鍵 `data/answer-keys/chinese/{111,112,113,114}.json`（自官方標準答案 PDF 獨立鍵入，D-11；四卷皆單一答案）。Gate2 精確對配（鍵號集合＝single_choice 題號集合 1–38、無孤兒鍵）＋strict TCTE 對配（152 題答案與官方標準答案 PDF 逐題一致）首次全綠零漂移。
+- 新增 `tools/key_audit_log.csv` chinese 四卷抽查列：每卷隨機抽 5 題（seed 20261211+year）＋標準答案 PDF SHA-256 留檔；`result=pending` 待人審抽查（抽查者不得為鍵檔產出者，同源盲點防護——人力抽查為 end-of-phase UAT 最終閘）。
+- 試題本 PDF 副本入庫 `data/papers/chinese/{year}/`（著作權法 9(1)(5)，D-37）；標準答案 PDF 不入 repo（gitignore 機械保證）。
+- `tcteLearningCodes`：113/114 逐題依官方《試題學習指引》（113 共 29 頁、114 共 27 頁）之 108 課綱學習內容碼（Ab-V-1 式）經 index officialText 逐字對應為 chinese-X-Y-Z index code（單題取該題碼、題組取指引載明之題組碼集合）；111/112 無指引卷由 executor 對照 index 23 碼映射。coverage：chinese 23/23 碼全數有題（國文 index 首度全覆蓋）。
+- `tools/extract_tcte.py` 修正：①`DEFAULT_PAPER_CODES["chinese"]` 由 `00-ch` 改為 `00-c`（TCTE 下載頁實名，00-ch 回 HTTP 404）；②`parse_standard_answers` 對全形字母 Ａ–Ｆ 正規化為 ASCII（112 國文 Q36「36 Ｃ」為 U+FF23，原 regex 漏判致 112 僅得 37 答案）。
+- `tools/poc_metrics.csv` 追加 chinese 四列實測工時（66/74/79/71 分/卷——長文本題組轉錄工時高於數學 B 13–17 分/卷與專一 16–18 分/卷）。
+- `manifest.json` bundleVersion bump 至 `2026.12.11.5`（105 files：4 questions＋27 images 收錄），`minAppSchemaVersion` 維持 2（D-32——純 single_choice 批次，舊版 App 免更新即可於 /quiz 練習國文 111–114 歷屆選擇題）。
+
+---
+
 ## [v2026.12.11.4] - 2026-12-11
 
 ### Added
