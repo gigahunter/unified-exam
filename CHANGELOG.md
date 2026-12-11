@@ -30,6 +30,21 @@
 
 ---
 
+## [v2026.12.11.4] - 2026-12-11
+
+### Added
+- 新增數學 B（math-b）111–114 學年度四卷歷屆試題結構化建檔（QBANK-07 D-12 第二批）：`data/questions/math-b/{111,112,113,114}.json`，各卷 25 題純 single_choice（questions schema v1，每題 4 分共 100 分），無題組（四卷皆獨立單題）；數學公式全數 `\( \)` 定界（禁 `$$`，RULES.md 第一節，CI check_no_double_dollar 硬擋通過）。
+- 數學格式轉錄：上標／分數／根號／積分式以 LaTeX 逐字轉錄（如 `\(\frac{31}{64}\)`、`\(\sin^2 10^\circ\)`、`\(\sqrt[3]{a}\)`）、選項內公式同慣例；分段函數與表格（111 表(一)、112 戰績表、113 表(一)、114 表(一)(二)）轉 Markdown。
+- 新增 19 張 300 DPI 純白底 WebP 附圖（111 三張：正弦曲線圖／時鐘示意圖／心形招牌圖；112 兩張：倒 V 平板架示意圖／大橋仰角示意圖；113 六張：扇形公園／平行線正方形／三拋物線／繞路三角／聯立不等式帶狀區域／地圖向量；114 八張：擦板平行四邊形（題幹＋四選項逐選項裁圖）、TAIWAN 舉牌三角、三內切圓、黃色網狀線道路示意）；坐標軸與方程式標籤為 PDF 文字層者（113 圖(五)）保留裁圖呈現。
+- 新增獨立答案鍵 `data/answer-keys/math-b/{111,112,113,114}.json`（自官方標準答案 PDF 獨立鍵入，D-11；四卷皆單一答案無多可接受答案）。Gate2 精確對配（鍵號集合＝single_choice 題號集合、無孤兒鍵）＋strict TCTE 對配（100 題答案與官方標準答案 PDF 逐題一致）全綠。
+- 新增 `tools/key_audit_log.csv` math-b 四卷抽查列：每卷隨機抽 5 題＋標準答案 PDF SHA-256 留檔；`result=pending` 待人審抽查（抽查者不得為鍵檔產出者，同源盲點防護——人力抽查為 merge 前最終閘）。
+- 試題本 PDF 副本入庫 `data/papers/math-b/{year}/`（著作權法 9(1)(5)，D-37）；標準答案 PDF 不入 repo（gitignore 機械保證）。
+- 每題 `chapterId` 引用 math-b 13 章課綱、`topicTags` 引用 KP id、`tcteLearningCodes` ⊆ math-b index 46 碼（Gate1）；113/114 全 50 題 codes 依官方《試題學習指引》逐題核實（官方 N-10-10 等學習內容碼對應 index code），111/112 由 executor 對照 index 46 碼映射（無指引卷，比照 10-10 先例）。coverage：math-b 42/46 碼有題（本次新增 40 個 code 首度有題）。
+- `tools/poc_metrics.csv` 追加 math-b 四列實測工時（D-15 校準：數學科 13–15 分/卷，低於專一 16–18 分/卷——題數減半且題組為零）。
+- `manifest.json` bundleVersion bump 至 `2026.12.11.4`（74 files：4 questions＋19 images 收錄），`minAppSchemaVersion` 維持 2（D-32——純 single_choice 批次，舊版 App 免更新即可於 /quiz 練習數學 B 111–114 歷屆）。
+
+---
+
 ## [v2026.12.11.3] - 2026-12-11
 
 ### Added
