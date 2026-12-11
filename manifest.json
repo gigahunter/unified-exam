@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.11.2",
-  "generatedAt": "2026-12-11T01:15:28Z",
+  "generatedAt": "2026-12-11T02:48:20Z",
   "minAppSchemaVersion": 2,
   "subjects": [
     {
@@ -37,8 +37,13 @@
       "shortNameZh": "專一（商概・數科）",
       "tcteCode": "4-09-1",
       "sortOrder": 4,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
     },
     {
       "slug": "ba-prof-2",
@@ -54,6 +59,230 @@
     }
   ],
   "files": {
+    "assets/images/ba-prof-1/111/ba-prof-1-111-14-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 111,
+      "sha256": "3aca7af4a4994fbf41ca939f2c132d6fc76465a64c2d06d9ed09c7632efccc61",
+      "bytes": 13258
+    },
+    "assets/images/ba-prof-1/111/ba-prof-1-111-43-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 111,
+      "sha256": "1da52913098c568f5ac21c8435e7803960aac115c2e7e4113ffd9dedf4782f22",
+      "bytes": 20746
+    },
+    "assets/images/ba-prof-1/111/ba-prof-1-111-47-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 111,
+      "sha256": "07330e518c56beec130be96f6f6d60706a602e7393ad4b5385b6e183d59733ed",
+      "bytes": 5920
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-37-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "9cc560a5ac0dbe90979164a980aae28dc743032133f6e985cfc19809f0b7c4d7",
+      "bytes": 57416
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-39-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "8cbb11888381f0aca8bf1b1d84c4c345b1820a42c4af433bb96ab501e195f5d5",
+      "bytes": 4210
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-41-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "0f73efdb80ba35c867dbf0935062ae95c53ceb09e4884fe040a2fe41a7809b78",
+      "bytes": 1934
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-42-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "e614aee3a14f2bc10ec8b643d392569ae279a4d42fbdf1dbdbcaeb702e7999ab",
+      "bytes": 48188
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-a.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "a9340fd52115dd21c78cadd7e9b7f3c4db898117651f9a8f209885eec1c198b4",
+      "bytes": 26284
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-b.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "a5f9b39343522ac7af2baad851eb6a3b5b1b9a628c667b7c63b7e0b9c0f6e304",
+      "bytes": 26230
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-c.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "395684d664dc77dfeb005a40ad0dbeb582525f58434ff0390982a99cf4599843",
+      "bytes": 26652
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-d.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "c44031b2ce2a29041c49406ad5b8cf603cc04bcd9590369b6787031ac6ca1fb0",
+      "bytes": 26438
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-49-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "eecac841036588e24a25281a6c8dd6470661f52819b1f5e715a0fe1a65554e6f",
+      "bytes": 38774
+    },
+    "assets/images/ba-prof-1/112/ba-prof-1-112-g22-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "338ca4d73c1c2b1a2aa732d4d9b3498a0d4b99d1b97451f34169c9a8001764e2",
+      "bytes": 10496
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-36-opt-a.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "1552d971a08f3298ea301782088710a94c9fd33eeddf720a66115429447dc354",
+      "bytes": 18052
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-36-opt-b.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "b319fef6ec1ebb5ccc491bc781c7fc52544808ea52e72c1aa8a927decf386329",
+      "bytes": 17670
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-36-opt-c.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "1b058d89fb7e97cecd66a871fdee5a270d17419ff2dccf3c64a05760628111ff",
+      "bytes": 16058
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-36-opt-d.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "1dd12367593135387b53f8ae279aff0660332b722a2d64039fbd5b25408e9355",
+      "bytes": 15916
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-37-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "2bc93e64a56fc3f1a954dadf029f9fac0fe645a71868d1d26cfced3bd244df84",
+      "bytes": 13696
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-37-opt-a.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "17e78d6c8a83311dba53236f70145e88f063968d8c81f2ca0ab33442e8e1bc5b",
+      "bytes": 10182
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-37-opt-b.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "96a8fb7552852f1114369e9e0f859cb223583d495be948b728e59085dfdc7e6d",
+      "bytes": 10864
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-37-opt-c.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "0dc4531eeb4d31593f99159a4de590ed4a708224fa4f5318bab23aa66b6721a9",
+      "bytes": 11174
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-37-opt-d.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "ddd96fc5a92934a7b53654de3aec3a84454c4dc8f3f31d689b50d3c68ddcd08d",
+      "bytes": 11850
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-39-opt-a.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "acfd9e181a64c807a854e6b0ce5af13a1d6a7eddbad33d4ed516eb93560b6029",
+      "bytes": 5240
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-39-opt-b.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "9cab8216641a100cbc1359e277ea85b7fb34bef97b4137ff404fcc5b234865d9",
+      "bytes": 5272
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-39-opt-c.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "b48fc2e6c04a5db76bc258dffdeb198f04ca3035a0df80e29fc0374b592ce7f7",
+      "bytes": 5586
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-39-opt-d.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "cabd03b1d964c109840248641115bc5d275bf46f6c2f8adc29ae06198234a090",
+      "bytes": 5930
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-41-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "1cc24ff4d8bde919d32702143486bf1ace200b44f83557a6ae04832d6e3b6de8",
+      "bytes": 32784
+    },
+    "assets/images/ba-prof-1/113/ba-prof-1-113-45-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "ff701e10901be48f15d6569d7169e23c0dc766cf7c7d6b0844337b97456ce2ae",
+      "bytes": 24626
+    },
+    "assets/images/ba-prof-1/114/ba-prof-1-114-11-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 114,
+      "sha256": "27c5a217de539a13c232b00134075d35fec5f037519334cbc4d4c0cba6f65c51",
+      "bytes": 76582
+    },
+    "assets/images/ba-prof-1/114/ba-prof-1-114-38-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 114,
+      "sha256": "c3751931be6453197dcb7c35a2a8c579311c5fe7f4e5d9c754d37e9f809eb4f9",
+      "bytes": 20314
+    },
+    "assets/images/ba-prof-1/114/ba-prof-1-114-g19-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 114,
+      "sha256": "a738b6491896e5cd574691802601bd7bc6f8bc216f5cc14758f4875a2ed92312",
+      "bytes": 65468
+    },
+    "assets/images/ba-prof-1/114/ba-prof-1-114-g21-fig1.webp": {
+      "kind": "image",
+      "subject": "ba-prof-1",
+      "year": 114,
+      "sha256": "0b1d5b5debdbc43daa7a18c578087918357b657c982e373161a987ec30e0a05b",
+      "bytes": 39008
+    },
     "assets/images/ba-prof-2/113/ba-prof-2-113-31-fig1.webp": {
       "kind": "image",
       "subject": "ba-prof-2",
@@ -132,6 +361,34 @@
       "subject": "math-b",
       "sha256": "5e6a2c71be744abf625d7d7e626c4447aefc3ad99302e3e876e69219fc35c863",
       "bytes": 64855
+    },
+    "data/questions/ba-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "ba-prof-1",
+      "year": 111,
+      "sha256": "deb6cba915fe4cbf514f0fd97220a2fe784d8a3c642b486ca1ca9666b295a62b",
+      "bytes": 80532
+    },
+    "data/questions/ba-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "ff27d3eee243f7889e24c993eb4356af5ff85ffe28cb420f9394bf410d97e9c7",
+      "bytes": 90273
+    },
+    "data/questions/ba-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "4c22b24c4dcf76d476bfac6fbc33882af36953dfdc78313a14f639871647021d",
+      "bytes": 87474
+    },
+    "data/questions/ba-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "ba-prof-1",
+      "year": 114,
+      "sha256": "f170b7ad9500de84b058e0109cc2c80d9f0b39c41c626d1b379658dd9e8b8ace",
+      "bytes": 93968
     },
     "data/questions/ba-prof-2/113.json": {
       "kind": "questions",

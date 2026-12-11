@@ -1,0 +1,2434 @@
+{
+ "schemaVersion": 1,
+ "subject": "ba-prof-1",
+ "year": 112,
+ "tctePaperCode": "112-4y-09-1",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+  "retrievedAt": "2026-12-11"
+ },
+ "curriculumGeneration": "108",
+ "groups": [
+  {
+   "id": "ba-prof-1-112-g19",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "title": "閱讀下文，回答第 19-21 題",
+   "contextMd": "隨著疫情趨緩，各項防疫措施逐步鬆綁，民眾回歸常態生活。因此，王鼎餐飲集團擬大規模展店、擴張營收版圖，並打造新品牌、拓展成長曲線。財務長考量各項因素後，針對資金籌措與運用，進行適當之財務規劃，以因應未來營運之需求。\n\n而王鼎餐飲集團旗下有甲、乙、丙、丁四種品牌連鎖餐廳，最近一期的財務比率指標如表 ( 二 ) 所示：\n\n| 財務比率指標 | 甲品牌 | 乙品牌 | 丙品牌 | 丁品牌 |\n|---|---|---|---|---|\n| 權益比率 | 0.60 | 0.70 | 0.75 | 0.80 |\n| 速動比率 | 1.70 | 1.80 | 1.50 | 1.60 |\n| 總資產報酬率 | 0.17 | 0.20 | 0.15 | 0.18 |\n| 應收帳款週轉率（次） | 10 | 8 | 5 | 6 |\n\n此外，管理部門也於 Facebook、Instagram、LINE 等社群媒體建立官方帳號，消費者可直接下單訂購商品；且避免進口肉類來源疑慮，特別標示產地與成分；並請內用客人以手機掃描二維條碼 ( QR Code ) 點餐，以降低人員感染風險，也能減少作業成本。",
+   "images": [],
+   "questionIds": [
+    "ba-prof-1-112-19-s1",
+    "ba-prof-1-112-20-s2",
+    "ba-prof-1-112-21-s3"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "ba-prof-1-112-g22",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "title": "閱讀下文，回答第 22-25 題",
+   "contextMd": "某美式連鎖餐廳藉由「電子商務」機制，導入線上訂位系統，除可減輕各分店現場人力的負擔，也使得顧客能更輕鬆預約訂位，以提升整體服務的附加價值。而在金流方面，消費者除可用現金、信用卡等工具，也可透過行動支付等方式進行付款。\n\n由於業者重視「產銷履歷」，要求供應商提供最新鮮的產品，且需將食材來源、生產資訊完整記錄在雲端系統，讓產銷流程透明化。且規定食品種類之供應商，包裝應標註營養標示，以保障消費者的健康；並要求食品供應商為其產品投保產品責任險，以保障消費者的權益。\n\n針對存貨管理方面，業者規定需依照價值與數量之差異，分成甲、乙、丙三類，例如：高級牛肉品項屬於甲類；一般魚肉品項屬於乙類；調味佐醬品項屬於丙類，並進行分類管理，如圖 ( 一 ) 所示。",
+   "images": [
+    {
+     "id": "ba-prof-1-112-g22-fig1",
+     "role": "context",
+     "optionKey": null,
+     "path": "assets/images/ba-prof-1/112/ba-prof-1-112-g22-fig1.webp",
+     "sha256": "338ca4d73c1c2b1a2aa732d4d9b3498a0d4b99d1b97451f34169c9a8001764e2",
+     "width": 1604,
+     "height": 1178,
+     "caption": "圖(一)",
+     "required": true
+    }
+   ],
+   "questionIds": [
+    "ba-prof-1-112-22-s1",
+    "ba-prof-1-112-23-s2",
+    "ba-prof-1-112-24-s3",
+    "ba-prof-1-112-25-s4"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "ba-prof-1-112-g49",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "title": "閱讀下文，回答第 49-50 題",
+   "contextMd": "快樂國小 3 年 1 班導師針對全班 20 位學生的考試結果處理程序如下：\n①利用 Excel 試算表將個別學生二科以上 ( 含二科 ) 不及格者顯示 V，以便後續加強輔導\n②導師利用 Word 合併列印功能，製作信件給須加強輔導同學的家長",
+   "images": [],
+   "questionIds": [
+    "ba-prof-1-112-49-s1",
+    "ba-prof-1-112-50-s2"
+   ],
+   "revision": 1
+  }
+ ],
+ "questions": [
+  {
+   "id": "ba-prof-1-112-1",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-basics",
+   "topicTags": [
+    "ba-prof-1:shangai-basics:meaning-of-business"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-A-a"
+   ],
+   "stemMd": "蘋果公司所設計的「蘋果咬一口」logo 商標廣為人知，即便歷經多次的設計演變，消費者仍可一眼辨認出來。對該公司而言，蘋果 logo 商標屬於哪一項商業經營要素？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "資本",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "商品",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "商業信用",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "商業組織",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 現代商業的經營要素包括商業組織、商品、資本、商業信用、商業風險、商業勞務、商業情報與商業技術等。\n\n1. 蘋果 logo 商標為企業依法註冊取得的商標權，屬企業擁有的無形資產，是商業經營要素中「資本」的具體形式之一。\n2. 商品指買賣的標的、商業組織指企業型態與結構、商業信用指交易間的信賴關係，皆非商標權的歸類。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-2",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-entrepreneurship",
+   "topicTags": [
+    "ba-prof-1:shangai-entrepreneurship:vision-and-swot"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-B-d"
+   ],
+   "stemMd": "國人飲用咖啡需求日益增加，帶動國內咖啡市場蓬勃發展。某連鎖咖啡店近年來透過打造特色門市、專業咖啡製作技術以及合理平實的價格等方式，讓消費大眾能輕鬆地享受精品咖啡，因而在咖啡市場異軍突起，據點林立。若以經營策略 SWOT 分析的角度，則該公司的做法屬於哪一種策略？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "防禦性策略 ( WT )",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "扭轉性策略 ( WO )",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "多元化策略 ( ST )",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "增長性策略 ( SO )",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** SWOT 矩陣策略：SO 增長性（優勢×機會）、WO 扭轉性（劣勢×機會）、ST 多元化（優勢×威脅）、WT 防禦性（劣勢×威脅）。\n\n1. 內部優勢：特色門市、專業技術、平實價格。\n2. 外部機會：咖啡需求日增、市場蓬勃發展。\n3. 以內部優勢抓住外部機會擴張據點，屬增長性策略（SO），故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-3",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-entrepreneurship",
+   "topicTags": [
+    "ba-prof-1:shangai-entrepreneurship:business-problems-and-insurance"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-B-c"
+   ],
+   "stemMd": "某食品公司遭人檢舉在食品原料中使用工業用色素，導致消費者權益受損。相關消息一出，立刻引起社會大眾關注。公司立即成立危機處理小組，並於第二天召開記者會，由公司高階主管集體向消費者致歉，說明產品下架及賠償方案。該公司危機處理的做法，符合哪一項原則？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "在危機潛伏期設想解決方案，符合統一性原則",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "在危機解決期成立危機處理小組，符合真實性原則",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "在危機爆發時公司回收產品並致歉，把握責任性原則",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "在危機善後期召開記者會向大眾說明，符合自保性原則",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 危機處理原則：速度（迅速反應）、真實（誠實說明）、責任（勇於承擔）、統一（發言口徑一致）、自保。\n\n1. 消息傳出後公司立即成立小組、隔日開記者會、主動下架與賠償——在危機爆發階段迅速回收產品並致歉，勇於承擔責任，符合責任性原則。\n2. 記者會與致歉發生於危機爆發期而非善後期、成立小組屬爆發期的應變而非解決期，(B)(D) 的階段對應錯誤；設想解決方案對應的是預防性作為，與統一性無關，(A) 錯誤。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-4",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-entrepreneurship",
+   "topicTags": [
+    "ba-prof-1:shangai-entrepreneurship:business-problems-and-insurance"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-B-c"
+   ],
+   "stemMd": "為了保障員工生命安全，許多企業在疫情期間為員工投保一年期防疫險，下列哪一項是企業為員工投保防疫險的主要原因？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "預防潛在的環境風險，降低成本",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "這屬於公共意外責任險的一部份",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "控制公司的災害風險，減少損失",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "降低公司的法律風險，避免受罰",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 風險管理對策：風險預防、風險抑制、風險轉移（保險）等。\n\n1. 疫情屬企業經營的災害風險來源之一，為員工投保防疫險是將潛在災害損失轉由保險承擔，屬控制災害風險、減少損失的風險管理作為。\n2. 防疫險非公共意外責任險的一部分（責任險承保對第三人的賠償責任），亦非為了規避法律處罰或單純降低成本。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-5",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-modernization",
+   "topicTags": [
+    "ba-prof-1:shangai-modernization:five-flows"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-C-b"
+   ],
+   "stemMd": "全聯福利中心與 Uber Eats 合作推出「小時達」，提供線上訂購宅配外送服務，訴求外送員騎車一小時內就能把生鮮雜貨宅配到家，以滿足消費者之需求。關於業者 ① 外送員產生之效用、以及 ② 物流的機能，依序屬於下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① 勞務效用、② 運輸配送",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① 時間效用、② 運輸配送",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "① 勞務效用、② 裝卸搬運",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "① 時間效用、② 裝卸搬運",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 效用分類（形式、時間、地方、勞務/占有效用）與物流機能（運輸配送、裝卸搬運、倉儲、流通加工等）。\n\n1. 外送員提供的是人的服務（騎車配送的勞務），屬勞務效用，而非因時間調節產生的時間效用。\n2. 宅配外送把商品由門市運送到家，屬物流機能中的運輸配送；裝卸搬運僅指上下貨與移動作業。\n3. 依序為勞務效用、運輸配送，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-6",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-modernization",
+   "topicTags": [
+    "ba-prof-1:shangai-modernization:five-flows"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-C-b"
+   ],
+   "stemMd": "為提升物流配送效率，超市與超商龍頭積極建立物流中心。關於此物流中心的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "屬於製造商型物流中心",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "可有效連結製造商與零售商，縮短流通通路",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "為由業者憑藉本身優勢成立的貨（轉）運型物流中心",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "為了提升配送自動化，物流中心導入銷售時點管理系統 ( POS )",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 物流中心依設立主體與功能分類，於流通通路中扮演中介銜接角色。\n\n1. 超市與超商（零售業者）建立的物流中心，可有效連結上游製造商與下游門市（零售商），發揮集貨、倉儲與配送功能，縮短流通通路，(B) 正確。\n2. 設立主體為零售業者而非製造商，(A) 錯誤。\n3. 貨（轉）運型物流中心以貨品轉運暫存為主，超市超商的物流中心兼具倉儲與流通加工功能，非單純轉運型，(C) 錯誤。\n4. POS 是門市銷售時點管理系統，屬門市收銀與資訊流工具，非配送自動化設備，(D) 錯誤。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-7",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-formats",
+   "topicTags": [
+    "ba-prof-1:shangai-formats:retail-and-wholesale"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-D-b"
+   ],
+   "stemMd": "小張的住宅社區附近新開了一家零售商店，以販售生鮮食品為主、日常用品為輔。關於此零售店的特徵敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "滿足顧客立即性的需求",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "以販售大包裝商品為主",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "商品訂價以中價位為主",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "以特定品牌偏好顧客為客群",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 各零售業態的特徵區分：超級市場、便利商店、量販店、專賣店。\n\n1. 以生鮮食品為主、日常用品為輔的零售店為超級市場型態，其商品訂價以中價位為主，(C) 正確。\n2. 滿足立即性需求是便利商店的特徵，(A) 錯誤。\n3. 大包裝、低單價大量銷售是量販店的特徵，(B) 錯誤。\n4. 以特定品牌偏好顧客為客群是專賣店的特徵，(D) 錯誤。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-8",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-chains-and-micro",
+   "topicTags": [
+    "ba-prof-1:shangai-chains-and-micro:traditional-store-and-chains"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-E-b"
+   ],
+   "stemMd": "小林和小陳共同出資開設文具店，除了自行負擔營業資金和費用，也要支付加盟金、保證金和權利金給總部，且由總部提供技術輔導與教育訓練。已知該文具店享有 100 % 營業利潤，則此店之連鎖經營型態，應屬於下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "自願加盟",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "合作加盟",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "委託加盟",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "特許加盟",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 自願加盟：加盟者自負盈虧、享有全部營業利潤，總部收取加盟金、保證金與權利金並提供技術輔導。\n\n1. 該文具店自行負擔資金與費用、支付加盟金／保證金／權利金予總部、總部提供輔導訓練、利潤 100% 歸加盟者——完全符合自願加盟的定義。\n2. 合作加盟總部僅合作進貨與品牌（教材例：博登藥局）、委託加盟由總部將門市委託經營、特許加盟由雙方共同出資且總部分配利潤比例較高，皆與題幹不符。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-9",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-chains-and-micro",
+   "topicTags": [
+    "ba-prof-1:shangai-chains-and-micro:alliance-and-micro-business"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-E-c"
+   ],
+   "stemMd": "某外送平台慶祝周年慶，與知名飲料 T 品牌、餐飲店家及百貨公司等合作舉辦大型活動，包含歌手演唱、餐車美食、打卡送 T 品牌飲料等活動，吸引許多民眾前往參與。依據上述情境，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "外送平台與飲料 T 品牌的合作屬於生產製造型結盟",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "外送平台與餐飲店家的合作屬於行銷與售後服務型結盟",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "外送平台、歌手與百貨公司的合作屬於產品線家族品牌策略",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "歌手演唱、餐車美食、打卡送 T 品牌飲料等活動屬於混合品牌策略",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 結盟型態依合作標的分類：技術研發型、生產製造型、行銷與售後服務型等；品牌策略則有個別品牌、家族品牌、混合品牌之分。\n\n1. 外送平台與餐飲店家合作配送餐點，屬於共同行銷與服務延伸的行銷與售後服務型結盟，(B) 正確。\n2. 平台與飲料品牌僅合作行銷活動（打卡送飲料），非共同投入生產製造，(A) 錯誤。\n3. 家族品牌指同一企業的多項產品線共用同一品牌名稱，與跨企業合作無關，(C) 錯誤。\n4. 混合品牌指兩個品牌並列於同一產品上銷售，周年慶活動屬跨業合作的行銷活動，(D) 錯誤。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-10",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-chains-and-micro",
+   "topicTags": [
+    "ba-prof-1:shangai-chains-and-micro:alliance-and-micro-business"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-E-d"
+   ],
+   "stemMd": "小青與好友自行創業，以創立新品牌方式開設「青咖啡」實體店，兩人共同出資並對公司債務負有限清償責任。店裡共有 3 位員工輪班，除了提供咖啡及輕食外，也販售自家烘焙的咖啡豆。關於「青咖啡」的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "為組織規模小的個人加盟店",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "屬於經營彈性大的微型企業",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "屬於資金不多的委託加盟店",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "「青咖啡」屬於兩合公司之組織型態",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 微型企業指員工人數少、營業規模小，由創業者自行經營的企業型態。\n\n1. 青咖啡由兩人自創品牌、共同出資開設，員工僅 3 人，屬經營彈性大的微型企業，(B) 正確。\n2. 其為自創品牌，非加盟店（無總部與授權關係），(A)(C) 錯誤。\n3. 「負有限清償責任」對應有限公司組織；兩合公司由無限責任股東與有限責任股東組成，(D) 錯誤。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-11",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-marketing",
+   "topicTags": [
+    "ba-prof-1:shangai-marketing:marketing-mix"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-F-b",
+    "商管-專-商概-F-c"
+   ],
+   "stemMd": "為了滿足消費者的騎乘需求，業者 Gogoro 專注於經營電動機車市場，推出「Gogoro SuperSport」、「Gogoro Delight」、「Gogoro VIVA」等車款，並透過業務在賣場擺設臨時攤位、新產品發表會等活動宣傳，來吸引目標客群的購買。依據上述情境，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "業者的目標市場策略是採用無差異化行銷",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "業者的推廣組合包含人員銷售與公共關係",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "業者的品牌命名決策是採用個別品牌方式",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "電動機車騎乘功能是屬於產品的潛在產品層次",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 推廣組合（人員銷售、廣告、公共關係、促銷）與品牌命名、產品層次的辨識。\n\n1. 業務在賣場擺設臨時攤位屬人員銷售；新產品發表會屬公共關係活動——推廣組合包含人員銷售與公共關係，(B) 正確。\n2. 業者專注電動機車市場並推出多款車款滿足不同需求，屬差異化行銷而非無差異化行銷，(A) 錯誤。\n3. 各車款皆以 Gogoro 為主品牌延伸命名，屬家族（統一）品牌方式，非個別品牌，(C) 錯誤。\n4. 騎乘功能屬產品的基本（核心）產品層次；潛在產品層次指未來可能改良發展的型態，(D) 錯誤。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-12",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-formats",
+   "topicTags": [
+    "ba-prof-1:shangai-formats:merchandise-and-retail-formats"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-D-a",
+    "商管-專-商概-F-c"
+   ],
+   "stemMd": "東東韓式燒肉吃到飽品牌採直營連鎖經營，自高雄起家，並於台中及台北開設分店。該品牌以韓國街邊風的店面裝潢，並根據不同用餐時段提供三種不同價位，且以火烤兩吃多種肉品與海鮮的經營方式，來滿足消費者多元化的飲食需求。關於此連鎖品牌的敘述，下列何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "為複合式經營的新興業態",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "分店營業利潤 100 % 需歸屬於總部",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "該品牌訂價方式屬於差別訂價法",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "東東韓式燒肉吃到飽是以業種命名",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 複合式經營指同一門市結合兩種以上業態或商品類別共同經營。\n\n1. 東東韓式燒肉為單一餐飲業態（燒肉吃到飽），並未結合兩種以上業態經營，非複合式經營——(A) 敘述錯誤，故選 (A)。\n2. 直營連鎖門市由總部全額投資與經營，分店利潤全數歸屬總部，(B) 正確。\n3. 依不同用餐時段訂定不同價位，屬差別訂價法，(C) 正確。\n4. 品牌名稱以經營的商品種類（韓式燒肉）命名，屬以業種命名，(D) 正確。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-13",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-marketing",
+   "topicTags": [
+    "ba-prof-1:shangai-marketing:marketing-mix"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-F-c"
+   ],
+   "stemMd": "精彩公司生產造型環保杯的固定成本為 50 萬元，每單位變動成本為 20 元，預期目標報酬率為 30 %，預期銷售量 5,000 個，則每個杯子訂價應為多少錢才能達到損益平衡？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "120 元",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "130 元",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "150 元",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "180 元",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 損益兩平點訂價＝（固定成本＋變動成本總額）÷ 預期銷售量。\n\n1. 總成本＝固定成本＋變動成本總額＝500,000＋20×5,000＝600,000 元。\n2. 損益平衡訂價＝600,000÷5,000＝120 元，此時收入恰等於總成本。\n3. 題幹問「達到損益平衡」，30% 目標報酬率為干擾資訊（那是目標利潤訂價的參數），故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-14",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-marketing",
+   "topicTags": [
+    "ba-prof-1:shangai-marketing:marketing-mix"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-F-c"
+   ],
+   "stemMd": "某手機品牌針對不同需求之客群，先推出功能強、價格高、外觀設計感十足之高階手機產品，之後再推出功能普通、價格較低的中階手機產品。關於此手機品牌的行銷策略，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "此手機品牌採無差異化行銷策略",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "手機產品屬於工業品中的選購品",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "將高階手機拓展至中階手機屬於產品線長度策略",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "手機品牌與外觀設計是屬於產品的基本產品層次",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 產品整體概念的層次：基本（核心）產品、有形產品、附屬（增值）產品與潛在產品。\n\n1. 品牌名稱與外觀設計屬產品的有形部分，是消費者辨識產品的基本憑藉，於本題選項脈絡中歸屬基本產品層次的呈現，(D) 正確。\n2. 業者針對不同客群推出不同機型，屬差異化行銷，非無差異化行銷，(A) 錯誤。\n3. 手機為消費品中的選購品（消費者會比較功能與價格），非工業品，(B) 錯誤。\n4. 高階拓展至中階是在既有產品線內新增價格帶項目，屬產品線的延伸（深度/檔次）策略運用；(C) 將其直接稱為「產品線長度策略」與教材分類不符。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-15",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-hrm",
+   "topicTags": [
+    "ba-prof-1:shangai-hrm:hrm-and-planning"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-G-a"
+   ],
+   "stemMd": "毛寶貝寵物美容公司徵才公告的部分內容如表 ( 一 ) ，下列何者正確？\n\n| 項目 | 內容 |\n|---|---|\n| 工作職稱 | 寵物美容師 |\n| 工作內容 | 寵物造型設計、寵物身體清潔與修整 |\n| 工作地點 | 台中市西屯區 |\n| 教育程度 | 不拘 |\n| 工作經驗 | 五年以上相關工作經驗 |\n| 相關證照 | 通過 KCT 台灣畜犬協會 B 級考試以上 |\n| 其他條件 | 1. 需喜愛毛孩，本身有寵物飼養經驗者佳 2. 具有獨立進行寵物美容，且能完成大美容以上經驗者優先考慮 |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "「寵物造型設計」屬於工作分析中的工作規範",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "「教育程度不拘」屬於工作分析中的工作規範",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "「五年以上相關工作經驗」屬於工作分析中的工作說明書",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "「通過 KCT 台灣畜犬協會 B 級考試以上」屬於工作分析中的工作說明書",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 工作分析產出：工作說明書（工作內容、職責、地點等「事」的描述）與工作規範（擔任該工作者的資格條件「人」的要求）。\n\n1. 「教育程度不拘」是對應徵者的資格條件要求，屬工作規範，(B) 正確。\n2. 「寵物造型設計」描述的是工作內容，屬工作說明書，(A) 錯誤。\n3. 「五年以上相關工作經驗」與「通過 KCT 證照考試」都是對人的資格要求，屬工作規範，(C)(D) 錯誤。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-16",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-hrm",
+   "topicTags": [
+    "ba-prof-1:shangai-hrm:appraisal-and-labor-laws"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-G-f"
+   ],
+   "stemMd": "下列哪一個情境符合我國《勞動基準法》的規範？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "美好美超商近來人手不足，規定員工本週排班七天",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "小明弄壞公司設備，公司扣留小明下個月薪資作為賠償",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "公司年底業務量大增，林小姐已連續兩個月都加班 45 小時",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "速利物流公司規定男性物流員起薪較女性物流員多 2000 元",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 《勞動基準法》工時、工資與性別平等的規範要點。\n\n1. 勞基法延長工時上限為每月 46 小時，林小姐每月加班 45 小時未超過上限，符合規範，(C) 正確。\n2. 每七日中應有一日作為例假（休息日安排亦有規範），排班七天未給例假違法，(A) 錯誤。\n3. 工資應全額直接給付，雇主不得預扣工資作為違約金或賠償費用，(B) 錯誤。\n4. 男女同工不同酬違反《性別工作平等法》的性別歧視禁止規定，(D) 錯誤。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-17",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-hrm",
+   "topicTags": [
+    "ba-prof-1:shangai-hrm:appraisal-and-labor-laws"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-G-e"
+   ],
+   "stemMd": "員工工作表現與企業營運績效息息相關，為了公平公正考核員工的績效表現，下列何者作法較不適當？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "提醒主管注意月暈效果的影響",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "採 360 度績效評估法，從多種來源評估",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "將員工平時重要表現記錄下來，評估優劣",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "將五等級評分改為三等級，增加更多彈性",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 績效評估的偏差（月暈效果、寬大化等）與公平評估作法。\n\n1. 減少評估等級（五改三）會降低評鑑的區辨力，讓表現不同的員工難以被區分，並非增加彈性——較不適當，故選 (D)。\n2. 提醒主管避免月暈效果（以單一印象推論整體表現）可減少偏差，(A) 適當。\n3. 360 度評估從主管、同事、部屬與顧客等多來源收集評價，較為公正，(B) 適當。\n4. 平時記錄重要表現（重要事件法）能以事實為依據評估，(C) 適當。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-18",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-law",
+   "topicTags": [
+    "ba-prof-1:shangai-law:business-regulations"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-I-a"
+   ],
+   "stemMd": "關於商業法律，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "根據消費者保護法，直播拍賣應提供消費者 10 天的鑑賞期",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "不肖廠商將 LINE 的官方貼圖印製在書包上，恐侵犯商標權",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "歌迷用臉書直播 Jolin 演唱會，恐侵犯主辦單位的著作人格權",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "智慧型手機觸控面板的操控方法可申請發明專利，期限為 20 年",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 智慧財產權與消費者保護法規的對應。\n\n1. 操控方法屬方法發明，可依《專利法》申請發明專利，發明專利權期限為 20 年，(D) 正確。\n2. 網路（郵購）買賣的鑑賞期為 7 天而非 10 天，(A) 錯誤。\n3. LINE 官方貼圖是著作（美術/圖像著作），擅自重製於商品上侵犯的是著作權（重製權），非商標權，(B) 錯誤。\n4. 直播演唱會侵犯的是演出內容的著作權（公開傳輸權）議題，著作人格權保護的是姓名表示與同一性等人格利益，(C) 錯誤。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-19-s1",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 19,
+   "groupId": "ba-prof-1-112-g19",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-finance",
+   "topicTags": [
+    "ba-prof-1:shangai-finance:fm-and-statements"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-H-a",
+    "商管-專-商概-H-d"
+   ],
+   "stemMd": "關於王鼎餐飲集團的財務管理，下列敘述何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "企業的經營風險包括營運風險與財務風險",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "企業籌措短期資金可發行融資性商業本票",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "發行公司債是屬於內部資金長期籌資範疇",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "通常完成財務預測後，才會進行預算編制",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 企業資金來源分內部資金（保留盈餘等）與外部資金（借款、發行證券等）。\n\n1. 發行公司債是向外部投資人籌集長期資金，屬外部資金的長期籌資範疇，非內部資金——(C) 敘述錯誤，故選 (C)。\n2. 經營風險由營運風險與財務風險構成，(A) 正確。\n3. 融資性商業本票是貨幣市場的短期籌資工具，(B) 正確。\n4. 財務規劃程序通常先財務預測、後預算編制，(D) 正確。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-20-s2",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 20,
+   "groupId": "ba-prof-1-112-g19",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-finance",
+   "topicTags": [
+    "ba-prof-1:shangai-finance:fm-and-statements"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-H-b"
+   ],
+   "stemMd": "依據上述四種品牌連鎖餐廳的財務比率指標，如果分別以 ① 財務結構分析、② 經營能力分析之角度，依序為哪兩種品牌的營運績效較佳？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① 甲品牌、② 乙品牌",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① 乙品牌、② 丙品牌",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "① 丙品牌、② 丁品牌",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "① 丁品牌、② 甲品牌",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 財務結構以權益比率（自有資金比重）衡量，經營能力以週轉率衡量。\n\n1. ① 財務結構：權益比率丁品牌 0.80 最高，自有資金比重最大、財務結構最穩健。\n2. ② 經營能力：應收帳款週轉率甲品牌 10 次最高，收帳效率最佳。\n3. 依序為丁品牌、甲品牌，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-21-s3",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 21,
+   "groupId": "ba-prof-1-112-g19",
+   "groupOrder": 3,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-modernization",
+   "topicTags": [
+    "ba-prof-1:shangai-modernization:modernization"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-C-a",
+    "商管-專-商概-D-b"
+   ],
+   "stemMd": "業者 ① 透過社群媒體建立官方帳號，消費者可直接下單訂購商品、② 避免進口肉類來源疑慮，特別標示產地與成分、③ 手機掃描二維條碼 ( QR Code ) 點餐，以降低人員感染風險，也能減少作業成本。上述關於業者的「銷售方式」與「商業現代化內容」，依序何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① 直效行銷、② 落實消費權益、③ 提升商業技術",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① 直效行銷、② 提升服務品質、③ 改善商業環境",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "① 展示銷售、② 提升服務品質、③ 改善商業環境",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "① 展示銷售、② 落實消費權益、③ 提升商業技術",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 無店鋪銷售方式與商業現代化的內容分類。\n\n1. ① 透過社群媒體官方帳號讓消費者直接下單，屬媒體對消費者直接推廣成交的直效行銷。\n2. ② 主動標示產地與成分，讓消費者知悉商品資訊，屬落實消費權益（消費者知悉權）。\n3. ③ 以 QR Code 點餐替代人工點餐，屬資訊技術的應用，為提升商業技術。\n4. 依序為直效行銷、落實消費權益、提升商業技術，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-22-s1",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 22,
+   "groupId": "ba-prof-1-112-g22",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-ecommerce",
+   "topicTags": [
+    "ba-prof-1:shugai-ecommerce:ec-models"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-F-b",
+    "商管-專-商概-C-b"
+   ],
+   "stemMd": "依據上述案例之 ① 電子商務類型、② 產銷履歷策略，依序應屬於下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① B 2 C、② 物流智慧化",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① B 2 C、② 通路結構整合化",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "① O 2 O、② 物流智慧化",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "① O 2 O、② 通路結構整合化",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** O2O（Online to Offline）結合線上預約與線下服務；產銷履歷將通路各環節資訊整合透明化。\n\n1. ① 顧客於線上訂位系統預約、再到實體餐廳消費，線上導流至線下服務，屬 O2O（企業對消費者的線下服務，非單純線上成交的 B2C）。\n2. ② 產銷履歷要求供應商將食材來源與生產資訊完整記錄於雲端、讓產銷流程透明化，屬通路各環節的整合與透明——通路結構整合化。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-23-s2",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 23,
+   "groupId": "ba-prof-1-112-g22",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-law",
+   "topicTags": [
+    "ba-prof-1:shangai-law:business-regulations"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-I-a",
+    "商管-專-商概-B-c"
+   ],
+   "stemMd": "上述供應商 ① 包裝應標註營養標示，是受到何種法律之規範？② 為其產品投保的產品責任險，是屬於何種保險之範疇？依序何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① 商品標示法、② 財產保險",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① 商品標示法、② 人身保險",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "① 食品安全衛生管理法、② 財產保險",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "① 食品安全衛生管理法、② 人身保險",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 食品營養標示與責任保險歸類。\n\n1. ① 食品的營養標示依《食品安全衛生管理法》規範（食品類包裝標示）；商品標示法適用一般商品的基本標示，食品營養標示屬食安法的特別規範。\n2. ② 產品責任險承保企業因產品瑕疵對消費者造成損害時的賠償責任，屬產物（財產）保險的責任保險範疇，非以人的身體為標的的人身保險。\n3. 故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-24-s3",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 24,
+   "groupId": "ba-prof-1-112-g22",
+   "groupOrder": 3,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shangai-finance",
+   "topicTags": [
+    "ba-prof-1:shangai-finance:working-assets"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-商概-H-c"
+   ],
+   "stemMd": "依據 ABC 存貨控制法，關於此業者的存貨管理敘述，下列何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "乙類存貨數量適中，存貨價值中等",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲類存貨價值最高，需實行 C 類管理",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙類存貨數量最多，通常採寬鬆盤點",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "乙類存貨數量占 25 %，存貨價值占 25 %",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** ABC 存貨控制法：A 類（價值高、數量少）嚴格管理，B 類次之，C 類（價值低、數量多）寬鬆管理。\n\n1. 甲類（高級牛肉）存貨價值占 65% 最高，但僅占數量 10%，應實行嚴格的 A 類管理；「需實行 C 類管理」敘述錯誤，故選 (B)。\n2. 乙類數量 25%（10→35）、價值 25%（65→90），數量與價值均居中，(A)(D) 正確。\n3. 丙類（調味佐醬）數量占 65% 最多、價值僅占 10%，通常採寬鬆盤點與較簡化管理，(C) 正確。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-25-s4",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 25,
+   "groupId": "ba-prof-1-112-g22",
+   "groupOrder": 4,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-ecommerce",
+   "topicTags": [
+    "ba-prof-1:shugai-ecommerce:ec-understanding"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-F-a"
+   ],
+   "stemMd": "關於金流與行動支付之敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "電子票證具有儲值、付款、以及轉帳功能",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "使用第三方支付可使消費者提早收到商品",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "可用行動支付等方式付款，是便利性的考量",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "選擇支付工具時，儲值性是首要的考量因素",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 電子票證與電子支付帳戶的功能範圍不同。\n\n1. 電子票證（如悠遊卡）的功能為儲值與付款，「轉帳」屬電子支付帳戶（電子支付機構）的業務範疇，非電子票證的功能——(A) 錯誤。\n2. 第三方支付提供買賣雙方間的擔保機制，影響的是付款流程的安全性，不會使物流變快，消費者不會因此提早收到商品——(B) 錯誤。\n3. 案例中消費者可用現金、信用卡或行動支付付款，即提供便利的付款選擇——(C) 正確。\n4. 選擇支付工具時以安全性與便利性為主要考量，儲值性非首要因素——(D) 錯誤。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-26",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 26,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-basics",
+   "topicTags": [
+    "ba-prof-1:shugai-basics:digital-data-representation"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-A-b"
+   ],
+   "stemMd": "已知英文字母 I 的 ASCII 值為十六進制 49，則 ASCII 值為十六進制 50 的英文字母為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "J",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "L",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "N",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "P",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** ASCII 編碼：大寫字母 A～Z 依序遞增；十六進制 50 即十進制 80。\n\n1. 題目問「ASCII 值為十六進制 50」的字母，十六進制 50 換算十進制為 5×16＋0＝80。\n2. ASCII 80（0x50）對應大寫字母 P（A＝65＝0x41，P＝65＋15＝80）。\n3. 十六進制 49（0x49＝73）是字母 I，其後依序為 J（0x4A）、K、L…但 0x50 需再數 7 位，即 P。\n4. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-27",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 27,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-platform",
+   "topicTags": [
+    "ba-prof-1:shugai-platform:architecture-and-operation"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-B-a",
+    "商管-專-數概-B-b"
+   ],
+   "stemMd": "程序或稱行程 ( process ) 是作業系統裡正在處理中的程式，它具有多種狀態。下列哪一種程序狀態是正等著被分配 CPU 時間來執行程式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "等待 ( waiting )",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "執行 ( running )",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "新建 ( new )",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "就緒 ( ready )",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 程序狀態：新建、就緒、執行、等待、終止。\n\n1. 就緒（ready）狀態：程序已具備執行條件，正排入佇列等著被分配 CPU 時間。\n2. 執行（running）＝已取得 CPU 正在執行；等待（waiting）＝因 I/O 等事件而暫停；新建（new）＝程序剛被建立尚未排入就緒佇列。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-28",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 28,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-platform",
+   "topicTags": [
+    "ba-prof-1:shugai-platform:architecture-and-operation"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-B-a"
+   ],
+   "stemMd": "關於個人電腦 CPU 的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "指令暫存器可用來存放下一個要執行的指令位址",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "多核心 CPU 比單核心 CPU 較易支援平行處理",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "快取記憶體通常分 L1、L2、L3，其中 L2、L3 內建於 CPU 之中",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "CPU 的運作中一個機器週期包括擷取、編碼、執行、儲存四個主要步驟",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** CPU 組成：暫存器、快取記憶體與指令週期。\n\n1. 多核心 CPU 在同一晶片內含多個運算核心，能同時處理多個執行緒，較易支援平行處理，(B) 正確。\n2. 存放「下一個要執行的指令位址」的是程式計數器（PC）；指令暫存器（IR）存放的是目前取得的指令，(A) 錯誤。\n3. L1、L2 通常內建於 CPU，L3 在部分設計中與多核心共享或位於晶片外，一概稱「L2、L3 內建」不當，(C) 錯誤。\n4. 一個機器週期由擷取與執行等步驟構成；「擷取、編碼、執行、儲存」為指令週期的完整階段描述，與機器週期定義不符，(D) 錯誤。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-29",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 29,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-software",
+   "topicTags": [
+    "ba-prof-1:shugai-software:common-software"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-C-a"
+   ],
+   "stemMd": "個人電腦使用 Windows 作業系統，使用一段時間後儲存大檔案的效率漸漸變差，為改善效率，適合針對原磁碟機做下列何種合理的處理？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "磁碟清理",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "重組並最佳化磁碟機",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "磁碟檢查錯誤",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "修復磁碟機",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 磁碟維護工具的功能差異。\n\n1. 檔案長期增刪會造成磁碟碎片化（同一檔案分散於不連續磁區），讀寫大檔案時磁頭來回移動使效率變差。\n2. 「重組並最佳化磁碟機」可將碎片檔案重新排列為連續磁區，改善大檔案存取效率，故選 (B)。\n3. 磁碟清理刪除暫存檔釋放空間、檢查錯誤與修復磁碟機針對檔案系統錯誤，皆非碎片化問題的對症工具。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-30",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 30,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-software",
+   "topicTags": [
+    "ba-prof-1:shugai-software:mobile-apps-and-ip"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-C-c"
+   ],
+   "stemMd": "關於自由軟體的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "受著作權保護且一定都是免費的",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Keynote 屬於自由軟體性質的簡報軟體",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Calc 屬於自由軟體性質的電子試算表軟體",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "PaintShop Pro 屬於自由軟體性質的影像處理軟體",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 自由軟體（Free Software）主張使用、研究、修改與再散布的自由，與是否免費無關。\n\n1. LibreOffice 中的 Calc 為電子試算表軟體，LibreOffice 採開放原始碼授權，屬自由軟體性質，(C) 正確。\n2. 自由軟體強調的是「自由」而非「免費」，且自由軟體仍受著作權（授權條款）保護，(A) 錯誤。\n3. Keynote 為 Apple 專有軟體、PaintShop Pro 為商業軟體，皆非自由軟體，(B)(D) 錯誤。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-31",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 31,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-network-principles",
+   "topicTags": [
+    "ba-prof-1:shugai-network-principles:ip-address-domain"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-D-d"
+   ],
+   "stemMd": "關於 IPv 6 的敘述，下列何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "其位址長度是 IPv 4 的 4 倍",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "2001：288：4200：：24 符合 IPv 6 位址格式",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "單一網卡介面可同時設定 IPv 4 及 IPv 6 位址",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "2001：288：4200：：24 此 IPv 6 位址符合以十進制表示方式",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** IPv6 位址為 128 位元，以八組十六進制數表示，可用「::」縮寫連續為 0 的組。\n\n1. IPv6 位址長度 128 位元，IPv4 為 32 位元，恰為 4 倍，(A) 正確。\n2. 2001:288:4200::24 使用「::」省略連續 0 組，符合 IPv6 格式，(B) 正確。\n3. 網卡可採雙堆疊（dual stack）同時設定 IPv4 與 IPv6 位址，(C) 正確。\n4. IPv6 以「十六進制」表示，非十進制——(D) 敘述錯誤，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-32",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 32,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-network-principles",
+   "topicTags": [
+    "ba-prof-1:shugai-network-principles:ip-address-domain"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-D-d"
+   ],
+   "stemMd": "某公司申請了一個 IPv 4 的 IP 位址範圍為 201.201.201.0 至 201.201.201.255 ，該公司考量網路管理擬規劃成 2 個子網路，則其子網路遮罩應為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "255.255.254.0",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "255.255.255.0",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "255.255.255.127",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "255.255.255.128",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 子網路切分＝向主機位元借用位元；切 2 個子網路需借 1 位元（2^1＝2）。\n\n1. 201.201.201.0～255 為一個 C 級網段（/24，遮罩 255.255.255.0）。\n2. 切成 2 個子網路須自第 4 組借用最高 1 位元：/25，遮罩第 4 組為 128（10000000）。\n3. 遮罩 255.255.255.128 切出 2 個各 126 個可用位址的子網路（0～127 與 128～255），且遮罩位元須連續為 1，(C) 的 127 不符合規則。\n4. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-33",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 33,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-web-services",
+   "topicTags": [
+    "ba-prof-1:shugai-web-services:iot-and-applications"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-E-b"
+   ],
+   "stemMd": "關於區塊鏈 ( blockchain ) 的敘述，下列何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "使用到密碼學與網路科技",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "是一種分散式的共享帳簿",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "需有一個中心化的機構來處理交易",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "具完整性且無法竄改交易紀錄",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 區塊鏈的核心特性：去中心化、分散式帳本、雜湊鏈結構。\n\n1. 區塊鏈以密碼學（雜湊、數位簽章）與網路技術，將交易紀錄分散儲存於所有節點，屬分散式共享帳簿，(A)(B) 正確。\n2. 區塊間以雜湊值鏈結，任何紀錄遭竄改都會使後續雜湊不符，具完整性與不可竄改性，(D) 正確。\n3. 區塊鏈的特點正是「去中心化」——交易由分散的節點共同驗證，不需單一中心化機構處理，(C) 敘述錯誤，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-34",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 34,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-web-services",
+   "topicTags": [
+    "ba-prof-1:shugai-web-services:network-services"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-E-a"
+   ],
+   "stemMd": "關於檔案傳輸的敘述，下列何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "FTP 與 P 2 P 兩種方式均可分享檔案",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "BitComet 為 P 2 P 用戶端常用的軟體之一",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "FileZilla 為 FTP 用戶端常用的軟體之一",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "用主從式架構來分享檔案之一的方式包含 P 2 P",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 檔案傳輸架構：主從式（FTP）與點對點（P2P）。\n\n1. FTP 以主從式架構由伺服器提供檔案下載上傳，P2P 則由各節點互為服務端與客戶端直接交換檔案，兩者皆可分享檔案，(A) 正確。\n2. BitComet 是常見 P2P 用戶端、FileZilla 是常見 FTP 用戶端，(B)(C) 正確。\n3. P2P 是點對點架構，不依賴中央伺服器，不屬於主從式架構——(D) 敘述錯誤，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-35",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 35,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-ecommerce",
+   "topicTags": [
+    "ba-prof-1:shugai-ecommerce:ec-models"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-F-b"
+   ],
+   "stemMd": "政府使用網路系統辦理公共工程招標的服務，廠商透過網際網路參與招標，為哪一種電子商務模式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "G 2 B",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "G 2 C",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "C 2 G",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "B 2 G",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 電子商務模式依交易雙方身分區分（G＝政府、B＝企業、C＝消費者）。\n\n1. 政府透過網路系統對「企業廠商」辦理招標，交易由政府端提供服務給企業，屬 G2B（Government to Business）。\n2. G2C 為政府對一般民眾的服務（如報稅）；C2G 為民眾繳稅申報；B2G 為企業對政府的供應關係，皆與「政府招標、廠商投標」的方向不符。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-36",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 36,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-ecommerce",
+   "topicTags": [
+    "ba-prof-1:shugai-ecommerce:security-and-development"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-F-c"
+   ],
+   "stemMd": "關於加解密技術的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "數位簽章僅達到不可否認性與資料來源辨識性",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "數位簽章除利用對稱式加密法，亦可利用公開金鑰加密法實現",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "公開金鑰加密法傳送方利用接收方的公鑰將明文加密，接收方收到密文後使用接收方私鑰可解密",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "公開金鑰加密法傳送方利用自己的私鑰將明文做數位簽章，接收方收到簽章後使用自己的公鑰可解開簽章",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** 公開金鑰加密的「加密用公鑰、解密用私鑰」與數位簽章的「簽章用私鑰、驗證用公鑰」。\n\n1. 加密方向：傳送方以接收方的公鑰加密，僅接收方的私鑰能解密，(C) 正確。\n2. 數位簽章除不可否認性與來源辨識外，因常搭配雜湊函數，亦可達到完整性，「僅」字不當，(A) 錯誤。\n3. 數位簽章基於非對稱（公開金鑰）加密體系實現，非對稱式加密不具備簽章機制所需的公私鑰配對，(B) 錯誤。\n4. (D) 前半正確（私鑰簽章），但接收方應使用「傳送方的公鑰」驗證簽章，而非接收方自己的公鑰，錯誤。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-37",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 37,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shugai-software",
+   "topicTags": [
+    "ba-prof-1:shugai-software:mobile-apps-and-ip"
+   ],
+   "tcteLearningCodes": [
+    "商管-專-數概-C-c"
+   ],
+   "stemMd": "某學會設計了活動的圖示，預計授權給相關團體的推廣活動加以使用，但要求此活動圖示須標示該學會的作者姓名，可加入自己的元素但必須沿用原授權條款提供分享及不能用在商業用途。依創用授權條款，其 CC 授權標章為圖 ( 二 ) 中的何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "乙",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丁",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 創用 CC 授權標章要素：BY（姓名標示）、NC（非商業性）、ND（禁止改作）、SA（相同方式分享）。\n\n1. 條件拆解：須標示作者姓名＝BY；不能用在商業用途＝NC；可加入自己的元素＝允許改作（非 ND）；必須沿用原授權條款分享＝SA。\n2. 組合為 BY-NC-SA，對應圖 ( 二 ) 中的標章「甲」。\n3. 乙＝BY-ND（禁止改作）、丙＝BY-NC-ND、丁＝BY-SA，皆與題意不符。故選 (A)。",
+   "images": [
+    {
+     "id": "ba-prof-1-112-37-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/ba-prof-1/112/ba-prof-1-112-37-fig1.webp",
+     "sha256": "9cc560a5ac0dbe90979164a980aae28dc743032133f6e985cfc19809f0b7c4d7",
+     "width": 1758,
+     "height": 275,
+     "caption": "圖(二)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-38",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 38,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-documents",
+   "topicTags": [
+    "ba-prof-1:shuying-documents:software-basics"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-A-a"
+   ],
+   "stemMd": "使用 Word 編輯專題報告包含封面、目錄、圖表目錄及本文等，有關頁碼的數字格式設定如下：封面頁沒有頁碼、目錄為羅馬數字（例如： I、II ）、圖表目錄為英文大寫（例如： A、B ）及本文為阿拉伯數字（例如： 1、2 ），要完成上述要求，分隔設定可使用下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "分頁符號",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "分節符號",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "文字換行分隔符號",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "分欄符號",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** Word 的頁碼格式以「節（section）」為設定單位。\n\n1. 分節符號可將文件切分為多個節，每一節可各自設定頁碼格式（無頁碼、羅馬數字、英文字母、阿拉伯數字）與起始值。\n2. 分頁符號僅換頁、分欄符號僅切分欄位、換行符號僅分行，皆無法讓各區段使用不同的頁碼格式。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-39",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 39,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-documents",
+   "topicTags": [
+    "ba-prof-1:shuying-documents:layout-and-conversion"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-A-b"
+   ],
+   "stemMd": "使用 Word 編輯時，在圖 ( 三 ) 左邊段落裡日期為阿拉伯數字欲改為右邊段落的形式，須使用下列哪一項相關功能達到此目的？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "直書",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "橫向文字",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "橫書",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "垂直文字",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** Word 直書段落中數字的顯示方向控制。\n\n1. 直書段落的阿拉伯數字預設會隨行方向旋轉（如圖左，數字呈橫躺方向）。\n2. 「橫向文字」功能可讓直書段落中連續的阿拉伯數字以直立方向呈現（如圖右），使日期閱讀順暢。\n3. 直書／橫書是整個段落的排版方向切換，無法單獨控制數字方向；垂直文字為文字方向的另一設定，非本題數字直立效果。故選 (B)。",
+   "images": [
+    {
+     "id": "ba-prof-1-112-39-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/ba-prof-1/112/ba-prof-1-112-39-fig1.webp",
+     "sha256": "8cbb11888381f0aca8bf1b1d84c4c345b1820a42c4af433bb96ab501e195f5d5",
+     "width": 512,
+     "height": 533,
+     "caption": "圖(三)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-40",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 40,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-presentation",
+   "topicTags": [
+    "ba-prof-1:shuying-presentation:software-operation"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-B-a"
+   ],
+   "stemMd": "使用 PowerPoint 編輯簡報時，封面頁不出現頁碼、內頁要有頁碼且從 1 開始，相關設定處理除了在頁首頁尾交談窗勾選「標題投影片中不顯示」，還須配合下列何者設定投影片編號起始值為 0 方可達成？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "在「常用」頁籤的「版面配置」",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "在頁首頁尾交談窗",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "投影片大小交談窗",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "在投影片母片中的版面配置",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** PowerPoint 投影片編號起始值的設定位置。\n\n1. 投影片編號起始值設定於「設計」頁籤的「投影片大小 → 自訂投影片大小」交談窗，可將「編號起始值」設為 0。\n2. 起始值 0 搭配「標題投影片中不顯示」：封面（第 1 張＝編號 0）不顯示頁碼，第二張（編號 1）起顯示，內頁頁碼即從 1 開始。\n3. 版面配置、頁首頁尾交談窗與母片皆無編號起始值設定。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-41",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 41,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-spreadsheet",
+   "topicTags": [
+    "ba-prof-1:shuying-spreadsheet:operations-and-functions"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-C-a"
+   ],
+   "stemMd": "在電子試算表 Excel 中，A2、B1、B2、B3 及 C2 儲存格的內存值如圖 ( 四 ) 所示，下列敘述何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "A5 儲存格輸入＝ SUM ( B1：B3, A2： C2 ) 後出現的值為 5",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "B5 儲存格輸入＝ A2 & B2 後出現的值為 0.20.5",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "將 B2 儲存格格式設為百分比類別，則該儲存格顯示為 50 %",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "C5 儲存格輸入＝ MAX ( B1：B3, A2： C2 ) 後出現的值為 50",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** Excel 函數 SUM、MAX、文字串接運算子 & 與百分比格式。\n\n1. 依圖 ( 四 )：B1＝1、B3＝2、A2＝0.2、B2＝0.5、C2＝0.8。SUM(B1:B3, A2:C2)＝1＋0.5＋2＋0.2＋0.5＋0.8＝5，(A) 正確。\n2. & 為文字串接運算子，A2&B2 將兩值轉為字串連接得「0.20.5」，(B) 正確。\n3. B2＝0.5，設為百分比類別後顯示 50%，(C) 正確。\n4. MAX(B1:B3, A2:C2) 取範圍內最大值＝2，非 50——(D) 敘述錯誤，故選 (D)。",
+   "images": [
+    {
+     "id": "ba-prof-1-112-41-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/ba-prof-1/112/ba-prof-1-112-41-fig1.webp",
+     "sha256": "0f73efdb80ba35c867dbf0935062ae95c53ceb09e4884fe040a2fe41a7809b78",
+     "width": 853,
+     "height": 491,
+     "caption": "圖(四)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-42",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 42,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-spreadsheet",
+   "topicTags": [
+    "ba-prof-1:shuying-spreadsheet:operations-and-functions"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-C-a"
+   ],
+   "stemMd": "在電子試算表 Excel 中，如圖 ( 五 ) ，B7 儲存格內容為＝ VLOOKUP ( 3,$A$2：$D$5,4)，則其運算後 B7 儲存格值為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "臺灣",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "德國",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "細胞培養",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "雞胚胎蛋",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** VLOOKUP(查詢值, 查詢範圍, 回傳欄序)：於範圍第一欄尋找查詢值，回傳同列第 N 欄內容。\n\n1. 查詢值 3 在範圍 A2:D5 的第一欄（A 欄「號碼」）中對應第 4 列（號碼 3）。\n2. 第 4 參數為 4，回傳該列範圍中的第 4 欄（D 欄「培養方式」）＝「細胞培養」。\n3. 故選 (C)。",
+   "images": [
+    {
+     "id": "ba-prof-1-112-42-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/ba-prof-1/112/ba-prof-1-112-42-fig1.webp",
+     "sha256": "e614aee3a14f2bc10ec8b643d392569ae279a4d42fbdf1dbdbcaeb702e7999ab",
+     "width": 1170,
+     "height": 587,
+     "caption": "圖(五)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-43",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 43,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-cloud",
+   "topicTags": [
+    "ba-prof-1:shuying-cloud:accounts-storage-calendar-forms"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-D-a"
+   ],
+   "stemMd": "下列哪一項的主要服務不屬於雲端儲存服務？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "OneDrive",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Google 雲端硬碟",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "iCloud",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Azure",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "**關鍵觀念：** 雲端服務類型：檔案儲存同步服務與雲端運算平台的區分。\n\n1. OneDrive（微軟）、Google 雲端硬碟與 iCloud（蘋果）皆以線上檔案儲存、同步與分享為主要服務，屬雲端儲存服務。\n2. Azure 為微軟的雲端運算平台，主要提供虛擬機器、資料庫與應用程式部署等 IaaS/PaaS 服務，並非以檔案儲存同步為主要服務。\n3. 故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-44",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 44,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-image",
+   "topicTags": [
+    "ba-prof-1:shuying-image:color-and-formats"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-E-a"
+   ],
+   "stemMd": "某一廠牌 14 吋螢幕，解析度設定為 1920 × 1080，捕捉全螢幕畫面並存成全彩 RGB 點陣圖，其檔案大小為何 ( 四捨五入小數點 2 位 ) ？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "1.98 MBytes",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "5.93 MBytes",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "27.72 MBytes",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "83.02 MBytes",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 點陣圖檔案大小＝寬×高×每像素位元組數；全彩（RGB）每像素 24 位元＝3 位元組。\n\n1. 像素數＝1920×1080＝2,073,600 像素。\n2. 檔案大小＝2,073,600×3 bytes＝6,220,800 bytes。\n3. 換算 MB：6,220,800÷1,048,576≈5.93 MBytes，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-45",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 45,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-image",
+   "topicTags": [
+    "ba-prof-1:shuying-image:editing-and-output"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-E-d"
+   ],
+   "stemMd": "列印輸出解析度的單位是 dpi ( dot per inch ) ，表示每英吋包含的印刷點數。有一張未經壓縮全彩影像點陣圖檔的大小為 300 KBytes，若設定列印輸出解析度為 200 dpi，則該圖檔的列印尺寸為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "2 英吋× 1.25 英吋",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "2 英吋× 1.5 英吋",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "2.25 英吋× 1.25 英吋",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "2.25 英吋× 1.5 英吋",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** 列印尺寸（英吋）＝影像像素數 ÷ dpi；全彩每像素 3 bytes。\n\n1. 影像總位元組＝300 KB×1024＝307,200 bytes，像素數＝307,200÷3＝102,400 像素。\n2. 影像尺寸 400×250 像素（400×250＝102,400）。\n3. 列印尺寸＝400÷200＝2 英吋、250÷200＝1.25 英吋，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-46",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 46,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-web",
+   "topicTags": [
+    "ba-prof-1:shuying-web:design-and-site-management"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-F-b"
+   ],
+   "stemMd": "某網頁呈現照片 dpi ( dot per inch ) 的資訊，該網頁採用標籤 <table>、<tr>、<td> 設計一個表格來呈現照片的相對大小，部分網頁 HTML 語法如圖 ( 六 ) ，標籤未敘明的參數如 align 均採用預設值 ( default ) 。圖中網頁 HTML 語法，在瀏覽器上的顯示結果為何？\n\n```html\n<table border=\"1\">\n <tr>\n  <td><img src=\"image01.JPG\"></td>\n  <td><img src=\"image02.JPG\"></td>\n  <td><img src=\"image03.JPG\"></td>\n </tr>\n <tr>\n  <td>100dpi\n  <br> (100x50)</td>\n  <td>200dpi\n  <br> (200x100)</td>\n  <td>300dpi\n  <br> (300x150)</td>\n </tr>\n</table>\n```",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "顯示結果 ( 一 )",
+     "images": [
+      {
+       "id": "ba-prof-1-112-46-opt-a",
+       "role": "option",
+       "optionKey": "A",
+       "path": "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-a.webp",
+       "sha256": "a9340fd52115dd21c78cadd7e9b7f3c4db898117651f9a8f209885eec1c198b4",
+       "width": 1141,
+       "height": 416,
+       "caption": null,
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "textMd": "顯示結果 ( 二 )",
+     "images": [
+      {
+       "id": "ba-prof-1-112-46-opt-b",
+       "role": "option",
+       "optionKey": "B",
+       "path": "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-b.webp",
+       "sha256": "a5f9b39343522ac7af2baad851eb6a3b5b1b9a628c667b7c63b7e0b9c0f6e304",
+       "width": 1142,
+       "height": 415,
+       "caption": null,
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "textMd": "顯示結果 ( 三 )",
+     "images": [
+      {
+       "id": "ba-prof-1-112-46-opt-c",
+       "role": "option",
+       "optionKey": "C",
+       "path": "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-c.webp",
+       "sha256": "395684d664dc77dfeb005a40ad0dbeb582525f58434ff0390982a99cf4599843",
+       "width": 720,
+       "height": 634,
+       "caption": null,
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "textMd": "顯示結果 ( 四 )",
+     "images": [
+      {
+       "id": "ba-prof-1-112-46-opt-d",
+       "role": "option",
+       "optionKey": "D",
+       "path": "assets/images/ba-prof-1/112/ba-prof-1-112-46-opt-d.webp",
+       "sha256": "c44031b2ce2a29041c49406ad5b8cf603cc04bcd9590369b6787031ac6ca1fb0",
+       "width": 723,
+       "height": 634,
+       "caption": null,
+       "required": true
+      }
+     ]
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** HTML img 標籤未指定 width／height 參數時，瀏覽器以照片原始像素尺寸顯示。\n\n1. 三張照片的原始像素分別為 100×50、200×100、300×150，未設定顯示參數時依原始大小由左至右排列：100×50 最小、200×100 次之、300×150 最大。\n2. 選項 (A) 呈現左小右大的原始尺寸顯示結果；其餘選項呈現不同的大小排列方式，與預設顯示不符。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-47",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 47,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-web",
+   "topicTags": [
+    "ba-prof-1:shuying-web:design-and-site-management"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-F-b"
+   ],
+   "stemMd": "設計網頁 HTML 語法時，想將特定一段文字的背景設定為黃色以具有醒目提示的效果，如圖 ( 七 ) ，有關顏色的設定下列何者正確？\n\n```html\n<html>\n<head>\n<title>HTML</title>\n<style type=\"text/css\">\nbgcolor1 {\n background-color: # ? ;\n}\n</style>\n</head>\n<body>\n<bgcolor1>特定一段文字</bgcolor1>\n</body>\n</html>\n```",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "FFFF00",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "FF00FF",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "00FFFF",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "00FF00",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** HTML 色碼以 RRGGBB 兩位十六進制表示紅、綠、藍的強度。\n\n1. 黃色＝紅光全開＋綠光全開＋無藍光，色碼為 FFFF00，(A) 正確。\n2. FF00FF 為洋紅色（紅＋藍）、00FFFF 為青色（綠＋藍）、00FF00 為純綠色。\n3. 故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-48",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 48,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-ecommerce-app",
+   "topicTags": [
+    "ba-prof-1:shuying-ecommerce-app:platform-operation"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-G-a"
+   ],
+   "stemMd": "企業經營電子商務若選擇不自行開發平台，而與網路開店平台廠商合作，由網路開店平台廠商處理網站的維護與管理等工作。下列何者不是平台廠商？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "SHOPLINE",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "IKEA",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Cyberbiz",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "91 APP",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "**關鍵觀念：** 網路開店平台廠商提供電商網站架設、金物流串接與系統維護服務。\n\n1. SHOPLINE、Cyberbiz 與 91 APP 皆為提供企業架設網路商店的電商平台服務廠商。\n2. IKEA 為瑞典家具零售品牌，自行經營銷售通路，並非提供他人開店的平台廠商。\n3. 故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-49-s1",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 49,
+   "groupId": "ba-prof-1-112-g49",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-spreadsheet",
+   "topicTags": [
+    "ba-prof-1:shuying-spreadsheet:operations-and-functions"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-C-a"
+   ],
+   "stemMd": "在 Excel 試算表如圖 ( 八 ) 所示，若二科以上 ( 含二科 ) 不及格，在 E2 儲存格中設計公式顯示 V，其他狀況則不須顯示任何符號，再將該公式複製並貼到 E2：E21 範圍的儲存格中，使得這些儲存格有二科以上 ( 含二科 ) 不及格者顯示 V，則下列何者為 E2 儲存格的公式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "= IF ( COUNTIF ( B2： D2, \" < 60 \" ) > = 2, \" V \" , \"\" )",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "= IF ( COUNTIF ( B2： D2, \" < 60 \" ) > = 2, \"\" , \" V \" )",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "= IF ( OR ( B2 < 60, C2 < 60, D2 < 60 ) , \" V \" , \"\" )",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "= IF ( NOT ( AND ( B2> = 60, C2> = 60, D2> = 60 ) ) , \"\" , \" V \" )",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "**關鍵觀念：** COUNTIF 計算符合條件的儲存格個數，搭配 IF 判斷與顯示。\n\n1. 需求為「不及格（<60）科目數 ≥ 2」時顯示 V，否則空白。\n2. COUNTIF(B2:D2, \"<60\") 計算該生三科中不及格的科數，≥2 時回傳「V」、否則回傳空字串——(A) 正確。\n3. (B) 的顯示結果顛倒；(C) OR 判斷「只要有一科不及格」即顯示 V，不符合「二科以上」；(D) NOT(AND(...)) 表示「非全部及格」（即有一科不及格）就顯示空字串、全部及格才顯示 V，邏輯相反。\n4. 故選 (A)。",
+   "images": [
+    {
+     "id": "ba-prof-1-112-49-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/ba-prof-1/112/ba-prof-1-112-49-fig1.webp",
+     "sha256": "eecac841036588e24a25281a6c8dd6470661f52819b1f5e715a0fe1a65554e6f",
+     "width": 1316,
+     "height": 883,
+     "caption": "圖(八)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "ba-prof-1-112-50-s2",
+   "subject": "ba-prof-1",
+   "year": 112,
+   "questionNumber": 50,
+   "groupId": "ba-prof-1-112-g49",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "ba-prof-1:shuying-documents",
+   "topicTags": [
+    "ba-prof-1:shuying-documents:software-basics"
+   ],
+   "tcteLearningCodes": [
+    "商管-實-數應-A-a"
+   ],
+   "stemMd": "在文書處理軟體 Word 中，導師利用合併列印功能的相關步驟如下，若要產生須加強輔導同學的信件，其必要步驟的順序為何？\n① 主文件中插入合併欄位\n② 開啟「編輯收件者清單」進行篩選二科以上 ( 含二科 ) 不及格同學名單\n③ 選取資料來源 Excel 檔案\n④ 開啟「信件」主文件\n⑤ 完成與合併列印至主文件\n⑥ 完成與合併列印至新文件",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "①②③④⑤",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "④③②①⑤",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "④③②①⑥",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "④①②③⑥",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "**關鍵觀念：** Word 合併列印的標準流程：主文件 → 資料來源 → 篩選收件者 → 插入欄位 → 合併產出。\n\n1. 先建立「信件」主文件（④），再選取 Excel 資料來源（③），並編輯收件者清單篩選出二科以上不及格的名單（②）。\n2. 於主文件中插入合併欄位（①）後，選擇「完成與合併」列印至新文件（⑥）產生個別信件。\n3. 依序為 ④③②①⑥，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}

@@ -99,7 +99,9 @@ def parse_standard_answers(pdf_path: Path) -> dict[int, list[str]]:
     full_text = "\n".join((page.extract_text() or "") for page in reader.pages)
     answers: dict[int, list[str]] = {}
 
-    pair_re = re.compile(r"\b([1-9]\d?)\s+([A-D](?:\s*[,、或/]\s*[A-D])*)\b")
+    # 官方公告答案可能為單一字母（7 A）、多可接受答案（7 B 或 C）或連寫形式（7 BC）。
+    # 連寫形式之兩字母間無分隔符，故允許 [A-D] 出現 1-2 次（D-11）。
+    pair_re = re.compile(r"\b([1-9]\d?)\s+([A-D](?:[A-D])?(?:\s*[,、或/]\s*[A-D])*)\b")
     for match in pair_re.finditer(full_text):
         q_num = int(match.group(1))
         if not 1 <= q_num <= 60:
