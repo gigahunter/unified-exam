@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.11.6",
-  "generatedAt": "2026-12-11T13:32:22Z",
+  "generatedAt": "2026-12-11T14:36:59Z",
   "minAppSchemaVersion": 7,
   "subjects": [
     {
@@ -892,6 +892,12 @@
       "kind": "subjects",
       "sha256": "fc3ae13bb806aa7217013d9bfd0228110cfc06c4780800de35a055c84a9bc30d",
       "bytes": 1216
+    },
+    "data/writing/chinese.json": {
+      "kind": "writing",
+      "subject": "chinese",
+      "sha256": "176033254b1ed3e4deec1cfb0b9420d267998f386a4a09c5bedcb12ca7f3f402",
+      "bytes": 20599
     }
   }
 }
