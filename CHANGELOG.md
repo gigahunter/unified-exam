@@ -12,6 +12,17 @@
 
 ---
 
+## [v2026.12.12.1] - 2026-12-12
+
+### Added
+- **專二（ba-prof-2）課綱 index 補全 92→143 條**（QBANK-05 延伸，比照 ba-prof-1 之 115 大綱 100% 覆蓋基準）：`data/curriculum-index/ba-prof-2.json` 新增 **51 條**（會計學 22＋經濟學 29），總量會計 64（A–Q 十七單元）＋經濟 79（A–S 十九單元）＝143 條。抽取依 10-06 雙引擎法（PyMuPDF rawdict 字元流＋pypdf 全量普查自核）自官方 115 學年度考試大綱【114.08.12 公告】`115-4y-09-2-range.pdf` 逐字建檔；全 143 條補上 `curriculumMapping`（108 課綱部定專業科目「會計學」／「經濟學」——113 學習指引文件碼族 `商管-專-會計`／`商管-專-經濟` 核實）；頂層 provenance 統一 115 大綱 URL。**既有 92 碼零改名零刪減**（officialText/hierarchyPath 逐字不動）。
+- **專二章節要點補齊 143/143 碼覆蓋**（QBANK-06 延伸）：`data/curriculum/ba-prof-2.json` 既有 13 章 31 KP **全部保留**（ID 零變更——113/114 既有試題與 App 測試依賴），新增 **15 個知識點**（會計 8＋經濟 7，依 ba-prof-1 密度樣式：Markdown 表格＋`\(\)` 公式＋「常見考法」＋「易錯警示」）、擴充 12 個既有 KP 之 `tcteCodes`＋補強內文（會計 7＋經濟 9 條碼）。頂層 provenance 更新為 115 大綱 URL；9 章 `summaryMd` 隨涵蓋範圍修訂。校對工作表 `tools/fixtures/proofread/ba-prof-2-proofread-10-16.md`（Part 1 index 逐條＋Part 2 KP 變更與機械自檢）。
+- coverage report：`ba-prof-2` **143/143 全「有筆記」**（0 無筆記）；全五科 index 0 個 ❌——113/114 既有題目引用與 App 端零影響。
+
+### Notes
+- `bundleVersion` 2026.12.11.8 → **2026.12.12.1**；`minAppSchemaVersion` **維持 7**（D-32：純 curriculum 批次，無新內容型別——manifest 兩段式第十輪：驗證用以現行版本重算收錄、發布 bump 2026.12.12.1）。
+- `curriculum-index/ba-prof-2.json` 為 repo CI／Phase 11 產線資產，**不進 manifest**（D-07，build_manifest 排除集復驗 PASS）。
+
 ## [v2026.12.11.8] - 2026-12-12
 
 ### Added

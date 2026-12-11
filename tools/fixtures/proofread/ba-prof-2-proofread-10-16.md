@@ -71,6 +71,59 @@
 | `商管-專-經濟-R-d` | 經濟學 / 十八、經濟波動 / (四) 物價膨脹與通貨緊縮(含擴張性與緊縮性的財政政策與貨幣政策) | 物價膨脹與通貨緊縮(含擴張性與緊縮性的財政政策與貨幣政策) | 5 | ☑ |
 | `商管-專-經濟-S-b` | 經濟學 / 十九、經濟成長與經濟發展 / (二) 經濟發展 | 經濟發展 | 5 | ☑ |
 
-## Part 2：curriculum 章節要點變更／新增清單（Task 2 追加）
+## Part 2：curriculum 章節要點變更／新增清單（Task 2，executor 逐章複核一輪完成）
 
-（Task 2 執行時填入：13 章 KP 變更／新增清單、LaTeX 定界符成對自檢、重點複核項目）
+- **章節結構不變：** 既有 13 個 `chapter.id`（acct-basics、acct-01..06、econ-01..06）與既有 31 個 `knowledgePoints[].id` 100% 保留（機械檢核 PASS）；新增 **15 個 KP**（會計 8＋經濟 7），全檔 46 KP；`sortOrder` 於各章內既有值之後依序遞增。
+- **provenance 更新：** 頂層 `provenance` 改記 115 大綱 URL（`115-4y-09-2-range.pdf`）＋`retrievedAt: 2026-12-12`；9 章之 `summaryMd` 隨新增涵蓋範圍同步修訂。
+
+### 新增 KP 清單（15 個）
+
+| # | chapter | KP id（`ba-prof-2:` 前綴省略） | tcteCodes |
+|---|---|---|---|
+| 1 | acct-basics | acct-basics:accounting-meaning-function | 會計-A-a |
+| 2 | acct-basics | acct-basics:cycle-overview | 會計-B-a |
+| 3 | acct-basics | acct-basics:equation-double-entry | 會計-C-b、C-e、C-f |
+| 4 | acct-basics | acct-basics:journal-and-books | 會計-D-a、D-d |
+| 5 | acct-basics | acct-basics:posting-and-ledger | 會計-E-a、E-c |
+| 6 | acct-03 | acct-03:cash-internal-control-petty | 會計-K-a、K-b |
+| 7 | acct-05 | acct-05:liabilities-classification | 會計-P-a、P-b |
+| 8 | acct-06 | acct-06:equity-basics-share-issue | 會計-Q-a、Q-b |
+| 9 | econ-01 | econ-01:economic-basics-problems | 經濟-A-a、A-b、A-c、A-f |
+| 10 | econ-01 | econ-01:gov-price-intervention | 經濟-B-h |
+| 11 | econ-02 | econ-02:consumption-foundations | 經濟-C-a、C-b、C-e、C-f |
+| 12 | econ-02 | econ-02:production-basics-population | 經濟-D-a、D-c、D-e |
+| 13 | econ-03 | econ-03:monopoly-longrun-pricing-comparison | 經濟-H-b、H-d、H-e |
+| 14 | econ-04 | econ-04:income-distribution | 經濟-J-a、J-b、J-c |
+| 15 | econ-06 | econ-06:money-supply-demand-finance | 經濟-O-b、O-f |
+
+### 既有 KP 擴充清單（12 個 KP，16 條 code）
+
+| KP id | 新增 tcteCodes | 補強內容重點 |
+|---|---|---|
+| acct-01:deferral | 會計-G-d | 記實轉虛／記虛轉實雙法、用品盤存耗用公式 |
+| acct-01:accrual-and-basis | 會計-G-a | 調整之意義與配合原則功用 |
+| acct-01:closing-and-statements | 會計-I-a | 四大報表種類與勾稽關係 |
+| acct-03:vat-and-401 | 會計-J-b | 統一發票三聯式／二聯式／特種／電子與扣抵憑證 |
+| acct-02:ppe-cost-and-decommissioning | 會計-O-a | 長期營業用資產定義與分類 |
+| acct-02:intangible-and-biological | 會計-O-c | 可辨認無形資產種類、商譽僅購入認列 |
+| acct-05:fvtpl-stocks | 會計-N-a | 證券投資標的分類 |
+| econ-02:production-and-cost | 經濟-E-a | 機會成本、外顯／隱含成本、經濟利潤 |
+| econ-03:perfect-competition-and-monopoly | 經濟-G-b | 完全競爭長期均衡 P=MR=LMC=LAC |
+| econ-05:national-income-and-welfare | 經濟-M-a、M-c | 名目／實質區分、應用限制五項 |
+| econ-05:keynesian-multiplier | 經濟-N-d | 膨脹／緊縮缺口、節儉的矛盾 |
+| econ-06:trade-fx-and-orgs | 經濟-Q-b、Q-c | 保護貿易四方式、FDI／證券投資 |
+| econ-06:cycles-unemployment-growth | 經濟-R-d、S-b | 通膨／通縮與政策、發展為質變廣於成長 |
+
+### 機械自檢紀錄（executor 複核）
+
+- **LaTeX 定界符成對：** 全檔 46 KP `\(` 與 `\)` 逐 KP 成對檢核 PASS（0 失配）；`\[ \]` 成對 PASS；`$$` 全檔 0 出現（validator 機械擋門復驗 PASS）。
+- **貨幣符號：** 會計金額一律純文字 `$`（如 `$ 5,000`、`$ 10` 面額），未包裹 LaTeX。
+- **公式抽核（會計）：** 零用金撥補不動零用金科目、負債準備認列條件（極有可能＋可靠估計）、庫藏股票權益減項不入損益、年數合計法分母 n(n+1)/2、有效利率法折價攤銷方向——複核一致。
+- **公式抽核（經濟）：** 吉尼係數定義（0 平均／1 不平均）、投機動機與利率反向、稅負歸宿彈性小者負擔重、完全競爭長期 P=MR=LMC=LAC 最低點、膨脹缺口採緊縮政策——複核一致。
+- **覆蓋收斂：** 新增＋擴充共 51 條 code，與 Part 1 新增 index 條目集合完全相等（0 漏、0 多）；coverage report `ba-prof-2` 143/143 全「✅ 有筆記」、全 report 0 個「❌ 無筆記」。
+
+### 執行者複核旗標（人審抽查建議）
+
+1. **acct-06 權益章新增 KP：** 法定盈餘公積發放現金限額 25% 之規定同時出現於既有 KP（acct-06:retained-earnings-and-eps 原文）與新增 KP 易錯警示——兩處表述一致，人審可就「資本公積／法定盈餘公積發放限額差異」抽查。
+2. **econ-01 學派表：** 亞當斯密（古典）／馬爾薩斯（人口論）／馬夏爾（新古典）／凱因斯／傅利曼配對為教材通說，人審可抽查學派歸屬。
+3. **會計-J-b 統一發票：** 電子發票扣抵以「載有買受人統一編號」為條件，表述依現行加值型營業稅法實務；人審可抽查。
