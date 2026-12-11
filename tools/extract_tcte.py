@@ -17,7 +17,8 @@ TCTE_EXAM_URL_TEMPLATE = (
 )
 
 DEFAULT_PAPER_CODES = {
-    "chinese": "{year}-4y-00-ch",
+    # 國文試題檔名為 00-c（TCTE 下載頁實名；00-ch 回 HTTP 404）
+    "chinese": "{year}-4y-00-c",
     "english": "{year}-4y-00-en",
     "math-b": "{year}-4y-00-mb",
     "ba-prof-1": "{year}-4y-09-1",
@@ -98,6 +99,11 @@ def parse_standard_answers(pdf_path: Path) -> dict[int, list[str]]:
     reader = PdfReader(str(pdf_path))
     full_text = "\n".join((page.extract_text() or "") for page in reader.pages)
     answers: dict[int, list[str]] = {}
+
+    # 官方公告答案可能以全形字母呈現（112 國文 Q36「36 Ｃ」為 U+FF23），
+    # 統一正規化為 ASCII A-D 後再比對。
+    fullwidth_map = {0xFF21 + i: chr(ord("A") + i) for i in range(6)}  # Ａ-Ｆ → A-F
+    full_text = full_text.translate(fullwidth_map)
 
     # 官方公告答案可能為單一字母（7 A）、多可接受答案（7 B 或 C）或連寫形式（7 BC）。
     # 連寫形式之兩字母間無分隔符，故允許 [A-D] 出現 1-2 次（D-11）。

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.11.4",
-  "generatedAt": "2026-12-11T05:35:59Z",
+  "generatedAt": "2026-12-11T12:21:24Z",
   "minAppSchemaVersion": 2,
   "subjects": [
     {
@@ -10,8 +10,13 @@
       "shortNameZh": "國文",
       "tcteCode": "0-01",
       "sortOrder": 1,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 152
     },
     {
       "slug": "english",
@@ -337,6 +342,195 @@
       "sha256": "3e7e421e220a9b2b1f90c08a619c8ac1045c30f20dc217d6a581fd34d00733f4",
       "bytes": 9330
     },
+    "assets/images/chinese/111/chinese-111-21-map.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "6ae322db4493fced54db02f060497f7132a67214db1d0cd262230c8c89568460",
+      "bytes": 51442
+    },
+    "assets/images/chinese/111/chinese-111-34-fig.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "7fad8b6240d69ee8b29d4fec71691cfecd19595b77010e917c1bdfd0ed7675f4",
+      "bytes": 20122
+    },
+    "assets/images/chinese/111/chinese-111-9-fig.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "815d6bdde25f40be002481e430cff59ebd6bcf3ec84103f82a2888fa3ff560d4",
+      "bytes": 44486
+    },
+    "assets/images/chinese/111/chinese-111-g25-chart.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "06639d99bf1e06257342812d716015dc2178c5edc8e68957fe0b379105fbd077",
+      "bytes": 17290
+    },
+    "assets/images/chinese/112/chinese-112-10-fig1.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "142be31f5879c7c2cbdeff2081cb7fa5cd7440a20f895bb47e3ec0739b6dcad3",
+      "bytes": 116376
+    },
+    "assets/images/chinese/112/chinese-112-10-fig2.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "dc743c605d43f2bd02c3e0f7abbf2d9f77ac8893e564b8e8d5288056c33ddcea",
+      "bytes": 189982
+    },
+    "assets/images/chinese/112/chinese-112-11-fig.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "530469afb982443a5fa222514085743fa836767f17e669294c98847d3a85cd47",
+      "bytes": 14108
+    },
+    "assets/images/chinese/112/chinese-112-21-fig1.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "b3054d0c9c0d17bcb7dd61af0e962acb5d59165bbf983d6cec33465e433cc809",
+      "bytes": 64720
+    },
+    "assets/images/chinese/112/chinese-112-21-fig2.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "d123816eb68da4b5832c6de41e1cb117e2ecd02546d0bc9ae5bdc7967b7c8089",
+      "bytes": 62458
+    },
+    "assets/images/chinese/112/chinese-112-38-fig.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "a47f6aa4d45baade34530f66cf5c8a1b76888492304a36dad29c8a033198fb05",
+      "bytes": 31568
+    },
+    "assets/images/chinese/112/chinese-112-g18-cover.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "c957b774fbd8b4e84db191ae24a8605f449348cb54257ea870bfd1b1ec7f8205",
+      "bytes": 88486
+    },
+    "assets/images/chinese/113/chinese-113-10-fishbone.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "a5aaebc39f19f4646e499539007f4169bb262d62b174eaa1b050cf0a184dca74",
+      "bytes": 21440
+    },
+    "assets/images/chinese/113/chinese-113-15-poems.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "efa71889aa006d52d6fcb57fdc1b519bdda514b5a466176536267807a55e9d2c",
+      "bytes": 172306
+    },
+    "assets/images/chinese/113/chinese-113-38-fig1.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "482d3c74ed8effbb0955496eb5d89d38136f10cf2fedeca9dfccca5823e80bad",
+      "bytes": 3338
+    },
+    "assets/images/chinese/113/chinese-113-38-fig2.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "6d27eb16d462fd5846311e103b063886287b57d142867abc72800fcf6a8908dc",
+      "bytes": 3368
+    },
+    "assets/images/chinese/113/chinese-113-6-couplet.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "71c4c4ce5cb07bab94e027769d54d695bbf4f0c6510c4e020117bb120d97c8eb",
+      "bytes": 46664
+    },
+    "assets/images/chinese/113/chinese-113-9-strategies.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "997017229350b1002bc1a0a3f3f5d013b53542e3c381dfb64f385be2a7cab1b6",
+      "bytes": 30488
+    },
+    "assets/images/chinese/113/chinese-113-g16-fig1.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "8779ef47dd16356e2fc79442908f58ed3e5c33e41b799fcafe90ef13e5368b28",
+      "bytes": 49436
+    },
+    "assets/images/chinese/113/chinese-113-g16-fig2.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "62bd88ed726b591d0695240f6ee2d21d0e4febc52c8668250044721f25c60bd8",
+      "bytes": 109886
+    },
+    "assets/images/chinese/113/chinese-113-g30-qi.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "c1a8e375b2fbd418da055da3a79e222864f07cbed9964cb13b11e13140392103",
+      "bytes": 36216
+    },
+    "assets/images/chinese/114/chinese-114-28-map.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "959ab768f838cf3e7fe4dc711a5dc5c9b1790e7d25d0d25c5b12704bade33512",
+      "bytes": 80978
+    },
+    "assets/images/chinese/114/chinese-114-30-fig.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "1ccbe64d2d40897db869fc435da7d031016fb3d6d1dbde60301771f5c10bbbb6",
+      "bytes": 32476
+    },
+    "assets/images/chinese/114/chinese-114-9-bubbles.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "11b08781cef67eb244731626137f015250304e677189e8004e98ba5397b878b2",
+      "bytes": 22870
+    },
+    "assets/images/chinese/114/chinese-114-g16-lamp1.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "760964b62ba9f98a69cbdcf756638d5d37aa68177de3f85e588dbf822741f895",
+      "bytes": 75668
+    },
+    "assets/images/chinese/114/chinese-114-g16-lamp2.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "ebb626c5dd379f6a1b1e90417c388162ba89acf3d38d6fe15b64e6776b736cba",
+      "bytes": 20808
+    },
+    "assets/images/chinese/114/chinese-114-g16-lamp3.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "97d16d0c0ee53f19ecee823c3af310bdd3101a5b3f8c252fab9f94f964d68239",
+      "bytes": 55582
+    },
+    "assets/images/chinese/114/chinese-114-g31-map.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "ad25497dd039d2f10bc7de502e99d074ffc115ca8ee527086af3f4311c702eef",
+      "bytes": 34920
+    },
     "assets/images/math-b/111/math-b-111-14-fig1.webp": {
       "kind": "image",
       "subject": "math-b",
@@ -541,6 +735,34 @@
       "year": 114,
       "sha256": "f9cd8a12f6b08cc9db54f0fa7ef3efbef588e58b1af66ba0f8cb71069904bb01",
       "bytes": 92929
+    },
+    "data/questions/chinese/111.json": {
+      "kind": "questions",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "130c3ba5ca9f4c419074a522166fb49ee66112d5dd253c80fc2134e4f7d1a6bf",
+      "bytes": 71948
+    },
+    "data/questions/chinese/112.json": {
+      "kind": "questions",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "37facda650d069a273a071ea6712e423c0ba413e31cd376325f326ce4707b589",
+      "bytes": 73170
+    },
+    "data/questions/chinese/113.json": {
+      "kind": "questions",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "1f1ee5ce53f7cf03ef765838a8c34f66921fdfb78f6bb9c4c64daa847bac3bd8",
+      "bytes": 78539
+    },
+    "data/questions/chinese/114.json": {
+      "kind": "questions",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "d28e63765d1a68a02d7e9b7ee6a20e273a19de1b9a0794f71fcea71441f8b922",
+      "bytes": 84173
     },
     "data/questions/math-b/111.json": {
       "kind": "questions",
