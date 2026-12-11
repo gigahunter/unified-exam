@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-b",
+  "year": 110,
+  "tctePaperCode": "110-4y-00-mb",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/",
+    "retrievedAt": "2026-12-11"
+  },
+  "curriculumGeneration": "99",
+  "scopeAdjustment": {
+    "note": "110 學年度統測因應嚴重特殊傳染性肺炎（COVID-19）調整考試範圍（「110 學年度四技二專統一入學測驗調整考試範圍說明」，TCTE 110-02-09 公告）：數學(B)考科題數由 50 題調整為 25 題（每題 4 分、共 100 分），測驗範圍並刪除機率統計以外新增單元；本卷 25 題全數照卷建檔。",
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/",
+    "retrievedAt": "2026-12-11"
+  },
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-b-110-1",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:exponent-log",
+      "topicTags": [
+        "math-b:exponent-log:exponents"
+      ],
+      "tcteLearningCodes": [
+        "math-b-10-1"
+      ],
+      "stemMd": "若 \\(f(x)=\\left(\\dfrac{\\pi}{4}\\right)^x\\)，則下列何者為 \\(f(x)\\) 之圖形？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-b-110-1-opt-a",
+              "role": "option",
+              "optionKey": "A",
+              "path": "assets/images/math-b/110/math-b-110-1-opt-a.webp",
+              "sha256": "a991dbf3b58d608dc5e9b922b6b8cf0385098c0876fb78958f0c49996457a740",
+              "width": 312,
+              "height": 347,
+              "caption": "選項(A)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-b-110-1-opt-b",
+              "role": "option",
+              "optionKey": "B",
+              "path": "assets/images/math-b/110/math-b-110-1-opt-b.webp",
+              "sha256": "09aaaed6332381318ed6574bdf5913e79382c812fb9799090dd4cee291dcb7fb",
+              "width": 319,
+              "height": 346,
+              "caption": "選項(B)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-b-110-1-opt-c",
+              "role": "option",
+              "optionKey": "C",
+              "path": "assets/images/math-b/110/math-b-110-1-opt-c.webp",
+              "sha256": "b6661c1abdf6bb96419870a30651540049ed2e9a7482b15c41905d3cd43e0830",
+              "width": 366,
+              "height": 351,
+              "caption": "選項(C)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-b-110-1-opt-d",
+              "role": "option",
+              "optionKey": "D",
+              "path": "assets/images/math-b/110/math-b-110-1-opt-d.webp",
+              "sha256": "1765b72b503792e72b2f4276f5eae019d6283e3394938a007fb08a8289896644",
+              "width": 348,
+              "height": 349,
+              "caption": "選項(D)圖形",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 指數函數 \\(f(x)=a^x\\)（\\(0<a<1\\)）為遞減曲線，且必過定點 \\((0,1)\\)。\n\n底數 \\(\\dfrac{\\pi}{4}\\approx 0.785\\) 介於 0 與 1 之間，圖形為**遞減**指數曲線，並通過 \\((0,1)\\)：(A) 遞減但標點在 \\((1,0)\\)、(B) 遞增、(C) 遞增且過 \\((0,1)\\)，皆不符；故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-2",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:equations-and-lp",
+      "topicTags": [
+        "math-b:equations-and-lp:systems-of-linear-equations"
+      ],
+      "tcteLearningCodes": [
+        "math-b-9-1"
+      ],
+      "stemMd": "若 \\(a\\)、\\(b\\) 為常數且兩方程組 \\(\\begin{cases}x+2y=3\\\\ ax+6y=9\\end{cases}\\) 與 \\(\\begin{cases}2x+y=5\\\\ 4x+by=10\\end{cases}\\) 皆為相依方程組，則 \\(2a-b=\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 相依方程組＝兩式相同（係數成比例）。\n\n1. 第一組：\\(\\dfrac{a}{1}=\\dfrac{6}{2}=\\dfrac{9}{3}=3\\Rightarrow a=3\\)。\n2. 第二組：\\(\\dfrac{4}{2}=\\dfrac{b}{1}=\\dfrac{10}{5}=2\\Rightarrow b=2\\)。\n3. \\(2a-b=6-2=4\\)，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-3",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:equations-and-lp",
+      "topicTags": [
+        "math-b:equations-and-lp:linear-programming"
+      ],
+      "tcteLearningCodes": [
+        "math-b-9-2"
+      ],
+      "stemMd": "下列數對 \\((x,y)\\) 何者滿足聯立不等式 \\(\\begin{cases}100x+2y-100\\ge 0\\\\ 2x+100y+100\\le 0\\end{cases}\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((0,0)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((1,1)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((2,1)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((2,-2)\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 逐點代入檢驗。\n\n(A) \\((0,0)\\)：\\(-100\\ge 0\\) 不成立。(B) \\((1,1)\\)：第二式 \\(202\\le 0\\) 不成立。(C) \\((2,1)\\)：第二式 \\(204\\le 0\\) 不成立。(D) \\((2,-2)\\)：\\(200-4-100=96\\ge 0\\) 且 \\(4-200+100=-96\\le 0\\) 皆成立，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-4",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:trig-1",
+      "topicTags": [
+        "math-b:trig-1:angles-and-radians"
+      ],
+      "tcteLearningCodes": [
+        "math-b-4-2"
+      ],
+      "stemMd": "若下列四個選項中，其中有三個互為同界角，則下列何者**不是**另外三個選項的同界角？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-\\dfrac{9\\pi}{5}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-36^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{\\pi}{5}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1116^\\circ\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 同界角＝相差 \\(360^\\circ\\) 的整數倍。\n\n(A) \\(-\\dfrac{9\\pi}{5}=-324^\\circ\\)、(C) \\(\\dfrac{\\pi}{5}=36^\\circ\\)、(D) \\(1116^\\circ=36^\\circ+3\\times 360^\\circ\\)，三者互為同界角；(B) \\(-36^\\circ\\) 與 \\(36^\\circ\\) 不同界（其同界角為 \\(324^\\circ\\)），故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-5",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:statistical-measures"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-6"
+      ],
+      "stemMd": "若下表為某些名人之星座統計表，則星座代號之眾數為何？\n\n| 名人代號 | 出生年月日 | 星座 | 星座代號 |\n|---|---|---|---|\n| A | 1887/10/31 | 天蠍座 | 10 |\n| B | 1891/08/13 | 獅子座 | 7 |\n| C | 1905/10/23 | 天秤座 | 9 |\n| D | 1910/04/27 | 金牛座 | 4 |\n| E | 1923/01/15 | 魔羯座 | 12 |\n| F | 1950/10/12 | 天秤座 | 9 |\n| G | 1950/07/13 | 巨蟹座 | 6 |\n| H | 1956/08/31 | 處女座 | 8 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8.5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "9",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "12",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 眾數＝出現次數最多的數值。\n\n星座代號：10、7、9、4、12、9、6、8，其中 **9** 出現 2 次（其餘皆 1 次），故眾數為 9，選 (B)。（(A) 8.5 為平均數 \\(\\dfrac{65}{8}\\)，是陷阱。）",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-6",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:exponent-log",
+      "topicTags": [
+        "math-b:exponent-log:common-log-applications"
+      ],
+      "tcteLearningCodes": [
+        "math-b-10-3"
+      ],
+      "stemMd": "若 \\(a=\\log 2\\)，\\(b=\\log 3\\)，則 \\(10^{2a+b}=\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "24",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** \\(10^{\\log M}=M\\)。\n\n\\(10^{2a+b}=10^{2a}\\cdot 10^b=(10^a)^2\\cdot 10^b=2^2\\times 3=12\\)，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-7",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:circle-and-lines",
+      "topicTags": [
+        "math-b:circle-and-lines:circle-equation"
+      ],
+      "tcteLearningCodes": [
+        "math-b-6-1"
+      ],
+      "stemMd": "若圓 \\(C:x^2+y^2-8x+6y=0\\)，則圓 \\(C\\) 之直徑為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "12",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** \\(x^2+y^2+dx+ey+f=0\\) 的圓半徑 \\(r=\\sqrt{\\left(\\dfrac{d}{2}\\right)^2+\\left(\\dfrac{e}{2}\\right)^2-f}\\)。\n\n配方得 \\((x-4)^2+(y+3)^2=25\\)，圓心 \\((4,-3)\\)、半徑 \\(5\\)，直徑 \\(=10\\)，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-8",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:permutation-combination",
+      "topicTags": [
+        "math-b:permutation-combination:permutations"
+      ],
+      "tcteLearningCodes": [
+        "math-b-12-2"
+      ],
+      "stemMd": "某款電玩在開始闖關前需進行設定：第一個步驟是選擇難度，由入門、普通或高手等 3 種難度擇一；第二個步驟由 4 種盔甲擇一；第三個步驟由 5 種武器擇一。若必須依序完成這三個步驟，設定才算完成，則有幾種闖關前設定？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "23",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "36",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "60",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 乘法原理——各步驟選法數相乘。\n\n\\(3\\times 4\\times 5=60\\) 種，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-9",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:expected-value",
+        "math-b:probability-statistics:sets-and-probability"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-3",
+        "math-b-13-2"
+      ],
+      "stemMd": "袋中有 5 顆相同的紅球及 3 顆相同的白球，今甲、乙兩人互賭，從袋中隨機抽出 3 顆球。若皆為紅球，則甲給乙 420 元，否則乙須給甲 140 元。求甲獲取金額的期望值為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "40",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "-20",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "-40",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 期望值 \\(=\\) 各事件金額 \\(\\times\\) 機率之和。\n\n1. \\(P(\\)3 紅\\()=\\dfrac{C^5_3}{C^8_3}=\\dfrac{10}{56}=\\dfrac{5}{28}\\)，\\(P(\\)非全紅\\()=\\dfrac{23}{28}\\)。\n2. 甲的期望值 \\(=-420\\times\\dfrac{5}{28}+140\\times\\dfrac{23}{28}=-75+115=40\\) 元，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-10",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:statistical-measures"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-6"
+      ],
+      "stemMd": "下列哪一組樣本的標準差最小？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、4、7、10、13",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "55、57、58、59、61",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "100、101、102、103、104",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "216、218、220、222、224",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 資料越集中，標準差越小。\n\n(A) 級距 3、(B) 級距 1~2、(C) 連續整數 100~104（離均差平方和 \\(=2^2+1^2+0+1^2+2^2=10\\)）、(D) 級距 2。以變異數比較：(C) \\(\\dfrac{10}{5}=2\\) 最小（(B) 為 4、(D) 為 8、(A) 為 18），故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-11",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:expansion-factorization"
+      ],
+      "tcteLearningCodes": [],
+      "stemMd": "已知兩多項式函數 \\(g(x)\\) 及 \\(h(x)\\) 之導函數分別為 \\(g'(x)\\) 及 \\(h'(x)\\)，且 \\(h(x)=4g(x)-7x+9\\)。若 \\(g'(0)=3\\)，則 \\(h'(0)=\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "9",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "14",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "21",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 微分為線性運算：\\(h'(x)=4g'(x)-7\\)。\n\n\\(h'(0)=4g'(0)-7=12-7=5\\)，故選 (A)。\n\n（註：微分為 99 課綱數學 B 內容，現行 108 課綱數學 B 範圍不含微積分，本題掛 outOfScope。）",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null,
+      "outOfScope": true
+    },
+    {
+      "id": "math-b-110-12",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:lines",
+      "topicTags": [
+        "math-b:lines:line-equations",
+        "math-b:lines:slope"
+      ],
+      "tcteLearningCodes": [
+        "math-b-2-2",
+        "math-b-2-1"
+      ],
+      "stemMd": "若直線 \\(L_1:y=mx+b\\) 與直線 \\(L_2:2x+3y=1\\) 平行，且直線 \\(L_1\\) 與 \\(x\\) 軸的交點之 \\(x\\) 坐標為 2，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(m+b=\\dfrac{2}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(m+b=6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(m\\times b=\\dfrac{2}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(m\\times b=9\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 平行線斜率相等；x 截距代 \\(y=0\\)。\n\n1. \\(L_2\\) 斜率 \\(-\\dfrac{2}{3}\\Rightarrow m=-\\dfrac{2}{3}\\)。\n2. \\(L_1\\) 過 \\((2,0)\\)：\\(0=-\\dfrac{2}{3}\\times 2+b\\Rightarrow b=\\dfrac{4}{3}\\)。\n3. \\(m+b=-\\dfrac{2}{3}+\\dfrac{4}{3}=\\dfrac{2}{3}\\)，故選 (A)（\\(m\\times b=-\\dfrac{8}{9}\\)）。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-13",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:circle-and-lines",
+      "topicTags": [
+        "math-b:circle-and-lines:circle-line-relation"
+      ],
+      "tcteLearningCodes": [
+        "math-b-6-2"
+      ],
+      "stemMd": "若圓 \\(C_1:x^2+y^2-2x+2y=0\\)、圓 \\(C_2:x^2+y^2-4x+4y=0\\)，則直線 \\(L:x-y-4=0\\) 與兩圓 \\(C_1\\)、\\(C_2\\) 共有幾個交點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 圓心到直線距離 \\(d\\)：\\(d=r\\) 相切（1 點）、\\(d<r\\) 交 2 點、\\(d=0\\) 直線過圓心（2 點）。\n\n1. \\(C_1\\)：圓心 \\((1,-1)\\)、\\(r_1=\\sqrt{2}\\)；\\(d_1=\\dfrac{|1+1-4|}{\\sqrt{2}}=\\sqrt{2}=r_1\\) → 相切（1 點）。\n2. \\(C_2\\)：圓心 \\((2,-2)\\)、\\(r_2=2\\sqrt{2}\\)；\\(d_2=\\dfrac{|2+2-4|}{\\sqrt{2}}=0\\) → 直線過圓心（2 點）。\n3. 共 \\(1+2=3\\) 個交點，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-14",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:trig-2",
+      "topicTags": [
+        "math-b:trig-2:any-angle-trig"
+      ],
+      "tcteLearningCodes": [
+        "math-b-4-4"
+      ],
+      "stemMd": "已知 \\(\\tan\\theta=\\dfrac{7}{25}\\)。若 \\(\\sin\\theta\\cos\\theta=a\\)，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{2}<a<1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0<a<\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-\\dfrac{1}{2}<a<0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-1<a<-\\dfrac{1}{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** \\(\\tan\\theta>0\\Rightarrow\\sin\\theta\\)、\\(\\cos\\theta\\) 同號 \\(\\Rightarrow\\sin\\theta\\cos\\theta>0\\)。\n\n1. \\(\\sin\\theta\\cos\\theta=\\tan\\theta\\cdot\\cos^2\\theta=\\dfrac{\\tan\\theta}{1+\\tan^2\\theta}=\\dfrac{7/25}{1+\\dfrac{49}{625}}=\\dfrac{7}{25}\\times\\dfrac{625}{674}=\\dfrac{175}{674}\\approx 0.26\\)。\n2. \\(a\\approx 0.26\\) 介於 0 與 \\(\\dfrac{1}{2}\\) 之間，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-15",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:equations-and-lp",
+      "topicTags": [
+        "math-b:equations-and-lp:systems-of-linear-equations"
+      ],
+      "tcteLearningCodes": [],
+      "stemMd": "若 \\(\\begin{vmatrix}2&3&4\\\\0&a&-1\\\\0&6&2\\end{vmatrix}=\\begin{vmatrix}0&b&2\\\\4&6&5\\\\0&3&1\\end{vmatrix}\\)，則 \\(a+b=\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "-9",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "-1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 三階行列式沿第一行（或第一行欄）展開。\n\n1. 左：\\(2\\begin{vmatrix}a&-1\\\\6&2\\end{vmatrix}=2(2a+6)=4a+12\\)。\n2. 右：沿第一欄展開（僅第二列的 4 非零）\\(=4\\times(-1)\\begin{vmatrix}b&2\\\\3&1\\end{vmatrix}=-4(b-6)=-4b+24\\)。\n3. \\(4a+12=-4b+24\\Rightarrow a+b=3\\)，故選 (C)。\n\n（註：三階行列式為 99 課綱內容，現行 108 課綱數學 B 範圍不含，本題掛 outOfScope。）",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null,
+      "outOfScope": true
+    },
+    {
+      "id": "math-b-110-16",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:trig-2",
+      "topicTags": [
+        "math-b:trig-2:any-angle-trig"
+      ],
+      "tcteLearningCodes": [
+        "math-b-4-4"
+      ],
+      "stemMd": "已知 \\(0<\\theta<\\dfrac{\\pi}{2}\\)，且 \\(\\sin\\theta=\\dfrac{3}{5}\\)。若 \\(\\sin 4\\theta=a\\)，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0<a<\\dfrac{1}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{1}{4}<a<\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{1}{2}<a<\\dfrac{3}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{3}{4}<a<1\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 二倍角公式兩次。\n\n1. \\(\\cos\\theta=\\dfrac{4}{5}\\)，\\(\\sin 2\\theta=2\\times\\dfrac{3}{5}\\times\\dfrac{4}{5}=\\dfrac{24}{25}\\)，\\(\\cos 2\\theta=\\dfrac{16}{25}-\\dfrac{9}{25}=\\dfrac{7}{25}\\)。\n2. \\(\\sin 4\\theta=2\\sin 2\\theta\\cos 2\\theta=2\\times\\dfrac{24}{25}\\times\\dfrac{7}{25}=\\dfrac{336}{625}\\approx 0.538\\)。\n3. 介於 \\(\\dfrac{1}{2}\\) 與 \\(\\dfrac{3}{4}\\) 之間，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-17",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:circle-and-lines",
+      "topicTags": [
+        "math-b:circle-and-lines:circle-line-relation"
+      ],
+      "tcteLearningCodes": [],
+      "stemMd": "若橢圓曲線上的任意點到兩點 \\((2,-3)\\)、\\((-4,-3)\\) 的距離和為 10，則此橢圓之短軸長為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 給兩焦點與距離和 \\(2a\\)：\\(c=\\dfrac{\\text{焦距}}{2}\\)，\\(b^2=a^2-c^2\\)，短軸長 \\(2b\\)。\n\n1. 焦距 \\(|2-(-4)|=6\\Rightarrow c=3\\)；\\(2a=10\\Rightarrow a=5\\)。\n2. \\(b=\\sqrt{a^2-c^2}=\\sqrt{25-9}=4\\)。\n3. 短軸長 \\(2b=8\\)，故選 (D)。\n\n（註：橢圓為 99 課綱內容，現行 108 課綱數學 B 範圍不含圓錐曲線，本題掛 outOfScope。）",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null,
+      "outOfScope": true
+    },
+    {
+      "id": "math-b-110-18",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:equations-and-lp",
+      "topicTags": [
+        "math-b:equations-and-lp:linear-programming"
+      ],
+      "tcteLearningCodes": [
+        "math-b-9-2",
+        "math-b-9-3"
+      ],
+      "stemMd": "若小林準備 600 萬元投資股票 \\(x\\) 萬元及債券 \\(y\\) 萬元，而投資股票金額不會低於債券金額的 2 倍，則下列何者為題意之限制條件？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\begin{cases}x+y\\le 600\\\\ x\\ge 2y\\\\ x\\ge 0\\\\ y\\ge 0\\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\begin{cases}x+y\\le 600\\\\ 2x\\ge y\\\\ x\\ge 0\\\\ y\\ge 0\\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\begin{cases}x+y> 600\\\\ x\\ge 2y\\\\ x\\ge 0\\\\ y\\ge 0\\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\begin{cases}x+y> 600\\\\ 2x\\ge y\\\\ x\\ge 0\\\\ y\\ge 0\\end{cases}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 「準備 600 萬」→ \\(x+y\\le 600\\)；「股票金額不低於債券的 2 倍」→ \\(x\\ge 2y\\)；金額非負 → \\(x\\ge 0\\)、\\(y\\ge 0\\)。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-19",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:vectors",
+      "topicTags": [
+        "math-b:vectors:coordinate-and-graphing"
+      ],
+      "tcteLearningCodes": [
+        "math-b-5-1"
+      ],
+      "stemMd": "已知 A、B、C 三家某知名商店，B 店位於 A 店往西 240 公尺往北 120 公尺處，而 C 店位於 B 店往東 180 公尺往南 40 公尺位置。求 A 店與 C 店的距離為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "120",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "140",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "160",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 以向量（坐標）合成位移後用勾股定理（或兩點距離公式）。\n\n1. \\(\\overrightarrow{AC}=(-240+180,\\ 120-40)=(-60,80)\\)。\n2. \\(|AC|=\\sqrt{60^2+80^2}=\\sqrt{3600+6400}=100\\) 公尺，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-20",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:sequences-and-series",
+      "topicTags": [
+        "math-b:sequences-and-series:arithmetic"
+      ],
+      "tcteLearningCodes": [
+        "math-b-7-1"
+      ],
+      "stemMd": "若無窮級數為 \\(\\displaystyle\\sum_{n=1}^{\\infty}\\dfrac{n(n+1)}{2}\\)，則前 5 項之和為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "35",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "40",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "45",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "50",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 一般項 \\(\\dfrac{n(n+1)}{2}\\) 為三角形數，逐項代入相加。\n\n前 5 項：1、3、6、10、15，總和 \\(=35\\)，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-21",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:permutation-combination",
+      "topicTags": [
+        "math-b:permutation-combination:permutations"
+      ],
+      "tcteLearningCodes": [
+        "math-b-12-2"
+      ],
+      "stemMd": "若從 1、2、3、4、5、6、7 七個數字中取兩個相異數字排成二位數，則所有這些不同的二位數之總和為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "42",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "924",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1848",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3696",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 對稱性——每個數字出現在十位與個位的次數相同。\n\n1. 取兩相異數字排成二位數共 \\(P^7_2=42\\) 個；每個數字在十位出現 6 次、個位出現 6 次。\n2. 數字總和 \\(1+\\cdots+7=28\\)。\n3. 總和 \\(=28\\times 6\\times 10+28\\times 6=1680+168=1848\\)，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-22",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:sets-and-probability"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-2",
+        "math-b-12-4"
+      ],
+      "stemMd": "已知某校新生的生日都沒有 2 月 29 日，而其他每個出生日期的可能性均相等，且新生分班是隨機的。若某新生班級共有 30 位學生，則該班學生生日皆不同的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\left(\\dfrac{364}{365}\\right)^{29}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1-C^{30}_2\\times\\dfrac{1}{365}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(C^{365}_{30}\\times\\left(\\dfrac{1}{365}\\right)^{30}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(P^{365}_{30}\\times\\left(\\dfrac{1}{365}\\right)^{30}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 逐位生日皆異＝有序選取 30 個相異日期。\n\n第一人任意、第二人除第一人生日外 364 種……總方法數 \\(P^{365}_{30}\\)；全部樣本 \\(365^{30}\\)。\n\n\\(P=\\dfrac{P^{365}_{30}}{365^{30}}=P^{365}_{30}\\times\\left(\\dfrac{1}{365}\\right)^{30}\\)，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-23",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:expansion-factorization"
+      ],
+      "tcteLearningCodes": [],
+      "stemMd": "若 \\(f(x)=(x^2+1)^{100}\\)，則 \\(\\displaystyle\\int_0^1[2x+f(x)]\\,dx+\\int_1^3 f(x)\\,dx+\\int_3^0 f(x)\\,dx=\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 定積分區間可加性與變號：\\(\\displaystyle\\int_3^0 f=-\\int_0^3 f\\)。\n\n1. \\(f\\) 的三段積分：\\(\\displaystyle\\int_0^1 f+\\int_1^3 f-\\int_0^3 f=0\\)（前兩項恰為 \\(\\int_0^3 f\\)）。\n2. 剩 \\(\\displaystyle\\int_0^1 2x\\,dx=\\bigl[x^2\\bigr]_0^1=1\\)，故選 (B)。\n\n（註：積分為 99 課綱內容，現行 108 課綱數學 B 範圍不含微積分，本題掛 outOfScope。）",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null,
+      "outOfScope": true
+    },
+    {
+      "id": "math-b-110-24",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:division-remainder-theorem"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-5"
+      ],
+      "stemMd": "已知 \\(f(x)=x^2+bx+c\\) 為二次多項式。若 \\(f(x)\\) 被 \\((x+1)^2\\) 除的餘式被 \\(x-1\\) 整除，且 \\(f(x)\\) 被 \\((x-1)^2\\) 除的餘式被 \\(x+1\\) 整除，則 \\(c=\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "-3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "-1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 餘式 \\(R_1(x)=f'(-1)(x+1)+f(-1)\\)；「被 \\(x-1\\) 整除」\\(\\Leftrightarrow R_1(1)=0\\)。\n\n1. \\(R_1(1)=2f'(-1)+f(-1)=0\\)：\\(f(-1)=1-b+c\\)、\\(f'(-1)=-2+b\\) → \\(1-b+c=4-2b\\) → \\(c=3-b\\)。\n2. 對稱地 \\(R_2(-1)=0\\)：\\(f(1)=2f'(1)\\)：\\(1+b+c=4+2b\\) → \\(c=3+b\\)。\n3. 兩式相比得 \\(b=0\\)、\\(c=3\\)，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-b-110-25",
+      "subject": "math-b",
+      "year": 110,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:triangulation",
+      "topicTags": [
+        "math-b:triangulation:angle-measurement"
+      ],
+      "tcteLearningCodes": [
+        "math-b-11-1",
+        "math-b-4-3"
+      ],
+      "stemMd": "孫悟空師徒四人取經途中經過一廣闊平原，看到前方有一尊高大佛像，其頂部仰角為 \\(37^\\circ\\)，四人往佛像前行 31 公尺後，佛像頂部仰角變為 \\(53^\\circ\\)。求佛像高度約為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "57",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "53",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "37",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "31",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 直角三角形兩次切值聯立。\n\n1. 設佛像高 \\(h\\)，前行 31 公尺後與佛像水平距離 \\(d\\)：\\(\\tan 37^\\circ=\\dfrac{h}{d+31}=\\dfrac{3}{4}\\)、\\(\\tan 53^\\circ=\\dfrac{h}{d}=\\dfrac{4}{3}\\)。\n2. 由第二式 \\(d=\\dfrac{3h}{4}\\)，代入第一式：\\(4h=3\\left(\\dfrac{3h}{4}+31\\right)\\Rightarrow\\dfrac{7h}{4}=93\\)。\n3. \\(h=\\dfrac{372}{7}\\approx 53.1\\approx 53\\) 公尺，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
