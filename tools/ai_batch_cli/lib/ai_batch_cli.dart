@@ -11,6 +11,8 @@ import 'src/exporter.dart';
 import 'src/llm_client.dart';
 import 'src/prompt_builder.dart';
 
+export 'src/checkpoint_store.dart';
+export 'src/ci_verifier.dart';
 export 'src/coverage_planner.dart';
 export 'src/dedup.dart';
 export 'src/exporter.dart';
@@ -55,6 +57,7 @@ final class BatchGenerateConfig {
     this.inputPricePer1M = 0.5,
     this.outputPricePer1M = 1.5,
     this.dryPublish = false,
+    this.retryErrors = true,
     this.dedupThreshold = 0.72,
     this.seedBase = 20261212,
   });
@@ -78,6 +81,7 @@ final class BatchGenerateConfig {
   final double inputPricePer1M;
   final double outputPricePer1M;
   final bool dryPublish;
+  final bool retryErrors;
   final double dedupThreshold;
   final int seedBase;
 }
@@ -170,9 +174,10 @@ final class BatchPipelineRunner {
       dedupCorpus.addExistingSamples(entry.key, entry.value);
     }
 
+    final priorErrorRecords = <String, BatchQuestionRecord>{};
     for (final entry in initialRecordsByTaskKey.entries) {
       final r = entry.value;
-      if (r.status != BatchOutcomeStatus.error) {
+      if (!config.retryErrors || r.status != BatchOutcomeStatus.error) {
         recordsByTaskKey[entry.key] = r;
         attemptedCount++;
         spentCostUsd += r.costUsd;
@@ -181,6 +186,9 @@ final class BatchPipelineRunner {
           dedupCorpus.addStem(r.subject, r.taskKey, r.stemMd);
           onRegisterDedupStem?.call(r.subject, r.taskKey, r.stemMd);
         }
+      } else {
+        priorErrorRecords[entry.key] = r;
+        spentCostUsd += r.costUsd;
       }
     }
 
@@ -490,6 +498,10 @@ final class BatchPipelineRunner {
       for (var i = 0; i < config.concurrency; i++) workerLoop(i),
     ]);
     await writeChain;
+
+    for (final entry in priorErrorRecords.entries) {
+      recordsByTaskKey.putIfAbsent(entry.key, () => entry.value);
+    }
 
     return BatchExporter.export(
       repoRoot: config.repoRoot,

@@ -19,8 +19,10 @@ Future<void> main(List<String> args) async {
       await _runGenerate(rest);
     case 'report':
       await _runReport(rest);
+    case 'ci-verify':
+      await _runCiVerify(rest);
     default:
-      stderr.writeln('錯誤：未知子命令 "$subcommand"（支援：plan, generate, report）。');
+      stderr.writeln('錯誤：未知子命令 "$subcommand"（支援：plan, generate, report, ci-verify）。');
       _printRootUsage();
       exitCode = 2;
   }
@@ -204,8 +206,35 @@ Future<void> _runGenerate(List<String> args) async {
   );
 
   final dryPublish = parsed.flags.contains('dry-publish');
+  final resume = parsed.flags.contains('resume');
+  final noRetryErrors = parsed.flags.contains('no-retry-errors');
   final exclusionsPath = parsed.values['exclusions'];
 
+  final checkpointFile = CheckpointStore.defaultFile(repoRoot, batchId);
+  var initialRecords = <String, BatchQuestionRecord>{};
+  if (resume) {
+    try {
+      final loaded = CheckpointStore.loadSync(
+        checkpointFile,
+        rewriteTruncatedTail: true,
+      );
+      initialRecords = loaded.recordsByTaskKey;
+      if (initialRecords.isNotEmpty) {
+        stdout.writeln(
+          '自 checkpoint 載入 ${initialRecords.length} 筆記錄：${checkpointFile.path}',
+        );
+      }
+    } on FormatException catch (e) {
+      stderr.writeln('錯誤：無法從 checkpoint 續跑（${e.message}）。');
+      exitCode = 2;
+      return;
+    }
+  }
+
+  final checkpointStore = await CheckpointStore.open(
+    checkpointFile,
+    append: resume,
+  );
   final llmClient = LlmClient();
   try {
     final result = await BatchPipelineRunner.run(
@@ -229,9 +258,12 @@ Future<void> _runGenerate(List<String> args) async {
         inputPricePer1M: inputPrice,
         outputPricePer1M: outputPrice,
         dryPublish: dryPublish,
+        retryErrors: !noRetryErrors,
         dedupThreshold: dedupThreshold,
       ),
       llmClient: llmClient,
+      initialRecordsByTaskKey: initialRecords,
+      onRecordCompleted: checkpointStore.append,
     );
 
     stdout.writeln('=== 批次生成完成：$batchId (token=${result.batchToken}) ===');
@@ -250,6 +282,7 @@ Future<void> _runGenerate(List<String> args) async {
       }
     }
   } finally {
+    await checkpointStore.close();
     llmClient.close();
   }
 }
@@ -283,6 +316,51 @@ Future<void> _runReport(List<String> args) async {
 
   stdout.writeln('已重新產出審題報告：${reviewFile.path}');
   stdout.writeln(BatchPipelineRunner.renderSummaryText(reportJson));
+}
+
+Future<void> _runCiVerify(List<String> args) async {
+  final parsed = _parseOptions(args);
+  if (parsed.help) {
+    _printCiVerifyUsage();
+    return;
+  }
+
+  final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
+  if (!repoRoot.existsSync()) {
+    stderr.writeln('錯誤：找不到 --repo-root 目錄：${repoRoot.path}');
+    exitCode = 2;
+    return;
+  }
+
+  final maxRateRaw = parsed.values['max-suspicious-rate'] ??
+      CiVerifier.defaultMaxSuspiciousRate.toString();
+  final maxSuspiciousRate = double.tryParse(maxRateRaw);
+  if (maxSuspiciousRate == null ||
+      maxSuspiciousRate < 0.0 ||
+      maxSuspiciousRate > 1.0) {
+    stderr.writeln(
+      '錯誤：--max-suspicious-rate 必須介於 0.0 與 1.0 之間（收到：$maxRateRaw）。',
+    );
+    exitCode = 2;
+    return;
+  }
+
+  final result = CiVerifier.verify(
+    repoRoot: repoRoot,
+    maxSuspiciousRate: maxSuspiciousRate,
+  );
+  stdout.writeln(
+    'CI Verify：檢查 ${result.publishedFileCount} 份發布題檔（${result.publishedQuestionCount} 題）'
+    '與 ${result.reportCount} 份批次報告（門檻 <= ${(maxSuspiciousRate * 100).toStringAsFixed(1)}%）',
+  );
+  if (!result.passed) {
+    for (final err in result.errors) {
+      stderr.writeln('違規：$err');
+    }
+    exitCode = 1;
+    return;
+  }
+  stdout.writeln('CI Verify 通過（0 違規）。');
 }
 
 ({Map<String, String> values, Set<String> flags, bool help}) _parseOptions(
@@ -332,6 +410,7 @@ UnifiedExam 批次 AI 補充題產線 CLI
   plan        依課綱覆蓋缺口規劃目標知識點清單
   generate    執行雙趟生成、去重、結構閘門、盲解與匯出
   report      由 report.json 重新產出 review.md 與摘要
+  ci-verify   執行 StructuralGate 與批次報告雙層 CI 檢核
 
 執行 `dart run bin/ai_batch.dart <subcommand> --help` 查看各子命令選項。
 ''');
@@ -376,6 +455,7 @@ void _printGenerateUsage() {
   --exclusions <path>         課綱碼排除設定檔路徑
   --dry-publish               僅產出 report.json/review.md 與 .runs/ 暫存，不寫入 data/questions/
   --resume                    自既有 JSONL checkpoint 續跑
+  --no-retry-errors           續跑時不重試先前為 error 狀態之任務
   -h, --help                  顯示說明
 ''');
 }
@@ -388,5 +468,16 @@ void _printReportUsage() {
   --repo-root <path>        內容 repo 根目錄（預設 .）
   --batch-id <id>           批次識別碼（必填）
   -h, --help                顯示說明
+''');
+}
+
+void _printCiVerifyUsage() {
+  stdout.writeln('''
+用法: dart run bin/ai_batch.dart ci-verify [選項]
+
+選項:
+  --repo-root <path>             內容 repo 根目錄（預設 .）
+  --max-suspicious-rate <float>  可疑率紅線（預設 0.35）
+  -h, --help                     顯示說明
 ''');
 }
