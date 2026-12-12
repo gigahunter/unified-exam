@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "bundleVersion": "2026.12.12.2",
-  "generatedAt": "2026-12-11T23:21:37Z",
+  "generatedAt": "2026-12-12T03:49:45Z",
   "minAppSchemaVersion": 7,
   "subjects": [
     {
@@ -888,8 +888,8 @@
     "data/curriculum/ba-prof-2.json": {
       "kind": "curriculum",
       "subject": "ba-prof-2",
-      "sha256": "afa83605ebd9b5948e75ac0474d040854c58f2fd3089c349ad4b056709aecab5",
-      "bytes": 75816
+      "sha256": "54b9c8aa1c8901c442d634cb3f440995870ad8b51567b8338e28deba10e83fc6",
+      "bytes": 75069
     },
     "data/curriculum/chinese.json": {
       "kind": "curriculum",
@@ -913,8 +913,8 @@
       "kind": "questions",
       "subject": "ba-prof-1",
       "year": 110,
-      "sha256": "2368ec86e064ae7991ca763765d0ae9e4b01cba4e582089eae1dee44c167a664",
-      "bytes": 83781
+      "sha256": "2833a9403ed3207d441e9cec475ee8e739db0bd7d3326a250c68a9945c8c40c7",
+      "bytes": 81446
     },
     "data/questions/ba-prof-1/111.json": {
       "kind": "questions",
@@ -948,141 +948,141 @@
       "kind": "questions",
       "subject": "ba-prof-2",
       "year": 110,
-      "sha256": "d33175be0b6f4bedf2ec031d10b3a2f504f7f19829aeae3117da1a2fad40c273",
-      "bytes": 99184
+      "sha256": "9018a81810815e38ac5eb08c46d0e1ac0931843855560b38874f0889209e346c",
+      "bytes": 96845
     },
     "data/questions/ba-prof-2/111.json": {
       "kind": "questions",
       "subject": "ba-prof-2",
       "year": 111,
-      "sha256": "00eddc752b8de54267ef0cec4ce9711f008584e06c52e3c8d2f97ed722028028",
-      "bytes": 99911
+      "sha256": "f9d3a6c82c743bea547a0b7d43764a8865d00aab994ede2695adf5ee119d7c30",
+      "bytes": 97581
     },
     "data/questions/ba-prof-2/112.json": {
       "kind": "questions",
       "subject": "ba-prof-2",
       "year": 112,
-      "sha256": "ab3d718260bb6d489f681377e83d5cfe50110f2321dca8aa5516325e0512a021",
-      "bytes": 97698
+      "sha256": "b0e039d5dba6157b5d7f9ac254eda3caea54f329e288cd95fb06c526149bd0df",
+      "bytes": 95369
     },
     "data/questions/ba-prof-2/113.json": {
       "kind": "questions",
       "subject": "ba-prof-2",
       "year": 113,
-      "sha256": "97d362ecb0ce23c9725330e42e319417c37563784e7fbf2bb08560089fca4c94",
-      "bytes": 98298
+      "sha256": "4b973c95fc8d6f5784ea680f182ed146a42dcf3d45f7a87e78e19a01ac4f90f6",
+      "bytes": 95944
     },
     "data/questions/ba-prof-2/114.json": {
       "kind": "questions",
       "subject": "ba-prof-2",
       "year": 114,
-      "sha256": "9342c5c5d88e717f294481276e42acdfe7f857c36821e54b3a53d68ca39c5c3c",
-      "bytes": 95288
+      "sha256": "e2f72fcb73e8199d1d1f64d4324b99266ef70e5e1f8fdb04df4bff4e925ac853",
+      "bytes": 92962
     },
     "data/questions/chinese/110.json": {
       "kind": "questions",
       "subject": "chinese",
       "year": 110,
-      "sha256": "c06b9053c6f4eaac2137197940545bb5be3dd80406b32c78957b11ad61f368a8",
-      "bytes": 87042
+      "sha256": "f89fc894cbc44568a8a0f6a6d4c7948ca714c1871035aa51d4f818f426da6d17",
+      "bytes": 85063
     },
     "data/questions/chinese/111.json": {
       "kind": "questions",
       "subject": "chinese",
       "year": 111,
-      "sha256": "130c3ba5ca9f4c419074a522166fb49ee66112d5dd253c80fc2134e4f7d1a6bf",
-      "bytes": 71948
+      "sha256": "8d2d08ac94fadf04223a807a4514d37de7c62c2669b2374daf673ac94a28ee5f",
+      "bytes": 70072
     },
     "data/questions/chinese/112.json": {
       "kind": "questions",
       "subject": "chinese",
       "year": 112,
-      "sha256": "37facda650d069a273a071ea6712e423c0ba413e31cd376325f326ce4707b589",
-      "bytes": 73170
+      "sha256": "6c8023a083a84b4694288c677acc619d970fffcafffcdece9a11119651dd3051",
+      "bytes": 71263
     },
     "data/questions/chinese/113.json": {
       "kind": "questions",
       "subject": "chinese",
       "year": 113,
-      "sha256": "1f1ee5ce53f7cf03ef765838a8c34f66921fdfb78f6bb9c4c64daa847bac3bd8",
-      "bytes": 78539
+      "sha256": "eeff959de883eac86423c89444384b830d435c94e8cde1f83bce7d469627bc0c",
+      "bytes": 76501
     },
     "data/questions/chinese/114.json": {
       "kind": "questions",
       "subject": "chinese",
       "year": 114,
-      "sha256": "d28e63765d1a68a02d7e9b7ee6a20e273a19de1b9a0794f71fcea71441f8b922",
-      "bytes": 84173
+      "sha256": "325ff4fa9a4901cc5371b5af40d1cf04dee3dd2cb946e86cdcb97e25e4ef505a",
+      "bytes": 82187
     },
     "data/questions/english/110.json": {
       "kind": "questions",
       "subject": "english",
       "year": 110,
-      "sha256": "9834e1d0145725a3b28724cce5307f61938a8d44480ba662ed0f5682360508c0",
-      "bytes": 71826
+      "sha256": "933376b6a131743a364a86daa966eba55d5cfdce7b32ff8681354226c88683f5",
+      "bytes": 69801
     },
     "data/questions/english/111.json": {
       "kind": "questions",
       "subject": "english",
       "year": 111,
-      "sha256": "8c0c35e115bab965787546d81c585988d69bbcfa3a0a76bdbe687f29e3a004e0",
-      "bytes": 75850
+      "sha256": "9a6d7ce5dc94fc034a3d7d5084bf0e469771ce8883e5b8900963283a3bf520ad",
+      "bytes": 73691
     },
     "data/questions/english/112.json": {
       "kind": "questions",
       "subject": "english",
       "year": 112,
-      "sha256": "24850dc1b0574e29e6de88f2f8194e041a75c02bd5458b8558315a03c7772c91",
-      "bytes": 76388
+      "sha256": "7e85867736cad84117e47499367d06cd5ff4ef11860417d369fd54227d7c3f02",
+      "bytes": 74252
     },
     "data/questions/english/113.json": {
       "kind": "questions",
       "subject": "english",
       "year": 113,
-      "sha256": "2e13e41a6fddd7027dc7aec16d1e2c9d3d92433c109b60fb29ebd8cb2a6647fe",
-      "bytes": 78909
+      "sha256": "dac43c312e8843c1848b5a7db364b876e213028fa707cf89b86166d8cd3f638d",
+      "bytes": 76750
     },
     "data/questions/english/114.json": {
       "kind": "questions",
       "subject": "english",
       "year": 114,
-      "sha256": "408ed9c7de7b86bc661822f811a7d36ff3780be2b480fb7d4906e52c3c3b752d",
-      "bytes": 81555
+      "sha256": "35517b7588d3fd934374f5541dea4b852d3d330898e4e76e982602ba3ddb8ca7",
+      "bytes": 79368
     },
     "data/questions/math-b/110.json": {
       "kind": "questions",
       "subject": "math-b",
       "year": 110,
-      "sha256": "4fa5bb6fcf6aa152cefe04c7cb46466ea9532fe86595a65ca84ad6f357930e69",
-      "bytes": 40431
+      "sha256": "4075d4387f07db1a7793a1122c7a39fae465184d2760f09052a35da2f1bcd3f0",
+      "bytes": 39236
     },
     "data/questions/math-b/111.json": {
       "kind": "questions",
       "subject": "math-b",
       "year": 111,
-      "sha256": "adfe1e15ba2e9192394a5b95c1ec31d7c05729ef56c99e90d5b406d444c955e1",
-      "bytes": 36942
+      "sha256": "b1d739c9512e8c96067b5f65be28625764187704e98ecb20dfeea6d28c1ed016",
+      "bytes": 35767
     },
     "data/questions/math-b/112.json": {
       "kind": "questions",
       "subject": "math-b",
       "year": 112,
-      "sha256": "536243d230edbddead734e2f6c554ab4b09ad1d15d7a56757ef3aa7194bc0fcf",
-      "bytes": 38392
+      "sha256": "6fee373f5265bbe528d1a7e17e9169a2586e0c2f2988f2cf65b2b582ee713092",
+      "bytes": 37225
     },
     "data/questions/math-b/113.json": {
       "kind": "questions",
       "subject": "math-b",
       "year": 113,
-      "sha256": "10ec4b93e23e4a69c7e32e2f77aa0dc27a961f47744b08c4b4139cc7361f55c9",
-      "bytes": 39122
+      "sha256": "942c30c06d165a236feb0d6622025fa47fd931410be316eee7d0cf5b496ffe06",
+      "bytes": 37901
     },
     "data/questions/math-b/114.json": {
       "kind": "questions",
       "subject": "math-b",
       "year": 114,
-      "sha256": "34e1980417694b3825bfc013f198b113d5168c6ace575c5b1cc731348d6476a5",
-      "bytes": 39876
+      "sha256": "829eab78a9ad115bb4ac3010d3c8bdb7b76b6b2295191ea30c8809fa84c867be",
+      "bytes": 38633
     },
     "data/subjects.json": {
       "kind": "subjects",
@@ -1092,8 +1092,8 @@
     "data/writing/chinese.json": {
       "kind": "writing",
       "subject": "chinese",
-      "sha256": "f506e0dff90961f2919e90f22a099ca536a6782bb753ec4f98702c6c4600c9b1",
-      "bytes": 46750
+      "sha256": "af669ba3b476c9d909437feaacd2c3b82e177936a07729baa970771f159a944b",
+      "bytes": 46460
     }
   }
 }

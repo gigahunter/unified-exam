@@ -171,10 +171,8 @@ def main(argv: list[str] | None = None) -> int:
         min_app_schema_version=args.min_app_schema_version,
     )
     out_path = args.out or (args.root / "manifest.json")
-    out_path.write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    with out_path.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     print(
         json.dumps(
             {

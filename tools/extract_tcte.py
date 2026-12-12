@@ -306,10 +306,8 @@ def main(argv: list[str] | None = None) -> int:
         ).with_suffix(".extracted.json")
     )
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(
-        json.dumps(result, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    with out_path.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     print(
         json.dumps(
             {
