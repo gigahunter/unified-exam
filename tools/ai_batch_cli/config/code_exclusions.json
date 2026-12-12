@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "excluded": [
+    {
+      "code": "english-1-2-1",
+      "subject": "english",
+      "reason": "句子的正確發音及適切語調屬口語／聽力範疇，非統測筆試四選一單選題型"
+    },
+    {
+      "code": "english-1-5-3",
+      "subject": "english",
+      "reason": "公共場所簡易廣播屬聽力測驗範疇，不適合作為純文字筆試單選題"
+    },
+    {
+      "code": "english-1-5-5",
+      "subject": "english",
+      "reason": "教學廣播節目的內容屬聽力測驗範疇，不適合作為純文字筆試單選題"
+    },
+    {
+      "code": "english-2-5",
+      "subject": "english",
+      "reason": "圖片描述依賴外部圖片或口語表達，違反純文字自足原則"
+    },
+    {
+      "code": "english-2-6",
+      "subject": "english",
+      "reason": "引導式討論屬口語互動評量，非統測筆試單選題"
+    },
+    {
+      "code": "english-2-7",
+      "subject": "english",
+      "reason": "溝通功能類短文與書信內容歸口語／互動延伸能力，非單選缺口優先目標"
+    },
+    {
+      "code": "english-2-8",
+      "subject": "english",
+      "reason": "簡短談話或故事的轉述屬口語轉述能力，非筆試單選題"
+    },
+    {
+      "code": "english-2-9",
+      "subject": "english",
+      "reason": "日常簡易對話、短篇故事、簡易廣播的要點含聽力與廣播要素"
+    },
+    {
+      "code": "english-2-10",
+      "subject": "english",
+      "reason": "職場簡易對話的要點屬口語／聽力對話理解導向"
+    },
+    {
+      "code": "english-2-11",
+      "subject": "english",
+      "reason": "溝通功能類簡易短文或故事主旨歸口語／聽力導向，與篇章閱讀重疊"
+    },
+    {
+      "code": "english-2-12",
+      "subject": "english",
+      "reason": "語言與非語言的溝通策略（手勢、表情等）無法以純文字單選評量"
+    },
+    {
+      "code": "english-2-13",
+      "subject": "english",
+      "reason": "符合情境或場景的自我表達與人際溝通屬口語產出評量"
+    }
+  ],
+  "downweighted": [
+    {
+      "code": "english-2-1",
+      "subject": "english",
+      "bucketPenalty": 2,
+      "reason": "簡短介紹類溝通功能以歷屆對話題涵蓋為主，降權排序"
+    },
+    {
+      "code": "english-2-2",
+      "subject": "english",
+      "bucketPenalty": 2,
+      "reason": "簡短描述或問題簡答以歷屆對話題涵蓋為主，降權排序"
+    },
+    {
+      "code": "english-2-3",
+      "subject": "english",
+      "bucketPenalty": 2,
+      "reason": "生活溝通功能，降權排序"
+    },
+    {
+      "code": "english-2-4",
+      "subject": "english",
+      "bucketPenalty": 2,
+      "reason": "職場溝通功能，降權排序"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:ai_batch_cli/ai_batch_cli.dart';
+
+Future<void> main(List<String> args) async {
+  if (args.isEmpty || args.first == '-h' || args.first == '--help') {
+    _printRootUsage();
+    return;
+  }
+
+  final subcommand = args.first;
+  final rest = args.sublist(1);
+
+  switch (subcommand) {
+    case 'plan':
+      await _runPlan(rest);
+    case 'generate':
+      await _runGenerate(rest);
+    case 'report':
+      await _runReport(rest);
+    default:
+      stderr.writeln('錯誤：未知子命令 "$subcommand"（支援：plan, generate, report）。');
+      _printRootUsage();
+      exitCode = 2;
+  }
+}
+
+Future<void> _runPlan(List<String> args) async {
+  final parsed = _parseOptions(args);
+  if (parsed.help) {
+    _printPlanUsage();
+    return;
+  }
+
+  final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
+  if (!repoRoot.existsSync()) {
+    stderr.writeln('錯誤：找不到 --repo-root 目錄：${repoRoot.path}');
+    exitCode = 2;
+    return;
+  }
+
+  final maxRaw = parsed.values['max-questions'];
+  int? maxQuestions;
+  if (maxRaw != null) {
+    maxQuestions = int.tryParse(maxRaw);
+    if (maxQuestions == null || maxQuestions < 1) {
+      stderr.writeln('錯誤：--max-questions 必須為正整數（收到：$maxRaw）。');
+      exitCode = 2;
+      return;
+    }
+  }
+
+  final exclusionsPath = parsed.values['exclusions'];
+  final planResult = CoveragePlanner.plan(
+    repoRoot: repoRoot,
+    exclusionsFile: exclusionsPath == null ? null : File(exclusionsPath),
+    subjectFilter: parsed.values['subject'],
+    chapterFilter: parsed.values['chapter'],
+    maxQuestions: maxQuestions,
+  );
+
+  if (parsed.flags.contains('json')) {
+    stdout.writeln(
+      const JsonEncoder.withIndent('  ').convert({
+        'totalTargets': planResult.targets.length,
+        'excludedCountBySubject': planResult.excludedCountBySubject,
+        'targets': planResult.targets.map((t) => t.toJson()).toList(),
+      }),
+    );
+    return;
+  }
+
+  stdout.writeln('=== 課綱覆蓋缺口出題規劃（共 ${planResult.targets.length} 筆目標） ===');
+  for (final entry in planResult.excludedCountBySubject.entries) {
+    final total = planResult.totalCodesBySubject[entry.key] ?? 0;
+    stdout.writeln(
+      '科目 ${entry.key}：總碼數 $total，已依排除設定略過 ${entry.value} 碼',
+    );
+  }
+  stdout.writeln('');
+  for (var i = 0; i < planResult.targets.length; i++) {
+    final t = planResult.targets[i];
+    stdout.writeln(
+      '${(i + 1).toString().padLeft(3)}. [${t.taskKey}] bucket=${t.gapBucket} '
+      'existing=${t.existingCount} kp=${t.kpId} (${t.kpTitle})',
+    );
+  }
+}
+
+Future<void> _runGenerate(List<String> args) async {
+  final parsed = _parseOptions(args);
+  if (parsed.help) {
+    _printGenerateUsage();
+    return;
+  }
+
+  final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
+  if (!repoRoot.existsSync()) {
+    stderr.writeln('錯誤：找不到 --repo-root 目錄：${repoRoot.path}');
+    exitCode = 2;
+    return;
+  }
+
+  final now = DateTime.now().toUtc();
+  final defaultBatchId =
+      'batch-${BatchExporter.formatIsoDate(now).replaceAll('-', '')}-01';
+  final batchId = (parsed.values['batch-id'] ?? defaultBatchId).trim();
+  try {
+    BatchExporter.sanitizeBatchToken(batchId);
+  } on ArgumentError catch (e) {
+    stderr.writeln('錯誤：無效的 --batch-id（${e.message}）。');
+    exitCode = 2;
+    return;
+  }
+
+  final concurrencyRaw = parsed.values['concurrency'] ?? '2';
+  final concurrency = int.tryParse(concurrencyRaw);
+  if (concurrency == null ||
+      concurrency < 1 ||
+      concurrency > BatchPipelineRunner.maxConcurrency) {
+    stderr.writeln(
+      '錯誤：--concurrency 必須介於 1 與 ${BatchPipelineRunner.maxConcurrency} 之間（收到：$concurrencyRaw）。',
+    );
+    exitCode = 2;
+    return;
+  }
+
+  final maxQuestionsRaw = parsed.values['max-questions'] ?? '10';
+  final maxQuestions = int.tryParse(maxQuestionsRaw);
+  if (maxQuestions == null || maxQuestions < 1) {
+    stderr.writeln('錯誤：--max-questions 必須為正整數（收到：$maxQuestionsRaw）。');
+    exitCode = 2;
+    return;
+  }
+
+  final maxCostRaw = parsed.values['max-cost-usd'] ?? '1.0';
+  final maxCostUsd = double.tryParse(maxCostRaw);
+  if (maxCostUsd == null || maxCostUsd < 0) {
+    stderr.writeln('錯誤：--max-cost-usd 必須為非負數（收到：$maxCostRaw）。');
+    exitCode = 2;
+    return;
+  }
+
+  final inputPrice =
+      double.tryParse(parsed.values['input-price-per-1m'] ?? '0.5') ?? 0.5;
+  final outputPrice =
+      double.tryParse(parsed.values['output-price-per-1m'] ?? '1.5') ?? 1.5;
+  final dedupThreshold =
+      double.tryParse(parsed.values['dedup-threshold'] ?? '0.72') ?? 0.72;
+
+  final protocol = (parsed.values['protocol'] ?? 'openai').trim().toLowerCase();
+  if (protocol != 'openai' && protocol != 'anthropic') {
+    stderr.writeln('錯誤：--protocol 僅支援 openai 或 anthropic（收到：$protocol）。');
+    exitCode = 2;
+    return;
+  }
+
+  final pass2Protocol =
+      (parsed.values['pass2-protocol'] ?? protocol).trim().toLowerCase();
+  if (pass2Protocol != 'openai' && pass2Protocol != 'anthropic') {
+    stderr.writeln(
+      '錯誤：--pass2-protocol 僅支援 openai 或 anthropic（收到：$pass2Protocol）。',
+    );
+    exitCode = 2;
+    return;
+  }
+
+  final model = (parsed.values['model'] ??
+          Platform.environment['AI_BATCH_MODEL'] ??
+          '')
+      .trim();
+  if (model.isEmpty) {
+    stderr.writeln('錯誤：必須透過 --model 或環境變數 AI_BATCH_MODEL 指定模型名稱。');
+    exitCode = 2;
+    return;
+  }
+  final pass2Model =
+      (parsed.values['pass2-model'] ?? model).trim();
+
+  final apiKey = LlmClient.resolveApiKey(protocol);
+  final pass2ApiKey = LlmClient.resolveApiKey(pass2Protocol) ?? apiKey;
+  if (apiKey == null || apiKey.isEmpty || pass2ApiKey == null || pass2ApiKey.isEmpty) {
+    stderr.writeln(
+      '錯誤：未偵測到 API 金鑰。請設定環境變數 AI_BATCH_API_KEY、OPENAI_API_KEY 或 ANTHROPIC_API_KEY。',
+    );
+    exitCode = 2;
+    return;
+  }
+
+  final baseUrl = LlmClient.resolveBaseUrl(
+    protocol,
+    overrideUrl: parsed.values['base-url'],
+  );
+  final pass2BaseUrl = LlmClient.resolveBaseUrl(
+    pass2Protocol,
+    overrideUrl: parsed.values['pass2-base-url'] ?? parsed.values['base-url'],
+  );
+
+  final dryPublish = parsed.flags.contains('dry-publish');
+  final exclusionsPath = parsed.values['exclusions'];
+
+  final llmClient = LlmClient();
+  try {
+    final result = await BatchPipelineRunner.run(
+      config: BatchGenerateConfig(
+        repoRoot: repoRoot,
+        batchId: batchId,
+        protocol: protocol,
+        baseUrl: baseUrl,
+        apiKey: apiKey,
+        model: model,
+        pass2Protocol: pass2Protocol,
+        pass2BaseUrl: pass2BaseUrl,
+        pass2ApiKey: pass2ApiKey,
+        pass2Model: pass2Model,
+        subjectFilter: parsed.values['subject'],
+        chapterFilter: parsed.values['chapter'],
+        exclusionsFile: exclusionsPath == null ? null : File(exclusionsPath),
+        concurrency: concurrency,
+        maxQuestions: maxQuestions,
+        maxCostUsd: maxCostUsd,
+        inputPricePer1M: inputPrice,
+        outputPricePer1M: outputPrice,
+        dryPublish: dryPublish,
+        dedupThreshold: dedupThreshold,
+      ),
+      llmClient: llmClient,
+    );
+
+    stdout.writeln('=== 批次生成完成：$batchId (token=${result.batchToken}) ===');
+    stdout.writeln(
+      '結果統計：passed=${result.passedCount}, flagged=${result.flaggedCount}, '
+      'error=${result.errorCount}, dedup=${result.dedupRejectedCount}, '
+      'suspiciousRate=${(result.suspiciousRate * 100).toStringAsFixed(2)}%',
+    );
+    stdout.writeln('報告輸出：${result.reportFile.path}');
+    stdout.writeln('審題報告：${result.reviewFile.path}');
+    if (dryPublish) {
+      stdout.writeln('模式：dry-publish（已跳過寫入 data/questions/）');
+    } else {
+      for (final f in result.publishedFiles) {
+        stdout.writeln('已更新發布檔：${f.path}');
+      }
+    }
+  } finally {
+    llmClient.close();
+  }
+}
+
+Future<void> _runReport(List<String> args) async {
+  final parsed = _parseOptions(args);
+  if (parsed.help) {
+    _printReportUsage();
+    return;
+  }
+
+  final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
+  final batchId = (parsed.values['batch-id'] ?? '').trim();
+  if (batchId.isEmpty) {
+    stderr.writeln('錯誤：report 子命令必須指定 --batch-id。');
+    exitCode = 2;
+    return;
+  }
+
+  final reportFile = File('${repoRoot.path}/data/ai-batches/$batchId/report.json');
+  if (!reportFile.existsSync()) {
+    stderr.writeln('錯誤：找不到批次報告 ${reportFile.path}');
+    exitCode = 2;
+    return;
+  }
+
+  final reportJson =
+      jsonDecode(reportFile.readAsStringSync()) as Map<String, dynamic>;
+  final reviewFile = File('${repoRoot.path}/data/ai-batches/$batchId/review.md');
+  reviewFile.writeAsStringSync(BatchExporter.renderReviewMarkdown(reportJson));
+
+  stdout.writeln('已重新產出審題報告：${reviewFile.path}');
+  stdout.writeln(BatchPipelineRunner.renderSummaryText(reportJson));
+}
+
+({Map<String, String> values, Set<String> flags, bool help}) _parseOptions(
+  List<String> args,
+) {
+  final values = <String, String>{};
+  final flags = <String>{};
+  var help = false;
+
+  const flagNames = {'json', 'dry-publish', 'resume', 'no-retry-errors'};
+
+  for (var i = 0; i < args.length; i++) {
+    final arg = args[i];
+    if (arg == '-h' || arg == '--help') {
+      help = true;
+      continue;
+    }
+    if (!arg.startsWith('--')) continue;
+    final eqIdx = arg.indexOf('=');
+    if (eqIdx != -1) {
+      final key = arg.substring(2, eqIdx);
+      final val = arg.substring(eqIdx + 1);
+      values[key] = val;
+      continue;
+    }
+    final key = arg.substring(2);
+    if (flagNames.contains(key)) {
+      flags.add(key);
+    } else if (i + 1 < args.length) {
+      values[key] = args[++i];
+    } else {
+      flags.add(key);
+    }
+  }
+
+  return (values: values, flags: flags, help: help);
+}
+
+void _printRootUsage() {
+  stdout.writeln('''
+UnifiedExam 批次 AI 補充題產線 CLI
+
+用法:
+  dart run bin/ai_batch.dart <subcommand> [options]
+
+子命令:
+  plan        依課綱覆蓋缺口規劃目標知識點清單
+  generate    執行雙趟生成、去重、結構閘門、盲解與匯出
+  report      由 report.json 重新產出 review.md 與摘要
+
+執行 `dart run bin/ai_batch.dart <subcommand> --help` 查看各子命令選項。
+''');
+}
+
+void _printPlanUsage() {
+  stdout.writeln('''
+用法: dart run bin/ai_batch.dart plan [選項]
+
+選項:
+  --repo-root <path>        內容 repo 根目錄（預設 .）
+  --subject <slug>          僅規劃單一科目
+  --chapter <chapterId>     僅規劃單一章節
+  --max-questions <int>     最多規劃筆數
+  --exclusions <path>       課綱碼排除／降權設定檔路徑
+  --json                    以 JSON 格式輸出規劃結果
+  -h, --help                顯示說明
+''');
+}
+
+void _printGenerateUsage() {
+  stdout.writeln('''
+用法: dart run bin/ai_batch.dart generate [選項]
+
+選項:
+  --repo-root <path>          內容 repo 根目錄（預設 .）
+  --batch-id <id>             批次識別碼（預設 batch-YYYYMMDD-01）
+  --subject <slug>            指定科目
+  --chapter <chapterId>       指定章節
+  --protocol <openai|anthropic> Pass 1 協議（預設 openai）
+  --model <name>              Pass 1 模型名稱（或設定 AI_BATCH_MODEL）
+  --base-url <url>            Pass 1 API Base URL（或設定 AI_BATCH_BASE_URL）
+  --pass2-protocol <name>     Pass 2 盲解協議（預設同 --protocol）
+  --pass2-model <name>        Pass 2 盲解模型（預設同 --model）
+  --pass2-base-url <url>      Pass 2 API Base URL（預設同 --base-url）
+  --concurrency <1..3>        並發數（預設 2，硬上限 3，超過回傳 exit 2）
+  --max-questions <int>       單批處理上限題數（預設 10）
+  --max-cost-usd <float>      單批花費上限 USD（預設 1.0）
+  --input-price-per-1m <float>  每百萬輸入 token 單價 USD（預設 0.5）
+  --output-price-per-1m <float> 每百萬輸出 token 單價 USD（預設 1.5）
+  --dedup-threshold <float>   預去重 Jaccard 閾值（預設 0.72）
+  --exclusions <path>         課綱碼排除設定檔路徑
+  --dry-publish               僅產出 report.json/review.md 與 .runs/ 暫存，不寫入 data/questions/
+  --resume                    自既有 JSONL checkpoint 續跑
+  -h, --help                  顯示說明
+''');
+}
+
+void _printReportUsage() {
+  stdout.writeln('''
+用法: dart run bin/ai_batch.dart report [選項]
+
+選項:
+  --repo-root <path>        內容 repo 根目錄（預設 .）
+  --batch-id <id>           批次識別碼（必填）
+  -h, --help                顯示說明
+''');
+}
