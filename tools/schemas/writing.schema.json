@@ -171,6 +171,13 @@
           "type": "integer",
           "minimum": 1
         },
+        "errataNote": {
+          "description": "RULES 三.5 勘誤註記：對已發布版本遞增 revision 時記錄勘誤摘要（同 questions.schema.json 之 errataNote 慣例）。",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "isDeprecated": {
           "type": "boolean"
         }
