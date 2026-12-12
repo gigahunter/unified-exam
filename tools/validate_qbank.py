@@ -12,6 +12,7 @@ from typing import Any
 import jsonschema
 from PIL import Image
 
+from build_subjects import compute_subjects_summary
 from extract_tcte import parse_confirm_errata, parse_standard_answers
 
 SUBJECT_SLUG_RE = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$")
@@ -229,6 +230,39 @@ def validate_subjects_file(
             if not isinstance(val, str) or not val.strip():
                 errors.append(f"[data/subjects.json] {slug} 缺少非空欄位 {req_key}")
     return seen
+
+
+def validate_subjects_vs_questions(repo_root: Path, errors: list[str]) -> None:
+    """發布對帳閘（UAT G-10-3／T-10-48）：data/subjects.json 宣告的 availableYears／
+    questionCount 必須與 data/questions/*/*.json 之活算值逐科一致——宣告值過期即擋
+    （修復方式：python tools/build_subjects.py 重生成）。活算口徑與 build_manifest.py
+    同源（import build_subjects.compute_subjects_summary），strict 與非 strict 皆檢查。"""
+    subjects_path = repo_root / "data" / "subjects.json"
+    if not subjects_path.exists():
+        return  # 缺失已由 validate_subjects_file 回報，此處無對帳基準
+    q_root = repo_root / "data" / "questions"
+    if not q_root.exists() or not any(q_root.rglob("*.json")):
+        return  # 無題庫可對帳（最小 fixture 布局如 writing-minimal）
+
+    doc = load_json(subjects_path)
+    actual = compute_subjects_summary(repo_root)
+    for subj in doc.get("subjects", []):
+        slug = subj.get("slug")
+        derived = actual.get(slug, {"availableYears": [], "questionCount": 0})
+        declared_years = sorted(subj.get("availableYears", []) or [])
+        if declared_years != derived["availableYears"]:
+            errors.append(
+                f"[data/subjects.json] {slug} availableYears 宣告 {declared_years} 與實際 "
+                f"{derived['availableYears']} 不符（subjects.json 過期——"
+                "請執行 python tools/build_subjects.py 重生成）"
+            )
+        declared_count = subj.get("questionCount")
+        if declared_count != derived["questionCount"]:
+            errors.append(
+                f"[data/subjects.json] {slug} questionCount 宣告 {declared_count} 與實際 "
+                f"{derived['questionCount']} 不符（subjects.json 過期——"
+                "請執行 python tools/build_subjects.py 重生成）"
+            )
 
 
 def validate_curriculums(
@@ -953,6 +987,7 @@ def run_validation_with_context(
 
     errors: list[str] = []
     known_subjects = validate_subjects_file(root, strict=strict, errors=errors)
+    validate_subjects_vs_questions(root, errors)
     validate_manifest_and_files(
         root, manifest_schema, known_subjects, strict=strict, errors=errors
     )

@@ -12,6 +12,18 @@
 
 ---
 
+## [v2026.12.12.4] - 2026-12-12
+
+### Fixed
+
+- **`data/subjects.json` 過期重生成**（UAT G-10-3 內容側修復，T-10-48）：五科宣告值與實際題庫對齊——`questionCount` 0/0/0/0/100 → **190/229/125/250/250**、`availableYears` 補齊 **[110,111,112,113,114]×5**（與 manifest subjects metadata 同一活算口徑）。舊檔與 App bundled seed 副本 byte-identical（sha256 `fc3ae13b…`），裝置「檢查更新」時被 `syncFromRemote` 的 sha-match 檢查略過，`qbank_subjects.questionCount` 停在 seed 時代值，使 /quiz 科目 chips 誤顯「（建置中）」。重生成後 sha256 變更為 `47659da3…`——**既有裝置僅需開設定頁「檢查更新」即修復，無需 App 發版**。
+
+### Notes
+
+- `bundleVersion` 2026.12.12.3 → **2026.12.12.4**；`minAppSchemaVersion` **維持 7**（純 subjects 索引資料修正＋工具鏈閘門——零 schema 變更、零題庫／寫作／課綱資料檔變動）。`validate_qbank.py --strict` 全綠（146 files）。
+- 新增 `tools/build_subjects.py` 機械生成器：以現有 `data/subjects.json` 為身份模板（slug／nameZh／shortNameZh／tcteCode／sortOrder 原樣保留，只重算衍生欄位），掃描 `data/questions/*/*.json` 活算各科 `availableYears`／`questionCount`——活算口徑直接消費 `build_manifest.py` 的 subjects summary（同一程式路徑，杜絕兩份口徑漂移）；CLI 提供 `--root`／`--check`（僅比對、不一致 exit 1）。
+- 新增 `validate_qbank.py` subjects↔題庫發布對帳閘 `validate_subjects_vs_questions`（strict 與非 strict 皆檢查）：逐科比對 subjects.json 宣告值與題庫活算值，不一致即擋 CI／發布並提示重生成——「manifest metadata 正確、資料檔過期」的脫鉤自此擋在發布前。負向驗證：任一科 `questionCount` 漂移 → strict 失敗且錯誤訊息可定位該科。
+
 ## [v2026.12.12.3] - 2026-12-12
 
 ### Changed

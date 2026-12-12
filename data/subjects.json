@@ -7,8 +7,14 @@
       "shortNameZh": "國文",
       "tcteCode": "0-01",
       "sortOrder": 1,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 190
     },
     {
       "slug": "english",
@@ -16,8 +22,14 @@
       "shortNameZh": "英文",
       "tcteCode": "0-02",
       "sortOrder": 2,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 229
     },
     {
       "slug": "math-b",
@@ -25,8 +37,14 @@
       "shortNameZh": "數學 B",
       "tcteCode": "0-04",
       "sortOrder": 3,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 125
     },
     {
       "slug": "ba-prof-1",
@@ -34,8 +52,14 @@
       "shortNameZh": "專一（商概・數科）",
       "tcteCode": "4-09-1",
       "sortOrder": 4,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 250
     },
     {
       "slug": "ba-prof-2",
@@ -44,10 +68,13 @@
       "tcteCode": "4-09-2",
       "sortOrder": 5,
       "availableYears": [
+        110,
+        111,
+        112,
         113,
         114
       ],
-      "questionCount": 100
+      "questionCount": 250
     }
   ]
 }
