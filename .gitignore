@@ -1,5 +1,6 @@
 # TCTE 原始 PDF 暫存目錄（禁止推入公開 Git 倉庫）
 tools/.cache_pdfs/
+tools/.cache_writing/
 *.pdf
 *.docx
 
@@ -29,3 +30,10 @@ Thumbs.db
 *.tmp
 *.bak
 *.swp
+
+# AI 批次出題產線本機執行暫存與未過驗證檔（D-20）
+tools/ai_batch_cli/.dart_tool/
+tools/ai_batch_cli/.runs/
+*.jsonl
+dry_publish_*.json
+tools/ai_batch_cli/pubspec_overrides.yaml

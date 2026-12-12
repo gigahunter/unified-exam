@@ -84,9 +84,22 @@
   "allOf": [
     {
       "if": {
+        "required": [
+          "schemaVersion"
+        ],
         "properties": {
           "schemaVersion": {
             "const": 1
+          }
+        },
+        "not": {
+          "required": [
+            "source"
+          ],
+          "properties": {
+            "source": {
+              "const": "ai_generated"
+            }
           }
         }
       },
@@ -99,7 +112,90 @@
                   "const": "single_choice"
                 },
                 "id": {
-                  "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(\\d+)(?:-s(\\d+))?$"
+                  "pattern": "^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(\\d+)(?:-s(\\d+))?$"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "source"
+        ],
+        "properties": {
+          "source": {
+            "const": "ai_generated"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "schemaVersion": {
+            "const": 1
+          },
+          "year": {
+            "minimum": 900,
+            "maximum": 999
+          },
+          "provenance": {
+            "required": [
+              "sourceUrl",
+              "retrievedAt",
+              "model",
+              "specVersion",
+              "pipelineVersion",
+              "curriculumIndexVersion"
+            ]
+          },
+          "groups": {
+            "maxItems": 0
+          },
+          "questions": {
+            "items": {
+              "properties": {
+                "year": {
+                  "minimum": 900,
+                  "maximum": 999
+                },
+                "type": {
+                  "const": "single_choice"
+                },
+                "groupId": {
+                  "type": "null"
+                },
+                "groupOrder": {
+                  "type": "null"
+                },
+                "images": {
+                  "maxItems": 0
+                },
+                "options": {
+                  "items": {
+                    "properties": {
+                      "images": {
+                        "maxItems": 0
+                      }
+                    }
+                  }
+                },
+                "id": {
+                  "pattern": "^ai-([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-([a-z0-9]+)-(\\d+)$"
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "questions": {
+            "items": {
+              "properties": {
+                "id": {
+                  "pattern": "^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(nc\\d+-)?(\\d+)(?:-s(\\d+))?$"
                 }
               }
             }
@@ -123,7 +219,7 @@
       ]
     },
     "provenance": {
-      "description": "共用 provenance 結構（D-35/D-36）：來源 URL 與抓取日期；CI 驗存在與格式（Gate3 另驗 tcte.edu.tw 官方樣式），不 fetch 內容。",
+      "description": "共用 provenance 結構（D-35/D-36）：來源 URL 與抓取日期；ai_generated 另含模型與版本欄位；CI 驗存在與格式，不 fetch 內容。",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -139,6 +235,31 @@
         "retrievedAt": {
           "type": "string",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "pass2Model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "specVersion": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "pipelineVersion": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "curriculumIndexVersion": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
         }
       }
     },
@@ -339,9 +460,9 @@
       ],
       "properties": {
         "id": {
-          "description": "v1：{subject}-{year}-{n}（-s{n}）；v2 擴充 nc-form：{subject}-{year}-nc{sectionNumber}-{n}（-s{n}），D-14。",
+          "description": "official：{subject}-{year}-(nc{sectionNumber}-)?{n}(-s{n})；ai_generated：ai-{subject}-{batch}-{n}。",
           "type": "string",
-          "pattern": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(nc\\d+-)?(\\d+)(?:-s(\\d+))?$"
+          "pattern": "^(?:ai-([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-([a-z0-9]+)-(\\d+)|(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(nc\\d+-)?(\\d+)(?:-s(\\d+))?)$"
         },
         "subject": {
           "$ref": "#/definitions/subjectSlug"

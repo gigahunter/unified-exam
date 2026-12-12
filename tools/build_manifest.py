@@ -12,12 +12,13 @@ from typing import Any
 SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
 CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
 QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
+AI_QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/ai-[a-z0-9\-]+\.json$")
 WRITING_FILE_RE = re.compile(r"^data/writing/([a-z0-9\-]+)\.json$")
 ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\-_]+\.webp$")
 
-# repo-only 資產目錄：不進 App manifest（D-07/D-11/D-37；Pitfall 1）。
-# data/papers 為試題本 PDF 副本（manifest 檔案樣式僅 json|webp，永不收錄）。
-REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
+# repo-only 資產目錄：不進 App manifest（D-07/D-11/D-37/D-20；Pitfall 1）。
+# data/papers 為試題本 PDF 副本，data/ai-batches 為 AI 批次審題報告，永不收錄。
+REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "data/ai-batches"}
 
 
 def sha256_file(path: Path) -> tuple[str, int]:
@@ -42,6 +43,15 @@ def classify_file(rel_path: str) -> dict[str, Any]:
             "kind": "questions",
             "subject": m_q.group(1),
             "year": int(m_q.group(2)),
+        }
+
+    m_ai_q = AI_QUESTIONS_FILE_RE.match(rel_path)
+    if m_ai_q:
+        return {
+            "kind": "questions",
+            "subject": m_ai_q.group(1),
+            "year": 900,
+            "source": "ai_generated",
         }
 
     # 寫作題庫檔（QBANK-10）：單科一檔（如 data/writing/chinese.json）。
@@ -93,6 +103,8 @@ def build_manifest(
         meta = classify_file(rel)
         digest, size = sha256_file(file_path)
         entry: dict[str, Any] = {"kind": meta["kind"]}
+        if "source" in meta:
+            entry["source"] = meta["source"]
         if "subject" in meta:
             entry["subject"] = meta["subject"]
         if "year" in meta:
@@ -105,7 +117,11 @@ def build_manifest(
             q_doc = json.loads(file_path.read_text(encoding="utf-8"))
             subj = q_doc["subject"]
             yr = int(q_doc["year"])
-            years_by_subject.setdefault(subj, set()).add(yr)
+            if q_doc.get("source") == "ai_generated":
+                entry["source"] = "ai_generated"
+                entry["year"] = yr
+            else:
+                years_by_subject.setdefault(subj, set()).add(yr)
             active_count = sum(
                 1 for q in q_doc.get("questions", []) if not q.get("isDeprecated", False)
             )
@@ -163,6 +179,11 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="輸出 manifest 路徑（預設寫入 {root}/manifest.json）",
     )
+    parser.add_argument(
+        "--sync-subjects",
+        action="store_true",
+        help="依最新聚合結果回寫更新 data/subjects.json 之 availableYears 與 questionCount",
+    )
     args = parser.parse_args(argv)
 
     manifest = build_manifest(
@@ -170,6 +191,27 @@ def main(argv: list[str] | None = None) -> int:
         bundle_version=args.bundle_version,
         min_app_schema_version=args.min_app_schema_version,
     )
+    if args.sync_subjects:
+        subjects_path = args.root.resolve() / "data" / "subjects.json"
+        subjects_doc = json.loads(subjects_path.read_text(encoding="utf-8"))
+        summary_by_slug = {s["slug"]: s for s in manifest["subjects"]}
+        updated_subjects: list[dict[str, Any]] = []
+        for subj in subjects_doc.get("subjects", []):
+            actual = summary_by_slug.get(subj["slug"])
+            new_subj = dict(subj)
+            if actual is not None:
+                new_subj["availableYears"] = actual["availableYears"]
+                new_subj["questionCount"] = actual["questionCount"]
+            updated_subjects.append(new_subj)
+        subjects_doc["subjects"] = updated_subjects
+        with subjects_path.open("w", encoding="utf-8", newline="\n") as fh:
+            fh.write(json.dumps(subjects_doc, ensure_ascii=False, indent=2) + "\n")
+        manifest = build_manifest(
+            args.root,
+            bundle_version=args.bundle_version,
+            min_app_schema_version=args.min_app_schema_version,
+            generated_at=manifest["generatedAt"],
+        )
     out_path = args.out or (args.root / "manifest.json")
     with out_path.open("w", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")

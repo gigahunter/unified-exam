@@ -23,18 +23,21 @@ MAX_IMAGE_BYTES = 5 * 1024 * 1024
 # CI-only 資產目錄（D-07/D-11/D-37）：不進 App manifest，strict 磁碟全掃須排除（Pitfall 1）。
 # data/papers 收錄試題本 PDF 副本（著作權法 9(1)(5)，D-37）——manifest 檔案樣式僅 json|webp，
 # PDF 永不收錄，故 strict 全掃同樣排除（標準答案 PDF 另由 .gitignore 機械擋在 repo 外）。
-CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
+CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "data/ai-batches"}
 # 專業科目課綱五段式 learning-content code（如 商管-專-會計-A-b）。
 PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]$")
 
 SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
 SHA256_RE = re.compile(r"^[a-f0-9]{64}$")
 QUESTION_ID_RE = re.compile(
-    r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(\d+)(?:-s(\d+))?$"
+    r"^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(\d+)(?:-s(\d+))?$"
 )
 # v2（D-14）：擴充 nc-form（官方大題＋子號），如 english-113-nc1-1
 QUESTION_ID_V2_RE = re.compile(
-    r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(nc(\d+)-)?(\d+)(?:-s(\d+))?$"
+    r"^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(nc(\d+)-)?(\d+)(?:-s(\d+))?$"
+)
+AI_QUESTION_ID_RE = re.compile(
+    r"^ai-([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-([a-z0-9]+)-(\d+)$"
 )
 GROUP_ID_RE = re.compile(
     r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-g(\d+)$"
@@ -42,8 +45,14 @@ GROUP_ID_RE = re.compile(
 # Gate3（D-36）：官方來源 URL 樣式與 ISO 日期
 OFFICIAL_SOURCE_URL_RE = re.compile(r"^https://([a-z0-9-]+\.)*tcte\.edu\.tw/")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-# D-35：questions paper 級 source 白名單（ai_generated Phase 11 才開放）
 OFFICIAL_SOURCE_WHITELIST = {"official"}
+ALLOWED_QUESTION_SOURCES = {"official", "ai_generated"}
+# 暫定 0.35，待 Pilot 實測校準定版
+MAX_SUSPICIOUS_RATE = 0.35
+EXTERNAL_IMAGE_LINK_RE = re.compile(
+    r"!\[[^\]]*\]\(\s*https?://|<img\b[^>]*src\s*=\s*['\"]?https?://",
+    re.IGNORECASE,
+)
 
 
 def load_json(path: Path) -> Any:
@@ -150,6 +159,10 @@ def validate_manifest_and_files(
 
     for rel_path, entry in files_map.items():
         validate_safe_path(rel_path, errors, f"manifest.files[{rel_path}]")
+        if any(rel_path == d or rel_path.startswith(d + "/") for d in CI_ONLY_DIRS):
+            errors.append(
+                f"[manifest.files[{rel_path}]] CI-only 目錄不可收錄於 manifest.json"
+            )
         entry_subject = entry.get("subject")
         if entry_subject is not None and known_subjects and entry_subject not in known_subjects:
             errors.append(
@@ -416,6 +429,19 @@ def validate_questions(
         if known_chapters is None:
             errors.append(f"[{rel}] 找不到對應科目課綱 data/curriculum/{subject}.json")
 
+        is_ai = doc.get("source") == "ai_generated"
+        file_name = Path(rel).name
+        if is_ai and not file_name.startswith("ai-"):
+            errors.append(f"[{rel}] source == 'ai_generated' 之檔案名稱必須以 ai- 開頭")
+        elif not is_ai and file_name.startswith("ai-"):
+            errors.append(f"[{rel}] ai-*.json 檔案之 source 必須為 'ai_generated'")
+
+        if is_ai:
+            if not isinstance(year, int) or year < 900 or year > 999:
+                errors.append(f"[{rel}] AI 補充題 year 必須介於 900..999（目前：{year}）")
+            if doc.get("groups"):
+                errors.append(f"[{rel}] AI 補充題不可包含 groups")
+
         group_ids: set[str] = set()
         for grp in doc.get("groups", []):
             gid = grp.get("id", "")
@@ -436,6 +462,7 @@ def validate_questions(
         id_re = QUESTION_ID_RE if schema_version == 1 else QUESTION_ID_V2_RE
 
         seen_qids: set[str] = set()
+        seen_ai_qnums: set[int] = set()
         nc_numbers_by_section: dict[int, list[int]] = {}
         for q in doc.get("questions", []):
             qid = q.get("id", "")
@@ -443,49 +470,74 @@ def validate_questions(
                 errors.append(f"[{rel}] 題目 ID 重複：{qid}")
             seen_qids.add(qid)
 
-            q_match = id_re.match(qid)
-            if not q_match:
-                errors.append(f"[{rel}] 題目 ID 格式不合法：{qid}")
-            else:
-                q_subj = q.get("subject", subject)
-                q_yr = q.get("year", year)
-                q_num = q.get("questionNumber")
-                if q_subj != subject or q_yr != year:
-                    errors.append(f"[{rel}] 題目 {qid} subject/year 與檔案不符")
+            q_subj = q.get("subject", subject)
+            q_yr = q.get("year", year)
+            q_num = q.get("questionNumber")
 
-                if schema_version == 1:
-                    id_number_ok = int(q_match.group(3)) == q_num
-                    sub_suffix = q_match.group(4)
+            if is_ai:
+                q_match = AI_QUESTION_ID_RE.match(qid)
+                if not q_match:
+                    errors.append(f"[{rel}] AI 題目 ID 格式不合法：{qid}")
                 else:
-                    nc_form = q_match.group(3)
-                    nc_section = int(q_match.group(4)) if nc_form else None
-                    id_number_ok = int(q_match.group(5)) == q_num
-                    sub_suffix = q_match.group(6)
-                    if nc_form:
-                        section_number = q.get("sectionNumber")
-                        if section_number is None or nc_section != section_number:
-                            errors.append(
-                                f"[{rel}] 題目 {qid} nc 大題號與 sectionNumber 不一致"
-                            )
-                        else:
-                            nc_numbers_by_section.setdefault(nc_section, []).append(q_num)
+                    if q_subj != subject or q_yr != year:
+                        errors.append(f"[{rel}] 題目 {qid} subject/year 與檔案不符")
+                    if q_match.group(1) != q_subj:
+                        errors.append(
+                            f"[{rel}] AI 題目 ID {qid} 科目與 {q_subj} 不符"
+                        )
+                    if int(q_match.group(3)) < 1:
+                        errors.append(f"[{rel}] AI 題目 ID {qid} 序號必須 >= 1")
+                if isinstance(q_num, int):
+                    if q_num in seen_ai_qnums:
+                        errors.append(f"[{rel}] AI 題檔 questionNumber 重複：{q_num}")
+                    seen_ai_qnums.add(q_num)
+                if q.get("groupId") is not None or q.get("groupOrder") is not None:
+                    errors.append(f"[{rel}] AI 題目 {qid} 禁止包含 groupId/groupOrder")
+                if q.get("type", "single_choice") != "single_choice":
+                    errors.append(f"[{rel}] AI 題目 {qid} 僅允許 single_choice 題型")
+                if q.get("images"):
+                    errors.append(f"[{rel}] AI 題目 {qid} 禁止包含 images")
+            else:
+                q_match = id_re.match(qid)
+                if not q_match:
+                    errors.append(f"[{rel}] 題目 ID 格式不合法：{qid}")
+                else:
+                    if q_subj != subject or q_yr != year:
+                        errors.append(f"[{rel}] 題目 {qid} subject/year 與檔案不符")
 
-                if (
-                    q_match.group(1) != q_subj
-                    or int(q_match.group(2)) != q_yr
-                    or not id_number_ok
-                ):
-                    errors.append(f"[{rel}] 題目 ID {qid} 與 subject/year/questionNumber 不一致")
+                    if schema_version == 1:
+                        id_number_ok = int(q_match.group(3)) == q_num
+                        sub_suffix = q_match.group(4)
+                    else:
+                        nc_form = q_match.group(3)
+                        nc_section = int(q_match.group(4)) if nc_form else None
+                        id_number_ok = int(q_match.group(5)) == q_num
+                        sub_suffix = q_match.group(6)
+                        if nc_form:
+                            section_number = q.get("sectionNumber")
+                            if section_number is None or nc_section != section_number:
+                                errors.append(
+                                    f"[{rel}] 題目 {qid} nc 大題號與 sectionNumber 不一致"
+                                )
+                            else:
+                                nc_numbers_by_section.setdefault(nc_section, []).append(q_num)
 
-                gid = q.get("groupId")
-                g_order = q.get("groupOrder")
-                if gid is not None:
-                    if gid not in group_ids:
-                        errors.append(f"[{rel}] 題目 {qid} 引用不存在題組 {gid}")
-                    if sub_suffix is None or g_order is None or g_order < 1:
-                        errors.append(f"[{rel}] 題組子題 {qid} 必須具備 -s{{n}} 後綴與 groupOrder >= 1")
-                elif sub_suffix is not None:
-                    errors.append(f"[{rel}] 非題組單題 {qid} 不可含 -s{{n}} 後綴")
+                    if (
+                        q_match.group(1) != q_subj
+                        or int(q_match.group(2)) != q_yr
+                        or not id_number_ok
+                    ):
+                        errors.append(f"[{rel}] 題目 ID {qid} 與 subject/year/questionNumber 不一致")
+
+                    gid = q.get("groupId")
+                    g_order = q.get("groupOrder")
+                    if gid is not None:
+                        if gid not in group_ids:
+                            errors.append(f"[{rel}] 題目 {qid} 引用不存在題組 {gid}")
+                        if sub_suffix is None or g_order is None or g_order < 1:
+                            errors.append(f"[{rel}] 題組子題 {qid} 必須具備 -s{{n}} 後綴與 groupOrder >= 1")
+                    elif sub_suffix is not None:
+                        errors.append(f"[{rel}] 非題組單題 {qid} 不可含 -s{{n}} 後綴")
 
             ch_id = q.get("chapterId", "")
             if known_chapters is not None and ch_id not in known_chapters:
@@ -503,6 +555,10 @@ def validate_questions(
                 if keys != EXPECTED_OPTION_ORDER:
                     errors.append(f"[{rel}] 題目 {qid} 選項順序必須為 {EXPECTED_OPTION_ORDER}，目前為 {keys}")
             for opt in options:
+                if is_ai and opt.get("images"):
+                    errors.append(
+                        f"[{rel}] AI 題目 {qid} 選項 {opt.get('key')} 禁止包含 images"
+                    )
                 for img in opt.get("images", []):
                     validate_image_ref(img, repo_root, f"{rel}#{qid}.option({opt.get('key')})", errors)
             for img in q.get("images", []):
@@ -517,7 +573,7 @@ def validate_questions(
 
         tcte_codes_by_rel[rel] = q_codes
 
-        if strict:
+        if strict and not is_ai:
             verify_tcte_answers(
                 doc,
                 rel,
@@ -607,13 +663,39 @@ def validate_provenance(
     *,
     kinds: frozenset[str] = frozenset(),
 ) -> None:
-    """Gate3（D-35/D-36）：內容檔 provenance 存在＋非空＋sourceUrl 匹配 tcte.edu.tw
-    官方樣式＋retrievedAt 為 ISO 日期。CI 只驗存在與格式，不 fetch 官方 PDF 比對內容。
-    kinds 內含 'questions' 時另驗 paper 級 source 白名單（ai_generated Phase 11 開放）。"""
+    """Gate3（D-35/D-36/D-19）：內容檔 provenance 存在＋非空；official 驗 tcte.edu.tw
+    官方樣式＋ISO 日期，ai_generated 走 AI provenance 專軌（model/specVersion/pipelineVersion/
+    curriculumIndexVersion/retrievedAt）。"""
     provenance = doc.get("provenance")
     if not isinstance(provenance, dict):
         errors.append(f"[{rel}] 缺少 provenance（D-35 mandatory）")
         return
+
+    if "questions" in kinds:
+        source = doc.get("source")
+        if source is not None and source not in ALLOWED_QUESTION_SOURCES:
+            errors.append(
+                f"[{rel}] paper 級 source 非白名單值（{'/'.join(sorted(ALLOWED_QUESTION_SOURCES))}）：{source}"
+            )
+        if source == "ai_generated":
+            source_url = provenance.get("sourceUrl")
+            if not isinstance(source_url, str) or not source_url.strip():
+                errors.append(f"[{rel}] provenance.sourceUrl 缺失或空白")
+            retrieved_at = provenance.get("retrievedAt")
+            if not isinstance(retrieved_at, str) or not ISO_DATE_RE.match(retrieved_at or ""):
+                errors.append(
+                    f"[{rel}] provenance.retrievedAt 須為 ISO 日期（YYYY-MM-DD）：{retrieved_at}"
+                )
+            for field in (
+                "model",
+                "specVersion",
+                "pipelineVersion",
+                "curriculumIndexVersion",
+            ):
+                val = provenance.get(field)
+                if not isinstance(val, str) or not val.strip():
+                    errors.append(f"[{rel}] AI provenance.{field} 缺失或空白")
+            return
 
     source_url = provenance.get("sourceUrl")
     if not isinstance(source_url, str) or not source_url.strip():
@@ -628,13 +710,6 @@ def validate_provenance(
         errors.append(
             f"[{rel}] provenance.retrievedAt 須為 ISO 日期（YYYY-MM-DD）：{retrieved_at}"
         )
-
-    if "questions" in kinds:
-        source = doc.get("source")
-        if source is not None and source not in OFFICIAL_SOURCE_WHITELIST:
-            errors.append(
-                f"[{rel}] paper 級 source 非官方白名單值（{'/'.join(sorted(OFFICIAL_SOURCE_WHITELIST))}）：{source}"
-            )
 
 
 def load_writing_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
@@ -829,6 +904,8 @@ def validate_answer_keys(
 
     # 反向（D-11 缺席面）：questions 檔存在且含 single_choice 題，但鍵檔缺席
     for q_rel, qdoc in sorted(questions_by_path.items()):
+        if qdoc.get("source") == "ai_generated":
+            continue
         subject = qdoc.get("subject", "")
         year = qdoc.get("year")
         key_rel = f"data/answer-keys/{subject}/{year}.json"
@@ -842,6 +919,124 @@ def validate_answer_keys(
             errors.append(
                 f"[{q_rel}] 試題檔含 single_choice 題但缺少答案鍵檔 {key_rel}"
             )
+
+
+def validate_ai_batches(
+    repo_root: Path,
+    questions_by_path: dict[str, dict[str, Any]],
+    errors: list[str],
+) -> None:
+    """AI 批次報告對齊與可疑率紅線（D-16/D-18）：
+    1. 掃描 data/ai-batches/**/report.json，檢查每份報告可疑率 <= MAX_SUSPICIOUS_RATE；
+    2. 單向強制對齊（published ai_generated -> report.json）：無外部圖片連結、
+       逐題 ID 存在於報告中且 status == 'passed'、agreed is True、structuralGate.passed is True。"""
+    reported_by_id: dict[str, tuple[str, dict[str, Any]]] = {}
+    batches_dir = repo_root / "data" / "ai-batches"
+    if batches_dir.exists():
+        for report_path in sorted(batches_dir.rglob("report.json")):
+            rel_report = report_path.relative_to(repo_root).as_posix()
+            try:
+                report_doc = load_json(report_path)
+            except (OSError, json.JSONDecodeError) as exc:
+                errors.append(f"[{rel_report}] 無法解析 AI 批次報告：{exc}")
+                continue
+            if not isinstance(report_doc, dict):
+                errors.append(f"[{rel_report}] AI 批次報告根節點必須為 JSON 物件")
+                continue
+
+            report_questions = report_doc.get("questions") or []
+            flagged = 0
+            error_cnt = 0
+            for entry in report_questions:
+                if not isinstance(entry, dict):
+                    continue
+                status = str(entry.get("status", "")).strip()
+                if status == "flagged":
+                    flagged += 1
+                elif status == "error":
+                    error_cnt += 1
+                qid = str(entry.get("id", "")).strip()
+                if qid:
+                    if qid in reported_by_id:
+                        prev_rel, _ = reported_by_id[qid]
+                        errors.append(
+                            f"[{rel_report}] 批次報告重複發布題目 ID {qid}（已存在於 {prev_rel}）"
+                        )
+                    else:
+                        reported_by_id[qid] = (rel_report, entry)
+
+            total = len(report_questions)
+            rate = (flagged + error_cnt) / total if total > 0 else 0.0
+            exceeded = rate > MAX_SUSPICIOUS_RATE
+            if exceeded:
+                errors.append(
+                    f"[{rel_report}] AI 批次可疑率 {rate:.2%} ({flagged} flagged + {error_cnt} error / {total}) "
+                    f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
+                )
+
+            summary = report_doc.get("summary")
+            if not exceeded and isinstance(summary, dict):
+                s_total = summary.get("total")
+                s_flagged = summary.get("flagged", 0) or 0
+                s_error = summary.get("error", 0) or 0
+                if isinstance(s_total, int) and s_total > 0:
+                    s_rate = (s_flagged + s_error) / s_total
+                elif total == 0:
+                    s_rate = float(summary.get("suspiciousRate") or 0.0)
+                else:
+                    s_rate = 0.0
+                if s_rate > MAX_SUSPICIOUS_RATE:
+                    errors.append(
+                        f"[{rel_report}] AI 批次 summary 可疑率 {s_rate:.2%} "
+                        f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
+                    )
+
+    for rel, doc in sorted(questions_by_path.items()):
+        if doc.get("source") != "ai_generated":
+            continue
+        for q in doc.get("questions", []):
+            qid = q.get("id", "")
+            text_fields = [
+                q.get("stemMd", ""),
+                q.get("explanationMd", ""),
+                *[opt.get("textMd", "") for opt in q.get("options", [])],
+            ]
+            for text in text_fields:
+                if isinstance(text, str) and EXTERNAL_IMAGE_LINK_RE.search(text):
+                    errors.append(
+                        f"[{rel}] AI 題目 {qid} 不可包含外部 HTTP/HTTPS 圖片連結"
+                    )
+                    break
+
+            report_hit = reported_by_id.get(qid)
+            if report_hit is None:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 data/ai-batches/*/report.json 找不到對應驗證記錄"
+                )
+                continue
+            rel_report, r_entry = report_hit
+            if r_entry.get("status") != "passed":
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 {rel_report} 狀態為 {r_entry.get('status')}，不可發布"
+                )
+            verdict = r_entry.get("verdict")
+            if not isinstance(verdict, dict):
+                errors.append(f"[{rel}] AI 題目 {qid} 在 {rel_report} 缺少 verdict 物件")
+                continue
+            if verdict.get("agreed") is not True:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 {rel_report} verdict.agreed 非 true"
+                )
+            sg = verdict.get("structuralGate")
+            if not isinstance(sg, dict) or sg.get("passed") is not True:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 {rel_report} structuralGate.passed 非 true"
+                )
+            rep_ans = r_entry.get("answer")
+            if isinstance(rep_ans, str) and rep_ans.strip() and rep_ans != q.get("answer"):
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 答案 {q.get('answer')} 與 {rel_report} 記錄 {rep_ans} 不符"
+                )
 
 
 def load_index_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
@@ -1032,6 +1227,7 @@ def run_validation_with_context(
     # 寫作題庫（QBANK-10）：schema／provenance／kind／tcteCodes（Gate1 擴及
     # writing，D-34）／exemplars 版權聲明（T-10-12）——掛在 Gate3 之後。
     validate_writing_topics(root, writing_schema, codes_by_subject, errors)
+    validate_ai_batches(root, questions_by_path, errors)
     return {
         "errors": errors,
         "codes_by_subject": codes_by_subject,
