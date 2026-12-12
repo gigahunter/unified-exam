@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "subject": "x",
+  "provenance": {
+    "sourceUrl": "https://www.tcte.edu.tw/doc/115Range_4y/",
+    "retrievedAt": "2026-12-10"
+  },
+  "chapters": [
+    {
+      "id": "x:ch-1",
+      "subject": "x",
+      "subSubject": "測資",
+      "title": "測試章節",
+      "sortOrder": 1,
+      "summaryMd": "本章介紹企業財務報表基本概念與資產負債表編製原則。",
+      "knowledgePoints": [
+        {
+          "id": "x:ch-1:kp-1",
+          "chapterId": "x:ch-1",
+          "subject": "x",
+          "title": "資產負債表要素",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "x-1-1"
+          ],
+          "contentMd": "資產負債表是反映企業在特定時點財務狀況的重要報表，包含資產、負債與權益三大要素。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "subject": "x",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-001",
+    "retrievedAt": "2026-12-12",
+    "model": "mock-pass1",
+    "pass2Model": "mock-pass2",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-x-b1-1",
+      "subject": "x",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "x:ch-1",
+      "topicTags": [
+        "x:ch-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "x-1-1"
+      ],
+      "stemMd": "下列何者屬於資產負債表反映企業財務狀況之時間特性？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "特定時點的靜態財務狀況"
+        },
+        {
+          "key": "B",
+          "textMd": "特定期間的營業損益變化"
+        },
+        {
+          "key": "C",
+          "textMd": "特定期間的現金流入流出"
+        },
+        {
+          "key": "D",
+          "textMd": "特定期間的權益變動明細"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "資產負債表是反映企業在特定時點財務狀況的重要報表，故選 A。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}

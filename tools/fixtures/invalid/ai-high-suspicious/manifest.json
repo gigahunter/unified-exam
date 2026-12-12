@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "fixture-ai-high-suspicious-1",
+  "generatedAt": "2026-12-12T23:11:12Z",
+  "minAppSchemaVersion": 7,
+  "subjects": [
+    {
+      "slug": "x",
+      "nameZh": "測資科目",
+      "shortNameZh": "測資",
+      "tcteCode": "9-99",
+      "sortOrder": 99,
+      "availableYears": [],
+      "questionCount": 1
+    }
+  ],
+  "files": {
+    "data/curriculum/x.json": {
+      "kind": "curriculum",
+      "subject": "x",
+      "sha256": "ff7d1a1eb249f225b7ebc881c0e879d5da00e326639446cfefdb94e8eb492ec2",
+      "bytes": 836
+    },
+    "data/questions/x/ai-supplement.json": {
+      "kind": "questions",
+      "source": "ai_generated",
+      "subject": "x",
+      "year": 900,
+      "sha256": "02d7980547ab48dd6a61b3b26ba6324951f4be296aa814a00e781432b7e5fdbe",
+      "bytes": 1508
+    },
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "e16877ec08712abe4a5084e301fa5f1ec70ee0a88cefa61d9c0844d1160f3d4a",
+      "bytes": 242
+    }
+  }
+}
