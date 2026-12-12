@@ -146,8 +146,14 @@ Future<void> _runGenerate(List<String> args) async {
       double.tryParse(parsed.values['input-price-per-1m'] ?? '0.5') ?? 0.5;
   final outputPrice =
       double.tryParse(parsed.values['output-price-per-1m'] ?? '1.5') ?? 1.5;
-  final dedupThreshold =
-      double.tryParse(parsed.values['dedup-threshold'] ?? '0.72') ?? 0.72;
+  final dedupRaw = parsed.values['dedup-threshold'] ??
+      QuestionDeduplicator.defaultThreshold.toString();
+  final dedupThreshold = double.tryParse(dedupRaw);
+  if (dedupThreshold == null || dedupThreshold < 0 || dedupThreshold > 1) {
+    stderr.writeln('錯誤：--dedup-threshold 必須介於 0.0 與 1.0 之間（收到：$dedupRaw）。');
+    exitCode = 2;
+    return;
+  }
 
   final protocol = (parsed.values['protocol'] ?? 'openai').trim().toLowerCase();
   if (protocol != 'openai' && protocol != 'anthropic') {

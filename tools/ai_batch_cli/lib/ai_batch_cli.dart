@@ -6,12 +6,16 @@ import 'dart:math';
 import 'package:ai_question_validation/ai_question_validation.dart';
 
 import 'src/coverage_planner.dart';
+import 'src/dedup.dart';
 import 'src/exporter.dart';
 import 'src/llm_client.dart';
+import 'src/prompt_builder.dart';
 
 export 'src/coverage_planner.dart';
+export 'src/dedup.dart';
 export 'src/exporter.dart';
 export 'src/llm_client.dart';
+export 'src/prompt_builder.dart';
 
 typedef Pass1PromptBuilderFn = ({String systemPrompt, String userPrompt}) Function(
   GenerationTarget target,
@@ -161,6 +165,10 @@ final class BatchPipelineRunner {
 
     final pendingTargets = <GenerationTarget>[];
     final generatedStemsByKp = <String, List<String>>{};
+    final dedupCorpus = DedupCorpus();
+    for (final entry in planResult.existingQuestionsBySubject.entries) {
+      dedupCorpus.addExistingSamples(entry.key, entry.value);
+    }
 
     for (final entry in initialRecordsByTaskKey.entries) {
       final r = entry.value;
@@ -170,6 +178,7 @@ final class BatchPipelineRunner {
         spentCostUsd += r.costUsd;
         if (r.stemMd.isNotEmpty) {
           generatedStemsByKp.putIfAbsent(r.kpId, () => []).add(r.stemMd);
+          dedupCorpus.addStem(r.subject, r.taskKey, r.stemMd);
           onRegisterDedupStem?.call(r.subject, r.taskKey, r.stemMd);
         }
       }
@@ -222,7 +231,11 @@ final class BatchPipelineRunner {
           );
           final promptPair = promptBuilder != null
               ? promptBuilder(target, subjectQuestions, kpStems)
-              : _defaultTracerPrompt(target);
+              : BatchPromptBuilder.buildPass1Prompt(
+                  target: target,
+                  subjectQuestions: subjectQuestions,
+                  batchGeneratedStems: kpStems,
+                );
 
           final gen = await llmClient.generateQuestion(
             protocol: config.protocol,
@@ -270,43 +283,55 @@ final class BatchPipelineRunner {
           final explanationMd = gen.explanationMd ?? '';
           final anchorQuote = gen.anchorQuote;
 
-          if (preDedupCheck != null) {
-            final dup = preDedupCheck(target.subject, stemMd);
-            if (dup != null && dup.isDuplicate) {
-              actualCost = LlmClient.computeCostUsd(
+          final dup = preDedupCheck != null
+              ? preDedupCheck(target.subject, stemMd)
+              : (() {
+                  final match = dedupCorpus.check(
+                    target.subject,
+                    stemMd,
+                    threshold: config.dedupThreshold,
+                  );
+                  return (
+                    isDuplicate: match.isDuplicate,
+                    similarity: match.maxSimilarity,
+                    matchedId: match.matchedId,
+                  );
+                })();
+          if (dup != null && dup.isDuplicate) {
+            actualCost = LlmClient.computeCostUsd(
+              inputTokens: inputTokens,
+              outputTokens: outputTokens,
+              inputPricePer1M: config.inputPricePer1M,
+              outputPricePer1M: config.outputPricePer1M,
+            );
+            await appendRecord(
+              BatchQuestionRecord(
+                taskKey: target.taskKey,
+                subject: target.subject,
+                tcteCode: target.tcteCode,
+                chapterId: target.chapterId,
+                kpId: target.kpId,
+                kpTitle: target.kpTitle,
+                status: BatchOutcomeStatus.dedupRejected,
+                stemMd: stemMd,
+                options: options,
+                answer: answer,
+                explanationMd: explanationMd,
+                anchorQuote: anchorQuote,
+                pass1Model: pass1Model,
+                pass2Model: config.pass2Model,
                 inputTokens: inputTokens,
                 outputTokens: outputTokens,
-                inputPricePer1M: config.inputPricePer1M,
-                outputPricePer1M: config.outputPricePer1M,
-              );
-              await appendRecord(
-                BatchQuestionRecord(
-                  taskKey: target.taskKey,
-                  subject: target.subject,
-                  tcteCode: target.tcteCode,
-                  chapterId: target.chapterId,
-                  kpId: target.kpId,
-                  kpTitle: target.kpTitle,
-                  status: BatchOutcomeStatus.dedupRejected,
-                  stemMd: stemMd,
-                  options: options,
-                  answer: answer,
-                  explanationMd: explanationMd,
-                  anchorQuote: anchorQuote,
-                  pass1Model: pass1Model,
-                  pass2Model: config.pass2Model,
-                  inputTokens: inputTokens,
-                  outputTokens: outputTokens,
-                  costUsd: actualCost,
-                  dedupSimilarity: dup.similarity,
-                  dedupMatchedId: dup.matchedId,
-                ),
-              );
-              continue;
-            }
+                costUsd: actualCost,
+                dedupSimilarity: dup.similarity,
+                dedupMatchedId: dup.matchedId,
+              ),
+            );
+            continue;
           }
 
           generatedStemsByKp.putIfAbsent(target.kpId, () => []).add(stemMd);
+          dedupCorpus.addStem(target.subject, target.taskKey, stemMd);
           onRegisterDedupStem?.call(target.subject, target.taskKey, stemMd);
 
           final questionInput = ValidationQuestionInput(
@@ -473,30 +498,6 @@ final class BatchPipelineRunner {
       dryPublish: config.dryPublish,
       curriculumIndexVersionBySubject: planResult.curriculumIndexVersionBySubject,
     );
-  }
-
-  static ({String systemPrompt, String userPrompt}) _defaultTracerPrompt(
-    GenerationTarget target,
-  ) {
-    final systemPrompt = '''
-你是一位台灣四技二專統一入學測驗（統測）命題教師。請依據下方課綱與知識點內容設計 1 題四選一單選題。
-1. 題幹與選項必須文字自足，不可依賴外部圖片或雙美元符 \$\$，公式須使用 \\(...\\)。
-2. 選項必須精確包含 A、B、C、D 四個選項，answer 必須為 "A"、"B"、"C" 或 "D"。
-3. anchorQuote 必須從知識點內容或章節摘要中逐字擷取 10 至 240 字原文。
-4. 僅輸出合法 JSON 物件。
-''';
-    final userPrompt = '''
-科目：${target.subject}
-課綱碼：${target.tcteCode}（${target.officialText}）
-章節：${target.chapterTitle}
-章節摘要：${target.chapterSummaryMd}
-知識點：${target.kpTitle}
-知識點內容：
-${target.kpContentMd}
-
-請生成 1 題四選一單選題 JSON。
-''';
-    return (systemPrompt: systemPrompt.trim(), userPrompt: userPrompt.trim());
   }
 
   static String renderSummaryText(Map<String, dynamic> reportJson) {
