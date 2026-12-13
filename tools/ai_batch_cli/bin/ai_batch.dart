@@ -1,3 +1,8 @@
+/// UnifiedExam 批次 AI 補充題產線 CLI。
+///
+/// 驗證行為規格（雙趟生成、結構閘門、盲解校準的門檻與流程契約）見主 repo
+/// `docs/ai-validation-spec.md`；閘門實作由共用套件
+/// `packages/ai_question_validation`（與 App 同源）保證一致。
 import 'dart:convert';
 import 'dart:io';
 
@@ -519,6 +524,9 @@ UnifiedExam 批次 AI 補充題產線 CLI
   ci-verify   執行 StructuralGate 與批次報告雙層 CI 檢核
 
 執行 `dart run bin/ai_batch.dart <subcommand> --help` 查看各子命令選項。
+
+驗證行為規格: 主 repo docs/ai-validation-spec.md（閘門實作由共用套件
+packages/ai_question_validation 與 App 共用，行為一致）。
 ''');
 }
 
