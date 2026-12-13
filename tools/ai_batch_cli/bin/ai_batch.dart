@@ -69,6 +69,18 @@ Future<void> _runPlan(List<String> args) async {
     }
   }
 
+  final maxPerCodeRaw = parsed.values['max-per-code'];
+  var maxPerCode = 3;
+  if (maxPerCodeRaw != null) {
+    final parsedMaxPerCode = int.tryParse(maxPerCodeRaw);
+    if (parsedMaxPerCode == null || parsedMaxPerCode < 1) {
+      stderr.writeln('錯誤：--max-per-code 必須為正整數（收到：$maxPerCodeRaw）。');
+      exitCode = 2;
+      return;
+    }
+    maxPerCode = parsedMaxPerCode;
+  }
+
   final exclusionsPath = parsed.values['exclusions'];
   File? exclusionsFile;
   if (exclusionsPath != null) {
@@ -86,6 +98,7 @@ Future<void> _runPlan(List<String> args) async {
     subjectFilter: subject,
     chapterFilter: parsed.values['chapter'],
     maxQuestions: maxQuestions,
+    maxPerCode: maxPerCode,
   );
 
   if (parsed.flags.contains('json')) {
@@ -187,6 +200,14 @@ Future<void> _runGenerate(List<String> args) async {
   final maxQuestions = int.tryParse(maxQuestionsRaw);
   if (maxQuestions == null || maxQuestions < 1) {
     stderr.writeln('錯誤：--max-questions 必須為正整數（收到：$maxQuestionsRaw）。');
+    exitCode = 2;
+    return;
+  }
+
+  final maxPerCodeRaw = parsed.values['max-per-code'] ?? '3';
+  final maxPerCode = int.tryParse(maxPerCodeRaw);
+  if (maxPerCode == null || maxPerCode < 1) {
+    stderr.writeln('錯誤：--max-per-code 必須為正整數（收到：$maxPerCodeRaw）。');
     exitCode = 2;
     return;
   }
@@ -313,6 +334,7 @@ Future<void> _runGenerate(List<String> args) async {
         exclusionsFile: exclusionsFile,
         concurrency: concurrency,
         maxQuestions: maxQuestions,
+        maxPerCode: maxPerCode,
         maxCostUsd: maxCostUsd,
         inputPricePer1M: inputPrice,
         outputPricePer1M: outputPrice,
@@ -507,8 +529,9 @@ void _printPlanUsage() {
 選項:
   --repo-root <path>        內容 repo 根目錄（預設 .）
   --subject <slug>          僅規劃單一科目
-  --chapter <chapterId>     僅規劃單一章節
+  --chapter <id[,id...]>    僅規劃指定章節（支援逗號分隔多章節）
   --max-questions <int>     最多規劃筆數
+  --max-per-code <int>      單一課綱碼／章節缺口目標題數上限（預設 3）
   --exclusions <path>       課綱碼排除／降權設定檔路徑
   --json                    以 JSON 格式輸出規劃結果
   -h, --help                顯示說明
@@ -523,7 +546,7 @@ void _printGenerateUsage() {
   --repo-root <path>          內容 repo 根目錄（預設 .）
   --batch-id <id>             批次識別碼（預設 batch-YYYYMMDD-01）
   --subject <slug>            指定科目
-  --chapter <chapterId>       指定章節
+  --chapter <id[,id...]>      指定章節（支援逗號分隔多章節）
   --protocol <openai|anthropic> Pass 1 協議（預設 openai）
   --model <name>              Pass 1 模型名稱（或設定 AI_BATCH_MODEL）
   --base-url <url>            Pass 1 API Base URL（或設定 AI_BATCH_BASE_URL）
@@ -532,6 +555,7 @@ void _printGenerateUsage() {
   --pass2-base-url <url>      Pass 2 API Base URL（預設同 --base-url）
   --concurrency <1..3>        並發數（預設 2，硬上限 3，超過回傳 exit 2）
   --max-questions <int>       單批處理上限題數（預設 10）
+  --max-per-code <int>        單一課綱碼／章節缺口目標題數上限（預設 3）
   --max-cost-usd <float>      單批花費上限 USD（預設 1.0）
   --input-price-per-1m <float>  每百萬輸入 token 單價 USD（預設 0.5）
   --output-price-per-1m <float> 每百萬輸出 token 單價 USD（預設 1.5）

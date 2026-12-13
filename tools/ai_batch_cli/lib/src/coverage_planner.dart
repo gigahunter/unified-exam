@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:ai_question_validation/ai_question_validation.dart';
 
@@ -194,16 +195,20 @@ final class _CodeCandidatePool {
     required this.curriculumIndexVersion,
     required this.kps,
     required this.existingCount,
+    required this.maxTargetCount,
     required this.penalty,
+    this.chapterId,
   }) : projectedCount = existingCount;
 
   final String subject;
+  final String? chapterId;
   final String tcteCode;
   final String officialText;
   final List<String> hierarchyPath;
   final String curriculumIndexVersion;
   final List<_KpCandidate> kps;
   final int existingCount;
+  final int maxTargetCount;
   final int penalty;
 
   int projectedCount;
@@ -228,10 +233,20 @@ abstract final class CoveragePlanner {
     int? maxQuestions,
     int maxPerCode = 3,
     bool includeCovered = false,
+    String? excludeBatchToken,
   }) {
     if (subjectFilter != null && subjectFilter.trim().isNotEmpty) {
       BatchExporter.validateSubjectSlug(subjectFilter.trim());
     }
+
+    final parsedChapters = chapterFilter
+        ?.split(',')
+        .map((s) => s.trim())
+        .where((s) => s.isNotEmpty)
+        .toSet();
+    final chapterFilters =
+        (parsedChapters == null || parsedChapters.isEmpty) ? null : parsedChapters;
+    final normalizedExcludeToken = excludeBatchToken?.trim();
 
     final resolvedExclusions = exclusionsFile ??
         File('${repoRoot.path}/tools/ai_batch_cli/config/code_exclusions.json');
@@ -267,22 +282,36 @@ abstract final class CoveragePlanner {
           jsonDecode(curriculumFile.readAsStringSync()) as Map<String, dynamic>;
       final kpsByCode = _loadKpsByCode(
         curriculumDoc,
-        chapterFilter: chapterFilter,
+        chapterFilters: chapterFilters,
       );
 
       final existingSamples = _loadExistingQuestions(repoRoot, subject);
       existingQuestionsBySubject[subject] = existingSamples;
 
+      final excludePrefix =
+          (normalizedExcludeToken != null && normalizedExcludeToken.isNotEmpty)
+              ? 'ai-$subject-$normalizedExcludeToken-'
+              : null;
+
       final codeCounts = <String, int>{};
+      final chapterCounts = <String, int>{};
       for (final q in existingSamples) {
+        if (excludePrefix != null && q.id.startsWith(excludePrefix)) {
+          continue;
+        }
         for (final code in q.tcteLearningCodes) {
           codeCounts[code] = (codeCounts[code] ?? 0) + 1;
+        }
+        if (q.chapterId.isNotEmpty) {
+          chapterCounts[q.chapterId] = (chapterCounts[q.chapterId] ?? 0) + 1;
         }
       }
 
       final entries = indexDoc['entries'] as List<dynamic>? ?? const [];
       totalCodesBySubject[subject] = entries.length;
       var excludedCount = 0;
+      final addedCodePools = <String>{};
+      final indexEntriesByCode = <String, Map<String, dynamic>>{};
 
       for (final rawEntry in entries) {
         if (rawEntry is! Map<String, dynamic>) continue;
@@ -292,6 +321,7 @@ abstract final class CoveragePlanner {
           excludedCount++;
           continue;
         }
+        indexEntriesByCode[code] = rawEntry;
 
         final matchingKps = kpsByCode[code];
         if (matchingKps == null || matchingKps.isEmpty) {
@@ -304,6 +334,7 @@ abstract final class CoveragePlanner {
           continue;
         }
 
+        addedCodePools.add(code);
         pools.add(
           _CodeCandidatePool(
             subject: subject,
@@ -315,9 +346,55 @@ abstract final class CoveragePlanner {
             curriculumIndexVersion: indexVersion,
             kps: matchingKps,
             existingCount: existingCount,
+            maxTargetCount: maxPerCode,
             penalty: exclusions.downweightPenalties[code] ?? 0,
           ),
         );
+      }
+
+      for (final rawCh in curriculumDoc['chapters'] as List<dynamic>? ?? const []) {
+        if (rawCh is! Map<String, dynamic>) continue;
+        final chapterId = (rawCh['id'] ?? '').toString().trim();
+        if (chapterId.isEmpty) continue;
+        if (chapterFilters != null && !chapterFilters.contains(chapterId)) {
+          continue;
+        }
+        final chCount = chapterCounts[chapterId] ?? 0;
+        if (chCount != 0 && (chapterFilters == null || chCount >= maxPerCode)) {
+          continue;
+        }
+
+        final kpsByCodeForChapter = _extractChapterKpsByCode(rawCh);
+        for (final entry in kpsByCodeForChapter.entries) {
+          final code = entry.key;
+          final rawEntry = indexEntriesByCode[code];
+          if (rawEntry == null) continue;
+          final kpsForCode = entry.value;
+          if (kpsForCode.isEmpty) continue;
+
+          final existingCodeCount = codeCounts[code] ?? 0;
+          if (!addedCodePools.contains(code) ||
+              (chCount == 0 && existingCodeCount > 0)) {
+            kpsForCode.sort((a, b) => a.kpId.compareTo(b.kpId));
+            pools.add(
+              _CodeCandidatePool(
+                subject: subject,
+                chapterId: chapterId,
+                tcteCode: code,
+                officialText: (rawEntry['officialText'] ?? '').toString().trim(),
+                hierarchyPath:
+                    (rawEntry['hierarchyPath'] as List<dynamic>? ?? const [])
+                        .map((e) => e.toString())
+                        .toList(growable: false),
+                curriculumIndexVersion: indexVersion,
+                kps: kpsForCode,
+                existingCount: chCount,
+                maxTargetCount: math.max(maxPerCode, kpsForCode.length),
+                penalty: exclusions.downweightPenalties[code] ?? 0,
+              ),
+            );
+          }
+        }
       }
 
       excludedCountBySubject[subject] = excludedCount;
@@ -328,7 +405,7 @@ abstract final class CoveragePlanner {
 
     while (targetLimit == null || targets.length < targetLimit) {
       final eligible = pools
-          .where((p) => includeCovered || p.projectedCount < maxPerCode)
+          .where((p) => includeCovered || p.projectedCount < p.maxTargetCount)
           .toList(growable: false);
       if (eligible.isEmpty) break;
 
@@ -343,6 +420,8 @@ abstract final class CoveragePlanner {
         if (bySubject != 0) return bySubject;
         final byCode = a.tcteCode.compareTo(b.tcteCode);
         if (byCode != 0) return byCode;
+        final byChapter = (a.chapterId ?? '').compareTo(b.chapterId ?? '');
+        if (byChapter != 0) return byChapter;
         return a.kpForSlot(a.nextSlotIndex).kpId.compareTo(
               b.kpForSlot(b.nextSlotIndex).kpId,
             );
@@ -352,9 +431,12 @@ abstract final class CoveragePlanner {
       final slot = pool.nextSlotIndex++;
       final kp = pool.kpForSlot(slot);
       final gapBucket = pool.computeGapBucket(pool.projectedCount);
+      final taskKey = pool.chapterId != null
+          ? '${pool.subject}:${pool.chapterId}:${pool.tcteCode}:$slot'
+          : '${pool.subject}:${pool.tcteCode}:$slot';
       targets.add(
         GenerationTarget(
-          taskKey: '${pool.subject}:${pool.tcteCode}:$slot',
+          taskKey: taskKey,
           subject: pool.subject,
           tcteCode: pool.tcteCode,
           officialText: pool.officialText,
@@ -416,57 +498,69 @@ abstract final class CoveragePlanner {
 
   static Map<String, List<_KpCandidate>> _loadKpsByCode(
     Map<String, dynamic> curriculumDoc, {
-    String? chapterFilter,
+    Set<String>? chapterFilters,
   }) {
     final result = <String, List<_KpCandidate>>{};
     for (final rawCh in curriculumDoc['chapters'] as List<dynamic>? ?? const []) {
       if (rawCh is! Map<String, dynamic>) continue;
       final chapterId = (rawCh['id'] ?? '').toString().trim();
-      if (chapterFilter != null && chapterId != chapterFilter) {
+      if (chapterFilters != null && !chapterFilters.contains(chapterId)) {
         continue;
       }
-      final chapterTitle = (rawCh['title'] ?? '').toString().trim();
-      final summaryMd = (rawCh['summaryMd'] ?? '').toString().trim();
-      final kps = rawCh['knowledgePoints'] as List<dynamic>? ?? const [];
-
-      final segments = <String>[
-        if (summaryMd.isNotEmpty) summaryMd,
-      ];
-      final chapterKpIds = <String>[];
-      for (final rawKp in kps) {
-        if (rawKp is! Map<String, dynamic>) continue;
-        final kpId = (rawKp['id'] ?? '').toString().trim();
-        final content = (rawKp['contentMd'] ?? '').toString().trim();
-        if (kpId.isNotEmpty) chapterKpIds.add(kpId);
-        if (content.isNotEmpty) segments.add(content);
+      final chapterMap = _extractChapterKpsByCode(rawCh);
+      for (final entry in chapterMap.entries) {
+        result.putIfAbsent(entry.key, () => []).addAll(entry.value);
       }
+    }
+    return result;
+  }
 
-      final immutableSegments = List<String>.unmodifiable(segments);
-      final immutableKpIds = List<String>.unmodifiable(chapterKpIds);
+  static Map<String, List<_KpCandidate>> _extractChapterKpsByCode(
+    Map<String, dynamic> rawCh,
+  ) {
+    final result = <String, List<_KpCandidate>>{};
+    final chapterId = (rawCh['id'] ?? '').toString().trim();
+    final chapterTitle = (rawCh['title'] ?? '').toString().trim();
+    final summaryMd = (rawCh['summaryMd'] ?? '').toString().trim();
+    final kps = rawCh['knowledgePoints'] as List<dynamic>? ?? const [];
 
-      for (final rawKp in kps) {
-        if (rawKp is! Map<String, dynamic>) continue;
-        final kpId = (rawKp['id'] ?? '').toString().trim();
-        final kpTitle = (rawKp['title'] ?? '').toString().trim();
-        final kpContentMd = (rawKp['contentMd'] ?? '').toString().trim();
-        if (kpId.isEmpty || kpContentMd.length < minSubstantialContentChars) {
-          continue;
-        }
-        final candidate = _KpCandidate(
-          chapterId: chapterId,
-          chapterTitle: chapterTitle,
-          chapterSummaryMd: summaryMd,
-          kpId: kpId,
-          kpTitle: kpTitle,
-          kpContentMd: kpContentMd,
-          chapterKpIds: immutableKpIds,
-          chapterGroundingSegments: immutableSegments,
-        );
-        for (final rawCode in rawKp['tcteCodes'] as List<dynamic>? ?? const []) {
-          final code = rawCode.toString().trim();
-          if (code.isNotEmpty) {
-            result.putIfAbsent(code, () => []).add(candidate);
-          }
+    final segments = <String>[
+      if (summaryMd.isNotEmpty) summaryMd,
+    ];
+    final chapterKpIds = <String>[];
+    for (final rawKp in kps) {
+      if (rawKp is! Map<String, dynamic>) continue;
+      final kpId = (rawKp['id'] ?? '').toString().trim();
+      final content = (rawKp['contentMd'] ?? '').toString().trim();
+      if (kpId.isNotEmpty) chapterKpIds.add(kpId);
+      if (content.isNotEmpty) segments.add(content);
+    }
+
+    final immutableSegments = List<String>.unmodifiable(segments);
+    final immutableKpIds = List<String>.unmodifiable(chapterKpIds);
+
+    for (final rawKp in kps) {
+      if (rawKp is! Map<String, dynamic>) continue;
+      final kpId = (rawKp['id'] ?? '').toString().trim();
+      final kpTitle = (rawKp['title'] ?? '').toString().trim();
+      final kpContentMd = (rawKp['contentMd'] ?? '').toString().trim();
+      if (kpId.isEmpty || kpContentMd.length < minSubstantialContentChars) {
+        continue;
+      }
+      final candidate = _KpCandidate(
+        chapterId: chapterId,
+        chapterTitle: chapterTitle,
+        chapterSummaryMd: summaryMd,
+        kpId: kpId,
+        kpTitle: kpTitle,
+        kpContentMd: kpContentMd,
+        chapterKpIds: immutableKpIds,
+        chapterGroundingSegments: immutableSegments,
+      );
+      for (final rawCode in rawKp['tcteCodes'] as List<dynamic>? ?? const []) {
+        final code = rawCode.toString().trim();
+        if (code.isNotEmpty) {
+          result.putIfAbsent(code, () => []).add(candidate);
         }
       }
     }

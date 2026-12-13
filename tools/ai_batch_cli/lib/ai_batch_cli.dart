@@ -53,6 +53,7 @@ final class BatchGenerateConfig {
     this.exclusionsFile,
     this.concurrency = 2,
     this.maxQuestions = 10,
+    this.maxPerCode = 3,
     this.maxCostUsd = 1.0,
     this.inputPricePer1M = 0.5,
     this.outputPricePer1M = 1.5,
@@ -77,6 +78,7 @@ final class BatchGenerateConfig {
   final File? exclusionsFile;
   final int concurrency;
   final int maxQuestions;
+  final int maxPerCode;
   final double maxCostUsd;
   final double inputPricePer1M;
   final double outputPricePer1M;
@@ -153,7 +155,7 @@ final class BatchPipelineRunner {
       );
     }
     BatchExporter.validateBatchId(config.batchId);
-    BatchExporter.sanitizeBatchToken(config.batchId);
+    final batchToken = BatchExporter.sanitizeBatchToken(config.batchId);
     if (config.subjectFilter != null) {
       BatchExporter.validateSubjectSlug(config.subjectFilter!);
     }
@@ -164,6 +166,9 @@ final class BatchPipelineRunner {
       subjectFilter: config.subjectFilter,
       chapterFilter: config.chapterFilter,
       maxQuestions: config.maxQuestions,
+      maxPerCode: config.maxPerCode,
+      excludeBatchToken:
+          initialRecordsByTaskKey.isNotEmpty ? batchToken : null,
     );
 
     final recordsByTaskKey = <String, BatchQuestionRecord>{};

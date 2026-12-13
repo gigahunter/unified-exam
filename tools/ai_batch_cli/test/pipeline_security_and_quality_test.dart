@@ -1133,6 +1133,8 @@ void main() {
         'Determine the correct relative adverb modifying an airport terminal location clause.',
         'Pick the grammatically sound subject-verb agreement form after neither nor phrases.',
         'Recognize the standard word order inside an indirect question noun clause statement.',
+        'Decide which passive infinitive construction follows perception verbs in formal reports.',
+        'Evaluate whether gerund or infinitive fits after business routine verbs accurately.',
       ];
 
       server.listen((req) async {
