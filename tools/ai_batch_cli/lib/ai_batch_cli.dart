@@ -152,7 +152,11 @@ final class BatchPipelineRunner {
         '並發數上限為 $maxConcurrency',
       );
     }
+    BatchExporter.validateBatchId(config.batchId);
     BatchExporter.sanitizeBatchToken(config.batchId);
+    if (config.subjectFilter != null) {
+      BatchExporter.validateSubjectSlug(config.subjectFilter!);
+    }
 
     final planResult = CoveragePlanner.plan(
       repoRoot: config.repoRoot,

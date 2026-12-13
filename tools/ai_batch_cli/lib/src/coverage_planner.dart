@@ -3,6 +3,8 @@ import 'dart:io';
 
 import 'package:ai_question_validation/ai_question_validation.dart';
 
+import 'exporter.dart';
+
 final class CodeExclusionConfig {
   const CodeExclusionConfig({
     this.excludedCodes = const {},
@@ -64,6 +66,7 @@ final class ExistingQuestionSample {
     required this.id,
     required this.subject,
     required this.year,
+    required this.source,
     required this.type,
     required this.chapterId,
     required this.topicTags,
@@ -77,6 +80,7 @@ final class ExistingQuestionSample {
   final String id;
   final String subject;
   final int year;
+  final String source;
   final String type;
   final String chapterId;
   final List<String> topicTags;
@@ -225,6 +229,10 @@ abstract final class CoveragePlanner {
     int maxPerCode = 3,
     bool includeCovered = false,
   }) {
+    if (subjectFilter != null && subjectFilter.trim().isNotEmpty) {
+      BatchExporter.validateSubjectSlug(subjectFilter.trim());
+    }
+
     final resolvedExclusions = exclusionsFile ??
         File('${repoRoot.path}/tools/ai_batch_cli/config/code_exclusions.json');
     final exclusions = CodeExclusionConfig.load(resolvedExclusions);
@@ -319,12 +327,12 @@ abstract final class CoveragePlanner {
     final targetLimit = maxQuestions;
 
     while (targetLimit == null || targets.length < targetLimit) {
-      final roundPools = pools
+      final eligible = pools
           .where((p) => includeCovered || p.projectedCount < maxPerCode)
           .toList(growable: false);
-      if (roundPools.isEmpty) break;
+      if (eligible.isEmpty) break;
 
-      roundPools.sort((a, b) {
+      eligible.sort((a, b) {
         final bucketA = a.computeGapBucket(a.projectedCount);
         final bucketB = b.computeGapBucket(b.projectedCount);
         final byBucket = bucketA.compareTo(bucketB);
@@ -340,38 +348,32 @@ abstract final class CoveragePlanner {
             );
       });
 
-      var addedInRound = false;
-      for (final pool in roundPools) {
-        if (targetLimit != null && targets.length >= targetLimit) break;
-        final slot = pool.nextSlotIndex++;
-        final kp = pool.kpForSlot(slot);
-        final gapBucket = pool.computeGapBucket(pool.projectedCount);
-        targets.add(
-          GenerationTarget(
-            taskKey: '${pool.subject}:${pool.tcteCode}:$slot',
-            subject: pool.subject,
-            tcteCode: pool.tcteCode,
-            officialText: pool.officialText,
-            hierarchyPath: pool.hierarchyPath,
-            curriculumIndexVersion: pool.curriculumIndexVersion,
-            chapterId: kp.chapterId,
-            chapterTitle: kp.chapterTitle,
-            chapterSummaryMd: kp.chapterSummaryMd,
-            kpId: kp.kpId,
-            kpTitle: kp.kpTitle,
-            kpContentMd: kp.kpContentMd,
-            chapterKpIds: kp.chapterKpIds,
-            chapterGroundingSegments: kp.chapterGroundingSegments,
-            existingCount: pool.existingCount,
-            gapBucket: gapBucket,
-            slotIndex: slot,
-          ),
-        );
-        pool.projectedCount++;
-        addedInRound = true;
-      }
-
-      if (!addedInRound) break;
+      final pool = eligible.first;
+      final slot = pool.nextSlotIndex++;
+      final kp = pool.kpForSlot(slot);
+      final gapBucket = pool.computeGapBucket(pool.projectedCount);
+      targets.add(
+        GenerationTarget(
+          taskKey: '${pool.subject}:${pool.tcteCode}:$slot',
+          subject: pool.subject,
+          tcteCode: pool.tcteCode,
+          officialText: pool.officialText,
+          hierarchyPath: pool.hierarchyPath,
+          curriculumIndexVersion: pool.curriculumIndexVersion,
+          chapterId: kp.chapterId,
+          chapterTitle: kp.chapterTitle,
+          chapterSummaryMd: kp.chapterSummaryMd,
+          kpId: kp.kpId,
+          kpTitle: kp.kpTitle,
+          kpContentMd: kp.kpContentMd,
+          chapterKpIds: kp.chapterKpIds,
+          chapterGroundingSegments: kp.chapterGroundingSegments,
+          existingCount: pool.existingCount,
+          gapBucket: gapBucket,
+          slotIndex: slot,
+        ),
+      );
+      pool.projectedCount++;
     }
 
     return CoveragePlanResult(
@@ -489,9 +491,14 @@ abstract final class CoveragePlanner {
       final doc = jsonDecode(file.readAsStringSync());
       if (doc is! Map<String, dynamic>) continue;
       final fileYear = (doc['year'] as num?)?.toInt() ?? 0;
+      final rawFileSource = (doc['source'] ?? 'official').toString().trim();
+      final fileSource = rawFileSource.isEmpty ? 'official' : rawFileSource;
       for (final rawQ in doc['questions'] as List<dynamic>? ?? const []) {
         if (rawQ is! Map<String, dynamic>) continue;
         if (rawQ['isDeprecated'] == true) continue;
+        final rawQuestionSource = (rawQ['source'] ?? fileSource).toString().trim();
+        final questionSource =
+            rawQuestionSource.isEmpty ? fileSource : rawQuestionSource;
         final options = <ValidationOptionInput>[];
         for (final rawOpt in rawQ['options'] as List<dynamic>? ?? const []) {
           if (rawOpt is Map<String, dynamic>) {
@@ -508,6 +515,7 @@ abstract final class CoveragePlanner {
             id: (rawQ['id'] ?? '').toString().trim(),
             subject: (rawQ['subject'] ?? subject).toString().trim(),
             year: (rawQ['year'] as num?)?.toInt() ?? fileYear,
+            source: questionSource,
             type: (rawQ['type'] ?? 'single_choice').toString().trim(),
             chapterId: (rawQ['chapterId'] ?? '').toString().trim(),
             topicTags: (rawQ['topicTags'] as List<dynamic>? ?? const [])

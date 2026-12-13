@@ -204,7 +204,37 @@ abstract final class BatchExporter {
   static const String pipelineVersion = '1.0.0';
   static const int aiSupplementYear = 900;
 
+  static final RegExp validBatchIdRegex = RegExp(
+    r'^[a-zA-Z0-9][a-zA-Z0-9._-]{0,63}$',
+  );
+  static final RegExp validSubjectRegex = RegExp(
+    r'^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$',
+  );
+
+  static String validateBatchId(String batchId) {
+    if (!validBatchIdRegex.hasMatch(batchId) || batchId.contains('..')) {
+      throw ArgumentError.value(
+        batchId,
+        'batchId',
+        'batchId 僅允許英數與 ._- 且不可含 ..',
+      );
+    }
+    return batchId;
+  }
+
+  static String validateSubjectSlug(String subject) {
+    if (!validSubjectRegex.hasMatch(subject)) {
+      throw ArgumentError.value(
+        subject,
+        'subject',
+        'subject 僅允許小寫英數與連字號 slug',
+      );
+    }
+    return subject;
+  }
+
   static String sanitizeBatchToken(String batchId) {
+    validateBatchId(batchId);
     final token = batchId.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '');
     if (token.isEmpty) {
       throw ArgumentError.value(
@@ -233,6 +263,7 @@ abstract final class BatchExporter {
     DateTime? date,
     Directory? runsRootDir,
   }) {
+    validateBatchId(batchId);
     final batchToken = sanitizeBatchToken(batchId);
     final dateStr = formatIsoDate(date ?? DateTime.now());
 

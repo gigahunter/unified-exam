@@ -34,12 +34,28 @@ Future<void> _runPlan(List<String> args) async {
     _printPlanUsage();
     return;
   }
+  if (parsed.parseError != null) {
+    stderr.writeln('錯誤：${parsed.parseError}');
+    exitCode = 2;
+    return;
+  }
 
   final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
   if (!repoRoot.existsSync()) {
     stderr.writeln('錯誤：找不到 --repo-root 目錄：${repoRoot.path}');
     exitCode = 2;
     return;
+  }
+
+  final subject = parsed.values['subject']?.trim();
+  if (subject != null) {
+    try {
+      BatchExporter.validateSubjectSlug(subject);
+    } on ArgumentError catch (e) {
+      stderr.writeln('錯誤：無效的 --subject（${e.message}）。');
+      exitCode = 2;
+      return;
+    }
   }
 
   final maxRaw = parsed.values['max-questions'];
@@ -54,10 +70,20 @@ Future<void> _runPlan(List<String> args) async {
   }
 
   final exclusionsPath = parsed.values['exclusions'];
+  File? exclusionsFile;
+  if (exclusionsPath != null) {
+    final candidate = File(exclusionsPath);
+    if (!candidate.existsSync()) {
+      stderr.writeln('錯誤：找不到 --exclusions 設定檔：${candidate.path}');
+      exitCode = 2;
+      return;
+    }
+    exclusionsFile = candidate;
+  }
   final planResult = CoveragePlanner.plan(
     repoRoot: repoRoot,
-    exclusionsFile: exclusionsPath == null ? null : File(exclusionsPath),
-    subjectFilter: parsed.values['subject'],
+    exclusionsFile: exclusionsFile,
+    subjectFilter: subject,
     chapterFilter: parsed.values['chapter'],
     maxQuestions: maxQuestions,
   );
@@ -96,6 +122,11 @@ Future<void> _runGenerate(List<String> args) async {
     _printGenerateUsage();
     return;
   }
+  if (parsed.parseError != null) {
+    stderr.writeln('錯誤：${parsed.parseError}');
+    exitCode = 2;
+    return;
+  }
 
   final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
   if (!repoRoot.existsSync()) {
@@ -109,11 +140,35 @@ Future<void> _runGenerate(List<String> args) async {
       'batch-${BatchExporter.formatIsoDate(now).replaceAll('-', '')}-01';
   final batchId = (parsed.values['batch-id'] ?? defaultBatchId).trim();
   try {
+    BatchExporter.validateBatchId(batchId);
     BatchExporter.sanitizeBatchToken(batchId);
   } on ArgumentError catch (e) {
     stderr.writeln('錯誤：無效的 --batch-id（${e.message}）。');
     exitCode = 2;
     return;
+  }
+
+  final subject = parsed.values['subject']?.trim();
+  if (subject != null) {
+    try {
+      BatchExporter.validateSubjectSlug(subject);
+    } on ArgumentError catch (e) {
+      stderr.writeln('錯誤：無效的 --subject（${e.message}）。');
+      exitCode = 2;
+      return;
+    }
+  }
+
+  final exclusionsPath = parsed.values['exclusions'];
+  File? exclusionsFile;
+  if (exclusionsPath != null) {
+    final candidate = File(exclusionsPath);
+    if (!candidate.existsSync()) {
+      stderr.writeln('錯誤：找不到 --exclusions 設定檔：${candidate.path}');
+      exitCode = 2;
+      return;
+    }
+    exclusionsFile = candidate;
   }
 
   final concurrencyRaw = parsed.values['concurrency'] ?? '2';
@@ -213,7 +268,6 @@ Future<void> _runGenerate(List<String> args) async {
   final dryPublish = parsed.flags.contains('dry-publish');
   final resume = parsed.flags.contains('resume');
   final noRetryErrors = parsed.flags.contains('no-retry-errors');
-  final exclusionsPath = parsed.values['exclusions'];
 
   final checkpointFile = CheckpointStore.defaultFile(repoRoot, batchId);
   var initialRecords = <String, BatchQuestionRecord>{};
@@ -254,9 +308,9 @@ Future<void> _runGenerate(List<String> args) async {
         pass2BaseUrl: pass2BaseUrl,
         pass2ApiKey: pass2ApiKey,
         pass2Model: pass2Model,
-        subjectFilter: parsed.values['subject'],
+        subjectFilter: subject,
         chapterFilter: parsed.values['chapter'],
-        exclusionsFile: exclusionsPath == null ? null : File(exclusionsPath),
+        exclusionsFile: exclusionsFile,
         concurrency: concurrency,
         maxQuestions: maxQuestions,
         maxCostUsd: maxCostUsd,
@@ -298,11 +352,23 @@ Future<void> _runReport(List<String> args) async {
     _printReportUsage();
     return;
   }
+  if (parsed.parseError != null) {
+    stderr.writeln('錯誤：${parsed.parseError}');
+    exitCode = 2;
+    return;
+  }
 
   final repoRoot = Directory(parsed.values['repo-root'] ?? '.');
   final batchId = (parsed.values['batch-id'] ?? '').trim();
   if (batchId.isEmpty) {
     stderr.writeln('錯誤：report 子命令必須指定 --batch-id。');
+    exitCode = 2;
+    return;
+  }
+  try {
+    BatchExporter.validateBatchId(batchId);
+  } on ArgumentError catch (e) {
+    stderr.writeln('錯誤：無效的 --batch-id（${e.message}）。');
     exitCode = 2;
     return;
   }
@@ -327,6 +393,11 @@ Future<void> _runCiVerify(List<String> args) async {
   final parsed = _parseOptions(args);
   if (parsed.help) {
     _printCiVerifyUsage();
+    return;
+  }
+  if (parsed.parseError != null) {
+    stderr.writeln('錯誤：${parsed.parseError}');
+    exitCode = 2;
     return;
   }
 
@@ -368,12 +439,14 @@ Future<void> _runCiVerify(List<String> args) async {
   stdout.writeln('CI Verify 通過（0 違規）。');
 }
 
-({Map<String, String> values, Set<String> flags, bool help}) _parseOptions(
+({Map<String, String> values, Set<String> flags, bool help, String? parseError})
+    _parseOptions(
   List<String> args,
 ) {
   final values = <String, String>{};
   final flags = <String>{};
   var help = false;
+  String? parseError;
 
   const flagNames = {'json', 'dry-publish', 'resume', 'no-retry-errors'};
 
@@ -388,7 +461,13 @@ Future<void> _runCiVerify(List<String> args) async {
     if (eqIdx != -1) {
       final key = arg.substring(2, eqIdx);
       final val = arg.substring(eqIdx + 1);
-      values[key] = val;
+      if (flagNames.contains(key)) {
+        parseError ??= '旗標選項 --$key 不可指定參數值。';
+      } else if (val.isEmpty) {
+        parseError ??= '選項 --$key 缺少參數值。';
+      } else {
+        values[key] = val;
+      }
       continue;
     }
     final key = arg.substring(2);
@@ -397,11 +476,11 @@ Future<void> _runCiVerify(List<String> args) async {
     } else if (i + 1 < args.length) {
       values[key] = args[++i];
     } else {
-      flags.add(key);
+      parseError ??= '選項 --$key 缺少參數值。';
     }
   }
 
-  return (values: values, flags: flags, help: help);
+  return (values: values, flags: flags, help: help, parseError: parseError);
 }
 
 void _printRootUsage() {

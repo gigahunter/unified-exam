@@ -1,6 +1,7 @@
 import 'package:ai_question_validation/ai_question_validation.dart';
 
 import 'coverage_planner.dart';
+import 'exporter.dart';
 
 abstract final class BatchPromptBuilder {
   static const Set<String> calculationSubjects = {'math-b', 'ba-prof-2'};
@@ -23,6 +24,9 @@ abstract final class BatchPromptBuilder {
     final candidates = subjectQuestions
         .where(
           (q) =>
+              q.source != 'ai_generated' &&
+              !q.id.startsWith('ai-') &&
+              q.year < BatchExporter.aiSupplementYear &&
               q.type == 'single_choice' &&
               q.options.length == 4 &&
               q.stemMd.trim().isNotEmpty,

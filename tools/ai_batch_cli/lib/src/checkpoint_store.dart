@@ -25,6 +25,7 @@ final class CheckpointStore {
   bool _closed = false;
 
   static File defaultFile(Directory repoRoot, String batchId) {
+    BatchExporter.validateBatchId(batchId);
     return File('${repoRoot.path}/tools/ai_batch_cli/.runs/$batchId/checkpoint.jsonl');
   }
 
