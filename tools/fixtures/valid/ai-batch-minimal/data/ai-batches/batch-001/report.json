@@ -7,19 +7,63 @@
   "specVersion": "1.0.0",
   "pipelineVersion": "1.0.0",
   "summary": {
-    "total": 5,
-    "evaluated": 2,
-    "passed": 1,
+    "total": 7,
+    "evaluated": 4,
+    "passed": 3,
     "flagged": 1,
     "error": 0,
     "dedupRejected": 3,
     "suspiciousCount": 1,
-    "suspiciousRate": 0.2
+    "suspiciousRate": 0.25
   },
   "questions": [
     {
       "id": "ai-x-b1-1",
       "taskKey": "x:x-1-1:x:ch-1:kp-1:0",
+      "subject": "x",
+      "tcteCode": "x-1-1",
+      "chapterId": "x:ch-1",
+      "kpId": "x:ch-1:kp-1",
+      "kpTitle": "資產負債表要素",
+      "status": "passed",
+      "stemMd": "下列何者屬於資產負債表反映企業財務狀況之時間特性？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "特定時點的靜態財務狀況"
+        },
+        {
+          "key": "B",
+          "textMd": "特定期間的營業損益變化"
+        },
+        {
+          "key": "C",
+          "textMd": "特定期間的現金流入流出"
+        },
+        {
+          "key": "D",
+          "textMd": "特定期間的權益變動明細"
+        }
+      ],
+      "answer": "A",
+      "anchorQuote": "資產負債表是反映企業在特定時點財務狀況的重要報表",
+      "verdict": {
+        "schemaVersion": 1,
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "A",
+        "pass2Answer": "A",
+        "agreed": true,
+        "pass2Rationale": "資產負債表反映特定時點之資產、負債與權益狀況，應選 A。",
+        "anchorQuote": "資產負債表是反映企業在特定時點財務狀況的重要報表",
+        "pass2Model": "mock-pass2",
+        "specVersion": "1.0.0"
+      }
+    },
+    {
+      "taskKey": "x:x-1-1:x:ch-1:kp-1:extra-1",
       "subject": "x",
       "tcteCode": "x-1-1",
       "chapterId": "x:ch-1",
@@ -37,7 +81,32 @@
         "pass1Answer": "A",
         "pass2Answer": "A",
         "agreed": true,
-        "pass2Rationale": "資產負債表反映特定時點之資產、負債與權益狀況，應選 A。",
+        "pass2Rationale": "未發布通過題備份記錄一。",
+        "anchorQuote": "資產負債表是反映企業在特定時點財務狀況的重要報表",
+        "pass2Model": "mock-pass2",
+        "specVersion": "1.0.0"
+      }
+    },
+    {
+      "taskKey": "x:x-1-1:x:ch-1:kp-1:extra-2",
+      "subject": "x",
+      "tcteCode": "x-1-1",
+      "chapterId": "x:ch-1",
+      "kpId": "x:ch-1:kp-1",
+      "kpTitle": "資產負債表要素",
+      "status": "passed",
+      "answer": "B",
+      "anchorQuote": "資產負債表是反映企業在特定時點財務狀況的重要報表",
+      "verdict": {
+        "schemaVersion": 1,
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "B",
+        "pass2Answer": "B",
+        "agreed": true,
+        "pass2Rationale": "未發布通過題備份記錄二。",
         "anchorQuote": "資產負債表是反映企業在特定時點財務狀況的重要報表",
         "pass2Model": "mock-pass2",
         "specVersion": "1.0.0"

@@ -62,12 +62,28 @@ void _writeValidPublishedAndReport(
   String? overrideAnswer,
   String? overrideExplanation,
   String? overrideAnchorQuote,
+  String? overridePublishedStemMd,
+  List<Map<String, dynamic>>? overridePublishedOptions,
+  String? overrideReportAnswer,
+  String? overridePass1Answer,
+  String? overridePass2Answer,
+  String? overrideReportStemMd,
+  List<Map<String, dynamic>>? overrideReportOptions,
+  double? overrideSummarySuspiciousRate,
   int extraFlaggedInReport = 0,
   int extraPassedInReport = 0,
+  int extraDedupRejectedInReport = 0,
 }) {
   final token = BatchExporter.sanitizeBatchToken(batchId);
   final qId = 'ai-ba-prof-1-$token-1';
   const anchor = '現代商業強調顧客價值創造、數位轉型與企業永續治理。';
+  const defaultStem = '現代商業在數位轉型過程中，最核心的價值創造焦點為何？';
+  const defaultOptions = [
+    {'key': 'A', 'textMd': '顧客價值創造與企業永續治理'},
+    {'key': 'B', 'textMd': '消滅所有實體通路門市'},
+    {'key': 'C', 'textMd': '禁止使用顧客回饋數據'},
+    {'key': 'D', 'textMd': '忽略供應鏈合規風險'},
+  ];
 
   final publishedBundle = {
     'schemaVersion': 1,
@@ -97,13 +113,8 @@ void _writeValidPublishedAndReport(
         'chapterId': 'ba-prof-1-ch01',
         'topicTags': ['ba-prof-1-ch01-kp01'],
         'tcteLearningCodes': ['商管-專-商概-A-1'],
-        'stemMd': '現代商業在數位轉型過程中，最核心的價值創造焦點為何？',
-        'options': [
-          {'key': 'A', 'textMd': '顧客價值創造與企業永續治理'},
-          {'key': 'B', 'textMd': '消滅所有實體通路門市'},
-          {'key': 'C', 'textMd': '禁止使用顧客回饋數據'},
-          {'key': 'D', 'textMd': '忽略供應鏈合規風險'},
-        ],
+        'stemMd': overridePublishedStemMd ?? defaultStem,
+        'options': overridePublishedOptions ?? defaultOptions,
         'answer': overrideAnswer ?? 'A',
         'explanationMd': overrideExplanation ?? '依課綱核心概念，現代商業強調顧客價值創造與永續治理，故選 A。',
         'images': const [],
@@ -127,16 +138,18 @@ void _writeValidPublishedAndReport(
       'kpId': 'ba-prof-1-ch01-kp01',
       'kpTitle': '商業的意義',
       'status': 'passed',
-      'answer': 'A',
+      'stemMd': overrideReportStemMd ?? defaultStem,
+      'options': overrideReportOptions ?? defaultOptions,
+      'answer': overrideReportAnswer ?? 'A',
       'anchorQuote': overrideAnchorQuote ?? anchor,
       'verdict': {
         'schemaVersion': 1,
         'specVersion': '1.0.0',
         'validatedAt': '2026-12-12T00:00:00Z',
         'structuralGate': {'passed': true, 'issues': const []},
-        'pass1Answer': 'A',
+        'pass1Answer': overridePass1Answer ?? 'A',
         'pass1Rationale': '故選 A。',
-        'pass2Answer': agreed ? 'A' : 'B',
+        'pass2Answer': overridePass2Answer ?? (agreed ? 'A' : 'B'),
         'pass2Rationale': '推導為 ${agreed ? 'A' : 'B'}。',
         'pass2Model': 'claude-sonnet',
         'agreed': agreed,
@@ -159,6 +172,12 @@ void _writeValidPublishedAndReport(
       'verdict': {'agreed': false, 'structuralGate': {'passed': true, 'issues': []}},
     });
   }
+  for (var i = 0; i < extraDedupRejectedInReport; i++) {
+    reportQuestions.add({
+      'taskKey': 'ba-prof-1:extra-dedup:$i',
+      'status': 'dedup_rejected',
+    });
+  }
 
   final total = reportQuestions.length;
   final reportDir = Directory('${repoRoot.path}/data/ai-batches/$batchId')
@@ -172,9 +191,13 @@ void _writeValidPublishedAndReport(
       'dryPublish': false,
       'summary': {
         'total': total,
+        'evaluated': 1 + extraPassedInReport + extraFlaggedInReport,
         'passed': 1 + extraPassedInReport,
         'flagged': extraFlaggedInReport,
         'error': 0,
+        'dedupRejected': extraDedupRejectedInReport,
+        if (overrideSummarySuspiciousRate != null)
+          'suspiciousRate': overrideSummarySuspiciousRate,
       },
       'questions': reportQuestions,
     }),
@@ -394,6 +417,151 @@ void main() {
       final rateRes = CiVerifier.verify(repoRoot: dirRate);
       expect(rateRes.passed, isFalse);
       expect(rateRes.errors.join('\n'), contains('超過門檻'));
+    });
+
+    test('CR-04: CiVerifier excludes dedup_rejected from suspiciousRate denominator and detects forged summary.suspiciousRate', () {
+      final dirMasked = Directory.systemTemp.createTempSync('ai_batch_civ_dedup_');
+      addTearDown(() => dirMasked.deleteSync(recursive: true));
+      _createCurriculumRepo(dirMasked);
+      _writeValidPublishedAndReport(
+        dirMasked,
+        extraFlaggedInReport: 1,
+        extraDedupRejectedInReport: 8,
+      );
+      final maskedRes = CiVerifier.verify(repoRoot: dirMasked);
+      expect(maskedRes.passed, isFalse);
+      expect(maskedRes.errors.join('\n'), contains('50.00%'));
+      expect(maskedRes.errors.join('\n'), contains('超過門檻'));
+
+      final dirForged = Directory.systemTemp.createTempSync('ai_batch_civ_forged_');
+      addTearDown(() => dirForged.deleteSync(recursive: true));
+      _createCurriculumRepo(dirForged);
+      _writeValidPublishedAndReport(
+        dirForged,
+        extraPassedInReport: 3,
+        extraFlaggedInReport: 1,
+        overrideSummarySuspiciousRate: 0.10,
+      );
+      final forgedRes = CiVerifier.verify(repoRoot: dirForged);
+      expect(forgedRes.passed, isFalse);
+      expect(forgedRes.errors.join('\n'), contains('summary.suspiciousRate'));
+    });
+
+    test('CR-05: CiVerifier enforces non-empty answer, pass1/pass2 consensus, and stemMd/options reconciliation', () {
+      final dirEmptyAns = Directory.systemTemp.createTempSync('ai_batch_civ_empans_');
+      addTearDown(() => dirEmptyAns.deleteSync(recursive: true));
+      _createCurriculumRepo(dirEmptyAns);
+      _writeValidPublishedAndReport(dirEmptyAns, overrideReportAnswer: '');
+      final emptyAnsRes = CiVerifier.verify(repoRoot: dirEmptyAns);
+      expect(emptyAnsRes.passed, isFalse);
+      expect(emptyAnsRes.errors.join('\n'), contains('報告/雙趟結論'));
+
+      final dirPassMismatch = Directory.systemTemp.createTempSync('ai_batch_civ_p1p2_');
+      addTearDown(() => dirPassMismatch.deleteSync(recursive: true));
+      _createCurriculumRepo(dirPassMismatch);
+      _writeValidPublishedAndReport(
+        dirPassMismatch,
+        overridePass1Answer: 'B',
+        overridePass2Answer: 'B',
+      );
+      final passMismatchRes = CiVerifier.verify(repoRoot: dirPassMismatch);
+      expect(passMismatchRes.passed, isFalse);
+      expect(passMismatchRes.errors.join('\n'), contains('報告/雙趟結論'));
+
+      final dirStemTampered = Directory.systemTemp.createTempSync('ai_batch_civ_stem_');
+      addTearDown(() => dirStemTampered.deleteSync(recursive: true));
+      _createCurriculumRepo(dirStemTampered);
+      _writeValidPublishedAndReport(
+        dirStemTampered,
+        overridePublishedStemMd: '竄改後的題幹文字，與報告記錄不同。',
+      );
+      final stemRes = CiVerifier.verify(repoRoot: dirStemTampered);
+      expect(stemRes.passed, isFalse);
+      expect(stemRes.errors.join('\n'), contains('stemMd'));
+
+      final dirOptsTampered = Directory.systemTemp.createTempSync('ai_batch_civ_opts_');
+      addTearDown(() => dirOptsTampered.deleteSync(recursive: true));
+      _createCurriculumRepo(dirOptsTampered);
+      _writeValidPublishedAndReport(
+        dirOptsTampered,
+        overridePublishedOptions: const [
+          {'key': 'A', 'textMd': '被竄改的選項 A'},
+          {'key': 'B', 'textMd': '消滅所有實體通路門市'},
+          {'key': 'C', 'textMd': '禁止使用顧客回饋數據'},
+          {'key': 'D', 'textMd': '忽略供應鏈合規風險'},
+        ],
+      );
+      final optsRes = CiVerifier.verify(repoRoot: dirOptsTampered);
+      expect(optsRes.passed, isFalse);
+      expect(optsRes.errors.join('\n'), contains('options'));
+    });
+
+    test('WR-07 & CR-01: CiVerifier handles malformed questions safely and checks questionNumber, topicTags, and (subject, year) uniqueness', () {
+      // 1. Malformed questions (non-List) does not throw TypeError
+      final dirMalformed = Directory.systemTemp.createTempSync('ai_batch_civ_malformed_');
+      addTearDown(() => dirMalformed.deleteSync(recursive: true));
+      _createCurriculumRepo(dirMalformed);
+      _writeValidPublishedAndReport(dirMalformed);
+      final pubFile = File(
+        '${dirMalformed.path}/data/questions/ba-prof-1/ai-supplement.json',
+      );
+      final malDoc = jsonDecode(pubFile.readAsStringSync()) as Map<String, dynamic>;
+      malDoc['questions'] = {'not': 'a-list'};
+      pubFile.writeAsStringSync(jsonEncode(malDoc));
+      final malformedRes = CiVerifier.verify(repoRoot: dirMalformed);
+      expect(malformedRes.passed, isFalse);
+      expect(malformedRes.errors.join('\n'), contains('questions 必須為 JSON 陣列'));
+
+      // 2. Duplicate questionNumber & unknown topicTag
+      final dirFieldErr = Directory.systemTemp.createTempSync('ai_batch_civ_qnum_');
+      addTearDown(() => dirFieldErr.deleteSync(recursive: true));
+      _createCurriculumRepo(dirFieldErr);
+      _writeValidPublishedAndReport(dirFieldErr);
+      final fieldFile = File(
+        '${dirFieldErr.path}/data/questions/ba-prof-1/ai-supplement.json',
+      );
+      final fieldDoc = jsonDecode(fieldFile.readAsStringSync()) as Map<String, dynamic>;
+      final firstQ = Map<String, dynamic>.from(
+        (fieldDoc['questions'] as List).first as Map,
+      );
+      final secondQ = Map<String, dynamic>.from(firstQ)
+        ..['id'] = 'ai-ba-prof-1-batch2026121201-2'
+        ..['topicTags'] = ['ba-prof-1-ch01-unknown'];
+      fieldDoc['questions'] = [firstQ, secondQ];
+      fieldFile.writeAsStringSync(jsonEncode(fieldDoc));
+
+      final repFile = File(
+        '${dirFieldErr.path}/data/ai-batches/batch-20261212-01/report.json',
+      );
+      final repDoc = jsonDecode(repFile.readAsStringSync()) as Map<String, dynamic>;
+      final repQ1 = Map<String, dynamic>.from(
+        (repDoc['questions'] as List).first as Map,
+      );
+      final repQ2 = Map<String, dynamic>.from(repQ1)
+        ..['id'] = 'ai-ba-prof-1-batch2026121201-2'
+        ..['taskKey'] = 'ba-prof-1:商管-專-商概-A-1:1';
+      repDoc['questions'] = [repQ1, repQ2];
+      repDoc['summary'] = {'total': 2, 'evaluated': 2, 'passed': 2, 'flagged': 0, 'error': 0};
+      repFile.writeAsStringSync(jsonEncode(repDoc));
+
+      final fieldRes = CiVerifier.verify(repoRoot: dirFieldErr);
+      expect(fieldRes.passed, isFalse);
+      expect(fieldRes.errors.join('\n'), contains('questionNumber 1 在同檔內重複'));
+      expect(fieldRes.errors.join('\n'), contains('topicTag "ba-prof-1-ch01-unknown" 不存在'));
+
+      // 3. Duplicate (subject, year) across two AI files
+      final dirDupYear = Directory.systemTemp.createTempSync('ai_batch_civ_dupsy_');
+      addTearDown(() => dirDupYear.deleteSync(recursive: true));
+      _createCurriculumRepo(dirDupYear);
+      _writeValidPublishedAndReport(dirDupYear);
+      final firstFile = File(
+        '${dirDupYear.path}/data/questions/ba-prof-1/ai-supplement.json',
+      );
+      File('${dirDupYear.path}/data/questions/ba-prof-1/ai-extra.json')
+          .writeAsStringSync(firstFile.readAsStringSync());
+      final dupYearRes = CiVerifier.verify(repoRoot: dirDupYear);
+      expect(dupYearRes.passed, isFalse);
+      expect(dupYearRes.errors.join('\n'), contains('重複的 (subject, year) 組合'));
     });
   });
 }
