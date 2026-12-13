@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "subject": "chinese",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20261212-01",
+    "retrievedAt": "2026-12-13",
+    "model": "glm-5.3-flash",
+    "pass2Model": "glm-5.3-flash",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108@2026-12-11"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-chinese-batch2026121201-1",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:words-idioms",
+      "topicTags": [
+        "chinese:words-idioms:idiom-usage"
+      ],
+      "tcteLearningCodes": [
+        "chinese-1-1-3"
+      ],
+      "stemMd": "下列文句中的成語運用，何者**正確**？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "他交來的稿件文不加點，編輯建議他先加上標點符號，再談修改內容的事。"
+        },
+        {
+          "key": "B",
+          "textMd": "每逢颱風過境，這處低窪地區總是首當其衝，居民務必提前做好防災準備。"
+        },
+        {
+          "key": "C",
+          "textMd": "他為了爭取代表學校出賽，處心積慮地加強練習，這種精神值得大家肯定。"
+        },
+        {
+          "key": "D",
+          "textMd": "進入七月流火的時節，午後氣溫一路攀升，河邊戲水的人潮絡繹不絕。"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**正解：(B)**\n\n- (A) 錯誤。「文不加點」的「點」指**塗改**，形容寫作文思敏捷、一氣呵成而不需修改，並非「文章不加標點」；選項誤解字面義，將其當成未加標點符號的缺失。\n- (B) **正確**。「首當其衝」指**最先受到攻擊或遭受災難**。低窪地區在颱風過境時最先承受災害，用法完全吻合。\n- (C) 錯誤。「處心積慮」為**貶義**成語，指蓄謀已久（多含不良企圖）；選項用以形容值得肯定的積極練習，屬褒貶誤用。\n- (D) 錯誤。「七月流火」語出《詩經》，指大火星向西下沉、**暑氣漸退、天氣轉涼**；選項誤作「天氣炎熱」，與原義相反。\n\n判斷時應依警示順序：先問「此處該褒或貶」「適用對象為何」，再檢查字面義或比喻義是否被誤解。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch2026121201-2",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:applied-writing",
+      "topicTags": [
+        "chinese:applied-writing:expression-tips"
+      ],
+      "tcteLearningCodes": [
+        "chinese-2-5-2"
+      ],
+      "stemMd": "應用文寫作講求語體得體：稱「對方」須用敬辭，稱「自己」或自家親屬則須用謙辭。某學生寫信向老師問候，下列文句「」內的用語，使用完全正確的是：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "「令尊」與「家父」是多年老友，此次重逢，兩人格外開心。"
+        },
+        {
+          "key": "B",
+          "textMd": "改日歡迎您到「貴府」喝茶，屆時我會把「大作」一併送給您參考。"
+        },
+        {
+          "key": "C",
+          "textMd": "「家弟」今年剛上大學，讀書比「舍兄」用功許多，成績也更為亮眼。"
+        },
+        {
+          "key": "D",
+          "textMd": "承蒙您寄贈「拙著」，拜讀之後受益良多，改日當登「府上」致謝。"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**正解：A**。敬辭用於稱對方，謙辭用於稱自己與自家親屬，先判「稱誰」，再判「敬或謙」的方向。\n\n- (A)「令尊」敬稱對方的父親、「家父」謙稱自己的父親，敬謙方向皆正確。\n- (B) 稱「自己」的住處應用謙辭「寒舍／敝舍」，「貴府」是敬稱對方住處；稱「自己」的作品應用「拙作」，「大作」是敬稱對方作品，兩處皆誤。\n- (C) 自稱長輩親屬用「家」（家兄），自稱晚輩親屬用「舍」（舍弟），故應作「舍弟」、「家兄」，選項恰好顛倒。\n- (D)「拙著」是謙稱自己的著作，對方寄贈的作品應敬稱「大著／大作」；「府上」敬稱對方住處則使用正確。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}

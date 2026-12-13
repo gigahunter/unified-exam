@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.12.5",
-  "generatedAt": "2026-12-12T23:10:30Z",
+  "bundleVersion": "2026.12.13.1",
+  "generatedAt": "2026-12-13T03:09:47Z",
   "minAppSchemaVersion": 7,
   "subjects": [
     {
@@ -17,7 +17,7 @@
         113,
         114
       ],
-      "questionCount": 190
+      "questionCount": 192
     },
     {
       "slug": "english",
@@ -32,7 +32,7 @@
         113,
         114
       ],
-      "questionCount": 229
+      "questionCount": 254
     },
     {
       "slug": "math-b",
@@ -47,7 +47,7 @@
         113,
         114
       ],
-      "questionCount": 125
+      "questionCount": 150
     },
     {
       "slug": "ba-prof-1",
@@ -62,7 +62,7 @@
         113,
         114
       ],
-      "questionCount": 250
+      "questionCount": 291
     },
     {
       "slug": "ba-prof-2",
@@ -77,7 +77,7 @@
         113,
         114
       ],
-      "questionCount": 250
+      "questionCount": 292
     }
   ],
   "files": {
@@ -944,6 +944,14 @@
       "sha256": "f170b7ad9500de84b058e0109cc2c80d9f0b39c41c626d1b379658dd9e8b8ace",
       "bytes": 93968
     },
+    "data/questions/ba-prof-1/ai-supplement.json": {
+      "kind": "questions",
+      "source": "ai_generated",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "sha256": "6f863fdee221b2f47f142ff00f1ecf1072452edf6b5a67591fb5d5cbd90a8355",
+      "bytes": 93693
+    },
     "data/questions/ba-prof-2/110.json": {
       "kind": "questions",
       "subject": "ba-prof-2",
@@ -978,6 +986,14 @@
       "year": 114,
       "sha256": "e2f72fcb73e8199d1d1f64d4324b99266ef70e5e1f8fdb04df4bff4e925ac853",
       "bytes": 92962
+    },
+    "data/questions/ba-prof-2/ai-supplement.json": {
+      "kind": "questions",
+      "source": "ai_generated",
+      "subject": "ba-prof-2",
+      "year": 900,
+      "sha256": "4e75e77f5e6f49a7e82d9b8b92e1713a5624430b4b06a7d3dce3aa79d023cb1a",
+      "bytes": 110404
     },
     "data/questions/chinese/110.json": {
       "kind": "questions",
@@ -1014,6 +1030,14 @@
       "sha256": "325ff4fa9a4901cc5371b5af40d1cf04dee3dd2cb946e86cdcb97e25e4ef505a",
       "bytes": 82187
     },
+    "data/questions/chinese/ai-supplement.json": {
+      "kind": "questions",
+      "source": "ai_generated",
+      "subject": "chinese",
+      "year": 900,
+      "sha256": "f7ce27e0b0cd54e93983b3d798edc5cc1a282a02b959a8c7c3ab69b6af262c99",
+      "bytes": 4752
+    },
     "data/questions/english/110.json": {
       "kind": "questions",
       "subject": "english",
@@ -1048,6 +1072,14 @@
       "year": 114,
       "sha256": "35517b7588d3fd934374f5541dea4b852d3d330898e4e76e982602ba3ddb8ca7",
       "bytes": 79368
+    },
+    "data/questions/english/ai-supplement.json": {
+      "kind": "questions",
+      "source": "ai_generated",
+      "subject": "english",
+      "year": 900,
+      "sha256": "3b10953c9124f132c1dd2412d5f3ba2eb1ab5a8cabe9f806c43e8da0c0118fd5",
+      "bytes": 59014
     },
     "data/questions/math-b/110.json": {
       "kind": "questions",
@@ -1084,9 +1116,17 @@
       "sha256": "829eab78a9ad115bb4ac3010d3c8bdb7b76b6b2295191ea30c8809fa84c867be",
       "bytes": 38633
     },
+    "data/questions/math-b/ai-supplement.json": {
+      "kind": "questions",
+      "source": "ai_generated",
+      "subject": "math-b",
+      "year": 900,
+      "sha256": "4b0fc6d3f2a79b302405ba5ddcb4054762637a4d6dd1d87fb6f699329d8f5464",
+      "bytes": 54548
+    },
     "data/subjects.json": {
       "kind": "subjects",
-      "sha256": "47659da327ca389676cbd94d0ca7eafcdf82b80ee67e6f83d01560b3c0303d09",
+      "sha256": "843d188b6f510c08c79acc99625a5649d24c2ccdfa61bb1d90c1162536847046",
       "bytes": 1547
     },
     "data/writing/chinese.json": {

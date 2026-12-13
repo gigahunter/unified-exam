@@ -12,6 +12,23 @@
 
 ---
 
+## [v2026.12.13.1] - 2026-12-13
+
+### Added
+
+- **全五科首批覆蓋缺口 AI 補充題（`batch-20261212-01`，QBANK-09）**：依課綱覆蓋缺口排程產出跨五科單選補充題（`year = 900`、`source = "ai_generated"`），經 `StructuralGate`（R1–R4＋`anchorQuote` 原文接地）與雙趟選項洗牌盲解（`GLM-5.3-Flash` Pass 1 / Pass 2，`agreed == true`）嚴格過濾後，發布 **135 題** `passed` 補充題至 `data/questions/{subject}/ai-supplement.json`：
+  - `chinese`：**2 題**（2/2 passed）
+  - `english`：**25 題**（25/28 passed，3 flagged，套用課綱排除／降權名單）
+  - `math-b`：**25 題**（25/28 passed，3 error）
+  - `ba-prof-1`：**41 題**（41/42 passed，1 flagged）
+  - `ba-prof-2`：**42 題**（42/48 passed，2 flagged，4 error）
+- **批次稽核與人工審題報告**：產出 `data/ai-batches/batch-20261212-01/{report.json,review.md}`（repo-only 目錄，排除於 `manifest.files` 之外），共處理 148 題目標、通過 135 題、攔截 6 題、截斷失敗 7 題、預去重淘汰 0 題，整批可疑率 **8.78%**（嚴格低於 Pilot 定版紅線 `25.0%`）；總用量 `665,525` input / `1,440,969` output tokens（`$2.4942 USD`）。
+
+### Notes
+
+- `bundleVersion` 2026.12.12.5 → **2026.12.13.1**；`minAppSchemaVersion` **維持 7**（D-03/D-32：`year = 900` 與 `ai_generated` 專軌僅 v7 App 支援）。
+- `build_manifest.py --sync-subjects` 同步更新 `data/subjects.json` 與 `manifest.json`（收錄 151 檔）：五科 `questionCount` 分別更新為 **192 / 254 / 150 / 291 / 292**（總計 1,179 題），且 `availableYears` 嚴格維持 `[110, 111, 112, 113, 114]`（不含 `900`）。
+
 ## [v2026.12.12.5] - 2026-12-12
 
 ### Fixed

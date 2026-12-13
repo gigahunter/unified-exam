@@ -1,0 +1,1659 @@
+{
+  "schemaVersion": 1,
+  "subject": "ba-prof-1",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20261212-01",
+    "retrievedAt": "2026-12-13",
+    "model": "glm-5.3-flash",
+    "pass2Model": "glm-5.3-flash",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108@2026-12-11"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-ba-prof-1-batch2026121201-1",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-documents",
+      "topicTags": [
+        "ba-prof-1:shuying-documents:layout-and-conversion"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-A-c"
+      ],
+      "stemMd": "小郁使用文書處理軟體完成一份包含封面、目錄與本文三部分的產品企劃書，她希望封面不顯示頁碼，目錄採羅馬數字頁碼，本文則自阿拉伯數字 1 開始編號。下列做法何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在封面、目錄與本文之間插入分頁符號，即可分別設定不同的頁碼格式"
+        },
+        {
+          "key": "B",
+          "textMd": "在封面、目錄與本文之間插入分節符號，再分別設定各節的頁碼格式與起始編號"
+        },
+        {
+          "key": "C",
+          "textMd": "在頁尾插入頁碼欄位後，於封面與目錄各頁逐一手動輸入所需的頁碼"
+        },
+        {
+          "key": "D",
+          "textMd": "將封面、目錄與本文分別存成三個檔案，各自設定頁碼後再於列印時合併輸出"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 封面、目錄與正文的頁碼可分段設定，必須以「分節符號」劃分節，各節才能擁有獨立的頁碼格式；單純的分頁符號無法達成。\n\n1. 本題三個部分的頁碼格式各不相同（無頁碼、羅馬數字、阿拉伯數字自 1 起算），須在三者之間插入「分節符號」，將文件劃分為不同節後，分別設定各節的頁碼格式與起始編號，故選 (B)。\n2. (A) 分頁符號僅能強制換頁，插入後整份文件仍屬同一節，無法讓不同段落採用不同的頁碼格式，為最易混淆的選項。\n3. (C) 手動逐頁輸入頁碼不會隨內容增刪自動更新，違反頁碼應由欄位自動產生的原則；(D) 將文件分存三個檔案會破壞文件結構完整性，不利目錄自動產生與整體版面管理。故 (A)、(C)、(D) 皆不正確。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-2",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-documents",
+      "topicTags": [
+        "ba-prof-1:shuying-documents:layout-and-conversion"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-A-c"
+      ],
+      "stemMd": "小蕾使用文書處理軟體完成一份將寄送給多家廠商的投標須知，主管要求文件在任何裝置上開啟時版面皆不會跑掉，且廠商無法直接編輯內容。下列做法何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "將文件另存為 ODF 格式，以利不同軟體開啟交換"
+        },
+        {
+          "key": "B",
+          "textMd": "將文件匯出為 PDF，並設定禁止編輯的安全性選項"
+        },
+        {
+          "key": "C",
+          "textMd": "將文件另存為 HTML 格式，上傳網站供廠商下載"
+        },
+        {
+          "key": "D",
+          "textMd": "將文件轉存為 JPEG 圖檔，以通訊軟體傳送給廠商"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** PDF 具「跨平台版面固定、不可（易）編輯」的特徵，適用於對外正式文件；匯出 PDF 時可設定安全性（密碼保護、禁止編輯）。\n\n1. 題幹要求「版面不跑掉」且「無法直接編輯」，正對應 PDF 的核心價值；投標須知屬對外正式文件，故匯出為 PDF 並設定禁止編輯最適當，故選 (B)。\n2. (A) ODF 為開放文件格式，主要用於政府與開源環境間的交換，文件仍可被編輯，版面亦可能因軟體不同而改變。\n3. (C) HTML 為網頁格式，用途為線上發布，版面易受瀏覽器與裝置影響而變動。\n4. (D) JPEG 圖檔屬影像化，用途為縮圖預覽與社群發布，文字無法被選取與搜尋，不適合正式文件的閱讀與列印。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-3",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-presentation",
+      "topicTags": [
+        "ba-prof-1:shuying-presentation:delivery-design"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-B-b"
+      ],
+      "stemMd": "有關簡報播放設計之切換、動畫、排練計時與隱藏投影片等功能，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "切換效果作用於頁與頁之間，可設定轉場效果與持續時間"
+        },
+        {
+          "key": "B",
+          "textMd": "動畫效果作用於頁與頁之間，用來控制轉場的呈現方式"
+        },
+        {
+          "key": "C",
+          "textMd": "隱藏投影片會將該頁從簡報檔案中永久刪除，無法再復原"
+        },
+        {
+          "key": "D",
+          "textMd": "排練計時可挑選要播放的投影片，並自行排列播放順序"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 切換與動畫的作用對象不同（頁間 vs 頁內物件），並須正確區分隱藏投影片與排練計時的功能。\n\n1. 切換效果作用於「頁與頁之間」，可設定轉場效果與持續時間，(A) 正確。\n2. 動畫效果作用於「頁內物件」，包含進入、強調、離開等效果，(B) 將兩者混淆；隱藏投影片於放映時跳過，但仍保留在檔案中，並未刪除，(C) 錯誤。\n3. 挑選投影片並自行排列播放順序為「自訂投影片放映」的功能；排練計時則是預演時記錄每頁時間，供自動播放使用，(D) 錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-4",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-spreadsheet",
+      "topicTags": [
+        "ba-prof-1:shuying-spreadsheet:business-reports"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-C-b"
+      ],
+      "stemMd": "小陳任職於某貿易公司，主管請他以試算表軟體製作當月的庫存報表，並於月底列印成紙本供主管審閱。下列有關小陳製作此報表的做法，何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "直接在存放計算公式的儲存格中輸入本月新的進出貨資料，以快速更新報表數據"
+        },
+        {
+          "key": "B",
+          "textMd": "在金額欄位的原始數值中直接鍵入逗號字元，使數字呈現千分位的顯示效果"
+        },
+        {
+          "key": "C",
+          "textMd": "報表內容跨頁列印時，設定「標題列重複列印」，讓每一頁都能顯示欄位名稱"
+        },
+        {
+          "key": "D",
+          "textMd": "對庫存量低於安全庫存的品項，逐一以手動方式將該列字型顏色改為紅色標示"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 商業實務報表製作的品質要點——原始資料與計算結果分區管理、數字格式以「儲存格格式」設定、異常狀況以條件格式自動標示、列印時設定標題列重複。\n\n1. (A) 錯誤：資料輸入區與計算區應分離管理，直接在公式儲存格輸入資料會覆寫公式，是報表出錯的常見原因。\n2. (B) 錯誤：千分位應以「儲存格格式」設定，不改變原值；手動鍵入逗號會使數值變成文字，導致無法參與後續計算。\n3. (C) 正確：報表跨頁列印時設定「標題列重複列印」，每一頁頂端都會顯示欄位名稱，方便閱讀對照。\n4. (D) 錯誤：低庫存警示應使用「條件格式」自動標示紅字，資料更新時會自動套用；手動逐一改色費時且容易遺漏。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-5",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-spreadsheet",
+      "topicTags": [
+        "ba-prof-1:shuying-spreadsheet:business-reports"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-C-b"
+      ],
+      "stemMd": "阿哲在連鎖超商總公司的企劃部門工作，主管交辦多份商業實務報表的製作任務。下列有關「報表類型」與其常用試算表工具的配對運用，何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "銷售報表：以 VLOOKUP 函數比對進出貨紀錄，標示低於安全庫存的商品"
+        },
+        {
+          "key": "B",
+          "textMd": "庫存報表：以樞鈕分析表彙總各產品各期的銷售金額與成長率"
+        },
+        {
+          "key": "C",
+          "textMd": "財務報表：以公式連結各工作表的收支紀錄，計算並彙總損益"
+        },
+        {
+          "key": "D",
+          "textMd": "考勤／薪資報表：以條件格式自動扣減員工請假的薪資金額"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 各類商業實務報表有其對應的內容與常用工具，配對錯誤將使報表無法達成預期目的。\n\n1. 財務報表的內容為收支紀錄與損益計算，常以「公式連結」彙整各工作表或各期間的收支資料，再配合分類彙總計算損益，故 (C) 正確。\n2. (A) 錯誤：進出貨紀錄與安全庫存警示屬「庫存報表」的內容，常用工具為 IF 條件格式與 VLOOKUP，並非銷售報表。\n3. (B) 錯誤：以樞鈕分析表彙總各期／各產品銷售金額與成長率，屬「銷售報表」的常用做法（樞鈕表、折線圖、SUMIF），而非庫存報表。\n4. (D) 錯誤：條件格式僅能改變儲存格的外觀（如以紅字標示異常），無法變更儲存格中的數值；請假扣薪應以函數運算處理，考勤／薪資報表常用工具為函數運算與格式化。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-6",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-cloud",
+      "topicTags": [
+        "ba-prof-1:shuying-cloud:media-and-mobile-apps"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-D-b"
+      ],
+      "stemMd": "小華新購入平板電腦，從官方應用程式商店下載多款 App 安裝，並於安裝過程中逐一檢視各 App 要求的權限。若依「App 要求的權限應與其功能相符」的原則判斷，下列哪一個 App 與其要求權限的組合最不合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "行動支付 App 要求使用相機權限，以掃描店家提供的 QR Code 完成付款"
+        },
+        {
+          "key": "B",
+          "textMd": "視訊會議 App 要求使用相機與麥克風權限，以進行線上即時會議"
+        },
+        {
+          "key": "C",
+          "textMd": "地圖導航 App 要求取得定位（位置）權限，以規劃前往活動地點的路線"
+        },
+        {
+          "key": "D",
+          "textMd": "計算機 App 要求存取通訊錄與定位（位置）權限，以提升數字運算速度"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** App 要求的權限應與其功能相符，檢視權限要求是判斷 App 安全合理使用的重要依據。\n\n1. 計算機 App 的功能僅在於數字運算，不需存取通訊錄或取得定位（位置）資訊，且「提升運算速度」與存取通訊錄、定位毫無關聯，其權限要求明顯不合理，故選 (D)。\n2. (A) 行動支付需以相機掃描 QR Code 條碼才能完成付款，權限與功能相符，合理。\n3. (B) 視訊會議需相機與麥克風傳送影像及聲音，權限與功能相符，合理。\n4. (C) 地圖導航需定位（位置）權限才能規劃路線，權限與功能相符，合理。\n5. 提醒：App 應從官方商店安裝並定期更新（安全修補），與功能無關的權限要求可能是過度蒐集個資的警訊。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-7",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-cloud",
+      "topicTags": [
+        "ba-prof-1:shuying-cloud:media-and-mobile-apps"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-D-c"
+      ],
+      "stemMd": "小甯新買了一支智慧型手機，想將各種雲端服務延伸到隨身場景。她針對雲端影音與行動裝置 App 的使用方式，整理出 ① 至 ⑤ 的敘述，下列哪一個選項的組合完全正確？\n\n① 透過影音串流平台觀看影片時，不需將影片完整下載至手機即可線上播放\n② 安裝 App 應從官方商店下載，並檢視其要求的權限是否與功能相符\n③ 將他人上傳的影片錄製後重新上傳到自己的頻道，只要註明出處即不會侵權\n④ App 更新除了新增功能外也包含安全修補，長期不更新可能殘留已知漏洞\n⑤ 計算機 App 要求存取手機位置（定位）的權限，屬與功能相符的合理要求",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①、②、③"
+        },
+        {
+          "key": "B",
+          "textMd": "①、②、④"
+        },
+        {
+          "key": "C",
+          "textMd": "②、④、⑤"
+        },
+        {
+          "key": "D",
+          "textMd": "①、③、⑤"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 雲端影音的版權意識與行動裝置 App 的安全使用原則（官方商店安裝、權限應與功能相符、定期更新）。\n\n1. ① 串流影片採線上「邊下載邊播放」方式，不需完整下載檔案即可觀看，敘述正確。\n2. ② 從官方商店安裝 App 並檢視權限要求，是 App 安全使用的基本要點，敘述正確。\n3. ③ 串流影片的版權屬平台與權利人，錄製重製轉傳可能侵權；「註明出處」並不等於取得授權，敘述錯誤。\n4. ④ App 定期更新可獲得安全修補，未更新的 App 可能殘留已知漏洞，敘述正確。\n5. ⑤ 計算機的功能為運算，不需取得位置權限，此權限要求與功能不符，敘述錯誤。\n6. 完全正確的組合為 ①、②、④，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-8",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-cloud",
+      "topicTags": [
+        "ba-prof-1:shuying-cloud:media-and-mobile-apps"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-D-c"
+      ],
+      "stemMd": "小美經營手作甜點網路商店，透過智慧型手機上的影音串流平台 App 開設直播，即時展示甜點製作過程並回答觀眾提問，同時引導觀眾點選連結下單購買。關於上述應用情境，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "直播帶貨屬於雲端影音在行銷上的應用，可與消費者即時互動以提升購買意願"
+        },
+        {
+          "key": "B",
+          "textMd": "直播影片一經公開播放即不受版權保護，觀眾可任意錄製重製轉傳販售"
+        },
+        {
+          "key": "C",
+          "textMd": "小美應將直播畫質調整至最高檔，無須考量網路流量與觀眾端的收視品質"
+        },
+        {
+          "key": "D",
+          "textMd": "該影音串流平台的 App 可從網路上任一網站下載安裝，不需使用官方商店"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 雲端影音在行銷上的應用（直播帶貨）與 App 使用要點。\n\n1. 直播可即時展示商品、回答觀眾提問並引導下單，屬於雲端影音在「行銷（商品影片、直播帶貨）」上的應用，能與消費者即時互動以促進購買，故 (A) 正確。\n2. (B) 錯誤：串流影片的版權屬於平台與權利人，影片公開播放並不代表喪失版權保護，任意錄製重製轉傳可能構成侵權。\n3. (C) 錯誤：使用雲端影音應進行「流量與品質設定」，依網路環境選擇適當畫質，盲目調至最高檔可能造成傳輸不穩、影響觀眾收視。\n4. (D) 錯誤：App 應從官方應用程式商店安裝，避免下載到被植入惡意程式的版本，以維護行動裝置安全。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-9",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-image",
+      "topicTags": [
+        "ba-prof-1:shuying-image:editing-and-output"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-E-b"
+      ],
+      "stemMd": "小華使用影像處理軟體製作一張商家促銷海報，畫面由背景照片、商品去背圖與促銷文字三個圖層組成，完成後需送印刷廠輸出成品。下列相關敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "為方便調整，宜將促銷文字與商品圖直接繪製於背景圖層上，以免圖層過多造成檔案損毀"
+        },
+        {
+          "key": "B",
+          "textMd": "存檔時宜保留含圖層的原始檔，另匯出合併壓縮後的成品檔交付印刷廠"
+        },
+        {
+          "key": "C",
+          "textMd": "送印前宜將色彩模式由 CMYK 轉換為 RGB，因螢幕顯示以 RGB 為準，印刷色彩較不易偏差"
+        },
+        {
+          "key": "D",
+          "textMd": "欲去除商品照片的複雜背景時，宜單獨使用魔術棒工具一次完成精確選取"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 圖層獨立編輯原則、檔案管理流程（原始檔 vs 交付檔）、印刷色彩模式 RGB→CMYK、魔術棒選取原理。\n\n1. 檔案管理的正確流程為「儲存原始檔（保留圖層）＋匯出交付檔（合併壓縮）」：保留圖層的原始檔方便日後修改，匯出合併壓縮的成品檔利於輸出交付，故 (B) 正確。\n2. 文字與商品圖若直接繪製於背景圖層，會破壞原始影像且無法獨立編輯，應將各元素分置不同圖層疊放、互不干擾，故 (A) 錯誤。\n3. 送印刷前應將色彩模式由 RGB 轉換為 CMYK，(C) 方向顛倒；螢幕上正常的 RGB 影像直接印刷可能偏色，須轉 CMYK 並打樣確認。\n4. 魔術棒係依「色彩相近」原理選取，對複雜背景的選取效果有限，須搭配套索等其他選取方式輔助，故 (D) 錯誤。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-10",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-image",
+      "topicTags": [
+        "ba-prof-1:shuying-image:editing-and-output"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-E-b"
+      ],
+      "stemMd": "小婕將在室內黃色燈光下拍攝的社團表演照片匯入影像處理軟體，發現整批照片色調偏黃，且部分畫面略顯模糊。她修復照片後，要將成品交付印刷廠印製成社刊。關於小婕的影像處理操作，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "照片偏黃可使用「白平衡校正」功能改善，略顯模糊的畫面則可適度以「銳利化」處理"
+        },
+        {
+          "key": "B",
+          "textMd": "照片偏黃屬於明暗對比的問題，使用「色階」功能調整即可校正，模糊處再以「仿製印章」修補"
+        },
+        {
+          "key": "C",
+          "textMd": "修復後直接將螢幕上顯示正常的 RGB 檔案送印刷廠輸出，即可印出與螢幕顯示完全相同的色彩"
+        },
+        {
+          "key": "D",
+          "textMd": "為避免原始影像被破壞，應將所有修復步驟直接在背景圖層上依序完成，再另存新檔備份即可"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 影像光線與色彩處理、修補工具用途與輸出列印設定。\n\n1. 室內燈光造成整體色調偏黃屬於色彩校正問題，應使用「白平衡校正」功能改善；畫面略顯模糊可適度以「銳利化」強化輪廓與細節，(A) 正確。\n2. 「色階」與「曲線」用於調整明暗對比，無法校正色偏；「仿製印章」是取樣周圍像素以修除雜物，與改善模糊無關，(B) 錯誤。\n3. RGB 是螢幕顯示用的色彩模式，色域與印刷不同，螢幕上看似正常的 RGB 圖直接送印刷可能偏色，應轉為 CMYK 並打樣確認，(C) 錯誤。\n4. 在背景圖層上直接修改會破壞原始影像；欲保留原始檔，應先複製圖層再進行調整，並以原始檔（保留圖層）方式儲存，(D) 錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-11",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-image",
+      "topicTags": [
+        "ba-prof-1:shuying-image:editing-and-output"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-E-c"
+      ],
+      "stemMd": "小偉以影像處理軟體製作社團招生宣傳圖，圖中的背景照片、標題文字與裝飾圖案分別置於不同圖層。指導老師提醒宣傳圖日後仍會修改內容，並要求小偉將成品放上社團網頁供同學瀏覽。關於小偉儲存與匯出檔案的做法，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "直接將含圖層的原始檔上傳到網頁，同學即可用瀏覽器開啟瀏覽"
+        },
+        {
+          "key": "B",
+          "textMd": "先儲存保留圖層的原始檔備用，再匯出合併壓縮後的交付檔上傳網頁"
+        },
+        {
+          "key": "C",
+          "textMd": "匯出交付檔時保留所有圖層資訊，同學日後才能在網頁上繼續修改"
+        },
+        {
+          "key": "D",
+          "textMd": "只需儲存合併圖層後的單一檔案，原始圖層檔並沒有保存的必要"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 影像檔案管理——儲存原始檔（保留圖層）＋匯出交付檔（合併壓縮）。\n\n1. 正確做法是「雙檔並存」：原始檔保留圖層，各元素可獨立編輯、互不干擾，供日後修改；交付檔經合併圖層並壓縮，檔案較小且便於傳輸與瀏覽，(B) 正確。\n2. 含圖層的原始檔屬於編輯用檔案，瀏覽器無法直接開啟顯示，不宜作為網頁瀏覽用的交付檔，(A) 錯誤。\n3. 交付檔應合併壓縮，而非保留所有圖層資訊，且觀看者無法在網頁上對圖檔進行圖層編輯，(C) 錯誤。\n4. 只儲存合併後的檔案會喪失圖層的獨立編輯能力，日後修改困難，保留圖層的原始檔必須妥善保存，(D) 錯誤。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-12",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-image",
+      "topicTags": [
+        "ba-prof-1:shuying-image:editing-and-output"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-E-d"
+      ],
+      "stemMd": "小晴使用影像處理軟體修飾一張社團活動的團體紀念照，依序需完成下列四項工作：①移除畫面右側背景中不小心入鏡的路人；②消除同學眼睛因閃光燈直射而產生的紅色反光；③調整整張照片偏暗的問題並增強明暗對比；④修飾朋友臉上明顯的青春痘疤。若每一項工作僅使用一種最合適的工具或功能，則其配對依序應為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "仿製印章、瑕疵修復、色彩平衡、人像柔膚"
+        },
+        {
+          "key": "B",
+          "textMd": "瑕疵修復、仿製印章、色階與曲線、紅眼移除"
+        },
+        {
+          "key": "C",
+          "textMd": "仿製印章、紅眼移除、色階與曲線、瑕疵修復"
+        },
+        {
+          "key": "D",
+          "textMd": "仿製印章、紅眼移除、色彩平衡、人像柔膚"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 相片修補與美化工具之用途配對，以及色階與曲線、色彩平衡功能之區別。\n\n1. 移除背景中入鏡的路人屬於去除畫面雜物，應使用仿製印章工具（取樣鄰近影像像素加以覆蓋），(C) 第①項正確。\n2. 閃光燈直射造成的眼睛紅色反光，應使用紅眼移除功能處理，(C) 第②項正確。\n3. 照片偏暗且需增強明暗對比，屬於明暗調整，應使用色階與曲線；色彩平衡主要用於校正偏色、調整色相飽和度，並非調整明暗對比，故 (A)、(D) 第③項錯誤。\n4. 臉上的青春痘疤屬於局部瑕疵，應使用瑕疵修復功能；人像柔膚是將膚質整體柔化美化，並非針對特定瑕疵修復，故 (A)、(B)、(D) 第④項錯誤。\n5. (B) 第①、②、④項分別誤用瑕疵修復、仿製印章與紅眼移除，均不恰當。\n6. 綜上，正確配對依序為仿製印章、紅眼移除、色階與曲線、瑕疵修復，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-13",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-web",
+      "topicTags": [
+        "ba-prof-1:shuying-web:www-and-formats"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-F-a"
+      ],
+      "stemMd": "某公司網頁設計團隊製作產品官網時進行分工：小華負責撰寫商品名稱、規格說明與介紹段落，小美負責設定網頁的配色、字型與版面配置，小琳負責設計訪客點選按鈕後展開商品選單的互動效果。關於三人所使用的網頁技術，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小華使用 CSS 定義網頁的內容結構"
+        },
+        {
+          "key": "B",
+          "textMd": "小美使用 HTML 控制網頁的外觀樣式"
+        },
+        {
+          "key": "C",
+          "textMd": "小琳使用 JavaScript 處理網頁的互動效果"
+        },
+        {
+          "key": "D",
+          "textMd": "三人完成的網頁皆由網頁伺服器負責解析並顯示"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** HTML 定義內容結構（標題、段落、表格、超連結）；CSS 控制外觀樣式（顏色、字型、版面）；JavaScript 處理互動效果，三者職責不可混淆。\n\n1. 小華撰寫商品名稱與介紹段落，屬於網頁的**內容結構**，應使用 HTML，(A) 誤用 CSS，錯誤。\n2. 小美設定配色、字型與版面配置，屬於網頁的**外觀樣式**，應使用 CSS，(B) 誤用 HTML，錯誤。\n3. 小琳設計點選按鈕後展開商品選單的互動效果，應使用 **JavaScript** 處理，(C) 正確。\n4. 網頁由**瀏覽器**（用戶端）負責解析並顯示，**網頁伺服器**負責儲存並回應網頁請求，(D) 將兩者角色混淆，錯誤。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-14",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-web",
+      "topicTags": [
+        "ba-prof-1:shuying-web:design-and-site-management"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-F-c"
+      ],
+      "stemMd": "小晴經營手作甜點工作室，設計好官方網站的網頁後，向網域註冊商申請網址，並租用虛擬主機存放網頁檔案。有關網站架設與管理的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "申請網址時，須設定 DNS 將網域名稱指向存放網頁檔案的主機"
+        },
+        {
+          "key": "B",
+          "textMd": "網站上線後即完成全部工作，不須再進行內容更新與資料備份"
+        },
+        {
+          "key": "C",
+          "textMd": "網頁檔案上傳至主機時只能使用 FTP 軟體，不能使用部署工具"
+        },
+        {
+          "key": "D",
+          "textMd": "流量分析屬於網站上架前的規劃工作，與上線後的管理維護無關"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "正解：A｜解析：**關鍵觀念：** 網站架設流程為「申請網址（註冊網域名稱並設定 DNS 指向主機）→ 租用主機 → 上傳檔案（FTP 或部署工具）→ 管理維護（內容更新、資料備份、安全更新、流量分析）」。\n\n1. 申請網址時須透過 DNS 將網域名稱指向存放網頁檔案的主機，使用者輸入網址才能連上該網站，故 (A) 正確。\n2. (B) 錯誤：網站上線只是開始，內容更新、資料備份與安全更新均屬上線後的管理維護工作；(C) 錯誤：上傳網頁檔案可使用 FTP 或部署工具完成；(D) 錯誤：流量分析屬於管理維護工作，可分析訪客瀏覽情形，作為改善網站的依據。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-15",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-web",
+      "topicTags": [
+        "ba-prof-1:shuying-web:design-and-site-management"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-F-c"
+      ],
+      "stemMd": "小宥加入學校的網頁設計社，負責規劃「社團介紹網站」。他將網站規劃應執行的工作整理如下：\n\n- 甲、繪製網站架構圖\n- 乙、確立網站目的與目標受眾\n- 丙、進行內容盤點與分頁規劃\n- 丁、進行版面與視覺設計\n- 戊、進行網頁製作與測試\n- 己、上架網站並持續維護更新\n\n若依網站規劃流程的正確順序排列，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "乙→甲→丙→丁→戊→己"
+        },
+        {
+          "key": "B",
+          "textMd": "甲→乙→丙→丁→戊→己"
+        },
+        {
+          "key": "C",
+          "textMd": "乙→丙→甲→丁→戊→己"
+        },
+        {
+          "key": "D",
+          "textMd": "乙→甲→丁→丙→戊→己"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 網站規劃流程為「確立網站目的與目標受眾 → 網站架構圖 → 內容盤點與分頁規劃 → 版面與視覺設計 → 製作與測試 → 上架維護」。\n\n1. 規劃網站時，應先確立網站目的與目標受眾（乙），再依目的繪製網站架構圖，安排首頁—分類頁—內容頁的層級（甲），接著進行內容盤點與分頁規劃（丙）。\n2. 確定內容架構後，才進行版面與視覺設計（丁），完成網頁製作與測試（戊），最後上架並持續維護更新（己），故正確順序為乙→甲→丙→丁→戊→己。\n3. (B) 在未確立網站目的前即繪製架構圖；(C) 先盤點內容才繪製架構圖；(D) 先設計版面才規劃內容，三者皆違反規劃流程的先後邏輯。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-16",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-ecommerce-app",
+      "topicTags": [
+        "ba-prof-1:shuying-ecommerce-app:platform-operation"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-G-a"
+      ],
+      "stemMd": "小睿正評估網路商店的經營型態，比較「進駐大型購物平台」與「使用開店平台自建獨立官網」兩種方式的差異。下列關於兩種平台型態的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "進駐大型購物平台可完整掌握會員資料，有利於自有品牌的長期經營"
+        },
+        {
+          "key": "B",
+          "textMd": "自建獨立官網可直接運用平台既有的龐大買家人潮，迅速獲得商品曝光"
+        },
+        {
+          "key": "C",
+          "textMd": "進駐大型購物平台的優勢為既有流量，但須支付佣金與手續費並受平台規則限制"
+        },
+        {
+          "key": "D",
+          "textMd": "自建獨立官網無須支付月費，且平台會協助店家完成所有的商品引流工作"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 進駐大型購物平台與自建獨立官網的優缺點比較。\n\n1. 進駐大型購物平台的優勢是「既有流量」，商品曝光容易，但代價是須繳交佣金與手續費，並須遵守平台的各項規則，故 (C) 正確。\n2. (A) 錯誤：完整掌握會員資料與自有品牌經營是自建獨立官網的優勢，進駐平台的會員資料多由平台方掌握。\n3. (B) 錯誤：既有買家人潮是進駐大型購物平台的優勢；自建獨立官網缺乏平台流量，必須自行負責引流。\n4. (D) 錯誤：開店平台（架站工具）採月費制，且自建官網的商品曝光與引流須由店家自行處理。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-17",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-ecommerce-app",
+      "topicTags": [
+        "ba-prof-1:shuying-ecommerce-app:store-setup-and-management"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-G-b"
+      ],
+      "stemMd": "小媛計畫開設一家線上購物商店，她將商店架設流程規劃如下：\n\n- 甲、串接第三方支付、貨到付款等金流，並設定宅配、超商取貨付款等配送方式與運費規則\n- 乙、評估商品線與目標客群，決定平台型態\n- 丙、實測下單到出貨的完整流程後正式營運\n- 丁、註冊帳號並填寫店名、簡介、聯絡資訊等商店基本資料\n- 戊、上架商品圖片、描述、價格與庫存\n\n依線上購物商店架設流程，下列排列順序何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "乙 → 丁 → 甲 → 戊 → 丙"
+        },
+        {
+          "key": "B",
+          "textMd": "乙 → 丁 → 戊 → 甲 → 丙"
+        },
+        {
+          "key": "C",
+          "textMd": "丁 → 乙 → 甲 → 戊 → 丙"
+        },
+        {
+          "key": "D",
+          "textMd": "乙 → 甲 → 丁 → 戊 → 丙"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 線上購物商店架設流程的先後順序。\n\n1. 架設流程依序為：評估與定位（乙）→ 申請開店（丁）→ 金流設定、物流設定（甲）→ 商品建置（戊）→ 測試與開張（丙），故正確排列為 乙 → 丁 → 甲 → 戊 → 丙，選 (A)。\n2. (B) 誤將商品建置排在金物流設定之前：金流與物流應先完成串接，否則顧客下單後無法完成交易。(C) 誤將申請開店排在評估與定位之前：應先決定商品線、目標客群與平台型態，再註冊帳號。(D) 誤將金物流設定排在申請開店之前：須先註冊帳號，才能進行金流與物流串接。\n3. 金流與物流設定若「沒串接好」，訂單將無法完成交易，因此商品上架後、正式營運前，必須實測下單到出貨的完整流程，確認無誤後才開張。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-18",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shuying-ecommerce-app",
+      "topicTags": [
+        "ba-prof-1:shuying-ecommerce-app:store-setup-and-management"
+      ],
+      "tcteLearningCodes": [
+        "商管-實-數應-G-c"
+      ],
+      "stemMd": "阿宏經營一家線上購物商店，每週固定從後台報表整理訪客人數與實際下單筆數，計算「下單數÷訪客數」的比值，並分析熱賣商品排行，作為調整商店經營策略的依據。阿宏所進行的上述工作，主要屬於線上購物商店平台管理中的哪一個面向？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "訂單處理"
+        },
+        {
+          "key": "B",
+          "textMd": "商品維運"
+        },
+        {
+          "key": "C",
+          "textMd": "客戶經營"
+        },
+        {
+          "key": "D",
+          "textMd": "數據分析"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 線上購物商店平台管理五大面向的工作分類。\n\n1. 題幹中阿宏計算「下單數÷訪客數」即為**轉換率**，並搭配熱賣商品分析以調整經營策略，屬於平台管理中的「數據分析」面向，故選 (D)。\n2. 「下單筆數」雖與訂單相關，但訂單處理是指即時確認訂單、出貨追蹤與退換貨服務，阿宏僅統計報表數據，並未處理個別訂單，(A) 錯誤。\n3. 商品維運是指庫存更新、下架補貨與價格調整；題幹並未進行這些工作，(B) 錯誤。\n4. 客戶經營是指回應評價與訊息、會員經營與售後服務；「訪客人數」只是後台統計數據，並非與客戶互動的工作，(C) 錯誤。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-19",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-basics",
+      "topicTags": [
+        "ba-prof-1:shangai-basics:business-environment-social-enterprise"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-A-c"
+      ],
+      "stemMd": "「麥香烘焙」為國內連鎖烘焙品牌，該公司經理人盤點近期企業所面臨的環境變化：\n- 甲、國人健康意識抬頭，消費者對減糖、少油產品的需求明顯增加\n- 乙、主要麵粉供應商因國際穀物行情上漲而調升出貨價格\n- 丙、公司增設中央工廠，並重新規劃門市員工的教育訓練制度\n- 丁、政府修正食品安全衛生相關法規，新增包裝產品的標示規定\n\n依企業環境的分類，上述何者屬於「麥香烘焙」內部環境的因素？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 企業環境分為外部總體環境（政治法律、經濟、社會文化、科技、自然環境）、外部任務環境（消費者、供應商、競爭者、通路）與內部環境（企業資源、組織文化、人力與管理制度）。\n\n1. 丙「增設中央工廠」屬企業資源，「重新規劃門市員工的教育訓練制度」屬人力與管理制度，兩者皆為企業內部可掌控的因素，故選 (C)。\n2. 甲涉及「消費者」、乙涉及「供應商」，皆屬外部任務環境；丁涉及「政府法規」（政治法律），屬外部總體環境，三者皆非內部環境因素。\n3. 易錯提醒：員工屬內部環境，消費者與競爭者則屬外部任務環境，作答時應先分辨各項因素的歸屬，再判斷其所属環境層次，不可將消費者、供應商誤認為企業內部因素。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-20",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-entrepreneurship",
+      "topicTags": [
+        "ba-prof-1:shangai-entrepreneurship:entrepreneur-spirit"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-B-a"
+      ],
+      "stemMd": "某本土保養品品牌創辦人觀察到東南亞年輕族群對平價保養品的需求，決定將既有產品銷往越南，成功開拓過去從未經營的海外客群。依經濟學家熊彼得（Schumpeter）對「創新」的五種類型分類，該創辦人此舉最屬於下列哪一種創新？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "新產品"
+        },
+        {
+          "key": "B",
+          "textMd": "新市場"
+        },
+        {
+          "key": "C",
+          "textMd": "新原料來源"
+        },
+        {
+          "key": "D",
+          "textMd": "新組織型態"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 熊彼得主張企業家的核心功能是「創新」，包含新產品、新製程、新市場、新原料來源與新組織型態五種類型。\n\n1. 題幹中「開拓過去從未經營的海外客群」＝將既有產品帶入全新的銷售對象與市場範圍，屬於「新市場」的創新。\n2. (A) 新產品指提供新產品或新服務，題幹明言銷售「既有產品」，並未開發新品；(C) 新原料來源指採用新的原料供應來源，與情境無關；(D) 新組織型態指改變組織結構或經營型態，題幹並未涉及組織面的調整。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-21",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-formats",
+      "topicTags": [
+        "ba-prof-1:shangai-formats:merchandise-and-retail-formats"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-D-a"
+      ],
+      "stemMd": "阿豪利用假日觀察住家附近的四家零售店：甲店鄰近住宅區，店面小型且 24 小時營業，以滿足消費者購買飲料、零食等日常用品的頻繁需求；乙店位於郊區，採倉儲式陳列，以大批發價販售大包裝商品；丙店以販售生鮮食品為主，採開架式陳列供顧客自行選購；丁店位於市區精華地段，樓層多且集結各式專櫃，提供消費者一次購足的服務。關於四家店所屬零售業態的配對，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲店屬於超級市場"
+        },
+        {
+          "key": "B",
+          "textMd": "乙店屬於購物中心"
+        },
+        {
+          "key": "C",
+          "textMd": "丙店屬於便利商店"
+        },
+        {
+          "key": "D",
+          "textMd": "丁店屬於百貨公司"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 常見零售業態的特徵辨識與配對（便利商店、超級市場、量販店、百貨公司、購物中心）。\n\n1. 丁店具多樓層、集結各式專櫃、一次購足等特徵，屬百貨公司，(D) 正確。\n2. 甲店具店面小型、24 小時營業、滿足日常用品頻繁購買需求等特徵，屬便利商店，而非以生鮮食品為主的超級市場，(A) 錯誤。\n3. 乙店具倉儲式陳列、大批發價販售大包裝商品等特徵，屬量販店，而非複合娛樂零售的購物中心，(B) 錯誤。\n4. 丙店以生鮮食品為主、採開架自選方式，屬超級市場，而非 24 小時便利取用的便利商店，(C) 錯誤。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-22",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-formats",
+      "topicTags": [
+        "ba-prof-1:shangai-formats:retail-and-wholesale"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-D-c"
+      ],
+      "stemMd": "康納食品公司生產各類餅乾與零食，為拓展南部市場的銷售通路，與宏南貿易公司簽訂合約，授權宏南公司在南部地區獨家銷售其全系列商品；宏南公司並承諾每年須達成約定的銷售目標，同時負責轄區內各銷售據點的商品陳列輔導與售後服務。關於兩公司之間的合作型態，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩公司的合作屬於經銷權的授權，宏南公司須承擔銷售目標與服務責任"
+        },
+        {
+          "key": "B",
+          "textMd": "康納食品公司將商品售予最終消費者，此種銷售屬於零售業的直銷"
+        },
+        {
+          "key": "C",
+          "textMd": "宏南公司屬於生鮮處理中心，須對商品進行挑選、清洗、分級與包裝"
+        },
+        {
+          "key": "D",
+          "textMd": "宏南公司屬於物流中心，於接單後進行倉儲管理與商品配送作業"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 經銷權的核心是「授權＋責任」：廠商授權特定業者在其區域獨家（或優先）銷售其商品，經銷商需承擔銷售目標與服務責任。\n\n1. 康納食品公司授權宏南公司在南部地區獨家銷售商品，宏南公司並須達成約定銷售目標、提供商品陳列輔導與售後服務，完全符合經銷權「授權＋責任」的特徵，(A) 正確。\n2. 康納食品公司係將商品授權宏南公司於區域內轉售，並未直接售予最終消費者，非屬零售業的直銷，(B) 錯誤。\n3. 生鮮處理中心（PDC）須對生鮮商品進行挑選、清洗、分級、包裝後配送，題幹所述為區域獨家銷售授權，宏南公司並未執行此等生鮮加工作業，(C) 錯誤。\n4. 物流中心（DC）係接單後進行倉儲、流通加工與配送的現代化批發機能，宏南公司的角色是取得獨家銷售授權並承擔銷售責任，而非提供倉儲配送服務，(D) 錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-23",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-chains-and-micro",
+      "topicTags": [
+        "ba-prof-1:shangai-chains-and-micro:traditional-store-and-chains"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-E-a"
+      ],
+      "stemMd": "阿美在傳統市場旁經營一家雜貨店多年，近期巷口新開幕一家連鎖超商，店內來客數明顯下滑。阿美檢視自身條件後擬定因應策略，下列何者**最不**屬於傳統商店面對連鎖競爭時合理的因應策略？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "提供代收包裹、熟客賒帳與送貨到府等服務，深化社區人情關係"
+        },
+        {
+          "key": "B",
+          "textMd": "引進在地小農蔬果與手工製品，建立有別於連鎖超商的商品特色"
+        },
+        {
+          "key": "C",
+          "textMd": "依顧客需求機動調整訂貨品項與數量，發揮單店靈活補貨的優勢"
+        },
+        {
+          "key": "D",
+          "textMd": "全面比照連鎖超商的商品組合與定價，以規模經濟壓低進貨成本進行價格競爭"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 傳統商店為單店經營、由店主自負盈虧，面對連鎖業競爭的因應策略為：強化在地人情服務、深耕社區關係、商品差異化、善用在地靈活補貨、必要時轉型加盟借力使力。\n\n1. (A) 提供代收包裹、賒帳、送貨到府等在地化服務，屬「強化在地人情服務、深耕社區關係」的因應策略。\n2. (B) 引進在地小農蔬果與手工製品，屬「商品差異化」，可避免與連鎖超商進行同質性正面競爭。\n3. (C) 機動調整訂貨品項與數量，屬「善用在地靈活補貨」的單店經營優勢。\n4. (D) 規模經濟來自連鎖總部以「統一採購」複製門市的效果，傳統商店為單店經營、採購規模小，根本無法以規模經濟壓低進貨成本進行價格競爭；且全面比照連鎖超商反而放棄自身特色。若要借力使力，正確做法是評估「轉型加盟」，而非自行比照連鎖打價格戰。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-24",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-chains-and-micro",
+      "topicTags": [
+        "ba-prof-1:shangai-chains-and-micro:alliance-and-micro-business"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-E-d"
+      ],
+      "stemMd": "小恩擅長手工皮件設計，辭去原工作後自創品牌成立個人工作室，目前僱用 3 名員工，並透過電商平台與社群媒體販售客製化皮件。近日因原物料價格上漲，工作室出現資金周轉困難。關於小恩工作室的經營，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "工作室屬於微型企業，可善用政府創業貸款與輔導資源，改善資金周轉問題"
+        },
+        {
+          "key": "B",
+          "textMd": "工作室透過電商平台銷售商品，即屬於與電商業者的異業結盟"
+        },
+        {
+          "key": "C",
+          "textMd": "工作室應大量招募員工並快速展店，以擴大營運規模達到規模經濟"
+        },
+        {
+          "key": "D",
+          "textMd": "微型企業的優勢在於資源充足且抗風險能力強，資金問題不會影響其經營"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 微型企業指員工人數少（依規定僱用未滿 5 人）、資本額小的企業，常由個人創業產生；其經營特點為資金有限、人力精簡、靈活快速、善用數位工具與專注利基市場。\n\n1. 工作室僅僱用 3 名員工（未滿 5 人）、資本額小且由個人創業成立，符合微型企業定義；資金有限時，善用政府創業貸款與輔導是微型企業的正確經營策略，(A) 正確。\n2. 利用電商平台與社群媒體銷售，屬於微型企業「善用數位工具」以降低展店成本的做法；雙方並無客源互補、權益與成本分攤明確的合作約定，不構成異業結盟，(B) 錯誤。\n3. 微型企業人力精簡、一人多工，且應專注利基市場；大量招募員工並快速展店是連鎖企業的擴張策略，非微型企業的經營特點，(C) 錯誤。\n4. 微型企業的優勢是靈活快速、貼近顧客，劣勢正是資源有限、抗風險能力不足，資金周轉問題確實會衝擊其經營，(D) 錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-25",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-hrm",
+      "topicTags": [
+        "ba-prof-1:shangai-hrm:appraisal-and-labor-laws"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-G-f"
+      ],
+      "stemMd": "小安自甲公司離職後，隨即受僱於乙公司任職，其退休金適用勞工退休金條例（勞退新制）。關於小安的勞退權益，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲公司應於小安離職時，將其在職期間的退休金一次結清發還給小安"
+        },
+        {
+          "key": "B",
+          "textMd": "小安在甲公司的年資因離職而中斷，至乙公司任職須重新起算年資"
+        },
+        {
+          "key": "C",
+          "textMd": "乙公司應每月為小安提繳其月薪 6% 的退休金至小安的個人專戶，年資可接續累計"
+        },
+        {
+          "key": "D",
+          "textMd": "小安的退休金專戶隸屬於任職公司所有，轉職後須至乙公司另開新專戶"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 勞退新制的雇主提繳 6%、個人專戶與可攜式年資。\n\n1. 依《勞工退休金條例》（勞退新制），雇主應每月為勞工提繳其月薪 6% 的退休金至勞工個人專戶，且新制採「可攜式年資」，勞工轉換工作時年資與專戶累積金額均接續計算，(C) 正確。\n2. 個人專戶屬於勞工個人所有，離職時雇主並不結清發還，專戶亦不會撥回原公司帳戶，(A) 錯誤。\n3. 「年資中斷、重新起算」是勞退**舊制**的特性（舊制年資以同一事業單位為限，退休金由事業單位支付），新制下換工作年資不中斷，(B) 錯誤。\n4. 個人專戶以勞工名義開立並隨勞工攜帶，不隸屬於任職公司，轉職後仍累積於同一個人專戶，無須另開新戶，(D) 錯誤。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-26",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-finance",
+      "topicTags": [
+        "ba-prof-1:shangai-finance:fm-and-statements"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-H-a"
+      ],
+      "stemMd": "森遠食品公司財務經理人於年度會議中提出三項方案：甲案為興建第二座生產工廠以擴充產能；乙案為發行公司債以籌措建廠所需資金；丙案為決定將年度盈餘的一半以現金股利發放給股東。依財務經理人三大決策的內涵分類，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲案屬投資決策，乙案屬融資決策，丙案屬股利決策"
+        },
+        {
+          "key": "B",
+          "textMd": "甲案屬融資決策，乙案屬投資決策，丙案屬股利決策"
+        },
+        {
+          "key": "C",
+          "textMd": "甲案屬投資決策，乙案屬股利決策，丙案屬融資決策"
+        },
+        {
+          "key": "D",
+          "textMd": "甲案屬股利決策，乙案屬融資決策，丙案屬投資決策"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 財務經理人的三大決策——投資決策（錢投到哪）、融資決策（錢從哪來）、股利決策（盈餘怎麼分）。\n\n1. 甲案興建第二座生產工廠以擴充產能，屬於「錢投到哪」的**投資決策**。\n2. 乙案發行公司債籌措建廠所需資金，屬於「錢從哪來」的**融資決策**。\n3. 丙案決定將年度盈餘的一半以現金股利發放給股東，屬於「盈餘怎麼分」的**股利決策**。\n4. (B)、(C)、(D) 均將三項方案對應的決策類型錯誤配對。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-27",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-law",
+      "topicTags": [
+        "ba-prof-1:shangai-law:regulation-impact-and-e-commerce-law"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-I-b"
+      ],
+      "stemMd": "小橙經營一家販售現貨商品的網路購物商店，為使營運符合法規要求，她重新檢視店鋪的各項措施。依我國相關法規，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "消費者自送出訂單起算 30 日內，皆得無條件解約退貨"
+        },
+        {
+          "key": "B",
+          "textMd": "消費者以電子簽章完成網路訂購契約，因非以紙本簽名而不生法律效力"
+        },
+        {
+          "key": "C",
+          "textMd": "消費者訂購依其指定規格製作的客製化商品，商品送達後仍享有 7 日無條件解約權"
+        },
+        {
+          "key": "D",
+          "textMd": "商店蒐集會員個人資料前，應先告知蒐集用途並取得會員同意"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 電子商務的法律議題（網購解約權的起算與例外、電子簽章效力、個人資料保護）。\n\n1. 網購屬郵購買賣，消費者得自「收到商品」起 7 日（含例假日）內以書面通知企業經營者無條件解約退貨，並非自送出訂單起算 30 日，(A) 錯誤。\n2. 電子簽章法承認電子文件與電子簽章的法律效力，網路訂購契約不以紙本簽名為必要，仍生法律效力，(B) 錯誤。\n3. 7 日無條件解約權設有例外，依消費者指定規格製作的「客製化商品」不適用，(C) 錯誤。\n4. 會員資料的蒐集應先告知蒐集用途並取得當事人同意，符合個人資料保護的規範要求，(D) 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-28",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-law",
+      "topicTags": [
+        "ba-prof-1:shangai-law:regulation-impact-and-e-commerce-law"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-I-c"
+      ],
+      "stemMd": "品浩公司為一家機械設備批發商，與國內外供應商文書往來頻繁。為提升作業效率並節省紙本文件的寄送與保存成本，公司決定改透過網路傳送電子文件，並以電子簽章與交易對象簽訂買賣契約。關於我國《電子簽章法》的規定，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電子文件與電子簽章目前僅具參考性質，重要契約仍須以紙本簽訂，否則不生效力"
+        },
+        {
+          "key": "B",
+          "textMd": "符合法定要件的電子文件與電子簽章，具有與書面文件、簽名蓋章同等的法律效力"
+        },
+        {
+          "key": "C",
+          "textMd": "電子契約僅適用於個人與企業間的小額交易，企業與企業間的批發買賣並不適用"
+        },
+        {
+          "key": "D",
+          "textMd": "電子文件的法律效力低於紙本文件，雙方發生爭議時一律應以紙本文件為準"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 電子簽章法對網路交易契約效力的承認。\n\n1. 電子簽章法的立法目的即在承認電子文件與電子簽章的法律效力：符合法定要件的電子文件得以之為書面文件，電子簽章的功能與簽名、蓋章相同，故透過網路以電子方式簽訂的買賣契約同樣有效，(B) 正確。\n2. (A) 電子文件與電子簽章並非僅具參考性質，契約亦不以紙本簽訂為生效要件，敘述錯誤。\n3. (C) 電子簽章法的適用並無交易金額或對象型態的限制，企業間（B2B）的批發買賣同樣可運用電子文件與電子簽章成立契約，敘述錯誤。\n4. (D) 電子文件符合法定要件時與紙本文件具同等效力，並無效力高低之分，敘述錯誤。\n5. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-29",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-future",
+      "topicTags": [
+        "ba-prof-1:shangai-future:e-commerce-models"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-J-a"
+      ],
+      "stemMd": "「二手市集」網站提供民眾自由刊登二手商品資訊，由網站撮合買賣雙方完成交易，網站本身不進貨，僅於交易成立後向賣方收取成交金額的 5% 作為服務費。該網站另推出「一起買」功能，消費者可集結對特定商品的購買需求，待參與人數達到門檻後，由網站代表消費者向品牌廠商議價，以較優惠的價格購得商品。依上述說明，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "個人賣家透過網站出售二手商品給買家，該交易屬於企業對消費者（B2C）的電子商務模式"
+        },
+        {
+          "key": "B",
+          "textMd": "網站向賣方收取成交金額的服務費，顯示網站為二手商品的主要供貨來源"
+        },
+        {
+          "key": "C",
+          "textMd": "「一起買」由消費者集結購買需求，達門檻後向品牌廠商議價，屬於消費者對企業（C2B）的電子商務模式"
+        },
+        {
+          "key": "D",
+          "textMd": "「一起買」屬於線上引流至線下消費的虛實整合，為 O2O 的電子商務模式"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** C2C 平臺的「媒合者」角色與 C2B（消費者集體議價）的定義。\n\n1. 個人賣家透過網站將二手商品售予買家，交易雙方皆為消費者，且商品由個人賣家提供、網站僅扮演媒合角色，屬 C2C 模式，非 B2C，(A) 錯誤。\n2. 網站本身不進貨，向賣方收取服務費僅是媒合交易的收入來源，網站並非二手商品的供貨者，(B) 錯誤。\n3. 「一起買」由消費者集結購買需求，達門檻後向品牌廠商議價，符合 C2B「消費者集體議價」的定義，(C) 正確。\n4. 「一起買」全程於線上完成，並未涉及線上引流至實體店面消費的導流整合，非 O2O 模式，(D) 錯誤。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-30",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shangai-future",
+      "topicTags": [
+        "ba-prof-1:shangai-future:future-trends"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-商概-J-b"
+      ],
+      "stemMd": "甲公司為國內連鎖手搖飲品牌，近年積極推動數位轉型，其做法如下：\n\n① 消費者可透過專屬 App 點餐，並以行動支付結帳；\n② 公司彙整會員消費紀錄並加以分析，據以推出個人化推薦商品；\n③ 消費者可選擇門市現場購買、線上點餐到店取貨，或透過外送平台訂購配送；\n④ 全門市改用可分解環保包材，並對外揭露減碳與永續經營目標。\n\n根據上述，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① 消費者以專屬 App 點餐並以行動支付結帳，屬於社群商務的應用"
+        },
+        {
+          "key": "B",
+          "textMd": "② 分析會員消費紀錄以精準推薦商品，其價值在於分析後的決策應用"
+        },
+        {
+          "key": "C",
+          "textMd": "③ 同時經營門市、線上點餐與外送平台，屬於單一通路的銷售模式"
+        },
+        {
+          "key": "D",
+          "textMd": "④ 改用環保包材與揭露永續目標，屬於法規強制作為，與經營策略無關"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 未來商業發展趨勢的辨識與應用（行動商務、大數據、全通路、永續經營）。\n\n1. ② 公司分析會員消費紀錄後進行個人化推薦，屬大數據應用，其價值在於「分析後的決策應用」而非資料本身，(B) 正確。\n2. ① 以專屬 App 點餐、行動支付結帳，是以行動裝置為主要介面的「行動商務」；社群商務指社群平台導購與社群口碑行銷（如直播帶貨），(A) 錯誤。\n3. ③ 同時經營門市現場購買、線上點餐與外送平台配送，屬線上線下通路融合的「全通路（Omni-channel）」，並非單一通路銷售模式，(C) 錯誤。\n4. ④ 公司主動改用環保包材並揭露減碳與永續目標，顯示永續經營已內化為經營策略，屬綠色／永續商業趨勢，非與經營策略無關的法規強制作為，(D) 錯誤。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-31",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-basics",
+      "topicTags": [
+        "ba-prof-1:shugai-basics:digital-data-representation"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-A-b"
+      ],
+      "stemMd": "某款手機拍攝一張解析度為 1024 × 768 像素的照片，每個像素以 3 Bytes（24 bits 全彩）記錄色彩資訊，且容量單位以 1024 為倍率換算。此照片未經壓縮時的檔案大小為多少 MB？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.75 MB"
+        },
+        {
+          "key": "B",
+          "textMd": "2.25 MB"
+        },
+        {
+          "key": "C",
+          "textMd": "3 MB"
+        },
+        {
+          "key": "D",
+          "textMd": "18 MB"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 影像由像素（pixel）構成，未壓縮檔案大小＝像素總數 × 每像素 Bytes，容量單位以 1024 為倍率換算。\n\n1. 像素總數 \\(1024 \\times 768 = 786432\\) 個，每像素 3 Bytes，總容量 \\(786432 \\times 3 = 2359296\\) Bytes。\n2. 換算單位：\\(2359296 \\div 1024 = 2304\\) KB，再 \\(2304 \\div 1024 = 2.25\\) MB，故檔案大小為 2.25 MB。\n3. (A) 0.75 MB 為誤以每像素 1 Byte 計算；(C) 3 MB 為誤以每像素 4 Bytes（32 bits）計算；(D) 18 MB 為以每像素 24 bits 計算後漏除以 8，誤把 bits 當作 Bytes。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-32",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-basics",
+      "topicTags": [
+        "ba-prof-1:shugai-basics:tech-evolution"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-A-c"
+      ],
+      "stemMd": "數位科技不斷演進，從大型主機、個人電腦、網際網路到物聯網與人工智慧，持續改變人們的生活與工作方式。有關數位科技演進的意義與各時代特徵，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "依摩爾定律，電腦儲存設備的價格約每 18～24 個月下降一半"
+        },
+        {
+          "key": "B",
+          "textMd": "物聯網時代的主要特徵，是使人與人之間的通訊更加即時便利"
+        },
+        {
+          "key": "C",
+          "textMd": "個人電腦普及後，大型主機已被完全取代，現今已不再使用"
+        },
+        {
+          "key": "D",
+          "textMd": "計算資源的運用由早期少數機構獨占，逐漸走向雲端共享"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 辨識數位科技演進的意義與各時代特徵，並留意常見易錯觀念。\n\n1. (D) 正確：演進的意義之一即計算資源由「獨占」走向「雲端共享」，大型主機時代運算資源僅少數機構專用，現今則可透過雲端共享取得計算資源。\n2. (A) 錯誤：摩爾定律描述的是電晶體密度約每 18～24 個月翻倍（運算能力倍增），並非儲存設備價格的下降。\n3. (B) 錯誤：物聯網時代的特徵是「物與物連結」加上感測器與人工智慧的應用，並非單純人與人之間的通訊。\n4. (C) 錯誤：數位科技的演進是「疊加」而非「取代」，個人電腦普及後，大型主機至今仍存在於少數機構中。\n5. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-33",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-platform",
+      "topicTags": [
+        "ba-prof-1:shugai-platform:future-trends"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-B-c"
+      ],
+      "stemMd": "關於系統平台未來發展趨勢的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "虛擬化是指將運算與儲存資源以服務方式透過網際網路提供，使用者可隨用隨付"
+        },
+        {
+          "key": "B",
+          "textMd": "雲端運算的「彈性擴充」是指資源可隨需求增減，這是相較於自行建置伺服器的主要差異"
+        },
+        {
+          "key": "C",
+          "textMd": "邊緣運算是指將運算資源集中於遠端大型資料中心統一處理，以降低網路延遲"
+        },
+        {
+          "key": "D",
+          "textMd": "跨平台整合是指統一採購相同廠牌的硬體與軟體，以確保各裝置間的相容性"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 區分虛擬化、雲端化、邊緣運算與跨平台整合的定義。\n\n1. 虛擬化是在一台實體機器上虛擬出多個獨立作業環境（VM），以提高資源利用率；(A) 所述「以服務方式提供、隨用隨付」為雲端化的定義，(A) 錯誤。\n2. 雲端運算的「彈性擴充」指資源可隨需求增減，這是與自有伺服器最大的差異，(B) 正確。\n3. 邊緣運算是讓運算下沉到手機與終端裝置，以降低延遲，並非集中於遠端資料中心統一處理，(C) 錯誤。\n4. 跨平台整合是指「一次開發、多端運行」，須透過跨平台框架與 API 達成，與統一採購同廠牌設備無關，(D) 錯誤。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-34",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-software",
+      "topicTags": [
+        "ba-prof-1:shugai-software:mobile-apps-and-ip"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-C-b"
+      ],
+      "stemMd": "小華透過官方應用商店下載一款訴求「輕巧照明」的手電筒 App，安裝時該 App 要求取得「讀取聯絡人」、「取得精確位置」及「錄製音訊」等權限。依行動裝置 App 權限管理的觀念，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "App 所要求的權限皆為開發必需，使用者直接全部同意即可，無須逐一檢視其必要性"
+        },
+        {
+          "key": "B",
+          "textMd": "與照明功能無關的權限要求可能過度蒐集個人資料，使用者應拒絕授權或改用其他 App"
+        },
+        {
+          "key": "C",
+          "textMd": "付費購買的 App 受著作權法保護，其要求的權限必然合法且必要，同意後不會有個資風險"
+        },
+        {
+          "key": "D",
+          "textMd": "拒絕授予權限將導致手機作業系統受損，故應同意所有權限要求以維持裝置正常運作"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** App 於安裝或首次使用時會要求存取權限（相機、位置、聯絡人），使用者應檢視各項授權的必要性。\n\n1. 手電筒 App 的核心功能為照明，與「讀取聯絡人」、「精確位置」、「錄製音訊」明顯無關，此類與功能不符的權限要求可能過度蒐集個人資料，應拒絕授權或改用其他 App，故 (B) 正確。\n2. (A) 未檢視權限必要性即全部同意，違反權限管理原則；(C) 誤解著作權法僅保護軟體創作，與權限是否合法必要無關；(D) 拒絕授予權限並不會損壞作業系統，僅可能使該 App 部分功能無法運作。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-35",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-network-principles",
+      "topicTags": [
+        "ba-prof-1:shugai-network-principles:computer-communication"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-D-a"
+      ],
+      "stemMd": "某跨國企業在臺北、東京與新加坡分別設有分公司，各分公司內部架設辦公室網路供員工使用，並向電信業者租用專線將三地的網路互相連結，以傳輸跨國業務資料。依網路涵蓋範圍判斷，各分公司內部的辦公室網路與三地以專線互連而成的網路，分別屬於下列哪一種網路類型？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "區域網路（LAN）；廣域網路（WAN）"
+        },
+        {
+          "key": "B",
+          "textMd": "個人區域網路（PAN）；都會區域網路（MAN）"
+        },
+        {
+          "key": "C",
+          "textMd": "個人區域網路（PAN）；網際網路（Internet）"
+        },
+        {
+          "key": "D",
+          "textMd": "都會區域網路（MAN）；區域網路（LAN）"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 網路類型依涵蓋範圍由小至大為：PAN（數公尺）→ LAN（建築物內）→ MAN（城市範圍）→ WAN（跨城市國家）→ Internet（全球互連）。其中「辦公室網路」為 LAN 的典型例子，「企業跨國專線」為 WAN 的典型例子。\n\n- **分公司內部的辦公室網路**：涵蓋建築物內，屬**區域網路（LAN）**。\n- **三地跨城市、跨國以專線互連而成的網路**：屬**廣域網路（WAN）**，即課本所舉「企業跨國專線」之例。\n\n**(A)** 兩者配對皆正確。**(B)** PAN 僅涵蓋數公尺（如藍牙裝置連結），辦公室網路範圍遠大於 PAN；且跨國專線連結已超出城市範圍，非 MAN，錯誤。**(C)** PAN 與 Internet 的範圍定義皆與題意不符，錯誤。**(D)** 兩種網路類型順序顛倒且類型錯置，錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-36",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-network-principles",
+      "topicTags": [
+        "ba-prof-1:shugai-network-principles:network-structure-protocols"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-D-b"
+      ],
+      "stemMd": "某公司建置區域網路時，將所有電腦與網路印表機分別以獨立的傳輸線路連接至同一部中央交換器。近日其中一條連接線路發生故障，造成僅該台印表機無法連線，其餘設備的運作皆不受影響。請問該公司採用的網路架構（拓撲）為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "匯流排狀拓撲"
+        },
+        {
+          "key": "B",
+          "textMd": "星狀拓撲"
+        },
+        {
+          "key": "C",
+          "textMd": "環狀拓撲"
+        },
+        {
+          "key": "D",
+          "textMd": "網狀拓撲"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 網路架構（拓撲）的特徵判斷。\n\n1. 星狀拓撲以中央設備（集線器或交換器）為核心，各節點以獨立線路集中連接至中央設備，單一節點或線路故障僅影響該節點本身，且為目前最常見的網路架構，(B) 正確。\n2. 匯流排狀拓撲的所有節點共用一條傳輸幹線，一旦幹線故障將導致整個網路無法運作，與題幹「僅單一設備受影響」的情形不符。\n3. 環狀拓撲各節點首尾相接形成封閉環路，資料沿環狀路徑依序傳遞，並非集中連接至中央設備。\n4. 網狀拓撲節點間以多條路徑互連，容錯能力最高但佈線成本高，與題幹描述的集中式連線不同。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-37",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-network-principles",
+      "topicTags": [
+        "ba-prof-1:shugai-network-principles:network-structure-protocols"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-D-c"
+      ],
+      "stemMd": "有關常見網路拓撲（Network Topology）架構的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "匯流排狀拓撲的所有節點共同使用一條傳輸幹線，幹線一旦中斷，整個網路的通訊將受到影響"
+        },
+        {
+          "key": "B",
+          "textMd": "星狀拓撲中任兩個節點之間皆有多條傳輸路徑可互相支援，因此容錯能力最高"
+        },
+        {
+          "key": "C",
+          "textMd": "環狀拓撲以中央設備作為轉送樞紐，當中央節點故障時，整個網路將陷入癱瘓"
+        },
+        {
+          "key": "D",
+          "textMd": "網狀拓撲將各節點首尾相接形成封閉迴路，資料沿單一固定方向逐站傳遞"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 網路拓撲架構的特徵判斷。\n\n1. 匯流排狀拓撲是所有節點共用一條傳輸幹線，幹線一旦斷裂或中斷，將影響整個網路的通訊，(A) 正確。\n2. 「多路徑互連、容錯高」是網狀拓撲的特徵；星狀拓撲是各節點集中連到中央設備，(B) 錯誤。\n3. 「中央節點故障導致全網無法運作」是星狀拓撲的特徵；環狀拓撲為各節點首尾相接成環，(C) 錯誤。\n4. 「首尾相接、資料沿固定方向逐站傳遞」是環狀拓撲的特徵；網狀拓撲則是多路徑互連，(D) 錯誤。\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-38",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-web-services",
+      "topicTags": [
+        "ba-prof-1:shugai-web-services:iot-and-applications"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-E-b"
+      ],
+      "stemMd": "數位科技課堂上，老師請甲、乙、丙、丁四位同學分別舉出一項網路科技應用的實例，並說明其所屬類別。依網路科技應用的內涵判斷，下列哪一位同學的說明正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲：民眾透過視訊接受醫師線上問診，必要時由醫療團隊提供遠端照護，屬於智慧城市的應用"
+        },
+        {
+          "key": "B",
+          "textMd": "乙：消費者在購物網站挑選商品下單，並以線上付款方式完成交易，屬於金融科技的應用"
+        },
+        {
+          "key": "C",
+          "textMd": "丙：農民在溫室裝設溫濕度感測器，感測資料經網路傳回平台，分析後自動啟動灑水灌溉，屬於物聯網的應用"
+        },
+        {
+          "key": "D",
+          "textMd": "丁：市政府在市區設置感測網路，自動管理交通號誌、路燈照明與防災預警，屬於智慧交通的應用"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 辨識網路科技應用的類別，並檢驗物聯網「感知＋連網＋資料應用」三要件是否齊備。\n\n1. 丙同學：溫濕度感測器負責感知與蒐集資料，感測資料經網路傳回平台（連網），平台分析後自動啟動灑水灌溉（資料變為服務），三要件齊備，屬智慧農業，為物聯網的典型應用，說明正確。\n2. 甲同學：線上問診、遠端照護與影像會診屬「遠距醫療」（智慧醫療）的應用，並非智慧城市，說明錯誤。\n3. 乙同學：透過購物網站下單並線上付款，屬「電子商務」（網路購物與線上交易）；金融科技指網路銀行、行動支付等服務，說明錯誤。\n4. 丁同學：以感測網路管理交通、照明與防災屬「智慧城市」的應用；智慧交通指導航、ETC、公共運輸即時資訊，說明錯誤。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-39",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-ecommerce",
+      "topicTags": [
+        "ba-prof-1:shugai-ecommerce:security-and-development"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-F-d"
+      ],
+      "stemMd": "某網路銀行為降低會員帳戶遭盜用的風險，規定會員登入時除輸入原設定的密碼外，尚須輸入系統即時傳送至會員手機的簡訊驗證碼，兩者皆正確方能完成登入。關於該銀行採用的驗證機制，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "屬於雙因子驗證，因密碼與簡訊驗證碼分屬兩種不同類別的驗證方式，可強化會員身分的鑑別性"
+        },
+        {
+          "key": "B",
+          "textMd": "屬於雙因子驗證，因會員須通過兩關核對，故改以兩組不同的密碼依序輸入亦具有相同效果"
+        },
+        {
+          "key": "C",
+          "textMd": "其主要目的在於將傳輸過程的資料加密，使第三者無法竊看會員輸入的帳號與密碼"
+        },
+        {
+          "key": "D",
+          "textMd": "其主要目的在於檢核傳送的交易資料是否遭中途竄改，以達成訊息完整性的安全目標"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 雙因子驗證須由「兩種不同類」的驗證方式組成（如密碼＋簡訊碼），是達成鑑別性的機制。\n\n1. 密碼為「使用者知道的資訊」，簡訊驗證碼為「使用者持有的裝置所接收的資訊」，兩者分屬不同類別的驗證方式，符合雙因子驗證的定義，可強化身分鑑別，(A) 正確。\n2. 兩組密碼屬同一類驗證方式，即使分兩關依序輸入，仍不算雙因子驗證，(B) 錯誤。\n3. 防止資料在傳輸過程被竊看屬機密性，應由加密技術（如 SSL/TLS）達成，並非此驗證機制的目的，(C) 錯誤。\n4. 確保資料不被竄改屬完整性，應由訊息摘要、雜湊驗證達成，亦非此驗證機制的目的，(D) 錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-40",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-society",
+      "topicTags": [
+        "ba-prof-1:shugai-society:issues-and-life-impact"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-G-b"
+      ],
+      "stemMd": "阿宏近來在數位生活中接連遭遇下列情境：\n\n① 同學在社群平台以匿名帳號張貼他的醜化合成照片，並附上羞辱文字\n② 收到簡訊通知「網銀帳戶異常，請點選連結重新驗證個人資料」\n③ 熱衷手機遊戲，經常熬夜破關，導致上課精神不濟、成績明顯下滑\n④ 為節省費用，至論壇下載破解版商業軟體安裝使用\n\n針對上述情境的因應方式，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "情境①宜立即於原貼文以更激烈的言論回擊，才能遏止對方繼續侵害"
+        },
+        {
+          "key": "B",
+          "textMd": "情境②應儘速點選連結並輸入帳號密碼，避免帳戶遭盜用而蒙受損失"
+        },
+        {
+          "key": "C",
+          "textMd": "情境③宜做好時間管理並安排數位排毒，逐步恢復規律作息"
+        },
+        {
+          "key": "D",
+          "textMd": "情境④所下載的破解版軟體取得容易，安裝使用屬合理使用範圍"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 數位社會重要議題各有對應的因應方式：網路霸凌→保存證據、平台檢舉、依規定求助；網路詐騙→不點選連結、不輸入個資並循官方管道查證；網路成癮→時間管理、數位排毒、規律作息；下載盜版軟體→侵犯智慧財產權，屬違法行為。\n\n1. (A) 錯誤：情境①屬網路霸凌（以言論、散布影像等方式傷害他人），正確因應為保存證據、向平台檢舉並依規定求助；以激烈言論回擊不僅無法解決問題，反使衝突擴大，甚至可能使自己觸法。\n2. (B) 錯誤：情境②為典型的釣魚簡訊詐騙，點選連結並輸入帳號密碼反將導致個資外洩與財物損失，應透過官方管道查證，必要時撥打165反詐騙專線求助。\n3. (C) 正確：情境③呈現網路成癮徵兆（熬夜遊戲、影響課業與作息），依因應對策應做好時間管理、安排數位排毒並恢復規律作息。\n4. (D) 錯誤：情境④下載破解版軟體屬盜版行為，侵犯他人智慧財產權，並非「合理使用」，可能面臨民事賠償與刑事責任。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-ba-prof-1-batch2026121201-41",
+      "subject": "ba-prof-1",
+      "year": 900,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ba-prof-1:shugai-society",
+      "topicTags": [
+        "ba-prof-1:shugai-society:issues-and-life-impact"
+      ],
+      "tcteLearningCodes": [
+        "商管-專-數概-G-c"
+      ],
+      "stemMd": "數位科技已廣泛應用於個人、家庭、教育、商業與社會等面向。有關其應用對現代生活影響的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "智慧家電與視訊聯繫雖提升家庭生活品質，家人間的互動模式卻不會因此產生任何改變"
+        },
+        {
+          "key": "B",
+          "textMd": "線上課程與數位教材使學習不受時空限制，惟城鄉與世代間的數位落差仍須加以關注"
+        },
+        {
+          "key": "C",
+          "textMd": "電商與行動支付雖創新商業模式，但僅使部分職務消失，整體就業結構並不會因此轉變"
+        },
+        {
+          "key": "D",
+          "textMd": "政府數位服務提升行政效率後即達成數位包容，無須再關注偏鄉與高齡者的使用權益"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 數位科技各面向應用的正負面影響：家庭＝生活品質提升、家人互動模式「改變」；教育＝學習不受時空限制、數位落差需關注；商業＝商業模式創新、就業結構「轉變」；社會＝行政效率提升、數位包容議題。\n\n1. (B) 正確：教育面透過線上課程、數位教材使學習不受時空限制，但城鄉、世代間的數位落差仍須關注。\n2. (A) 錯誤：智慧家電與視訊聯繫提升生活品質，家人「互動模式改變」為明確列出的影響，並非不變。\n3. (C) 錯誤：電商、行動支付與大數據行銷使商業模式創新的同時，亦使「就業結構轉變」（部分職務消失、新職務產生），兩者並存，並非僅職務消失而已。\n4. (D) 錯誤：政府數位服務雖提升行政效率，但偏鄉與高齡者可能因設備或技能不足而難以使用，「數位包容」議題仍須重視。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}

@@ -1,0 +1,1019 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-b",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20261212-01",
+    "retrievedAt": "2026-12-13",
+    "model": "glm-5.3-flash",
+    "pass2Model": "glm-5.3-flash",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108@2026-12-11"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-math-b-batch2026121201-1",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:coordinates-and-functions",
+      "topicTags": [
+        "math-b:coordinates-and-functions:number-line-absolute-value"
+      ],
+      "tcteLearningCodes": [
+        "math-b-1-1"
+      ],
+      "stemMd": "設 \\(a\\)、\\(b\\) 為實數，且滿足 \\(|a-3|=2\\) 與 \\(|b-3|=5\\)，則數線上表示 \\(a\\)、\\(b\\) 的兩點之間距離的最大值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3"
+        },
+        {
+          "key": "B",
+          "textMd": "5"
+        },
+        {
+          "key": "C",
+          "textMd": "7"
+        },
+        {
+          "key": "D",
+          "textMd": "10"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** \\(|a-b|\\) 表示數線上 \\(a\\)、\\(b\\) 兩點的距離；\\(|x-c|=k\\) 表示 \\(x\\) 與 \\(c\\) 的距離為 \\(k\\)，其解為 \\(x=c+k\\) 與 \\(x=c-k\\) 兩個，勿漏負解。\n\n**正確算式：**\n1. 由 \\(|a-3|=2\\)：\\(a\\) 與 \\(3\\) 的距離為 \\(2\\)，得 \\(a=3+2=5\\) 或 \\(a=3-2=1\\)。\n2. 由 \\(|b-3|=5\\)：\\(b\\) 與 \\(3\\) 的距離為 \\(5\\)，得 \\(b=3+5=8\\) 或 \\(b=3-5=-2\\)。\n3. 兩點距離為 \\(|a-b|\\)，列舉所有組合：\n   - \\(a=1,\\ b=-2\\)：\\(|1-(-2)|=3\\)\n   - \\(a=1,\\ b=8\\)：\\(|1-8|=7\\)\n   - \\(a=5,\\ b=-2\\)：\\(|5-(-2)|=7\\)\n   - \\(a=5,\\ b=8\\)：\\(|5-8|=3\\)\n4. 故兩點距離的最大值為 \\(7\\)（即兩點分別落在公共中心 \\(3\\) 的兩側最遠處：\\((3+5)-(3-2)=7\\)）。\n\n**誘答設計（三種常見錯誤）：**\n- (A) 3：方向誤判——誤求「最小值」，兩點落在中心 \\(3\\) 同側時得 \\(|5-8|=3\\)。\n- (B) 5：係數誤用——直接將較大的半徑 \\(5\\) 當作兩點距離，未代入兩點坐標計算。\n- (D) 10：解值配對顛倒——誤將 \\(b\\) 的兩解相減 \\(8-(-2)=10\\)，把同一數兩個解之間的距離誤當 \\(a\\)、\\(b\\) 兩點的距離。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-2",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:coordinates-and-functions",
+      "topicTags": [
+        "math-b:coordinates-and-functions:number-line-absolute-value"
+      ],
+      "tcteLearningCodes": [
+        "math-b-1-1"
+      ],
+      "stemMd": "設 \\(x\\) 為整數，且同時滿足 \\(|x|\\le 7\\) 與 \\(|x-3|\\ge 2\\)，則滿足這兩個條件的 \\(x\\) 共有多少個？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5"
+        },
+        {
+          "key": "B",
+          "textMd": "7"
+        },
+        {
+          "key": "C",
+          "textMd": "10"
+        },
+        {
+          "key": "D",
+          "textMd": "12"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** \\(|x|\\le c \\iff -c\\le x\\le c\\)；又 \\(|a-b|\\) 表示數線上兩點的距離，故 \\(|x-3|\\ge 2\\) 表示 \\(x\\) 與 3 的距離不小於 2。\n\n**正確算式：**\n1. 由 \\(|x|\\le 7\\) 得 \\(-7\\le x\\le 7\\)。\n2. 由 \\(|x-3|\\ge 2\\) 得 \\(x-3\\ge 2\\) 或 \\(x-3\\le -2\\)，即 \\(x\\ge 5\\) 或 \\(x\\le 1\\)。\n3. 同時滿足兩條件：\\(x\\in[-7,\\,1]\\cup[5,\\,7]\\)。\n4. 計數整數：\\([-7,1]\\) 內有 \\(1-(-7)+1=9\\) 個整數；\\([5,7]\\) 內有 \\(7-5+1=3\\) 個整數，合計 \\(9+3=12\\) 個，故選 (D)。\n\n**誘答分析：**\n- (A) 5：誤將 \\(|x-3|\\ge 2\\) 弄反成 \\(|x-3|\\le 2\\)，解得 \\(1\\le x\\le 5\\) 而只數出 5 個（不等式方向誤判）。\n- (B) 7：去絕對值時負分支未將不等號反向，誤寫成 \\(x-3\\ge -2\\)（即 \\(x\\ge 1\\)），使條件變成 \\(x\\ge 1\\)，誤得 \\(1\\sim 7\\) 共 7 個（分支方向錯誤）。\n- (C) 10：邊界誤算，把 \\(\\ge\\) 誤當 \\(>\\)，漏掉端點 \\(x=1\\) 與 \\(x=5\\)，誤得 \\(8+2=10\\) 個（端點漏計）。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-3",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:coordinates-and-functions",
+      "topicTags": [
+        "math-b:coordinates-and-functions:plane-coords-linear-function"
+      ],
+      "tcteLearningCodes": [
+        "math-b-1-3"
+      ],
+      "stemMd": "在坐標平面上，已知點 \\(A(3,4)\\) 關於 \\(x\\) 軸的對稱點為 \\(B\\)，點 \\(B\\) 關於 \\(y\\) 軸的對稱點為 \\(C\\)，則線段 \\(\\overline{AC}\\) 的長度為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(8\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(14\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 對稱點的符號規則與兩點距離公式。\n\n1. \\(A(3,4)\\) 關於 \\(x\\) 軸對稱，只改 \\(y\\) 的符號，得 \\(B(3,-4)\\)。\n2. \\(B(3,-4)\\) 關於 \\(y\\) 軸對稱，只改 \\(x\\) 的符號，得 \\(C(-3,-4)\\)。\n3. 代入兩點距離公式：\n\\[\n\\overline{AC}=\\sqrt{(-3-3)^2+(-4-4)^2}=\\sqrt{(-6)^2+(-8)^2}=\\sqrt{36+64}=\\sqrt{100}=10\n\\]\n故選 (C)。\n\n**常見錯誤對應誘答：**\n- (A) 5：\\(\\overline{AC}\\) 的中點恰為原點，誤將全長算成 \\(\\overline{OA}=\\sqrt{3^2+4^2}=5\\)，漏掉 2 倍的係數。\n- (B) 8：第二次對稱時誤改 \\(y\\) 的符號而得 \\(C(3,4)\\)，使 \\(\\overline{AC}\\) 誤成鉛垂線段長 \\(|4-(-4)|=8\\)（對稱軸顛倒）。\n- (D) 14：忘記距離公式需平方後再開根號，直接將水平位移 6 與鉛直位移 8 相加得 \\(6+8=14\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-4",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:coordinates-and-functions",
+      "topicTags": [
+        "math-b:coordinates-and-functions:plane-coords-linear-function"
+      ],
+      "tcteLearningCodes": [
+        "math-b-1-4"
+      ],
+      "stemMd": "設 \\(f(x)=ax+b\\)（\\(a\\ne 0\\)）為一次函數，已知 \\(f(1)=-2\\) 且 \\(f(-1)=4\\)。試問此函數的圖形**不**通過下列哪一個象限？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第一象限"
+        },
+        {
+          "key": "B",
+          "textMd": "第二象限"
+        },
+        {
+          "key": "C",
+          "textMd": "第三象限"
+        },
+        {
+          "key": "D",
+          "textMd": "第四象限"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 先由給定的函數值聯立解出斜率 \\(a\\) 與 \\(y\\) 軸截距 \\(b\\)，再依截距位置與斜率正負判斷直線通過的象限。\n\n1. 由 \\(f(1)=-2\\) 得 \\(a+b=-2\\)；由 \\(f(-1)=4\\) 得 \\(-a+b=4\\)。\n2. 兩式相加得 \\(2b=2\\)，故 \\(b=1\\)；代回 \\(a+b=-2\\) 得 \\(a=-3\\)，因此 \\(f(x)=-3x+1\\)。\n3. \\(y\\) 軸截距為 \\((0,1)\\)；令 \\(-3x+1=0\\) 得 \\(x=\\dfrac{1}{3}\\)，即 \\(x\\) 軸截距為 \\(\\left(\\dfrac{1}{3},0\\right)\\)。故 \\(x<0\\) 時 \\(y>0\\)（第二象限）、\\(0<x<\\dfrac{1}{3}\\) 時 \\(y>0\\)（第一象限）、\\(x>\\dfrac{1}{3}\\) 時 \\(y<0\\)（第四象限），圖形不會通過第三象限。故選 (C)。\n\n**誘答分析：**\n- 誤選 (A)：兩式相加時常數項符號誤判（將 \\(-2+4\\) 誤算為 \\(-2\\)），得 \\(b=-1\\)、\\(a=-1\\)，直線 \\(y=-x-1\\) 通過二、三、四象限而不通過第一象限。\n- 誤選 (B)：代入 \\(f(-1)=4\\) 時漏處理負號，誤寫成 \\(a-b=4\\)，與 \\(a+b=-2\\) 聯立得 \\(a=1\\)、\\(b=-3\\)，直線 \\(y=x-3\\) 通過一、三、四象限而不通過第二象限。\n- 誤選 (D)：相減消去時斜率符號誤判（將 \\(2a=-6\\) 誤寫成 \\(2a=6\\)），得 \\(a=3\\)，再由 \\(3\\times(-1)+b=4\\) 得 \\(b=7\\)，直線 \\(y=3x+7\\) 通過一、二、三象限而不通過第四象限。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-5",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:coordinates-and-functions",
+      "topicTags": [
+        "math-b:coordinates-and-functions:plane-coords-linear-function"
+      ],
+      "tcteLearningCodes": [
+        "math-b-1-4"
+      ],
+      "stemMd": "設 \\(f(x)\\) 為一次函數，其圖形通過點 \\((2,1)\\)，且與 \\(y\\) 軸交於點 \\((0,-5)\\)。若此圖形與 \\(x\\) 軸交於點 \\(P\\)，則點 \\(P\\) 的坐標為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\left(\\dfrac{5}{3},\\ 0\\right)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\left(\\dfrac{3}{5},\\ 0\\right)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\left(-\\dfrac{5}{3},\\ 0\\right)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\left(-\\dfrac{5}{2},\\ 0\\right)\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 一次函數 \\(f(x)=ax+b\\) 中，\\(b\\) 即 \\(y\\) 軸截距；求圖形與 \\(x\\) 軸的交點時，令 \\(f(x)=0\\) 解出 \\(x\\)。\n\n**正確算式：**\n\n1. 圖形與 \\(y\\) 軸交於 \\((0,-5)\\)，故 \\(b=-5\\)，可設 \\(f(x)=ax-5\\)。\n2. 圖形通過 \\((2,1)\\)：代入得 \\(1=2a-5\\)，移項得 \\(2a=6\\)，故 \\(a=3\\)，即 \\(f(x)=3x-5\\)。\n3. 與 \\(x\\) 軸交於 \\(P\\)：令 \\(3x-5=0\\)，得 \\(x=\\dfrac{5}{3}\\)，故 \\(P=\\left(\\dfrac{5}{3},\\ 0\\right)\\)。故選 (A)。\n\n**誘答分析（三種常見計算錯誤）：**\n\n- 選項 (B)：求 \\(x\\) 截距時將係數比顛倒，誤用 \\(-\\dfrac{a}{b}=\\dfrac{3}{5}\\)（正確應為 \\(-\\dfrac{b}{a}=\\dfrac{5}{3}\\)）。\n- 選項 (C)：解 \\(3x-5=0\\) 時移項漏掉變號，誤得 \\(x=\\dfrac{b}{a}=-\\dfrac{5}{3}\\)。\n- 選項 (D)：由 \\(1=2a-5\\) 求 \\(a\\) 時正負號誤判，誤算成 \\(2a=1-5=-4\\)，得 \\(a=-2\\) 與 \\(f(x)=-2x-5\\)，進而解得 \\(x=-\\dfrac{5}{2}\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-6",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:permutation-combination",
+      "topicTags": [
+        "math-b:permutation-combination:binomial-theorem"
+      ],
+      "tcteLearningCodes": [
+        "math-b-12-1"
+      ],
+      "stemMd": "在 \\(\\left(x^2-\\dfrac{2}{x}\\right)^6\\) 的展開式中，常數項為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "-240"
+        },
+        {
+          "key": "B",
+          "textMd": "15"
+        },
+        {
+          "key": "C",
+          "textMd": "64"
+        },
+        {
+          "key": "D",
+          "textMd": "240"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 二項式展開的通項為第 \\(k+1\\) 項 \\(\\binom{n}{k}a^{n-k}b^k\\)，令 \\(x\\) 的指數為 \\(0\\)，即可解出 \\(k\\)。\n\n1. 寫出通項：\\(T_{k+1}=\\binom{6}{k}(x^2)^{6-k}\\left(-\\dfrac{2}{x}\\right)^k=\\binom{6}{k}(-2)^k x^{12-2k-k}=\\binom{6}{k}(-2)^k x^{12-3k}\\)。\n2. 常數項須令指數為 \\(0\\)：\\(12-3k=0\\)，解得 \\(k=4\\)（即展開式的第 \\(5\\) 項）。\n3. 代入求值：\\(\\binom{6}{4}(-2)^4=15\\times 16=240\\)。\n4. 故選 (D)。\n\n**誘答分析：**\n- (A) \\(-240\\)：符號誤判，將 \\((-2)^4\\) 誤判為負（忘記偶次方結果必為正）。\n- (B) \\(15\\)：係數遺漏，只取組合數 \\(\\binom{6}{4}=15\\)，漏乘 \\(\\left(-\\dfrac{2}{x}\\right)^4\\) 產生的係數 \\((-2)^4=16\\)。\n- (C) \\(64\\)：指數方程列錯，誤寫成 \\(12-2k=0\\)（漏掉 \\(\\dfrac{1}{x^k}\\) 貢獻的 \\(-k\\)），得 \\(k=6\\)，誤算 \\(\\binom{6}{6}(-2)^6=64\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-7",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:permutation-combination",
+      "topicTags": [
+        "math-b:permutation-combination:binomial-theorem"
+      ],
+      "tcteLearningCodes": [
+        "math-b-12-1"
+      ],
+      "stemMd": "在 \\((x+2)^6\\) 的展開式中，係數最大的項為第幾項？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第 3 項"
+        },
+        {
+          "key": "B",
+          "textMd": "第 4 項"
+        },
+        {
+          "key": "C",
+          "textMd": "第 5 項"
+        },
+        {
+          "key": "D",
+          "textMd": "第 6 項"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** \\((x+2)^6\\) 展開式的通項（第 \\(k+1\\) 項）為 \\(\\binom{6}{k}x^{6-k}2^k\\)，故各項係數為 \\(\\binom{6}{k}2^k\\)，必須逐項計算比較，不可直接套用「中間項最大」而忽略 \\(2^k\\) 的權重。\n\n1. 逐項計算各項係數：\n   - 第 1 項（\\(k=0\\)）：\\(\\binom{6}{0}2^0=1\\times 1=1\\)\n   - 第 2 項（\\(k=1\\)）：\\(\\binom{6}{1}2^1=6\\times 2=12\\)\n   - 第 3 項（\\(k=2\\)）：\\(\\binom{6}{2}2^2=15\\times 4=60\\)\n   - 第 4 項（\\(k=3\\)）：\\(\\binom{6}{3}2^3=20\\times 8=160\\)\n   - 第 5 項（\\(k=4\\)）：\\(\\binom{6}{4}2^4=15\\times 16=240\\)\n   - 第 6 項（\\(k=5\\)）：\\(\\binom{6}{5}2^5=6\\times 32=192\\)\n   - 第 7 項（\\(k=6\\)）：\\(\\binom{6}{6}2^6=1\\times 64=64\\)\n2. 最大係數為 \\(240\\)，出現在 \\(k=4\\)，依「項號 \\(=k+1\\)」得第 \\(4+1=5\\) 項。\n3. 故選 (C)。\n\n**誘答設計（三種常見計算錯誤）：**\n- 選 (A) 第 3 項：將權重指數弄反，誤用 \\(\\binom{6}{k}2^{6-k}\\) 計算各項係數，誤判最大值落在 \\(k=2\\)。\n- 選 (B) 第 4 項：直接套用「\\(n\\) 為偶數時中間一項最大」而忽略 \\(2^k\\) 權重；或雖正確求得 \\(k=4\\)，卻忘記項號為 \\(k+1\\) 而誤答。\n- 選 (D) 第 6 項：誤算 \\(\\binom{6}{4}\\) 為 \\(6\\)（與 \\(\\binom{6}{5}\\) 混淆），使第 5 項係數誤為 \\(6\\times 16=96\\)，進而誤判 \\(k=5\\) 的 \\(192\\) 為最大。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-8",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:permutation-combination",
+      "topicTags": [
+        "math-b:permutation-combination:permutations"
+      ],
+      "tcteLearningCodes": [
+        "math-b-12-3"
+      ],
+      "stemMd": "小澄參加某手機遊戲的週年慶活動，需設定一組 4 位數的兌換碼才能領取虛寶。兌換碼的每一位數可從 1、2、3、4、5 五個數字中任選一個，且數字可重複使用。若活動規定兌換碼中至少要出現一個數字 5，試問符合規定的兌換碼共有幾種？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "125"
+        },
+        {
+          "key": "B",
+          "textMd": "256"
+        },
+        {
+          "key": "C",
+          "textMd": "369"
+        },
+        {
+          "key": "D",
+          "textMd": "625"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 重複排列 \\(n^r\\) 配合補集法（總數減全沒有）。\n\n1. 兌換碼共 4 位，每一位都有 5 種選擇且可重複，故兌換碼總數為 \\(5^4 = 625\\) 種。\n2. 「至少出現一個 5」的補集為「完全沒有 5」，此時每一位只能從 1、2、3、4 中選擇，共 \\(4^4 = 256\\) 種。\n3. 符合規定的兌換碼數為 \\(5^4 - 4^4 = 625 - 256 = 369\\) 種，故選 (C)。\n\n**誘答設計：**\n- (A) 125：誤將數字 5 固定在某一特定位置，只計算其餘 3 位的排法 \\(5^3 = 125\\)，屬位置限制誤判。\n- (B) 256：誤算成補集「完全沒有 5」的個數 \\(4^4 = 256\\)，漏了最後用總數扣減的步驟。\n- (D) 625：只計算可重複排列的總數 \\(5^4 = 625\\)，忽略「至少一個 5」的限制條件。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-9",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:permutation-combination",
+      "topicTags": [
+        "math-b:permutation-combination:permutations"
+      ],
+      "tcteLearningCodes": [
+        "math-b-12-3"
+      ],
+      "stemMd": "某市政府交通局發行新版機車號牌，號牌編碼由「前 2 碼英文字母」與「後 2 碼數字」組成。英文字母須從 26 個大寫字母中選取，且 2 個字母可以重複；數字須從 0 到 9 共 10 個數字中選取，但 2 個數字不可重複。試問依此規則所產生的號牌編碼共有多少種？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "58,500"
+        },
+        {
+          "key": "B",
+          "textMd": "60,840"
+        },
+        {
+          "key": "C",
+          "textMd": "65,000"
+        },
+        {
+          "key": "D",
+          "textMd": "67,600"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 區分「可重複」與「不可重複」——同一類物件可重複選用重複排列 \\(n^r\\)，不可重複選用直線排列 \\(P(n,r)\\)。\n\n1. 前 2 碼英文字母：每一碼都有 26 種選擇且可重複，方法數為 \\(26^2 = 676\\) 種。\n2. 後 2 碼數字：從 10 個數字中取 2 個相異數字按順序排列，方法數為 \\(P(10,2) = 10 \\times 9 = 90\\) 種。\n3. 依乘法原理，\\(676 \\times 90 = 60{,}840\\) 種，故選 (B)。\n\n**誘答分析：**\n- 選 (A)：誤將英文字母也視為「不可重複」，算成 \\(P(26,2) \\times P(10,2) = 650 \\times 90 = 58{,}500\\)（漏看「字母可重複」的條件，屬條件誤判）。\n- 選 (C)：字母與數字的重複性判斷皆錯，算成 \\(P(26,2) \\times 10^2 = 650 \\times 100 = 65{,}000\\)（兩類物件同時用錯公式）。\n- 選 (D)：誤將數字也視為「可重複」，算成 \\(26^2 \\times 10^2 = 676 \\times 100 = 67{,}600\\)（漏看「數字不可重複」的限制）。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-10",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:sets-and-probability"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-1"
+      ],
+      "stemMd": "某班導師對班上 40 位學生進行課後社團參與調查，結果顯示：參加籃球社的有 18 位，參加排球社的有 15 位，參加桌球社的有 12 位；其中同時參加籃球社與排球社的有 7 位，同時參加籃球社與桌球社的有 5 位，同時參加排球社與桌球社的有 4 位，而三個社團都參加的有 2 位。試問該班三個社團都沒有參加的學生共有幾位？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "9 位"
+        },
+        {
+          "key": "B",
+          "textMd": "10 位"
+        },
+        {
+          "key": "C",
+          "textMd": "11 位"
+        },
+        {
+          "key": "D",
+          "textMd": "13 位"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 三個集合的元素個數（包含排除原理）——重複計數必須依交集層級逐層扣回、再加回三集合交集。\n\n1. 設參加籃球社、排球社、桌球社的學生集合分別為 \\(B\\)、\\(V\\)、\\(T\\)，由包含排除原理：\n\\[ n(B\\cup V\\cup T)=n(B)+n(V)+n(T)-n(B\\cap V)-n(B\\cap T)-n(V\\cap T)+n(B\\cap V\\cap T) \\]\n2. 代入題目數據：\n\\[ n(B\\cup V\\cup T)=18+15+12-7-5-4+2=45-16+2=31 \\]\n即至少參加一個社團的學生共 31 位。\n3. 三個社團都沒有參加的人數為全班扣掉至少參加一個社團者：\n\\[ 40-31=9 \\（位\\） \\]\n故選 (A)。\n\n**誘答設計：**\n- (B) 10：誤將問題看成「恰好參加兩個社團」的人數，算出 \\((7-2)+(5-2)+(4-2)=10\\)，屬審題與概念混淆。\n- (C) 11：套用公式時漏加最後一項 \\(+n(B\\cap V\\cap T)=2\\)，誤得 \\(n(B\\cup V\\cup T)=45-16=29\\)，再算 \\(40-29=11\\)，屬係數（項）遺漏。\n- (D) 13：誤將三集合交集的 2 位再減一次，得 \\(45-16-2=27\\)，再算 \\(40-27=13\\)，屬正負號誤判。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-11",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:expected-value"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-3"
+      ],
+      "stemMd": "某連鎖手搖飲料店為提升新分店的業績，行銷部門提出甲、乙兩種促銷方案，且僅能擇一執行。兩方案需支付的活動成本，以及在兩種營運情境下可增加的收益與其發生機率，如表（二）所示。若以「淨收益期望值」（即增加收益的期望值扣除活動成本）作為決策依據，則應選擇哪一方案？其淨收益期望值為多少元？\n\n**表（二）**\n\n| 方案 | 活動成本 | 情境一：增加收益（發生機率） | 情境二：增加收益（發生機率） |\n|---|---|---|---|\n| 甲 | 1,500 元 | 12,000 元（0.2） | 2,000 元（0.8） |\n| 乙 | 600 元 | 5,000 元（0.6） | 1,000 元（0.4） |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "選擇方案甲，淨收益期望值為 5,500 元"
+        },
+        {
+          "key": "B",
+          "textMd": "選擇方案甲，淨收益期望值為 2,500 元"
+        },
+        {
+          "key": "C",
+          "textMd": "選擇方案乙，淨收益期望值為 2,800 元"
+        },
+        {
+          "key": "D",
+          "textMd": "選擇方案乙，淨收益期望值為 3,400 元"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 淨收益期望值 \\(=\\)（各情境增加收益 \\(\\times\\) 發生機率之和）\\(-\\) 活動成本；決策時比較各方案的淨收益期望值，選最大者。\n\n1. 方案甲：增加收益期望值 \\(=12000\\times 0.2+2000\\times 0.8=2400+1600=4000\\)（元），淨收益期望值 \\(=4000-1500=2500\\)（元）。\n2. 方案乙：增加收益期望值 \\(=5000\\times 0.6+1000\\times 0.4=3000+400=3400\\)（元），淨收益期望值 \\(=3400-600=2800\\)（元）。\n3. 因 \\(2800>2500\\)，應選擇方案乙，其淨收益期望值為 2,800 元，故選 (C)。\n\n**誘答設計：**\n- (A) 正負號誤判：誤將活動成本「加入」而非扣除，誤算甲為 \\(4000+1500=5500\\)（元）、乙為 \\(3400+600=4000\\)（元），因而誤選方案甲的 5,500 元。\n- (B) 機率與收益配對錯誤（係數錯置）：誤算乙為 \\(5000\\times 0.4+1000\\times 0.6-600=2000\\)（元），小於甲的 2,500 元，因而誤選方案甲的 2,500 元。\n- (D) 遺漏扣減成本：漏扣方案乙的活動成本，誤以 \\(3400\\)（元）為乙的淨收益期望值（未減去 600 元），因而誤選 3,400 元。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-12",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:data-organization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-4"
+      ],
+      "stemMd": "已知下表為某高職 80 位學生每日使用手機時間的次數分配表，各組採「下界含、上界不含」的方式計數。則每日使用手機時間在 120 分鐘（含）以上且低於 300 分鐘的學生人數佔全體 80 位學生的相對次數為多少？\n\n| 組界（分鐘） | 次數 |\n|---|---|\n| 60～120 | 10 |\n| 120～180 | 18 |\n| 180～240 | 24 |\n| 240～300 | 16 |\n| 300～360 | 12 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.525"
+        },
+        {
+          "key": "B",
+          "textMd": "0.725"
+        },
+        {
+          "key": "C",
+          "textMd": "0.85"
+        },
+        {
+          "key": "D",
+          "textMd": "0.875"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 相對次數＝符合條件的次數 ÷ 總次數；組界採「下界含、上界不含」時，120 分鐘（含）以上且低於 300 分鐘恰好對應組界 120～180、180～240、240～300 三個組。\n\n**正確算式：**\n1. 符合條件的學生數：\\(18+24+16=58\\)（人）。\n2. 相對次數：\\(\\dfrac{58}{80}=0.725\\)。故選 (B)。\n\n**誘答設計（常見誤算）：**\n- (A) 區間漏組：只取 120～240 兩組而漏掉 240～300 組，\\(\\dfrac{18+24}{80}=\\dfrac{42}{80}=0.525\\)。\n- (C) 下界誤判：誤將下界當成 60，多計入 60～120 組的 10 人，\\(\\dfrac{10+18+24+16}{80}=\\dfrac{68}{80}=0.85\\)。\n- (D) 上界誤判：誤將上界當成 360，多計入 300～360 組的 12 人，\\(\\dfrac{18+24+16+12}{80}=\\dfrac{70}{80}=0.875\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-13",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:data-organization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-4"
+      ],
+      "stemMd": "已知某工廠品管員檢驗 20 個相同規格零件的重量（單位：公克），將紀錄由小到大排列如下：46、47、48、49、50、51、52、53、54、55、56、57、57、58、58、59、60、61、62、64。若將這 20 筆資料以組距 5 分組，並以 45～50 為第一組，各組皆採「下界含、上界不含」的方式計數，則重量落在「55～60」這一組的相對次數為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.25"
+        },
+        {
+          "key": "B",
+          "textMd": "0.30"
+        },
+        {
+          "key": "C",
+          "textMd": "0.35"
+        },
+        {
+          "key": "D",
+          "textMd": "0.40"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 分組計數必須遵守「下界含、上界不含」的組界慣例，且相對次數＝該組次數 ÷ 總次數。\n\n1. 以組距 5、第一組 45～50 將 20 筆資料分組：\n   - 45～50：46、47、48、49，共 4 個\n   - 50～55：50、51、52、53、54，共 5 個\n   - 55～60：55、56、57、57、58、58、59，共 7 個（55 要計入，60 不計入）\n   - 60～65：60、61、62、64，共 4 個\n   檢查：4+5+7+4=20，各組連續不重疊、不遺漏。\n2. 「55～60」這一組的相對次數為 \\(\\dfrac{7}{20}=0.35\\)。故選 (C)。\n\n**誘答分析：**\n- (A) 0.25（\\(\\dfrac{5}{20}\\)）：誤把前一組「50～55」的 5 個資料當成「55～60」這一組，組別對應錯誤。\n- (B) 0.30（\\(\\dfrac{6}{20}\\)）：誤將 55 與 60 兩端都不計入（只剩 56～59 共 6 個），屬組界慣例誤判。\n- (D) 0.40（\\(\\dfrac{8}{20}\\)）：誤將上界 60 也計入（共 8 個），違反「上界不含」的規定。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-14",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:data-organization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-5"
+      ],
+      "stemMd": "已知下表為某高職一年級 40 位學生某次數學科小考成績的次數分配表。若以各組的組中點代表該組每位學生的成績，則利用此分組資料所求得全班成績的近似算術平均數為多少分？\n\n| 組界（分） | 次數 |\n|---|---|\n| 40～50 | 4 |\n| 50～60 | 7 |\n| 60～70 | 12 |\n| 70～80 | 10 |\n| 80～90 | 5 |\n| 90～100 | 2 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "62.75"
+        },
+        {
+          "key": "B",
+          "textMd": "67.75"
+        },
+        {
+          "key": "C",
+          "textMd": "70"
+        },
+        {
+          "key": "D",
+          "textMd": "72.75"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 分組資料的近似算術平均數＝各組（組中點 × 次數）的總和 ÷ 總次數，且由組中點算出的平均為近似值。\n\n1. 各組組中點依序為 45、55、65、75、85、95；總次數＝4+7+12+10+5+2＝40。\n2. 加權總和＝\\(45\\times4+55\\times7+65\\times12+75\\times10+85\\times5+95\\times2=180+385+780+750+425+190=2710\\)。\n3. 近似算術平均數＝\\(\\dfrac{2710}{40}=67.75\\)（分），故選 (B)。\n\n**誘答分析：**\n- (A) 62.75：誤用各組**下界**代替組中點，算得 \\(\\dfrac{40\\times4+50\\times7+60\\times12+70\\times10+80\\times5+90\\times2}{40}=\\dfrac{2510}{40}=62.75\\)。\n- (C) 70：漏掉次數加權，直接把六個組中點平均，算得 \\(\\dfrac{45+55+65+75+85+95}{6}=\\dfrac{420}{6}=70\\)。\n- (D) 72.75：誤用各組**上界**代替組中點，算得 \\(\\dfrac{50\\times4+60\\times7+70\\times12+80\\times10+90\\times5+100\\times2}{40}=\\dfrac{2910}{40}=72.75\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-15",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:probability-statistics",
+      "topicTags": [
+        "math-b:probability-statistics:data-organization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-13-5"
+      ],
+      "stemMd": "已知下表為某汽車保養廠 80 輛汽車保養時間（分鐘）的次數分配表，各組採「下界含、上界不含」的方式計數。若「100～120」這一組的次數 \\(y\\) 是「80～100」這一組次數 \\(x\\) 的 2 倍，則保養時間低於 100 分鐘的汽車共有多少輛？\n\n| 組界（分鐘） | 次數 |\n|---|---|\n| 40～60 | 16 |\n| 60～80 | 28 |\n| 80～100 | \\(x\\) |\n| 100～120 | \\(y\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "44"
+        },
+        {
+          "key": "B",
+          "textMd": "53"
+        },
+        {
+          "key": "C",
+          "textMd": "56"
+        },
+        {
+          "key": "D",
+          "textMd": "68"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 分組資料的各組次數總和等於資料總數；「低於某值」屬累積次數概念，且在「下界含、上界不含」的慣例下，「80～100」組涵蓋 \\(80 \\leq t < 100\\) 的所有值，整組皆屬「低於 100 分鐘」。\n\n**正確算式：**\n1. 各組次數總和為 80：\\(16+28+x+y=80\\)，得 \\(x+y=36\\)。\n2. 由倍數條件 \\(y=2x\\)，代入得 \\(x+2x=36\\Rightarrow 3x=36\\Rightarrow x=12\\)，故 \\(y=24\\)。\n3. 「低於 100 分鐘」包含 40～60、60～80、80～100 三組：\\(16+28+12=56\\)（輛）。故選 (C)。\n\n**誘答設計（三種常見計算錯誤）：**\n- (A) 44：組界歸屬誤判——誤將「80～100」組整組排除（把「上界不含」誤解為該組全部不計），漏加 12。\n- (B) 53：倍數語意誤讀——誤將「\\(y\\) 是 \\(x\\) 的 2 倍」解讀成「\\(y\\) 比 \\(x\\) 多 2 倍」（\\(y=3x\\Rightarrow 4x=36\\Rightarrow x=9\\)），誤加 9。\n- (D) 68：倍數方向顛倒——誤設 \\(x=2y\\Rightarrow 3y=36\\Rightarrow x=24\\)，誤加 24。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-16",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:completing-square-quadratic-inequality"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-1"
+      ],
+      "stemMd": "設 \\(k\\) 為實數。若對任意實數 \\(x\\)，二次式 \\(x^2-6x+k\\) 的值皆恆為正，試問 \\(k\\) 的取值範圍為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(k>9\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(k\\ge 9\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(k>36\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(k<9\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 利用配方法將二次式化成完全平方，再由最小值決定「恆為正」的條件。\n\n1. 配方：\\(x^2-6x+k=(x-3)^2+(k-9)\\)。\n2. 因 \\((x-3)^2\\ge 0\\) 對所有實數 \\(x\\) 恆成立，故此二次式的最小值為 \\(k-9\\)（在 \\(x=3\\) 時發生）。\n3. 欲使二次式對任意實數皆恆為正，最小值必須大於 \\(0\\)：\\(k-9>0\\)，得 \\(k>9\\)。（亦可由判別式 \\(36-4k<0\\) 解得 \\(k>9\\)，兩法一致。）\n4. 誘答選項對應的常見錯誤：\n   - (B) \\(k\\ge 9\\)：誤將「恆為正」當成「恆不為負」。當 \\(k=9\\) 時，以 \\(x=3\\) 代入得值為 \\(0\\)，並非正數，故不可含等號（邊界誤判）。\n   - (C) \\(k>36\\)：使用判別式時誤寫成 \\(36-k<0\\)，遺漏二次項係數 \\(a=1\\) 所產生的因數 \\(4\\)（係數遺漏）。\n   - (D) \\(k<9\\)：由 \\(36-4k<0\\) 移項時寫成 \\(4k<36\\)，未翻轉不等號方向（正負號誤判）。\n5. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-17",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:completing-square-quadratic-inequality"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-2"
+      ],
+      "stemMd": "試問不等式 \\(-x^2-2x+8 \\ge 0\\) 之解為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-4 < x < 2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-2 \\le x \\le 4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-4 \\le x \\le 2\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x \\le -4\\) 或 \\(x \\ge 2\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 係數 \\(a<0\\) 時，先兩邊同乘 \\(-1\\) 並翻轉不等號，再依「小於取中間」求解，且 \\(\\ge\\) 的端點須納入解集。\n\n1. 兩邊同乘 \\(-1\\) 並翻轉不等號：\\(x^2+2x-8 \\le 0\\)。\n2. 因式分解：\\((x+4)(x-2) \\le 0\\)，得對應方程式的兩根 \\(x=-4\\) 與 \\(x=2\\)。\n3. 拋物線開口向上，\\(\\le 0\\) 取兩根之間，且端點因等號成立而納入：\\(-4 \\le x \\le 2\\)。\n4. 配方法驗算：\\(-x^2-2x+8=-(x+1)^2+9 \\ge 0 \\Rightarrow (x+1)^2 \\le 9 \\Rightarrow -3 \\le x+1 \\le 3 \\Rightarrow -4 \\le x \\le 2\\)，與前法一致。\n5. 故選 (C)。\n\n**誘答分析：**\n- 選 (A)：同乘 \\(-1\\) 後忽略 \\(\\ge\\) 須含端點，誤將邊界 \\(x=-4\\)、\\(x=2\\) 排除於解集之外。\n- 選 (B)：因式分解時符號錯置成 \\((x-4)(x+2)\\)，誤得兩根 \\(-2\\) 與 \\(4\\)。\n- 選 (D)：同乘 \\(-1\\) 後未翻轉不等號方向，誤用「大於取兩側」而解成兩側區間。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-18",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:completing-square-quadratic-inequality"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-2"
+      ],
+      "stemMd": "已知關於 \\(x\\) 的一元二次不等式 \\(x^2-6x+c<0\\)（\\(c\\) 為實數）之解為 \\(1<x<5\\)，試問二次函數 \\(y=x^2-6x+c\\) 之最小值為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-9\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** \\(a>0\\) 時「小於取中間」，可由解集反推兩根，再配方求最小值。\n\n1. 因 \\(x^2-6x+c<0\\) 的二次項係數 \\(a=1>0\\)，拋物線開口向上，其解 \\(1<x<5\\) 為兩根之間的區間，故對應方程式 \\(x^2-6x+c=0\\) 的兩根為 \\(x=1\\) 與 \\(x=5\\)。\n2. 由根與係數關係：\\(x^2-6x+c=(x-1)(x-5)=x^2-6x+5\\)，得 \\(c=5\\)。\n3. 配方：\\(y=x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4\\)。\n4. 因 \\((x-3)^2\\ge 0\\)，故當 \\(x=3\\) 時，\\(y\\) 有最小值 \\(-4\\)。故選 (B)。\n\n**誘答分析：**\n- (A) \\(-9\\)：配方後漏加常數項 \\(c=5\\)，誤得 \\((x-3)^2-9\\)。\n- (C) \\(-3\\)：反推 \\(c\\) 時誤取兩根之和 \\(6\\)（應取兩根之積 \\(5\\)），誤得 \\((x-3)^2-3\\)。\n- (D) \\(4\\)：將 \\(-9+5\\) 誤算為 \\(9-5\\)，正負號誤判而得 \\((x-3)^2+4\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-19",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:expansion-factorization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-3"
+      ],
+      "stemMd": "已知多項式 \\( f(x)=(x^{2}+mx+n)(x-2) \\)，其中 \\( m \\)、\\( n \\) 為實數。若 \\( f(x) \\) 展開後不含 \\( x^{2} \\) 項，且其常數項為 \\( -6 \\)，則 \\( m+n= \\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-5\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-1\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 多項式相乘依分配律展開並合併同類項；「不含 \\( x^{2} \\) 項」即該項係數為 \\( 0 \\)。\n\n**正確算式：**\n\n1. 展開並合併同類項：\n\\[ (x^{2}+mx+n)(x-2)=x^{3}+(m-2)x^{2}+(n-2m)x-2n \\]\n2. 展開後不含 \\( x^{2} \\) 項，故 \\( m-2=0 \\)，得 \\( m=2 \\)。\n3. 常數項為 \\( -6 \\)，故 \\( -2n=-6 \\)，得 \\( n=3 \\)。\n4. 因此 \\( m+n=2+3=5 \\)，故選 (D)。\n\n（驗算：\\( f(x)=(x^{2}+2x+3)(x-2)=x^{3}-x-6 \\)，確實不含 \\( x^{2} \\) 項且常數項為 \\( -6 \\)。）\n\n**誘答分析：**\n\n- 選 (A) \\( -5 \\)：將 \\( (x-2) \\) 誤看作 \\( (x+2) \\) 展開，得 \\( m=-2 \\)、\\( n=-3 \\)，誤答 \\( -2+(-3)=-5 \\)。屬符號誤判。\n- 選 (B) \\( -1 \\)：常數項符號誤判，由 \\( 2n=-6 \\) 得 \\( n=-3 \\)，配合 \\( m=2 \\) 誤答 \\( 2+(-3)=-1 \\)。屬係數正負號錯置。\n- 選 (C) \\( 1 \\)：\\( x^{2} \\) 項係數誤寫成 \\( m+2 \\)，得 \\( m=-2 \\)，配合 \\( n=3 \\) 誤答 \\( -2+3=1 \\)。屬展開時係數歸類錯誤。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-20",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:expansion-factorization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-4"
+      ],
+      "stemMd": "將多項式 \\(x^3-2x^2-4x+8\\) 因式分解，其結果為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((x+2)^2(x-2)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((x-2)^2(x+2)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((x-2)(x^2-4)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((x-2)^3\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 分組分解搭配平方差公式 \\(a^2-b^2=(a+b)(a-b)\\)，且分解後應檢查能否再分解（分解到底）。\n\n**正確算式：**\n1. 分組並提出公因式：\n\\[ x^3-2x^2-4x+8=x^2(x-2)-4(x-2)=(x^2-4)(x-2) \\]\n2. 對 \\(x^2-4\\) 逆用平方差公式：\\(x^2-4=(x+2)(x-2)\\)。\n3. 合併得完全分解：\n\\[ x^3-2x^2-4x+8=(x+2)(x-2)(x-2)=(x-2)^2(x+2) \\]\n故選 (B)。\n\n**誘答設計（三種常見計算錯誤）：**\n- (A) \\((x+2)^2(x-2)\\)：將 \\(x^2-4\\) 誤記為 \\((x+2)^2\\)，屬正負號誤判（展開為 \\(x^3+2x^2-4x-8\\)，與原式不符）。\n- (C) \\((x-2)(x^2-4)\\)：僅完成分組提公因式，未將 \\(x^2-4\\) 再分解，違反「分解到底」原則。\n- (D) \\((x-2)^3\\)：誤把平方差公式用成 \\(x^2-4=(x-2)^2\\)（展開為 \\(x^3-6x^2+12x-8\\)，與原式不符）。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-21",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:expansion-factorization"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-4"
+      ],
+      "stemMd": "將 \\(4x^{3}+32y^{3}\\) 因式分解至不能再分解，所得結果為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((x+2y)(x^{2}-2xy+4y^{2})\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4(x+2y)(x^{2}+2xy+4y^{2})\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4(x+2y)(x^{2}-2xy+4y^{2})\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4(x-2y)(x^{2}+2xy+4y^{2})\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 因式分解依序嘗試「先提公因式，再逆用乘法公式」，本題需逆用立方和公式 \\(a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2})\\)。\n\n1. 提出公因式 \\(4\\)：\\(4x^{3}+32y^{3}=4(x^{3}+8y^{3})=4\\left[x^{3}+(2y)^{3}\\right]\\)。\n2. 取 \\(a=x\\)、\\(b=2y\\)，逆用立方和公式（注意中間項取 \\(-ab\\)）：\n\\[x^{3}+(2y)^{3}=(x+2y)(x^{2}-2xy+4y^{2})\\]\n3. 故 \\(4x^{3}+32y^{3}=4(x+2y)(x^{2}-2xy+4y^{2})\\)；其中 \\(x^{2}-2xy+4y^{2}\\) 對 \\(x\\) 的判別式為 \\((-2y)^{2}-4\\cdot 4y^{2}=-12y^{2}<0\\)（\\(y\\neq 0\\)），已不能再分解，故選 (C)。\n\n**誘答設計：**\n- 選項 (A)：漏提公因式 \\(4\\)，僅分解 \\(x^{3}+8y^{3}\\) 即作答（係數遺漏，未分解到底）。\n- 選項 (B)：立方和公式中間項符號誤取 \\(+ab\\)（正負號誤判，和的平方項應取 \\(-ab\\)）。\n- 選項 (D)：誤用立方差公式，一次因式誤寫成 \\(x-2y\\)（公式選用錯誤並連帶符號誤判）。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-22",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:polynomials",
+      "topicTags": [
+        "math-b:polynomials:fractions"
+      ],
+      "tcteLearningCodes": [
+        "math-b-3-6"
+      ],
+      "stemMd": "設 \\(x\\ne 0\\) 且 \\(x\\ne 2\\)，將分式 \\(\\dfrac{x^2-1}{x^2-2x}\\div\\dfrac{x+1}{x^2}\\) 化簡後，所得的最簡結果為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{x-1}{x-2}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{x(x-1)}{x-2}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{x(x-1)}{x+2}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{x(x+1)}{x-2}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 除以一分式等於乘以其倒數；約分前必須先因式分解，且 \\(x^2\\div x=x\\) 而非 \\(1\\)。\n\n1. 先因式分解：\\(x^2-1=(x+1)(x-1)\\)，\\(x^2-2x=x(x-2)\\)。\n2. 除法改為乘以倒數：\n\\[\\dfrac{x^2-1}{x^2-2x}\\div\\dfrac{x+1}{x^2}=\\dfrac{(x+1)(x-1)}{x(x-2)}\\times\\dfrac{x^2}{x+1}\\]\n3. 約去公因式 \\((x+1)\\)，再將分子 \\(x^2=x\\cdot x\\) 與分母的 \\(x\\) 約去一個 \\(x\\)，得最簡結果 \\(\\dfrac{x(x-1)}{x-2}\\)。故選 (B)。\n\n**誘答設計：**\n- (A)：將 \\(x^2\\) 與分母的 \\(x\\) 過度約分，誤把 \\(x^2\\div x\\) 算成 \\(1\\)（正確應為 \\(x\\)），而誤得 \\(\\dfrac{x-1}{x-2}\\)。\n- (C)：因式分解 \\(x^2-2x\\) 時正負號誤判為 \\(x(x+2)\\)，而誤得 \\(\\dfrac{x(x-1)}{x+2}\\)。\n- (D)：將 \\(x^2-1\\) 誤分解為 \\((x+1)^2\\)（因式判斷錯誤），約分後誤得 \\(\\dfrac{x(x+1)}{x-2}\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-23",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:trig-1",
+      "topicTags": [
+        "math-b:trig-1:ratio-and-proportion"
+      ],
+      "tcteLearningCodes": [
+        "math-b-4-1"
+      ],
+      "stemMd": "某高中發放社團活動補助款，將總額 9600 元依甲、乙、丙三個社團的成員人數比例分配。已知甲社與乙社的成員人數比為 \\(5:4\\)，乙社與丙社的成員人數比為 \\(2:3\\)，試問丙社可獲得的補助款為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2400 元"
+        },
+        {
+          "key": "B",
+          "textMd": "2560 元"
+        },
+        {
+          "key": "C",
+          "textMd": "3840 元"
+        },
+        {
+          "key": "D",
+          "textMd": "5760 元"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 兩組比共用的「乙社」必須先化成相同份數以組成連比 \\(a:b:c\\)，再依「總份數」進行比例分配。\n\n1. 統一連比：甲社:乙社 \\(= 5:4\\)，乙社:丙社 \\(= 2:3\\)，將後式兩項同乘 2 得 \\(4:6\\)，故甲社:乙社:丙社 \\(= 5:4:6\\)，總份數 \\(= 5+4+6 = 15\\)。\n2. 每份金額：\\(9600 \\div 15 = 640\\) 元，丙社可得 \\(6 \\times 640 = 3840\\) 元。\n3. 檢驗：甲社 3200 元、乙社 2560 元、丙社 3840 元，合計 9600 元，且 \\(3200:2560 = 5:4\\)、\\(2560:3840 = 2:3\\)，符合題意。\n4. 誘答分析：\n   - (A) 未統一共同項「乙社」，直接將兩組比串接成 \\(5:4:3\\)，總份數誤為 12，得 \\(9600 \\times \\dfrac{3}{12} = 2400\\) 元。\n   - (B) 連比正確但求錯對象，誤算成乙社 \\(9600 \\times \\dfrac{4}{15} = 2560\\) 元。\n   - (D) 遺漏甲社，僅依乙社:丙社 \\(= 2:3\\) 分配，得 \\(9600 \\times \\dfrac{3}{5} = 5760\\) 元。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-24",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:trig-2",
+      "topicTags": [
+        "math-b:trig-2:sine-cosine-laws"
+      ],
+      "tcteLearningCodes": [
+        "math-b-4-5"
+      ],
+      "stemMd": "在 \\(\\Delta ABC\\) 中，已知 \\(\\angle A=120^\\circ\\)、\\(\\angle B=30^\\circ\\)，且 \\(\\overline{BC}=4\\sqrt{3}\\)，試問 \\(\\overline{AB}\\) 之長為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\sqrt{3}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\sqrt{3}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 正弦定理 \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}\\)，使用時邊與角必須「對應」（\\(a\\) 對 \\(A\\)，\\(c\\) 對 \\(C\\)）。\n\n1. 先求第三個角：\\(\\angle C=180^\\circ-120^\\circ-30^\\circ=30^\\circ\\)。\n2. \\(\\overline{BC}\\) 是 \\(\\angle A\\) 的對邊、\\(\\overline{AB}\\) 是 \\(\\angle C\\) 的對邊，由正弦定理：\n\\[\\dfrac{\\overline{AB}}{\\sin C}=\\dfrac{\\overline{BC}}{\\sin A}\\]\n3. 代入數值計算：\n\\[\\overline{AB}=\\dfrac{4\\sqrt{3}\\times\\sin 30^\\circ}{\\sin 120^\\circ}=\\dfrac{4\\sqrt{3}\\times\\dfrac{1}{2}}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{2\\sqrt{3}}{\\dfrac{\\sqrt{3}}{2}}=4\\]\n\n故正解為 (B)。\n\n**誘答設計（三種常見計算錯誤）：**\n- 選項 (A) \\(2\\sqrt{3}\\)：只乘 \\(\\sin 30^\\circ\\) 而漏除 \\(\\sin 120^\\circ\\)（係數遺漏），誤得 \\(4\\sqrt{3}\\times\\dfrac{1}{2}=2\\sqrt{3}\\)。\n- 選項 (C) \\(4\\sqrt{3}\\)：誤記特殊角函數值，將 \\(\\sin 120^\\circ\\) 誤當成 \\(\\dfrac{1}{2}\\)（與 \\(\\sin 30^\\circ\\) 混淆），分子分母相消誤得 \\(4\\sqrt{3}\\)。\n- 選項 (D) \\(12\\)：比例式邊角對應顛倒，寫成 \\(\\overline{AB}=\\dfrac{\\overline{BC}\\times\\sin A}{\\sin C}\\)，誤得 \\(4\\sqrt{3}\\times\\sqrt{3}=12\\)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-math-b-batch2026121201-25",
+      "subject": "math-b",
+      "year": 900,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-b:vectors",
+      "topicTags": [
+        "math-b:vectors:coordinate-and-graphing"
+      ],
+      "tcteLearningCodes": [
+        "math-b-5-3"
+      ],
+      "stemMd": "某機器人在平坦場地上進行定位測試，坐標單位為公尺。機器人從出發點 \\(P\\) 出發，先沿位移向量 \\(\\vec{u}=(4,-3)\\) 移動，接著再沿位移向量 \\(\\vec{v}=(-2,5)\\) 移動，最後停在終點 \\(Q(7,6)\\)。依向量加法的三角形法，將兩段位移首尾相接後，其合位移即為 \\(\\overrightarrow{PQ}\\)。試問出發點 \\(P\\) 的坐標為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((9,8)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((5,4)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((3,9)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((1,14)\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 位移合成對應向量加法（三角形法首尾相接），而向量坐標為「終點減起點」。\n\n1. 先求合位移：\\(\\vec{u}+\\vec{v}=(4+(-2),\\ -3+5)=(2,\\ 2)\\)，即 \\(\\overrightarrow{PQ}=(2,\\ 2)\\)。\n2. 因 \\(\\overrightarrow{PQ}=Q-P\\)（終點減起點），故 \\(P=Q-(2,\\ 2)=(7-2,\\ 6-2)=(5,\\ 4)\\)。\n3. 誘答分析：\n   - (A) 正負號誤判：誤將 \\(P=Q+\\overrightarrow{PQ}\\)，得 \\(P=(9,8)\\)。\n   - (C) 位移遺漏：漏掉第二段位移，只用 \\(\\vec{u}\\) 反推，\\(P=Q-\\vec{u}=(7-4,\\ 6+3)=(3,9)\\)。\n   - (D) 加減法誤用：把合位移誤算成 \\(\\vec{u}-\\vec{v}=(6,\\ -8)\\)，得 \\(P=(7-6,\\ 6+8)=(1,14)\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}
