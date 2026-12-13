@@ -47,8 +47,8 @@ OFFICIAL_SOURCE_URL_RE = re.compile(r"^https://([a-z0-9-]+\.)*tcte\.edu\.tw/")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 OFFICIAL_SOURCE_WHITELIST = {"official"}
 ALLOWED_QUESTION_SOURCES = {"official", "ai_generated"}
-# 暫定 0.35，待 Pilot 實測校準定版
-MAX_SUSPICIOUS_RATE = 0.35
+# 經 Plan 11-07 Pilot（30 題跨五科實測可疑率 16.67%）校準定版為 0.25
+MAX_SUSPICIOUS_RATE = 0.25
 EXTERNAL_IMAGE_LINK_RE = re.compile(
     r"!\[[^\]]*\]\(\s*https?://|<img\b[^>]*src\s*=\s*['\"]?https?://",
     re.IGNORECASE,

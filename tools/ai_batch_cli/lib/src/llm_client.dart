@@ -160,7 +160,7 @@ final class LlmClient {
     required String systemPrompt,
     required String userPrompt,
     double temperature = 0.7,
-    int maxTokens = 2048,
+    int maxTokens = 16384,
   }) async {
     final stopwatch = Stopwatch()..start();
     final result = await _executeWithRetry(
@@ -222,7 +222,7 @@ final class LlmClient {
     required String model,
     required BlindSolvePromptPair prompt,
     double temperature = ValidationSpecConstants.blindSolveTemperature,
-    int maxTokens = 1024,
+    int maxTokens = 16384,
   }) async {
     final stopwatch = Stopwatch()..start();
     final result = await _executeWithRetry(
@@ -299,6 +299,7 @@ final class LlmClient {
   }) async {
     var allowTemperature = true;
     var useStrictJsonSchema = true;
+    var effectiveMaxTokens = maxTokens;
     var networkRetries = 0;
 
     for (var iteration = 0; iteration < 6; iteration++) {
@@ -309,7 +310,7 @@ final class LlmClient {
                 apiKey: apiKey,
                 model: model,
                 temperature: allowTemperature ? temperature : null,
-                maxTokens: maxTokens,
+                maxTokens: effectiveMaxTokens,
                 systemPrompt: '$systemPrompt\n\n$anthropicJsonHint',
                 userPrompt: userPrompt,
               )
@@ -318,7 +319,7 @@ final class LlmClient {
                 apiKey: apiKey,
                 model: model,
                 temperature: allowTemperature ? temperature : null,
-                maxTokens: maxTokens,
+                maxTokens: effectiveMaxTokens,
                 useStrictJsonSchema: useStrictJsonSchema,
                 schemaName: schemaName,
                 jsonSchema: jsonSchema,
@@ -340,15 +341,29 @@ final class LlmClient {
           final rawText = protocol == 'anthropic'
               ? _extractAnthropicText(decoded)
               : _extractOpenAiText(decoded);
-          final payload = _extractJsonObject(rawText);
+          final truncated = protocol == 'anthropic'
+              ? decoded['stop_reason'] == 'max_tokens'
+              : _extractOpenAiFinishReason(decoded) == 'length';
+          Map<String, dynamic>? payload;
+          String? parseError;
+          try {
+            payload = _extractJsonObject(rawText);
+          } on FormatException catch (e) {
+            parseError = e.message;
+          }
           if (payload == null) {
+            final reason = truncated
+                ? '輸出遭 max_tokens ($effectiveMaxTokens) 截斷，無法解析為 JSON 物件'
+                : (parseError != null
+                    ? 'JSON 解析失敗: $parseError'
+                    : '回應內容無法解析為 JSON 物件');
             return (
               succeeded: false,
               decodedPayload: null,
               resolvedModelVersion: resolvedModel,
               inputTokens: inputTokens,
               outputTokens: outputTokens,
-              errorSummary: '回應內容無法解析為 JSON 物件',
+              errorSummary: reason,
             );
           }
 
@@ -366,6 +381,12 @@ final class LlmClient {
           final lower = response.body.toLowerCase();
           if (allowTemperature && lower.contains('temperature')) {
             allowTemperature = false;
+            continue;
+          }
+          if (effectiveMaxTokens > 1024 &&
+              (lower.contains('max_tokens') ||
+                  lower.contains('max_completion_tokens'))) {
+            effectiveMaxTokens = max(1024, effectiveMaxTokens ~/ 2);
             continue;
           }
           if (protocol == 'openai' &&
@@ -561,6 +582,12 @@ final class LlmClient {
       body: responseBody,
       retryAfterHeader: response.headers.value('retry-after'),
     );
+  }
+
+  static String? _extractOpenAiFinishReason(Map<String, dynamic> decoded) {
+    final choices = decoded['choices'] as List<dynamic>? ?? const [];
+    if (choices.isEmpty || choices.first is! Map) return null;
+    return (choices.first as Map)['finish_reason']?.toString();
   }
 
   static String _extractOpenAiText(Map<String, dynamic> decoded) {

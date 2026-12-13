@@ -482,7 +482,7 @@ void _printCiVerifyUsage() {
 
 選項:
   --repo-root <path>             內容 repo 根目錄（預設 .）
-  --max-suspicious-rate <float>  可疑率紅線（預設 0.35）
+  --max-suspicious-rate <float>  可疑率紅線（預設 0.25）
   -h, --help                     顯示說明
 ''');
 }

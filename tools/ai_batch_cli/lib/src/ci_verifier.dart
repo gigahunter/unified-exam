@@ -32,7 +32,7 @@ final class _ReportedQuestionEntry {
 }
 
 abstract final class CiVerifier {
-  static const double defaultMaxSuspiciousRate = 0.35;
+  static const double defaultMaxSuspiciousRate = 0.25;
   static final RegExp aiQuestionIdRegex = RegExp(
     r'^ai-([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-([a-z0-9]+)-(\d+)$',
   );

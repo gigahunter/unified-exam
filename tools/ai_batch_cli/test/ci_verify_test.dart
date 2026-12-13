@@ -347,7 +347,7 @@ void main() {
       expect(res.reportCount, 2);
     });
 
-    test('CiVerifier blocks structural violation, missing report, agreed=false, and suspiciousRate > 0.35', () {
+    test('CiVerifier blocks structural violation, missing report, agreed=false, and suspiciousRate > 0.25', () {
       // 1. StructuralGate violation (letterMismatch + anchorQuoteNotFound)
       final dirStruct = Directory.systemTemp.createTempSync('ai_batch_civ_struct_');
       addTearDown(() => dirStruct.deleteSync(recursive: true));
@@ -382,14 +382,14 @@ void main() {
       expect(disagreeRes.passed, isFalse);
       expect(disagreeRes.errors.join('\n'), contains('agreed 非 true'));
 
-      // 4. Suspicious rate 0.36 > 0.35
+      // 4. Suspicious rate 0.26 > 0.25
       final dirRate = Directory.systemTemp.createTempSync('ai_batch_civ_rate_');
       addTearDown(() => dirRate.deleteSync(recursive: true));
       _createCurriculumRepo(dirRate);
       _writeValidPublishedAndReport(
         dirRate,
-        extraPassedInReport: 63,
-        extraFlaggedInReport: 36,
+        extraPassedInReport: 73,
+        extraFlaggedInReport: 26,
       );
       final rateRes = CiVerifier.verify(repoRoot: dirRate);
       expect(rateRes.passed, isFalse);
