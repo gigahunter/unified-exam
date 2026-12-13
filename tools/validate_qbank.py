@@ -411,6 +411,7 @@ def validate_questions(
         return tcte_codes_by_rel, questions_by_path
 
     validator = jsonschema.Draft7Validator(questions_schema)
+    seen_subject_years: dict[tuple[str, int], str] = {}
     for path in sorted(q_root.rglob("*.json")):
         rel = path.relative_to(repo_root).as_posix()
         doc = load_json(path)
@@ -421,6 +422,10 @@ def validate_questions(
         check_no_double_dollar(doc, rel, errors)
 
         subject = doc.get("subject", "")
+        if Path(rel).parent.name != subject:
+            errors.append(
+                f"[{rel}] 檔案目錄 {Path(rel).parent.name} 與內容 subject ({subject}) 不符"
+            )
         if known_subjects and subject not in known_subjects:
             errors.append(f"[{rel}] 科目 {subject} 未登錄於 data/subjects.json")
         year = doc.get("year")
@@ -437,10 +442,22 @@ def validate_questions(
             errors.append(f"[{rel}] ai-*.json 檔案之 source 必須為 'ai_generated'")
 
         if is_ai:
-            if not isinstance(year, int) or year < 900 or year > 999:
+            if not isinstance(year, int) or isinstance(year, bool) or year < 900 or year > 999:
                 errors.append(f"[{rel}] AI 補充題 year 必須介於 900..999（目前：{year}）")
             if doc.get("groups"):
                 errors.append(f"[{rel}] AI 補充題不可包含 groups")
+        else:
+            if not isinstance(year, int) or isinstance(year, bool) or year < 100 or year > 899:
+                errors.append(f"[{rel}] 官方試題 year 必須介於 100..899（目前：{year}）")
+
+        if subject and isinstance(year, int) and not isinstance(year, bool):
+            sy_key = (subject, year)
+            if sy_key in seen_subject_years:
+                errors.append(
+                    f"[{rel}] 重複的 (subject, year) 組合 ({subject}, {year})（已存在於 {seen_subject_years[sy_key]}）"
+                )
+            else:
+                seen_subject_years[sy_key] = rel
 
         group_ids: set[str] = set()
         for grp in doc.get("groups", []):
@@ -945,13 +962,16 @@ def validate_ai_batches(
                 continue
 
             report_questions = report_doc.get("questions") or []
+            passed_cnt = 0
             flagged = 0
             error_cnt = 0
             for entry in report_questions:
                 if not isinstance(entry, dict):
                     continue
                 status = str(entry.get("status", "")).strip()
-                if status == "flagged":
+                if status == "passed":
+                    passed_cnt += 1
+                elif status == "flagged":
                     flagged += 1
                 elif status == "error":
                     error_cnt += 1
@@ -965,31 +985,67 @@ def validate_ai_batches(
                     else:
                         reported_by_id[qid] = (rel_report, entry)
 
-            total = len(report_questions)
-            rate = (flagged + error_cnt) / total if total > 0 else 0.0
+            evaluated = passed_cnt + flagged + error_cnt
+            rate = (flagged + error_cnt) / evaluated if evaluated > 0 else 0.0
             exceeded = rate > MAX_SUSPICIOUS_RATE
             if exceeded:
                 errors.append(
-                    f"[{rel_report}] AI 批次可疑率 {rate:.2%} ({flagged} flagged + {error_cnt} error / {total}) "
+                    f"[{rel_report}] AI 批次可疑率 {rate:.2%} ({flagged} flagged + {error_cnt} error / {evaluated} evaluated) "
                     f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
                 )
 
             summary = report_doc.get("summary")
-            if not exceeded and isinstance(summary, dict):
-                s_total = summary.get("total")
+            if isinstance(summary, dict):
+                s_passed = summary.get("passed")
                 s_flagged = summary.get("flagged", 0) or 0
                 s_error = summary.get("error", 0) or 0
-                if isinstance(s_total, int) and s_total > 0:
-                    s_rate = (s_flagged + s_error) / s_total
-                elif total == 0:
-                    s_rate = float(summary.get("suspiciousRate") or 0.0)
+                if isinstance(s_passed, int) and not isinstance(s_passed, bool):
+                    s_evaluated = s_passed + s_flagged + s_error
+                elif isinstance(summary.get("evaluated"), int) and not isinstance(
+                    summary.get("evaluated"), bool
+                ):
+                    s_evaluated = summary["evaluated"]
+                else:
+                    s_evaluated = 0
+
+                if s_evaluated > 0:
+                    s_rate = (s_flagged + s_error) / s_evaluated
+                elif summary.get("suspiciousRate") is not None:
+                    try:
+                        s_rate = float(summary["suspiciousRate"])
+                    except (TypeError, ValueError):
+                        s_rate = 0.0
                 else:
                     s_rate = 0.0
-                if s_rate > MAX_SUSPICIOUS_RATE:
+
+                if not exceeded and s_rate > MAX_SUSPICIOUS_RATE:
                     errors.append(
                         f"[{rel_report}] AI 批次 summary 可疑率 {s_rate:.2%} "
                         f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
                     )
+
+                raw_declared_rate = summary.get("suspiciousRate")
+                if raw_declared_rate is not None:
+                    try:
+                        declared_rate = float(raw_declared_rate)
+                    except (TypeError, ValueError):
+                        errors.append(
+                            f"[{rel_report}] AI 批次 summary.suspiciousRate 格式錯誤：{raw_declared_rate}"
+                        )
+                    else:
+                        if not exceeded and declared_rate > MAX_SUSPICIOUS_RATE:
+                            errors.append(
+                                f"[{rel_report}] AI 批次 summary.suspiciousRate {declared_rate:.2%} "
+                                f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
+                            )
+                        expected_rate = rate if evaluated > 0 else s_rate
+                        if (evaluated > 0 or s_evaluated > 0) and abs(
+                            declared_rate - expected_rate
+                        ) > 1e-6:
+                            errors.append(
+                                f"[{rel_report}] AI 批次 summary.suspiciousRate ({declared_rate}) "
+                                f"與重算可疑率 ({expected_rate}) 不一致"
+                            )
 
     for rel, doc in sorted(questions_by_path.items()):
         if doc.get("source") != "ai_generated":
@@ -1032,10 +1088,42 @@ def validate_ai_batches(
                 errors.append(
                     f"[{rel}] AI 題目 {qid} 在 {rel_report} structuralGate.passed 非 true"
                 )
-            rep_ans = r_entry.get("answer")
-            if isinstance(rep_ans, str) and rep_ans.strip() and rep_ans != q.get("answer"):
+            pub_ans = str(q.get("answer") or "").strip()
+            rep_ans = str(r_entry.get("answer") or "").strip()
+            p1_ans = str(verdict.get("pass1Answer") or "").strip()
+            p2_ans = str(verdict.get("pass2Answer") or "").strip()
+            if not rep_ans or not (pub_ans == rep_ans == p1_ans == p2_ans):
                 errors.append(
-                    f"[{rel}] AI 題目 {qid} 答案 {q.get('answer')} 與 {rel_report} 記錄 {rep_ans} 不符"
+                    f"[{rel}] AI 題目 {qid} 答案 {pub_ans} 與 {rel_report}／雙趟結論不符"
+                    f"（rep={rep_ans}, p1={p1_ans}, p2={p2_ans}）"
+                )
+            rep_stem = r_entry.get("stemMd")
+            if not isinstance(rep_stem, str) or q.get("stemMd") != rep_stem:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} stemMd 與 {rel_report} 記錄不符"
+                )
+            rep_opts = r_entry.get("options")
+            pub_opts = [
+                {"key": o.get("key"), "textMd": o.get("textMd")}
+                for o in (q.get("options") or [])
+                if isinstance(o, dict)
+            ]
+            norm_rep_opts = (
+                [
+                    {"key": o.get("key"), "textMd": o.get("textMd")}
+                    for o in rep_opts
+                    if isinstance(o, dict)
+                ]
+                if isinstance(rep_opts, list)
+                else None
+            )
+            if (
+                norm_rep_opts is None
+                or len(norm_rep_opts) != len(rep_opts)
+                or pub_opts != norm_rep_opts
+            ):
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} options 與 {rel_report} 記錄不符"
                 )
 
 

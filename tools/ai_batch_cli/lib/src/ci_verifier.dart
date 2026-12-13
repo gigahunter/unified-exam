@@ -31,6 +31,16 @@ final class _ReportedQuestionEntry {
   final Map<String, dynamic> record;
 }
 
+final class _SubjectCurriculum {
+  const _SubjectCurriculum({
+    required this.segmentsByChapter,
+    required this.kpIds,
+  });
+
+  final Map<String, List<String>> segmentsByChapter;
+  final Set<String> kpIds;
+}
+
 abstract final class CiVerifier {
   static const double defaultMaxSuspiciousRate = 0.25;
   static final RegExp aiQuestionIdRegex = RegExp(
@@ -88,7 +98,13 @@ abstract final class CiVerifier {
           errors: errors,
         );
 
-        final questions = doc['questions'] as List<dynamic>? ?? const [];
+        final rawReportQuestions = doc['questions'];
+        if (rawReportQuestions != null && rawReportQuestions is! List) {
+          errors.add('$relPath：questions 必須為 JSON 陣列');
+          continue;
+        }
+        final questions =
+            rawReportQuestions is List ? rawReportQuestions : const <dynamic>[];
         for (final rawQ in questions) {
           if (rawQ is! Map) continue;
           final qMap = rawQ.map((k, v) => MapEntry(k.toString(), v));
@@ -110,7 +126,8 @@ abstract final class CiVerifier {
 
     var publishedFileCount = 0;
     var publishedQuestionCount = 0;
-    final chaptersBySubject = <String, Map<String, List<String>>?>{};
+    final curriculumBySubject = <String, _SubjectCurriculum?>{};
+    final seenSubjectYears = <String, String>{};
 
     final questionsRoot = Directory('${repoRoot.path}/data/questions');
     if (questionsRoot.existsSync()) {
@@ -153,20 +170,36 @@ abstract final class CiVerifier {
         if (year is! int || year < 900 || year > 999) {
           errors.add('$relPath：AI 補充題 year 必須介於 900..999（目前：$year）');
         }
+        if (subject.isNotEmpty && year is int) {
+          final syKey = '$subject#$year';
+          final prevPath = seenSubjectYears[syKey];
+          if (prevPath != null) {
+            errors.add(
+              '$relPath：重複的 (subject, year) 組合 ($subject, $year)（已存在於 $prevPath）',
+            );
+          } else {
+            seenSubjectYears[syKey] = relPath;
+          }
+        }
 
         _verifyAiProvenance(doc['provenance'], relPath, errors);
 
-        final subjectChapters = chaptersBySubject.putIfAbsent(
+        final subjectCurriculum = curriculumBySubject.putIfAbsent(
           subject,
           () => _loadCurriculumChapters(repoRoot, subject),
         );
-        if (subjectChapters == null) {
+        if (subjectCurriculum == null) {
           errors.add('$relPath：找不到對應課綱檔 data/curriculum/$subject.json');
           continue;
         }
 
-        final questions = doc['questions'] as List<dynamic>? ?? const [];
-        for (final rawQ in questions) {
+        final rawQuestions = doc['questions'];
+        if (rawQuestions is! List) {
+          errors.add('$relPath：questions 必須為 JSON 陣列');
+          continue;
+        }
+        final seenQuestionNumbers = <int>{};
+        for (final rawQ in rawQuestions) {
           publishedQuestionCount++;
           if (rawQ is! Map) {
             errors.add('$relPath：題目項目必須為 JSON 物件');
@@ -178,6 +211,22 @@ abstract final class CiVerifier {
           if (idMatch == null || idMatch.group(1) != subject) {
             errors.add('$relPath：題目 ID "$qId" 不符合 ai-$subject-<batch>-<num> 格式');
           }
+          if ((q['subject'] ?? '').toString().trim() != subject) {
+            errors.add(
+              '$relPath [$qId]：題目 subject "${q['subject']}" 與檔案 "$subject" 不符',
+            );
+          }
+          if (year is int && q['year'] != year) {
+            errors.add(
+              '$relPath [$qId]：題目 year "${q['year']}" 與檔案 "$year" 不符',
+            );
+          }
+          final qNum = q['questionNumber'];
+          if (qNum is! int || qNum < 1) {
+            errors.add('$relPath [$qId]：questionNumber 必須為正整數（目前：$qNum）');
+          } else if (!seenQuestionNumbers.add(qNum)) {
+            errors.add('$relPath [$qId]：questionNumber $qNum 在同檔內重複');
+          }
           if (q['type'] != 'single_choice') {
             errors.add('$relPath [$qId]：type 必須為 single_choice');
           }
@@ -186,11 +235,32 @@ abstract final class CiVerifier {
           }
 
           final chapterId = (q['chapterId'] ?? '').toString().trim();
-          final segments = subjectChapters[chapterId];
+          final segments = subjectCurriculum.segmentsByChapter[chapterId];
           if (segments == null) {
             errors.add(
               '$relPath [$qId]：chapterId "$chapterId" 不存在於 data/curriculum/$subject.json',
             );
+          }
+
+          final rawTopicTags = q['topicTags'];
+          if (rawTopicTags is! List || rawTopicTags.isEmpty) {
+            errors.add('$relPath [$qId]：topicTags 必須為非空知識點清單');
+          } else {
+            for (final rawTag in rawTopicTags) {
+              if (rawTag is! String || rawTag.trim().isEmpty) {
+                errors.add('$relPath [$qId]：topicTags 項目必須為非空字串');
+              } else if (!subjectCurriculum.kpIds.contains(rawTag)) {
+                errors.add(
+                  '$relPath [$qId]：topicTag "$rawTag" 不存在於 data/curriculum/$subject.json',
+                );
+              }
+            }
+          }
+
+          final publishedAnswer = (q['answer'] ?? '').toString().trim();
+          final normPublishedOpts = _normalizeOptions(q['options']);
+          if (normPublishedOpts == null) {
+            errors.add('$relPath [$qId]：options 必須為物件陣列');
           }
 
           String? anchorQuote;
@@ -226,34 +296,50 @@ abstract final class CiVerifier {
               anchorQuote = (r['anchorQuote'] ?? verdict['anchorQuote'])
                   ?.toString()
                   .trim();
+
+              final reportedAnswer = (r['answer'] ?? '').toString().trim();
+              final pass1Ans = (verdict['pass1Answer'] ?? '').toString().trim();
+              final pass2Ans = (verdict['pass2Answer'] ?? '').toString().trim();
+              if (publishedAnswer.isEmpty ||
+                  reportedAnswer.isEmpty ||
+                  pass1Ans.isEmpty ||
+                  pass2Ans.isEmpty ||
+                  reportedAnswer != publishedAnswer ||
+                  pass1Ans != publishedAnswer ||
+                  pass2Ans != publishedAnswer) {
+                errors.add(
+                  '$relPath [$qId]：發布答案 "$publishedAnswer" 與報告/雙趟結論 '
+                  '(r=$reportedAnswer, p1=$pass1Ans, p2=$pass2Ans) 不一致',
+                );
+              }
             }
 
-            final reportedAnswer = (r['answer'] ?? '').toString().trim();
-            final publishedAnswer = (q['answer'] ?? '').toString().trim();
-            if (reportedAnswer.isNotEmpty &&
-                reportedAnswer != publishedAnswer) {
+            final publishedStem = q['stemMd'];
+            final reportedStem = r['stemMd'];
+            if (publishedStem is! String ||
+                reportedStem is! String ||
+                publishedStem != reportedStem) {
               errors.add(
-                '$relPath [$qId]：發布題目答案 "$publishedAnswer" 與報告記錄 "$reportedAnswer" 不符',
+                '$relPath [$qId]：發布 stemMd 與報告 ${reportEntry.reportPath} 不一致',
+              );
+            }
+
+            final normReportedOpts = _normalizeOptions(r['options']);
+            if (normPublishedOpts == null ||
+                normReportedOpts == null ||
+                !_optionsEqual(normPublishedOpts, normReportedOpts)) {
+              errors.add(
+                '$relPath [$qId]：發布 options 與報告 ${reportEntry.reportPath} 不一致',
               );
             }
           }
 
-          final options = <ValidationOptionInput>[];
-          for (final rawOpt in q['options'] as List<dynamic>? ?? const []) {
-            if (rawOpt is Map) {
-              options.add(
-                ValidationOptionInput(
-                  key: (rawOpt['key'] ?? '').toString().trim(),
-                  textMd: (rawOpt['textMd'] ?? '').toString(),
-                ),
-              );
-            }
-          }
+          final options = normPublishedOpts ?? const <ValidationOptionInput>[];
 
           final questionInput = ValidationQuestionInput(
             stemMd: (q['stemMd'] ?? '').toString(),
             options: options,
-            answer: (q['answer'] ?? '').toString().trim(),
+            answer: publishedAnswer,
             explanationMd: (q['explanationMd'] ?? '').toString(),
             anchorQuote: (anchorQuote == null || anchorQuote.isEmpty)
                 ? null
@@ -297,55 +383,74 @@ abstract final class CiVerifier {
     required double maxSuspiciousRate,
     required List<String> errors,
   }) {
-    final questions = doc['questions'] as List<dynamic>? ?? const [];
+    final rawQuestions = doc['questions'];
+    final questions = rawQuestions is List ? rawQuestions : const <dynamic>[];
     final summary = doc['summary'] is Map
         ? (doc['summary'] as Map).map((k, v) => MapEntry(k.toString(), v))
         : null;
 
-    var checked = false;
+    var passed = 0;
+    var flagged = 0;
+    var error = 0;
+    for (final rawQ in questions) {
+      if (rawQ is! Map) continue;
+      final status = (rawQ['status'] ?? '').toString().trim();
+      if (status == 'passed') passed++;
+      if (status == 'flagged') flagged++;
+      if (status == 'error') error++;
+    }
+    final evaluated = passed + flagged + error;
+    final rate = evaluated > 0 ? (flagged + error) / evaluated : 0.0;
     var exceeded = false;
-    if (questions.isNotEmpty) {
-      checked = true;
-      var flagged = 0;
-      var error = 0;
-      for (final rawQ in questions) {
-        if (rawQ is! Map) continue;
-        final status = (rawQ['status'] ?? '').toString().trim();
-        if (status == 'flagged') flagged++;
-        if (status == 'error') error++;
-      }
-      final total = questions.length;
-      final rate = (flagged + error) / total;
-      if (rate > maxSuspiciousRate) {
-        exceeded = true;
-        errors.add(
-          '$relPath：整批可疑率 ${(rate * 100).toStringAsFixed(2)}% '
-          '($flagged flagged + $error error / $total total) '
-          '超過門檻 ${(maxSuspiciousRate * 100).toStringAsFixed(2)}%',
-        );
-      }
+    if (evaluated > 0 && rate > maxSuspiciousRate) {
+      exceeded = true;
+      errors.add(
+        '$relPath：整批可疑率 ${(rate * 100).toStringAsFixed(2)}% '
+        '($flagged flagged + $error error / $evaluated evaluated) '
+        '超過門檻 ${(maxSuspiciousRate * 100).toStringAsFixed(2)}%',
+      );
     }
 
-    if (!exceeded && summary != null) {
-      final total = (summary['total'] as num?)?.toInt() ?? 0;
-      final flagged = (summary['flagged'] as num?)?.toInt() ?? 0;
-      final error = (summary['error'] as num?)?.toInt() ?? 0;
-      if (total > 0) {
-        final rate = (flagged + error) / total;
-        if (rate > maxSuspiciousRate) {
+    if (summary != null) {
+      final sPassed = (summary['passed'] as num?)?.toInt();
+      final sFlagged = (summary['flagged'] as num?)?.toInt() ?? 0;
+      final sError = (summary['error'] as num?)?.toInt() ?? 0;
+      final sEvaluated = sPassed != null
+          ? (sPassed + sFlagged + sError)
+          : ((summary['evaluated'] as num?)?.toInt() ?? 0);
+      final double sRate;
+      if (sEvaluated > 0) {
+        sRate = (sFlagged + sError) / sEvaluated;
+        if (!exceeded && sRate > maxSuspiciousRate) {
           errors.add(
-            '$relPath：summary 可疑率 ${(rate * 100).toStringAsFixed(2)}% '
-            '($flagged flagged + $error error / $total total) '
+            '$relPath：summary 可疑率 ${(sRate * 100).toStringAsFixed(2)}% '
+            '($sFlagged flagged + $sError error / $sEvaluated evaluated) '
             '超過門檻 ${(maxSuspiciousRate * 100).toStringAsFixed(2)}%',
           );
         }
-      } else if (!checked) {
-        final rawRate = (summary['suspiciousRate'] as num?)?.toDouble() ?? 0.0;
-        if (rawRate > maxSuspiciousRate) {
-          errors.add(
-            '$relPath：summary suspiciousRate ${(rawRate * 100).toStringAsFixed(2)}% '
-            '超過門檻 ${(maxSuspiciousRate * 100).toStringAsFixed(2)}%',
-          );
+      } else {
+        sRate = (summary['suspiciousRate'] as num?)?.toDouble() ?? 0.0;
+      }
+
+      final rawDeclaredRate = summary['suspiciousRate'];
+      if (rawDeclaredRate != null) {
+        if (rawDeclaredRate is! num) {
+          errors.add('$relPath：summary.suspiciousRate 必須為數字');
+        } else {
+          final declaredRate = rawDeclaredRate.toDouble();
+          if (!exceeded && declaredRate > maxSuspiciousRate) {
+            errors.add(
+              '$relPath：summary.suspiciousRate ${(declaredRate * 100).toStringAsFixed(2)}% '
+              '超過門檻 ${(maxSuspiciousRate * 100).toStringAsFixed(2)}%',
+            );
+          }
+          final expectedRate = evaluated > 0 ? rate : sRate;
+          if ((evaluated > 0 || sEvaluated > 0) &&
+              (declaredRate - expectedRate).abs() > 1e-6) {
+            errors.add(
+              '$relPath：summary.suspiciousRate ($declaredRate) 與重算可疑率 ($expectedRate) 不一致',
+            );
+          }
         }
       }
     }
@@ -378,7 +483,35 @@ abstract final class CiVerifier {
     }
   }
 
-  static Map<String, List<String>>? _loadCurriculumChapters(
+  static List<ValidationOptionInput>? _normalizeOptions(dynamic raw) {
+    if (raw is! List) return null;
+    final result = <ValidationOptionInput>[];
+    for (final item in raw) {
+      if (item is! Map) return null;
+      result.add(
+        ValidationOptionInput(
+          key: (item['key'] ?? '').toString().trim(),
+          textMd: (item['textMd'] ?? '').toString(),
+        ),
+      );
+    }
+    return result;
+  }
+
+  static bool _optionsEqual(
+    List<ValidationOptionInput> a,
+    List<ValidationOptionInput> b,
+  ) {
+    if (a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i].key != b[i].key || a[i].textMd != b[i].textMd) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  static _SubjectCurriculum? _loadCurriculumChapters(
     Directory repoRoot,
     String subject,
   ) {
@@ -386,7 +519,8 @@ abstract final class CiVerifier {
     if (!file.existsSync()) return null;
     final decoded = jsonDecode(file.readAsStringSync());
     if (decoded is! Map) return null;
-    final result = <String, List<String>>{};
+    final segmentsByChapter = <String, List<String>>{};
+    final kpIds = <String>{};
     for (final rawCh in decoded['chapters'] as List<dynamic>? ?? const []) {
       if (rawCh is! Map) continue;
       final chapterId = (rawCh['id'] ?? '').toString().trim();
@@ -397,12 +531,17 @@ abstract final class CiVerifier {
       ];
       for (final rawKp in rawCh['knowledgePoints'] as List<dynamic>? ?? const []) {
         if (rawKp is! Map) continue;
+        final kpId = (rawKp['id'] ?? '').toString().trim();
+        if (kpId.isNotEmpty) kpIds.add(kpId);
         final contentMd = (rawKp['contentMd'] ?? '').toString().trim();
         if (contentMd.isNotEmpty) segments.add(contentMd);
       }
-      result[chapterId] = List<String>.unmodifiable(segments);
+      segmentsByChapter[chapterId] = List<String>.unmodifiable(segments);
     }
-    return result;
+    return _SubjectCurriculum(
+      segmentsByChapter: segmentsByChapter,
+      kpIds: Set<String>.unmodifiable(kpIds),
+    );
   }
 
   static String _fileName(FileSystemEntity entity) {

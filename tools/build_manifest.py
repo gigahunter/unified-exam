@@ -115,12 +115,20 @@ def build_manifest(
 
         if meta["kind"] == "questions":
             q_doc = json.loads(file_path.read_text(encoding="utf-8"))
-            subj = q_doc["subject"]
+            subj = q_doc.get("subject")
+            if subj != meta["subject"]:
+                raise ValueError(
+                    f"{rel}: subject mismatch (doc={subj!r}, path={meta['subject']!r})"
+                )
             yr = int(q_doc["year"])
             if q_doc.get("source") == "ai_generated":
                 entry["source"] = "ai_generated"
                 entry["year"] = yr
             else:
+                if yr != meta["year"]:
+                    raise ValueError(
+                        f"{rel}: year mismatch (doc={yr!r}, path={meta['year']!r})"
+                    )
                 years_by_subject.setdefault(subj, set()).add(yr)
             active_count = sum(
                 1 for q in q_doc.get("questions", []) if not q.get("isDeprecated", False)

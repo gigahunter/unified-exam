@@ -191,9 +191,17 @@
       },
       "else": {
         "properties": {
+          "year": {
+            "minimum": 100,
+            "maximum": 899
+          },
           "questions": {
             "items": {
               "properties": {
+                "year": {
+                  "minimum": 100,
+                  "maximum": 899
+                },
                 "id": {
                   "pattern": "^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(nc\\d+-)?(\\d+)(?:-s(\\d+))?$"
                 }
