@@ -146,7 +146,7 @@ Future<HttpServer> _startMockOpenAiServer({
       request.response.headers.contentType = ContentType.json;
       request.response.write(
         jsonEncode({
-          'model': 'mock-gpt-1',
+          'model': decoded['model'] ?? 'mock-gpt-1',
           'usage': {'prompt_tokens': 1000, 'completion_tokens': 300},
           'choices': [
             {
@@ -317,6 +317,57 @@ void main() {
       expect(reportFile.readAsStringSync(), isNot(contains(secretApiKey)));
       expect(reviewFile.readAsStringSync(), isNot(contains(secretApiKey)));
       expect(checkpointFile.readAsStringSync(), isNot(contains(secretApiKey)));
+    });
+
+    test('resolves AI_BATCH_API_KEY, AI_BATCH_BASE_URL, AI_BATCH_MODEL, and AI_BATCH_PASS2_MODEL from environment', () async {
+      final tempDir = Directory.systemTemp.createTempSync('ai_batch_env_');
+      addTearDown(() => tempDir.deleteSync(recursive: true));
+      _createMiniRepo(tempDir, kpCount: 1);
+
+      const secretApiKey = 'sk-test-env-resolution-key';
+      final observedModels = <String>[];
+
+      final server = await _startMockOpenAiServer(
+        onRequest: (body, headers) {
+          expect(headers['authorization'], 'Bearer $secretApiKey');
+          final decoded = jsonDecode(body) as Map<String, dynamic>;
+          observedModels.add(decoded['model'].toString());
+        },
+        onConcurrencySample: (_, _) {},
+      );
+      addTearDown(() => server.close(force: true));
+
+      final baseUrl = 'http://${server.address.address}:${server.port}/v1';
+      final cliRes = await Process.run(
+        'dart',
+        [
+          'bin/ai_batch.dart',
+          'generate',
+          '--repo-root',
+          tempDir.path,
+          '--batch-id',
+          'env-resolve-01',
+          '--max-questions',
+          '1',
+          '--dry-publish',
+        ],
+        environment: {
+          'AI_BATCH_API_KEY': secretApiKey,
+          'AI_BATCH_BASE_URL': baseUrl,
+          'AI_BATCH_MODEL': 'env-pass1-model',
+          'AI_BATCH_PASS2_MODEL': 'env-pass2-model',
+        },
+        stdoutEncoding: utf8,
+        stderrEncoding: utf8,
+      );
+      expect(cliRes.exitCode, 0, reason: cliRes.stderr.toString());
+      expect(observedModels, ['env-pass1-model', 'env-pass2-model']);
+
+      final reportFile = File('${tempDir.path}/data/ai-batches/env-resolve-01/report.json');
+      final reportJson = jsonDecode(reportFile.readAsStringSync()) as Map<String, dynamic>;
+      final questions = reportJson['questions'] as List<dynamic>;
+      expect(questions, hasLength(1));
+      expect(((questions.first as Map)['verdict'] as Map)['pass2Model'], 'env-pass2-model');
     });
   });
 }

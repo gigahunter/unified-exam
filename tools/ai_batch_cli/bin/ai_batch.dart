@@ -183,8 +183,13 @@ Future<void> _runGenerate(List<String> args) async {
     exitCode = 2;
     return;
   }
-  final pass2Model =
-      (parsed.values['pass2-model'] ?? model).trim();
+  final envPass2Model = Platform.environment['AI_BATCH_PASS2_MODEL']?.trim();
+  final cliPass2Model = parsed.values['pass2-model']?.trim();
+  final pass2Model = (cliPass2Model != null && cliPass2Model.isNotEmpty)
+      ? cliPass2Model
+      : ((envPass2Model != null && envPass2Model.isNotEmpty)
+          ? envPass2Model
+          : model);
 
   final apiKey = LlmClient.resolveApiKey(protocol);
   final pass2ApiKey = LlmClient.resolveApiKey(pass2Protocol) ?? apiKey;
@@ -444,7 +449,7 @@ void _printGenerateUsage() {
   --model <name>              Pass 1 模型名稱（或設定 AI_BATCH_MODEL）
   --base-url <url>            Pass 1 API Base URL（或設定 AI_BATCH_BASE_URL）
   --pass2-protocol <name>     Pass 2 盲解協議（預設同 --protocol）
-  --pass2-model <name>        Pass 2 盲解模型（預設同 --model）
+  --pass2-model <name>        Pass 2 盲解模型（或設定 AI_BATCH_PASS2_MODEL，預設同 --model）
   --pass2-base-url <url>      Pass 2 API Base URL（預設同 --base-url）
   --concurrency <1..3>        並發數（預設 2，硬上限 3，超過回傳 exit 2）
   --max-questions <int>       單批處理上限題數（預設 10）
