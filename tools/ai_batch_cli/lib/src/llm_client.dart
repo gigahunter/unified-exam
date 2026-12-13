@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
@@ -102,11 +103,17 @@ final class LlmClient {
   LlmClient({
     HttpClient? httpClient,
     Future<void> Function(Duration)? sleep,
+    this.requestTimeout = const Duration(seconds: 90),
+    this.connectionTimeout = const Duration(seconds: 20),
   })  : _httpClient = httpClient ?? HttpClient(),
-        _sleep = sleep ?? Future<void>.delayed;
+        _sleep = sleep ?? Future<void>.delayed {
+    _httpClient.connectionTimeout = connectionTimeout;
+  }
 
   final HttpClient _httpClient;
   final Future<void> Function(Duration) _sleep;
+  final Duration requestTimeout;
+  final Duration connectionTimeout;
 
   void close({bool force = false}) {
     _httpClient.close(force: force);
@@ -436,6 +443,20 @@ final class LlmClient {
           outputTokens: 0,
           errorSummary: 'JSON 解析失敗: ${e.message}',
         );
+      } on TimeoutException catch (e) {
+        if (networkRetries >= 3) {
+          return (
+            succeeded: false,
+            decodedPayload: null,
+            resolvedModelVersion: null,
+            inputTokens: 0,
+            outputTokens: 0,
+            errorSummary: 'HTTP 請求逾時: ${e.message ?? requestTimeout}',
+          );
+        }
+        final delaySec = min(10, 1 << networkRetries);
+        networkRetries++;
+        await _sleep(Duration(seconds: delaySec));
       } on SocketException catch (e) {
         if (networkRetries >= 3) {
           return (
@@ -504,7 +525,7 @@ final class LlmClient {
         : '$cleaned/chat/completions';
     final uri = Uri.parse(endpoint);
 
-    final request = await _httpClient.postUrl(uri);
+    final request = await _httpClient.postUrl(uri).timeout(requestTimeout);
     request.headers.contentType = ContentType.json;
     request.headers.set(HttpHeaders.authorizationHeader, 'Bearer $apiKey');
 
@@ -530,8 +551,9 @@ final class LlmClient {
     };
 
     request.write(jsonEncode(body));
-    final response = await request.close();
-    final responseBody = await response.transform(utf8.decoder).join();
+    final response = await request.close().timeout(requestTimeout);
+    final responseBody =
+        await response.transform(utf8.decoder).join().timeout(requestTimeout);
     return _HttpResponseData(
       statusCode: response.statusCode,
       body: responseBody,
@@ -559,7 +581,7 @@ final class LlmClient {
     }
     final uri = Uri.parse(endpoint);
 
-    final request = await _httpClient.postUrl(uri);
+    final request = await _httpClient.postUrl(uri).timeout(requestTimeout);
     request.headers.contentType = ContentType.json;
     request.headers.set('x-api-key', apiKey);
     request.headers.set('anthropic-version', '2023-06-01');
@@ -575,8 +597,9 @@ final class LlmClient {
     };
 
     request.write(jsonEncode(body));
-    final response = await request.close();
-    final responseBody = await response.transform(utf8.decoder).join();
+    final response = await request.close().timeout(requestTimeout);
+    final responseBody =
+        await response.transform(utf8.decoder).join().timeout(requestTimeout);
     return _HttpResponseData(
       statusCode: response.statusCode,
       body: responseBody,
@@ -611,6 +634,14 @@ final class LlmClient {
   static Map<String, dynamic>? _extractJsonObject(String rawText) {
     final trimmed = rawText.trim();
     if (trimmed.isEmpty) return null;
+    if (trimmed.startsWith('{') && trimmed.endsWith('}')) {
+      try {
+        final direct = jsonDecode(trimmed);
+        if (direct is Map) {
+          return direct.map((k, v) => MapEntry(k.toString(), v));
+        }
+      } on FormatException {}
+    }
     var candidate = trimmed;
     final fenceMatch = RegExp(r'```(?:json)?\s*([\s\S]*?)```').firstMatch(trimmed);
     if (fenceMatch != null) {

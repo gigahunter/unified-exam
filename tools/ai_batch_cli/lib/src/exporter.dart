@@ -98,6 +98,35 @@ final class BatchQuestionRecord {
         publishedId: id,
       );
 
+  BatchQuestionRecord withStatus(
+    BatchOutcomeStatus newStatus, {
+    bool clearPublishedId = false,
+  }) =>
+      BatchQuestionRecord(
+        taskKey: taskKey,
+        subject: subject,
+        tcteCode: tcteCode,
+        chapterId: chapterId,
+        kpId: kpId,
+        kpTitle: kpTitle,
+        status: newStatus,
+        stemMd: stemMd,
+        options: options,
+        answer: answer,
+        explanationMd: explanationMd,
+        anchorQuote: anchorQuote,
+        verdict: verdict,
+        pass1Model: pass1Model,
+        pass2Model: pass2Model,
+        inputTokens: inputTokens,
+        outputTokens: outputTokens,
+        costUsd: costUsd,
+        dedupSimilarity: dedupSimilarity,
+        dedupMatchedId: dedupMatchedId,
+        errorMessage: errorMessage,
+        publishedId: clearPublishedId ? null : publishedId,
+      );
+
   Map<String, dynamic> toJson() => {
         if (publishedId != null) 'id': publishedId,
         'taskKey': taskKey,
@@ -302,9 +331,12 @@ abstract final class BatchExporter {
         normalizedRecords.add(withId);
         passedCount++;
       } else {
-        normalizedRecords.add(r);
-        nonPassedRecords.add(r);
-        switch (r.status) {
+        final normalized = r.status == BatchOutcomeStatus.passed
+            ? r.withStatus(BatchOutcomeStatus.flagged, clearPublishedId: true)
+            : r;
+        normalizedRecords.add(normalized);
+        nonPassedRecords.add(normalized);
+        switch (normalized.status) {
           case BatchOutcomeStatus.passed:
           case BatchOutcomeStatus.flagged:
             flaggedCount++;
@@ -320,6 +352,15 @@ abstract final class BatchExporter {
     final suspiciousCount = flaggedCount + errorCount;
     final suspiciousRate =
         evaluatedCount > 0 ? suspiciousCount / evaluatedCount : 0.0;
+
+    if (!dryPublish) {
+      _assertNoBatchTokenCollision(
+        repoRoot: repoRoot,
+        batchId: batchId,
+        batchToken: batchToken,
+        subjectsToPublish: passedBySubject.keys,
+      );
+    }
 
     final batchDir = Directory('${repoRoot.path}/data/ai-batches/$batchId')
       ..createSync(recursive: true);
@@ -447,6 +488,67 @@ abstract final class BatchExporter {
       publishedFiles: List<File>.unmodifiable(publishedFiles),
       stagingFiles: List<File>.unmodifiable(stagingFiles),
     );
+  }
+
+  static void _assertNoBatchTokenCollision({
+    required Directory repoRoot,
+    required String batchId,
+    required String batchToken,
+    required Iterable<String> subjectsToPublish,
+  }) {
+    final batchesDir = Directory('${repoRoot.path}/data/ai-batches');
+    var hasSameBatchReport = false;
+    if (batchesDir.existsSync()) {
+      for (final entity in batchesDir.listSync().whereType<Directory>()) {
+        final reportFile = File('${entity.path}/report.json');
+        if (!reportFile.existsSync()) continue;
+        try {
+          final doc = jsonDecode(reportFile.readAsStringSync());
+          if (doc is! Map) continue;
+          final existingBatchId = (doc['batchId'] ?? '').toString().trim();
+          final rawToken = (doc['batchToken'] ?? '').toString().trim();
+          final existingToken = rawToken.isNotEmpty
+              ? rawToken
+              : existingBatchId.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '');
+          if (existingBatchId == batchId) {
+            hasSameBatchReport = true;
+            continue;
+          }
+          if (existingToken == batchToken) {
+            throw ArgumentError.value(
+              batchId,
+              'batchId',
+              'batchToken "$batchToken" 與既有批次衝突，禁止靜默覆寫',
+            );
+          }
+        } on FormatException {
+          continue;
+        }
+      }
+    }
+
+    for (final subject in subjectsToPublish) {
+      final outFile = File('${repoRoot.path}/data/questions/$subject/ai-supplement.json');
+      if (!outFile.existsSync()) continue;
+      try {
+        final doc = jsonDecode(outFile.readAsStringSync());
+        if (doc is! Map) continue;
+        final batchPrefix = 'ai-$subject-$batchToken-';
+        for (final rawQ in doc['questions'] as List<dynamic>? ?? const []) {
+          if (rawQ is! Map) continue;
+          final qId = (rawQ['id'] ?? '').toString();
+          if (qId.startsWith(batchPrefix) && !hasSameBatchReport) {
+            throw ArgumentError.value(
+              batchId,
+              'batchId',
+              'batchToken "$batchToken" 與既有批次衝突，禁止靜默覆寫',
+            );
+          }
+        }
+      } on FormatException {
+        continue;
+      }
+    }
   }
 
   static Map<String, dynamic> _buildPublishedBundle({

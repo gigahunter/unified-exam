@@ -100,7 +100,9 @@ final class CheckpointStore {
 
     if (truncatedTrailingLine && rewriteTruncatedTail) {
       final cleaned = validLines.isEmpty ? '' : '${validLines.join('\n')}\n';
-      file.writeAsStringSync(cleaned, flush: true);
+      final tmpFile = File('${file.path}.tmp');
+      tmpFile.writeAsStringSync(cleaned, flush: true);
+      tmpFile.renameSync(file.path);
     }
 
     return CheckpointLoadResult(
@@ -117,6 +119,22 @@ final class CheckpointStore {
     bool append = false,
   }) async {
     file.parent.createSync(recursive: true);
+    if (append && file.existsSync()) {
+      final len = file.lengthSync();
+      if (len > 0) {
+        final raf = file.openSync(mode: FileMode.read);
+        int lastByte;
+        try {
+          raf.setPositionSync(len - 1);
+          lastByte = raf.readByteSync();
+        } finally {
+          raf.closeSync();
+        }
+        if (lastByte != 0x0A) {
+          file.writeAsStringSync('\n', mode: FileMode.append, flush: true);
+        }
+      }
+    }
     final sink = file.openWrite(
       mode: append ? FileMode.append : FileMode.write,
       encoding: utf8,

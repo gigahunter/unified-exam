@@ -211,13 +211,49 @@ final class BatchPipelineRunner {
     var writeChain = Future<void>.value();
 
     Future<void> appendRecord(BatchQuestionRecord record) {
-      writeChain = writeChain.then((_) async {
-        recordsByTaskKey[record.taskKey] = record;
+      final next = writeChain.then((_) async {
+        final priorError = priorErrorRecords.remove(record.taskKey);
+        final accumulated = priorError == null
+            ? record
+            : BatchQuestionRecord(
+                taskKey: record.taskKey,
+                subject: record.subject,
+                tcteCode: record.tcteCode,
+                chapterId: record.chapterId,
+                kpId: record.kpId,
+                kpTitle: record.kpTitle,
+                status: record.status,
+                stemMd: record.stemMd,
+                options: record.options,
+                answer: record.answer,
+                explanationMd: record.explanationMd,
+                anchorQuote: record.anchorQuote,
+                verdict: record.verdict,
+                pass1Model: record.pass1Model,
+                pass2Model: record.pass2Model,
+                inputTokens: record.inputTokens + priorError.inputTokens,
+                outputTokens: record.outputTokens + priorError.outputTokens,
+                costUsd: record.costUsd + priorError.costUsd,
+                dedupSimilarity: record.dedupSimilarity,
+                dedupMatchedId: record.dedupMatchedId,
+                errorMessage: record.errorMessage,
+                publishedId: record.publishedId,
+              );
+        recordsByTaskKey[accumulated.taskKey] = accumulated;
         if (onRecordCompleted != null) {
-          await onRecordCompleted(record);
+          await onRecordCompleted(accumulated);
         }
       });
-      return writeChain;
+      writeChain = next.catchError((_) {});
+      return next;
+    }
+
+    Future<void> persistRecord(BatchQuestionRecord record) async {
+      try {
+        await appendRecord(record);
+      } catch (e) {
+        stderr.writeln('警告：寫入任務記錄失敗（${record.taskKey}）：$e');
+      }
     }
 
     Future<void> workerLoop(int workerIndex) async {
@@ -269,7 +305,7 @@ final class BatchPipelineRunner {
               inputPricePer1M: config.inputPricePer1M,
               outputPricePer1M: config.outputPricePer1M,
             );
-            await appendRecord(
+            await persistRecord(
               BatchQuestionRecord(
                 taskKey: target.taskKey,
                 subject: target.subject,
@@ -316,7 +352,7 @@ final class BatchPipelineRunner {
               inputPricePer1M: config.inputPricePer1M,
               outputPricePer1M: config.outputPricePer1M,
             );
-            await appendRecord(
+            await persistRecord(
               BatchQuestionRecord(
                 taskKey: target.taskKey,
                 subject: target.subject,
@@ -369,7 +405,7 @@ final class BatchPipelineRunner {
                     for (final msg in safetyIssues)
                       StructuralGateIssue(
                         code: StructuralIssueCode.invalidOptionSet,
-                        message: msg,
+                        message: '內容安全違規：$msg',
                       ),
                   ],
                 );
@@ -387,7 +423,7 @@ final class BatchPipelineRunner {
               inputPricePer1M: config.inputPricePer1M,
               outputPricePer1M: config.outputPricePer1M,
             );
-            await appendRecord(
+            await persistRecord(
               BatchQuestionRecord(
                 taskKey: target.taskKey,
                 subject: target.subject,
@@ -467,7 +503,7 @@ final class BatchPipelineRunner {
             AiQuestionValidationStatus.error => BatchOutcomeStatus.error,
           };
 
-          await appendRecord(
+          await persistRecord(
             BatchQuestionRecord(
               taskKey: target.taskKey,
               subject: target.subject,
