@@ -4,7 +4,7 @@
   "year": 900,
   "source": "ai_generated",
   "provenance": {
-    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20261212-01",
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20261213-01",
     "retrievedAt": "2026-12-13",
     "model": "glm-5.3-flash",
     "pass2Model": "glm-5.3-flash",
@@ -1011,6 +1011,406 @@
       ],
       "answer": "C",
       "explanationMd": "**訊息整合與預測：** 文末提供兩個關鍵線索——Helen 在門口貼出 \"Staff Wanted\"（徵人）告示，並向烤箱公司詢問較大型號的價格——整合這兩項訊息，可推知她最可能「再聘一位人手並添購較大的烤箱」以應付人潮 → 故選 (C)。此預測有明確的文本根據句，未超出原文。\n\n(A) 店內每天早晨人潮擁擠、生意興隆，與「關店另謀工作」的方向相反；(B) 降價促銷已經奏效（The idea worked），文中沒有再度降價的線索；(D) 鄰近車站正是帶來客源的優勢，文中無任何搬遷的跡象。三者皆需文本外的補充才能成立，屬過度引申。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-1",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:nominal-and-participles"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "The magic show performed at the school fair was so ________ that all the students were ________ and asked the magician to give another performance.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "amazed; amazing"
+        },
+        {
+          "key": "B",
+          "textMd": "amazing; amazed"
+        },
+        {
+          "key": "C",
+          "textMd": "amazing; amazing"
+        },
+        {
+          "key": "D",
+          "textMd": "amazed; amazed"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 分詞形容詞中，-ing 表「令人⋯⋯的」，修飾事物或引起感受者；-ed 表「感到⋯⋯的」，修飾感受者。\n\n第一空修飾的是「魔術表演」，表演是引起感受的事物，是「令人驚嘆的」→ 用 **amazing**；第二空修飾的是「學生們」，學生是產生感受的人，是「感到驚嘆的」→ 用 **amazed**，故選 (B)。\n\n其餘選項皆因修飾對象錯置而不合語意：(A) 兩空恰好對調；(C) 第二空誤將學生當成引起感受者；(D) 第一空誤將表演當成感受者。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-2",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:relative-clauses"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Amber won first prize in the national baking contest（烘焙比賽）last week, ________ surprised everyone in her class.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "what"
+        },
+        {
+          "key": "B",
+          "textMd": "which"
+        },
+        {
+          "key": "C",
+          "textMd": "who"
+        },
+        {
+          "key": "D",
+          "textMd": "that"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 逗號之後的子句為**非限定**用法（僅補充說明），且空格在子句中缺**主詞**，指涉的是前面「Amber 得獎」這整件事 → 須用 **which** 指涉整個子句。\n\n「Amber 得獎，這件事讓全班都很驚訝」須用 which，故選 (B)；(A) what 不能引導形容詞子句、(C) who 僅能指人、(D) that 不可用於逗號後的非限定子句，皆不合。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-3",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:nominal-and-participles"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "While packing for her trip to Tokyo, Amy suddenly remembered ________ her passport (護照), so she went back upstairs to get it.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "to take"
+        },
+        {
+          "key": "B",
+          "textMd": "taking"
+        },
+        {
+          "key": "C",
+          "textMd": "to taking"
+        },
+        {
+          "key": "D",
+          "textMd": "taken"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** remember＋**to V** 表「記得要去做」（動作尚未發生）；remember＋**V-ing** 表「記得曾做過」（動作已完成）。\n\n後句「she went back upstairs to get it」顯示護照還沒帶，Amy 才折返房間去拿，動作尚未發生 → 須用 remember＋to V，故選 (A)；(B) taking 表「記得已經帶過」，與後句折返拿護照的情形矛盾，為本題主要誤答陷阱；(C) to taking 誤加 -ing 於不定詞之後、(D) taken 為過去分詞，皆非 remember 的正確搭配型態。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-4",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:relative-clauses"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "My grandmother often talks about the years ________ she ran a small bookstore by the harbor and sold used novels to young sailors.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "which"
+        },
+        {
+          "key": "B",
+          "textMd": "where"
+        },
+        {
+          "key": "C",
+          "textMd": "when"
+        },
+        {
+          "key": "D",
+          "textMd": "what"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 判斷關係詞要看「子句內缺什麼」。空格後子句 *she ran a small bookstore by the harbor and sold used novels to young sailors* 中，主詞（she）、動詞（ran、sold）、受詞（bookstore、novels）俱全，**結構完整、不缺任何成分** → 須用關係副詞；又先行詞 *the years* 為「時間」→ 應選 **when**。\n\n故選 (C)；(B) where 的誘答點在於句中出現地點 bookstore、harbor，但關係副詞 where 的先行詞必須是「地點」，本句先行詞 the years 為時間，故不合；(A) which／that 屬關係代名詞，須子句缺主詞或受詞才可用，此處子句成分完整，不合；(D) what 不能引導形容詞子句（what 須自帶先行詞概念，如 the thing that...），故亦不合。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-5",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:sentence-types"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Dora is a member of the film club at her school. She stays in the editing room after class every day ________ she can finish her first short film before the school festival.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "even though"
+        },
+        {
+          "key": "B",
+          "textMd": "now that"
+        },
+        {
+          "key": "C",
+          "textMd": "so that"
+        },
+        {
+          "key": "D",
+          "textMd": "as soon as"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：**「放學後天天留在剪輯室練習」是為了達成「在園遊會前完成第一部短片」這個**目的** → 表目的的子句須用 so that（為了、以便）。\n\n故選 (C) so that；(A) even though（即使）表讓步，前後語意並無對立、(B) now that（既然）表原因，因果方向顛倒、(D) as soon as（一…就…）表時間先後，與句意不合，皆不選。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-6",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-verbs",
+      "topicTags": [
+        "english:grammar-verbs:agreement-and-pronouns"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Neither the head chef nor his two assistants ________ willing to work on New Year's Eve, so the restaurant had to close earlier than usual.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "was"
+        },
+        {
+          "key": "B",
+          "textMd": "were"
+        },
+        {
+          "key": "C",
+          "textMd": "is"
+        },
+        {
+          "key": "D",
+          "textMd": "are"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** neither...nor 連接兩個主詞時，動詞須與**最近的主詞**一致（就近原則）。\n\n本句空格前最近的主詞為 his two assistants（複數），且由後句 had to close 可知敘述過去之事，故選 (B) were。\n\n(A) was 誤與較遠的主詞 the head chef（單數）一致，忽略就近原則；(C) is、(D) are 為現在式，與句中過去情境不符。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-7",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-verbs",
+      "topicTags": [
+        "english:grammar-verbs:passive-and-modals"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Amy missed the early train to Hualien yesterday morning because she overslept（睡過頭）. She ________ to bed earlier the night before.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "must go"
+        },
+        {
+          "key": "B",
+          "textMd": "should go"
+        },
+        {
+          "key": "C",
+          "textMd": "must have gone"
+        },
+        {
+          "key": "D",
+          "textMd": "should have gone"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 對過去的推測句型看「時間」——should have＋pp 表「過去該做而未做」；must have＋pp 表「過去一定⋯⋯」。\n\n前句指出 Amy 因睡過頭而錯過早班車，可知她前一晚「沒有」早點就寢 → 過去該做而未做 → 應用 **should have gone**，故選 (D)。\n\n(A) must go（現在一定要去）與 (B) should go（現在應該去）為現在時間的推測或建議，與 yesterday、the night before 的過去時間不符；(C) must have gone to bed earlier 表「她前一晚一定早睡了」，與「睡過頭、誤車」的事實矛盾，皆不正確。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-8",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-verbs",
+      "topicTags": [
+        "english:grammar-verbs:tenses"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Last night, a fire broke out at a bakery in Taichung. By the time the firefighters arrived, the fire ________ most of the machines inside, so they could only stop it from spreading to the nearby stores.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "destroyed"
+        },
+        {
+          "key": "B",
+          "textMd": "has destroyed"
+        },
+        {
+          "key": "C",
+          "textMd": "had destroyed"
+        },
+        {
+          "key": "D",
+          "textMd": "was destroying"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：**「By the time＋過去式子句（arrived）」表示主要子句的動作發生在該過去時點**之前**且已完成，故主要子句須用**過去完成式 had＋pp**。\n\n本題「燒毀機器」發生在消防隊「抵達」**之前**，且後面子句 so they could only stop it from spreading 印證燒毀結果已完成，故選 (C) had destroyed。\n\n誤選分析：(A) 簡單過去式忽略了「by the time＋過去」所要求的主從句先後關係；(B) 現在完成式與 last night 的過去時間架構不符；(D) 過去進行式表「抵達當時正在燒」，但句意強調燒毀已完成，而非進行中。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-9",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-verbs",
+      "topicTags": [
+        "english:grammar-verbs:agreement-and-pronouns"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Just between you and ________, Mr. Chen is planning to quit his job and open a small coffee shop in Tainan next year.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I"
+        },
+        {
+          "key": "B",
+          "textMd": "me"
+        },
+        {
+          "key": "C",
+          "textMd": "mine"
+        },
+        {
+          "key": "D",
+          "textMd": "myself"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 介系詞（between、with、for 等）後面的代名詞必須用**受格**，「between you and me」為固定用法，意指「你知我知、別對外透露」。\n\n故選 (B)；(A) I 為主格，只能放在動詞前作主詞；(C) mine 為所有格代名詞，須獨立使用（如 This cup is mine.）；(D) myself 為反身代名詞，用於強調或回指主詞（如 enjoy oneself、by oneself），三者皆不可作介系詞的受詞。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch2026121301-10",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-verbs",
+      "topicTags": [
+        "english:grammar-verbs:passive-and-modals"
+      ],
+      "tcteLearningCodes": [
+        "english-1-4-1"
+      ],
+      "stemMd": "Ted was caught playing games on his phone during English class yesterday. As a punishment, he was made ________ the whole classroom after school.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "clean"
+        },
+        {
+          "key": "B",
+          "textMd": "cleaning"
+        },
+        {
+          "key": "C",
+          "textMd": "to clean"
+        },
+        {
+          "key": "D",
+          "textMd": "cleaned"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 使役動詞 make 在主動句中接原形動詞（make him clean），但改為被動語態時必須補上 to，即 be made **to + V**。\n\n題幹中 Ted「被要求」留下打掃教室，主詞 he 與 make 之間為被動關係 → was made **to clean**，故選 (C)。(A) clean 為主動句的原形動詞形式，誤用於被動語態是最常見的陷阱；(B) cleaning、(D) cleaned 皆非使役動詞被動結構的正確接法，不合語法。",
       "images": [],
       "isDeprecated": false,
       "revision": 1

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.13.1",
-  "generatedAt": "2026-12-13T03:09:47Z",
+  "bundleVersion": "2026.12.13.2",
+  "generatedAt": "2026-12-13T07:08:55Z",
   "minAppSchemaVersion": 7,
   "subjects": [
     {
@@ -32,7 +32,7 @@
         113,
         114
       ],
-      "questionCount": 254
+      "questionCount": 264
     },
     {
       "slug": "math-b",
@@ -1078,8 +1078,8 @@
       "source": "ai_generated",
       "subject": "english",
       "year": 900,
-      "sha256": "3b10953c9124f132c1dd2412d5f3ba2eb1ab5a8cabe9f806c43e8da0c0118fd5",
-      "bytes": 59014
+      "sha256": "5ed99a51169a02ffa2ecb7a41435fc1fc4ea68606e27887fbe11ba990308096c",
+      "bytes": 74456
     },
     "data/questions/math-b/110.json": {
       "kind": "questions",
@@ -1126,7 +1126,7 @@
     },
     "data/subjects.json": {
       "kind": "subjects",
-      "sha256": "843d188b6f510c08c79acc99625a5649d24c2ccdfa61bb1d90c1162536847046",
+      "sha256": "a2793bbc94233ad134df0dd08b8be09666dda803fce3c73788bf25333b31df9b",
       "bytes": 1547
     },
     "data/writing/chinese.json": {

@@ -12,6 +12,20 @@
 
 ---
 
+## [v2026.12.13.2] - 2026-12-13
+
+### Added
+
+- **英文第 4、5 章文法補強 AI 補充題（`batch-20261213-01`，QBANK-09 / G-11-4）**：依 `CoveragePlanner` 章節覆蓋缺口偵測，針對英文第 4 章（`english:grammar-verbs`）與第 5 章（`english:grammar-syntax`）定向產出單句文法補充單選題（`year = 900`、`source = "ai_generated"`），經 `StructuralGate`（R1–R4＋`anchorQuote` 原文接地）與雙趟選項洗牌盲解（`GLM-5.3-Flash` Pass 1 / Pass 2，`agreed == true`）嚴格驗證後，新增 **10 題** `passed` 補充題並增量合併進 `data/questions/english/ai-supplement.json`（完整保留既有 `batch-20261212-01` 之 25 題，英文 AI 補充題合計 **35 題**）：
+  - `english:grammar-verbs`（第 4 章，含全部 3 個知識點）：**5 題**（5/6 passed，1 flagged）
+  - `english:grammar-syntax`（第 5 章，含全部 3 個知識點）：**5 題**（5/6 passed，1 error）
+- **批次稽核與人工審題報告**：產出 `data/ai-batches/batch-20261213-01/{report.json,review.md}`（repo-only 目錄，排除於 `manifest.files` 之外），共處理 12 題目標、通過 10 題、攔截 1 題、逾時失敗 1 題、預去重淘汰 0 題，整批可疑率 **16.67%**（嚴格低於紅線 `25.0%`）；總用量 `41,554` input / `55,648` output tokens（`$0.1042 USD`）。
+
+### Notes
+
+- `bundleVersion` 2026.12.13.1 → **2026.12.13.2**；`minAppSchemaVersion` **維持 7**。
+- `build_manifest.py --sync-subjects` 同步更新 `data/subjects.json` 與 `manifest.json`（收錄 151 檔）：英文 `questionCount` 由 254 更新為 **264**（五科總計 **1,189 題**），且 `availableYears` 嚴格維持 `[110, 111, 112, 113, 114]`（不含 `900`）。
+
 ## [v2026.12.13.1] - 2026-12-13
 
 ### Added
