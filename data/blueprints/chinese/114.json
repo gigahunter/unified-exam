@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "id": "chinese-114",
+  "subject": "chinese",
+  "year": 114,
+  "curriculumEra": "108",
+  "paperSource": "past",
+  "title": "114 學年度統測 國文",
+  "durationMinutes": 100,
+  "totalPoints": 100,
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、選擇題",
+      "isSubjective": false,
+      "pointsPerItem": 2,
+      "slots": [
+        {
+          "slotKey": "q-1",
+          "displayNumber": "1",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-1",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-2",
+          "displayNumber": "2",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-2",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-3",
+          "displayNumber": "3",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-3",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-4",
+          "displayNumber": "4",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-4",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-5",
+          "displayNumber": "5",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-5",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-6",
+          "displayNumber": "6",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-6",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-7",
+          "displayNumber": "7",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-7",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-8",
+          "displayNumber": "8",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-8",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-9",
+          "displayNumber": "9",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-9",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-10",
+          "displayNumber": "10",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-10",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-11",
+          "displayNumber": "11",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-11-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g11"
+        },
+        {
+          "slotKey": "q-12",
+          "displayNumber": "12",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-12-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g11"
+        },
+        {
+          "slotKey": "q-13",
+          "displayNumber": "13",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-13-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g11"
+        },
+        {
+          "slotKey": "q-14",
+          "displayNumber": "14",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-14-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g11"
+        },
+        {
+          "slotKey": "q-15",
+          "displayNumber": "15",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-15-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g11"
+        },
+        {
+          "slotKey": "q-16",
+          "displayNumber": "16",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-16-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g16"
+        },
+        {
+          "slotKey": "q-17",
+          "displayNumber": "17",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-17-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g16"
+        },
+        {
+          "slotKey": "q-18",
+          "displayNumber": "18",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-18-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g16"
+        },
+        {
+          "slotKey": "q-19",
+          "displayNumber": "19",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-19-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g16"
+        },
+        {
+          "slotKey": "q-20",
+          "displayNumber": "20",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-20-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g20"
+        },
+        {
+          "slotKey": "q-21",
+          "displayNumber": "21",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-21-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g20"
+        },
+        {
+          "slotKey": "q-22",
+          "displayNumber": "22",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-22-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g20"
+        },
+        {
+          "slotKey": "q-23",
+          "displayNumber": "23",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-23-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g20"
+        },
+        {
+          "slotKey": "q-24",
+          "displayNumber": "24",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-24-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g24"
+        },
+        {
+          "slotKey": "q-25",
+          "displayNumber": "25",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-25-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g24"
+        },
+        {
+          "slotKey": "q-26",
+          "displayNumber": "26",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-26-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g24"
+        },
+        {
+          "slotKey": "q-27",
+          "displayNumber": "27",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-27-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g24"
+        },
+        {
+          "slotKey": "q-28",
+          "displayNumber": "28",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-28-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g28"
+        },
+        {
+          "slotKey": "q-29",
+          "displayNumber": "29",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-29-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g28"
+        },
+        {
+          "slotKey": "q-30",
+          "displayNumber": "30",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-30-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g28"
+        },
+        {
+          "slotKey": "q-31",
+          "displayNumber": "31",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-31-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g31"
+        },
+        {
+          "slotKey": "q-32",
+          "displayNumber": "32",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-32-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g31"
+        },
+        {
+          "slotKey": "q-33",
+          "displayNumber": "33",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-33-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g31"
+        },
+        {
+          "slotKey": "q-34",
+          "displayNumber": "34",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-34-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g31"
+        },
+        {
+          "slotKey": "q-35",
+          "displayNumber": "35",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-35-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g31"
+        },
+        {
+          "slotKey": "q-36",
+          "displayNumber": "36",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-36-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g36"
+        },
+        {
+          "slotKey": "q-37",
+          "displayNumber": "37",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-37-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g36"
+        },
+        {
+          "slotKey": "q-38",
+          "displayNumber": "38",
+          "questionType": "single_choice",
+          "questionId": "chinese-114-38-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "chinese-114-g36"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "二、寫作測驗",
+      "isSubjective": true,
+      "pointsPerItem": 24,
+      "subjectiveRubric": "writing_3dim_6band",
+      "slots": [
+        {
+          "slotKey": "writing-1",
+          "displayNumber": "39",
+          "questionType": "writing",
+          "questionId": "chinese-writing-114",
+          "questionRefTable": "qbank_writing_topics",
+          "points": 24,
+          "suggestedMinChars": 500,
+          "suggestedMaxChars": 800,
+          "maxChars": 2000
+        }
+      ]
+    }
+  ]
+}

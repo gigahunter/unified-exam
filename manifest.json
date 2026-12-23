@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.13.3",
-  "generatedAt": "2026-12-13T12:50:54Z",
-  "minAppSchemaVersion": 7,
+  "bundleVersion": "2026.12.23.1",
+  "generatedAt": "2026-12-23T00:23:57Z",
+  "minAppSchemaVersion": 8,
   "subjects": [
     {
       "slug": "chinese",
@@ -879,6 +879,181 @@
       "sha256": "defb70ac2ff6073fb233df5d607ed00d28ab4568a810a1f996759f47f4228529",
       "bytes": 7538
     },
+    "data/blueprints/ba-prof-1/110.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-1",
+      "year": 110,
+      "sha256": "30194675e1ab4629c85fc83b68e68d071a0f74af5ee909ccfc2bfde59220e1c5",
+      "bytes": 12594
+    },
+    "data/blueprints/ba-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-1",
+      "year": 111,
+      "sha256": "44dd0b26516d49f5a49dbf6fd4fc0996cdce016f7216dc95bc57c42ff8a0c7b6",
+      "bytes": 12826
+    },
+    "data/blueprints/ba-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-1",
+      "year": 112,
+      "sha256": "3c3c6a52ebb879f16465f6c65c844e83d82346efe8cc6d52018192917203f13d",
+      "bytes": 12826
+    },
+    "data/blueprints/ba-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-1",
+      "year": 113,
+      "sha256": "d761be286920b2eff3a3c2000b0e15e1de2e4636049fdf7e437abd149b155b9f",
+      "bytes": 13276
+    },
+    "data/blueprints/ba-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-1",
+      "year": 114,
+      "sha256": "bfd3a266e5ce7cff577f4b1e831f8b5677c0409a5362746248b8530db27ec700",
+      "bytes": 13096
+    },
+    "data/blueprints/ba-prof-2/110.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-2",
+      "year": 110,
+      "sha256": "48c37e25d7db633c93ec4a4199386ce2261fdbcc347dfee1e6e51faf6b7de582",
+      "bytes": 12675
+    },
+    "data/blueprints/ba-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-2",
+      "year": 111,
+      "sha256": "e56a2b9b90781ffd649a72f47a6c99bcd63c64e72dbb98168eb919b6babe106e",
+      "bytes": 12601
+    },
+    "data/blueprints/ba-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-2",
+      "year": 112,
+      "sha256": "0123de050aefa00dc3b0d7151f2b29068cb3640b3aaa4ada2c966b775d3e6fe3",
+      "bytes": 12601
+    },
+    "data/blueprints/ba-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-2",
+      "year": 113,
+      "sha256": "0ea4b508391019adbbd21d26f0f88d0e516b3fa7fd3018603f2479a28eafa875",
+      "bytes": 12511
+    },
+    "data/blueprints/ba-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "ba-prof-2",
+      "year": 114,
+      "sha256": "f86374c3cb9b06af741cd6b7344fcebef24e93eef68ed167531c9df4fbe3d8e1",
+      "bytes": 12511
+    },
+    "data/blueprints/chinese/110.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 110,
+      "sha256": "eadb3097627f2079ae6c2297e51daacd60fa6b44fb24829a8b2dcf942ca94235",
+      "bytes": 11199
+    },
+    "data/blueprints/chinese/111.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "897de8514fc1a82c1ea109cd6f19985a00225529d0d52eb75828cceab1c0268e",
+      "bytes": 11200
+    },
+    "data/blueprints/chinese/112.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "ea4ae1ca63029a71bd8075b8682d110534d108565d62f5ffd859f413fe32bc5c",
+      "bytes": 11200
+    },
+    "data/blueprints/chinese/113.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "7818ac682c4d04e3d6aaf2e5218e51a2f2fa5d9be02ff128a1330680c287b365",
+      "bytes": 11200
+    },
+    "data/blueprints/chinese/114.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "1f3769ff94ae2b05ca6cae584af84d7c7f51804572693b248f24dd425037aa9b",
+      "bytes": 11200
+    },
+    "data/blueprints/english/110.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 110,
+      "sha256": "48d697353736f375c27438b22971525030a61b4a1ed6ec6af3a54126da772fac",
+      "bytes": 12213
+    },
+    "data/blueprints/english/111.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 111,
+      "sha256": "6cee004e87ba2c66f9afdc1bc1e1450a47ee61a02c41ad162399830c38a43c28",
+      "bytes": 13399
+    },
+    "data/blueprints/english/112.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 112,
+      "sha256": "41653c4a4a668f33120694d590540a2f6c20873e54f9f55eab889fb8467e1684",
+      "bytes": 13399
+    },
+    "data/blueprints/english/113.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 113,
+      "sha256": "2c470b4d977ba2ca35775d8898ce40ec77d7659a39ded2d913e0968965bc4ade",
+      "bytes": 13399
+    },
+    "data/blueprints/english/114.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 114,
+      "sha256": "6524508844c5def95749d62c3b858592cdf8830564112b5112d071a725e68555",
+      "bytes": 13399
+    },
+    "data/blueprints/math-b/110.json": {
+      "kind": "blueprint",
+      "subject": "math-b",
+      "year": 110,
+      "sha256": "2fb59a9fbc5a1284e8f3ae2bb55a7673fe2242c08d833b94915c7db06128da5c",
+      "bytes": 6310
+    },
+    "data/blueprints/math-b/111.json": {
+      "kind": "blueprint",
+      "subject": "math-b",
+      "year": 111,
+      "sha256": "3bb4873014006959eadfe3c7bc2b40cadf00af77f9380ba66c818bf59d11d8ee",
+      "bytes": 6311
+    },
+    "data/blueprints/math-b/112.json": {
+      "kind": "blueprint",
+      "subject": "math-b",
+      "year": 112,
+      "sha256": "7db437a4ba5fb10012103a008e2c633c3507a4a9507bd2da2860b98d7374a38a",
+      "bytes": 6311
+    },
+    "data/blueprints/math-b/113.json": {
+      "kind": "blueprint",
+      "subject": "math-b",
+      "year": 113,
+      "sha256": "af6ad7d9ab46c70d02c5368db2a71d214ecc9d5c24083ae815435f07c26d95f4",
+      "bytes": 6311
+    },
+    "data/blueprints/math-b/114.json": {
+      "kind": "blueprint",
+      "subject": "math-b",
+      "year": 114,
+      "sha256": "0279686bbdbc6a5c4875dbc5860a4277302a4e50eb7a1cd2ca3e808bb82b6d71",
+      "bytes": 6311
+    },
     "data/curriculum/ba-prof-1.json": {
       "kind": "curriculum",
       "subject": "ba-prof-1",
@@ -1049,8 +1224,8 @@
       "kind": "questions",
       "subject": "english",
       "year": 111,
-      "sha256": "9a6d7ce5dc94fc034a3d7d5084bf0e469771ce8883e5b8900963283a3bf520ad",
-      "bytes": 73691
+      "sha256": "81c7aa125a38faf23503e080c0b56bcf056de46999219cfdff23aacac0326460",
+      "bytes": 74065
     },
     "data/questions/english/112.json": {
       "kind": "questions",

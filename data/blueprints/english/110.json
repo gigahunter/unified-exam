@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "english-110",
+  "subject": "english",
+  "year": 110,
+  "curriculumEra": "99",
+  "paperSource": "past",
+  "title": "110 學年度統測 英文",
+  "durationMinutes": 100,
+  "totalPoints": 100,
+  "sections": [
+    {
+      "id": "sec-vocab",
+      "title": "一、選擇題：字彙題",
+      "isSubjective": false,
+      "pointsPerItem": 2,
+      "slots": [
+        {
+          "slotKey": "q-1",
+          "displayNumber": "1",
+          "questionType": "single_choice",
+          "questionId": "english-110-1",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-2",
+          "displayNumber": "2",
+          "questionType": "single_choice",
+          "questionId": "english-110-2",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-3",
+          "displayNumber": "3",
+          "questionType": "single_choice",
+          "questionId": "english-110-3",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-4",
+          "displayNumber": "4",
+          "questionType": "single_choice",
+          "questionId": "english-110-4",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-5",
+          "displayNumber": "5",
+          "questionType": "single_choice",
+          "questionId": "english-110-5",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-6",
+          "displayNumber": "6",
+          "questionType": "single_choice",
+          "questionId": "english-110-6",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-7",
+          "displayNumber": "7",
+          "questionType": "single_choice",
+          "questionId": "english-110-7",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-8",
+          "displayNumber": "8",
+          "questionType": "single_choice",
+          "questionId": "english-110-8",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-9",
+          "displayNumber": "9",
+          "questionType": "single_choice",
+          "questionId": "english-110-9",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-10",
+          "displayNumber": "10",
+          "questionType": "single_choice",
+          "questionId": "english-110-10",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-11",
+          "displayNumber": "11",
+          "questionType": "single_choice",
+          "questionId": "english-110-11",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "sec-conv",
+      "title": "一、選擇題：對話題",
+      "isSubjective": false,
+      "pointsPerItem": 2,
+      "slots": [
+        {
+          "slotKey": "q-12",
+          "displayNumber": "12",
+          "questionType": "single_choice",
+          "questionId": "english-110-12",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-13",
+          "displayNumber": "13",
+          "questionType": "single_choice",
+          "questionId": "english-110-13",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-14",
+          "displayNumber": "14",
+          "questionType": "single_choice",
+          "questionId": "english-110-14",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-15",
+          "displayNumber": "15",
+          "questionType": "single_choice",
+          "questionId": "english-110-15",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-16",
+          "displayNumber": "16",
+          "questionType": "single_choice",
+          "questionId": "english-110-16",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-17",
+          "displayNumber": "17",
+          "questionType": "single_choice",
+          "questionId": "english-110-17",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-18",
+          "displayNumber": "18",
+          "questionType": "single_choice",
+          "questionId": "english-110-18",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-19",
+          "displayNumber": "19",
+          "questionType": "single_choice",
+          "questionId": "english-110-19",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-20",
+          "displayNumber": "20",
+          "questionType": "single_choice",
+          "questionId": "english-110-20",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-21",
+          "displayNumber": "21",
+          "questionType": "single_choice",
+          "questionId": "english-110-21",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "sec-cloze",
+      "title": "一、選擇題：綜合測驗",
+      "isSubjective": false,
+      "pointsPerItem": 2,
+      "slots": [
+        {
+          "slotKey": "q-22",
+          "displayNumber": "22",
+          "questionType": "single_choice",
+          "questionId": "english-110-22",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-23",
+          "displayNumber": "23",
+          "questionType": "single_choice",
+          "questionId": "english-110-23",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-24",
+          "displayNumber": "24",
+          "questionType": "single_choice",
+          "questionId": "english-110-24",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-25",
+          "displayNumber": "25",
+          "questionType": "single_choice",
+          "questionId": "english-110-25",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-26",
+          "displayNumber": "26",
+          "questionType": "single_choice",
+          "questionId": "english-110-26",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-27",
+          "displayNumber": "27",
+          "questionType": "single_choice",
+          "questionId": "english-110-27",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-28",
+          "displayNumber": "28",
+          "questionType": "single_choice",
+          "questionId": "english-110-28",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-29",
+          "displayNumber": "29",
+          "questionType": "single_choice",
+          "questionId": "english-110-29",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-30",
+          "displayNumber": "30",
+          "questionType": "single_choice",
+          "questionId": "english-110-30",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-31",
+          "displayNumber": "31",
+          "questionType": "single_choice",
+          "questionId": "english-110-31",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "sec-reading",
+      "title": "一、選擇題：閱讀測驗",
+      "isSubjective": false,
+      "pointsPerItem": 2,
+      "slots": [
+        {
+          "slotKey": "q-32",
+          "displayNumber": "32",
+          "questionType": "single_choice",
+          "questionId": "english-110-32",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-33",
+          "displayNumber": "33",
+          "questionType": "single_choice",
+          "questionId": "english-110-33",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-34",
+          "displayNumber": "34",
+          "questionType": "single_choice",
+          "questionId": "english-110-34",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-35",
+          "displayNumber": "35",
+          "questionType": "single_choice",
+          "questionId": "english-110-35",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-36",
+          "displayNumber": "36",
+          "questionType": "single_choice",
+          "questionId": "english-110-36",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-37",
+          "displayNumber": "37",
+          "questionType": "single_choice",
+          "questionId": "english-110-37",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-38",
+          "displayNumber": "38",
+          "questionType": "single_choice",
+          "questionId": "english-110-38",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-39",
+          "displayNumber": "39",
+          "questionType": "single_choice",
+          "questionId": "english-110-39",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-40",
+          "displayNumber": "40",
+          "questionType": "single_choice",
+          "questionId": "english-110-40",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        },
+        {
+          "slotKey": "q-41",
+          "displayNumber": "41",
+          "questionType": "single_choice",
+          "questionId": "english-110-41",
+          "questionRefTable": "qbank_questions",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "sec-nc1",
+      "title": "二、非選擇題：Ⅰ. 填充",
+      "isSubjective": false,
+      "pointsPerItem": 3,
+      "slots": [
+        {
+          "slotKey": "nc1-1",
+          "displayNumber": "42",
+          "questionType": "fill_blank",
+          "questionId": "english-110-nc1-1",
+          "questionRefTable": "qbank_questions",
+          "points": 3
+        },
+        {
+          "slotKey": "nc1-2",
+          "displayNumber": "43",
+          "questionType": "fill_blank",
+          "questionId": "english-110-nc1-2",
+          "questionRefTable": "qbank_questions",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "sec-nc2",
+      "title": "二、非選擇題：Ⅱ. 句子重組",
+      "isSubjective": false,
+      "pointsPerItem": 6,
+      "slots": [
+        {
+          "slotKey": "nc2-1",
+          "displayNumber": "44",
+          "questionType": "reorder",
+          "questionId": "english-110-nc2-1",
+          "questionRefTable": "qbank_questions",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "sec-nc3",
+      "title": "二、非選擇題：Ⅲ. 中譯英",
+      "isSubjective": true,
+      "pointsPerItem": 6,
+      "subjectiveRubric": "binary_self_or_ai",
+      "slots": [
+        {
+          "slotKey": "nc3-1",
+          "displayNumber": "45",
+          "questionType": "translate",
+          "questionId": "english-110-nc3-1",
+          "questionRefTable": "qbank_questions",
+          "points": 6,
+          "maxChars": 200
+        }
+      ]
+    }
+  ]
+}

@@ -53,6 +53,16 @@ EXTERNAL_IMAGE_LINK_RE = re.compile(
     r"!\[[^\]]*\]\(\s*https?://|<img\b[^>]*src\s*=\s*['\"]?https?://",
     re.IGNORECASE,
 )
+BLUEPRINT_FILE_RE = re.compile(r"^data/blueprints/([a-z0-9\-]+)/(\d{3})\.json$")
+BLUEPRINT_QUESTION_TYPES = {
+    "single_choice",
+    "multiple_choice",
+    "fill_blank",
+    "reorder",
+    "translate",
+    "writing",
+}
+WRITING_ESSAY_HARD_MAX_CHARS = 2000
 
 
 def load_json(path: Path) -> Any:
@@ -174,6 +184,15 @@ def validate_manifest_and_files(
         if kind != "image" and not rel_path.endswith(".json"):
             errors.append(f"[manifest.files[{rel_path}]] {kind} 類型必須為 .json")
 
+        if kind == "blueprint":
+            if not BLUEPRINT_FILE_RE.match(rel_path):
+                errors.append(
+                    f"[manifest.files[{rel_path}]] blueprint 路徑必須符合 data/blueprints/{{subject}}/{{year}}.json"
+                )
+            if not entry.get("subject") or not isinstance(entry.get("year"), int):
+                errors.append(
+                    f"[manifest.files[{rel_path}]] blueprint 項目必須包含 subject 與整數 year"
+                )
         disk_path = (repo_root / rel_path).resolve()
         if repo_root.resolve() not in disk_path.parents or not disk_path.is_file():
             errors.append(f"[manifest.files[{rel_path}]] 宣告檔案不存在於磁碟")
@@ -938,6 +957,153 @@ def validate_answer_keys(
             )
 
 
+def validate_blueprints(
+    repo_root: Path,
+    known_subjects: set[str],
+    questions_by_path: dict[str, dict[str, Any]],
+    errors: list[str],
+) -> None:
+    bp_root = repo_root / "data" / "blueprints"
+    if not bp_root.exists():
+        return
+
+    question_ids_by_sy: dict[tuple[str, int], set[str]] = {}
+    for qdoc in questions_by_path.values():
+        if qdoc.get("source") == "ai_generated":
+            continue
+        subj = qdoc.get("subject")
+        yr = qdoc.get("year")
+        if isinstance(subj, str) and isinstance(yr, int):
+            qids = question_ids_by_sy.setdefault((subj, yr), set())
+            for q in qdoc.get("questions", []):
+                if not q.get("isDeprecated", False) and q.get("id"):
+                    qids.add(q["id"])
+
+    writing_ids_by_subject: dict[str, set[str]] = {}
+    for wdoc in load_writing_docs(repo_root).values():
+        subj = wdoc.get("subject")
+        if isinstance(subj, str):
+            tids = writing_ids_by_subject.setdefault(subj, set())
+            for t in wdoc.get("topics", []):
+                if t.get("id"):
+                    tids.add(t["id"])
+
+    seen_sy: dict[tuple[str, int], str] = {}
+    for path in sorted(bp_root.rglob("*.json")):
+        rel = path.relative_to(repo_root).as_posix()
+        m = BLUEPRINT_FILE_RE.match(rel)
+        if not m:
+            errors.append(f"[{rel}] 藍圖路徑必須符合 data/blueprints/{{subject}}/{{year}}.json")
+            continue
+        path_subject = m.group(1)
+        path_year = int(m.group(2))
+        doc = load_json(path)
+        if not isinstance(doc, dict):
+            errors.append(f"[{rel}] 藍圖根節點必須為 JSON 物件")
+            continue
+        if doc.get("schemaVersion") != 1:
+            errors.append(f"[{rel}] 不支援的 schemaVersion：{doc.get('schemaVersion')}")
+        subject = doc.get("subject")
+        year = doc.get("year")
+        if not isinstance(subject, str) or not SUBJECT_SLUG_RE.match(subject):
+            errors.append(f"[{rel}] 缺少合法 subject：{subject}")
+        elif subject != path_subject:
+            errors.append(f"[{rel}] subject ({subject}) 與路徑 ({path_subject}) 不符")
+        elif known_subjects and subject not in known_subjects:
+            errors.append(f"[{rel}] 科目 {subject} 未登錄於 data/subjects.json")
+        if not isinstance(year, int) or isinstance(year, bool) or year < 100 or year > 999:
+            errors.append(f"[{rel}] 缺少合法整數 year：{year}")
+        elif year != path_year:
+            errors.append(f"[{rel}] year ({year}) 與路徑 ({path_year}) 不符")
+
+        if isinstance(subject, str) and isinstance(year, int) and not isinstance(year, bool):
+            sy = (subject, year)
+            if sy in seen_sy:
+                errors.append(f"[{rel}] 重複藍圖 (subject, year) {sy}（已存在於 {seen_sy[sy]}）")
+            else:
+                seen_sy[sy] = rel
+
+        for req_str in ("id", "title"):
+            val = doc.get(req_str)
+            if not isinstance(val, str) or not val.strip():
+                errors.append(f"[{rel}] 缺少非空欄位 {req_str}")
+        duration = doc.get("durationMinutes")
+        if not isinstance(duration, int) or isinstance(duration, bool) or duration <= 0:
+            errors.append(f"[{rel}] durationMinutes 必須為正整數：{duration}")
+        total_points = doc.get("totalPoints")
+        if not isinstance(total_points, (int, float)) or isinstance(total_points, bool) or total_points <= 0:
+            errors.append(f"[{rel}] totalPoints 必須為正數：{total_points}")
+            total_points = None
+
+        sections = doc.get("sections")
+        if not isinstance(sections, list) or len(sections) == 0:
+            errors.append(f"[{rel}] sections 不可為空")
+            continue
+
+        seen_slot_keys: set[str] = set()
+        points_sum = 0.0
+        for sec_idx, sec in enumerate(sections):
+            sec_ctx = f"{rel}#sections[{sec_idx}]"
+            if not isinstance(sec, dict):
+                errors.append(f"[{sec_ctx}] section 必須為物件")
+                continue
+            slots = sec.get("slots")
+            if not isinstance(slots, list) or len(slots) == 0:
+                errors.append(f"[{sec_ctx}] slots 不可為空")
+                continue
+            for slot_idx, slot in enumerate(slots):
+                slot_ctx = f"{sec_ctx}.slots[{slot_idx}]"
+                if not isinstance(slot, dict):
+                    errors.append(f"[{slot_ctx}] slot 必須為物件")
+                    continue
+                slot_key = slot.get("slotKey")
+                if not isinstance(slot_key, str) or not slot_key.strip():
+                    errors.append(f"[{slot_ctx}] 缺少非空 slotKey")
+                elif slot_key in seen_slot_keys:
+                    errors.append(f"[{slot_ctx}] slotKey 重複：{slot_key}")
+                else:
+                    seen_slot_keys.add(slot_key)
+                q_type = slot.get("questionType")
+                if q_type not in BLUEPRINT_QUESTION_TYPES:
+                    errors.append(f"[{slot_ctx}] 未知 questionType：{q_type}")
+                pts = slot.get("points")
+                if not isinstance(pts, (int, float)) or isinstance(pts, bool) or pts < 0:
+                    errors.append(f"[{slot_ctx}] points 必須為非負數：{pts}")
+                else:
+                    points_sum += float(pts)
+                q_id = slot.get("questionId")
+                ref_table = slot.get("questionRefTable", "qbank_questions")
+                if not isinstance(q_id, str) or not q_id.strip():
+                    errors.append(f"[{slot_ctx}] 缺少非空 questionId")
+                elif isinstance(subject, str) and isinstance(year, int):
+                    if ref_table == "qbank_writing_topics":
+                        valid_ids = writing_ids_by_subject.get(subject, set())
+                        if q_id not in valid_ids:
+                            errors.append(f"[{slot_ctx}] questionId {q_id} 不存在於 data/writing/{subject}.json")
+                    elif ref_table == "qbank_questions":
+                        valid_ids = question_ids_by_sy.get((subject, year), set())
+                        if q_id not in valid_ids:
+                            errors.append(f"[{slot_ctx}] questionId {q_id} 不存在於 data/questions/{subject}/{year}.json")
+                    else:
+                        errors.append(f"[{slot_ctx}] 不支援的 questionRefTable：{ref_table}")
+                if q_type == "writing":
+                    max_chars = slot.get("maxChars")
+                    if (
+                        not isinstance(max_chars, int)
+                        or isinstance(max_chars, bool)
+                        or max_chars <= 0
+                        or max_chars > WRITING_ESSAY_HARD_MAX_CHARS
+                    ):
+                        errors.append(
+                            f"[{slot_ctx}] writing slot maxChars 必須為 1..{WRITING_ESSAY_HARD_MAX_CHARS}：{max_chars}"
+                        )
+
+        if total_points is not None and abs(points_sum - float(total_points)) > 1e-6:
+            errors.append(
+                f"[{rel}] slot 配分總和 ({points_sum}) 與 totalPoints ({total_points}) 不符"
+            )
+
+
 def validate_ai_batches(
     repo_root: Path,
     questions_by_path: dict[str, dict[str, Any]],
@@ -1315,6 +1481,7 @@ def run_validation_with_context(
     # 寫作題庫（QBANK-10）：schema／provenance／kind／tcteCodes（Gate1 擴及
     # writing，D-34）／exemplars 版權聲明（T-10-12）——掛在 Gate3 之後。
     validate_writing_topics(root, writing_schema, codes_by_subject, errors)
+    validate_blueprints(root, known_subjects, questions_by_path, errors)
     validate_ai_batches(root, questions_by_path, errors)
     return {
         "errors": errors,

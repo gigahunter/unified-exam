@@ -2109,24 +2109,24 @@
         "english-1-3-3",
         "english-1-4-1"
       ],
-      "stemMd": "work on / to see that / It is good / solving pollution problems / more people",
+      "stemMd": "are conducting research / fatal diseases / to stop / Many scientists / the spread of",
       "options": [],
       "payload": {
         "segments": [
-          "work on",
-          "to see that",
-          "It is good",
-          "solving pollution problems",
-          "more people"
+          "are conducting research",
+          "fatal diseases",
+          "to stop",
+          "Many scientists",
+          "the spread of"
         ],
-        "referenceAnswer": "It is good to see that more people work on solving pollution problems."
+        "referenceAnswer": "Many scientists are conducting research to stop the spread of fatal diseases."
       },
-      "answer": "It is good to see that more people work on solving pollution problems.",
-      "explanationMd": "**解題：** 五段提示詞依五大句型排序：虛主語句型 It is good to see that…（很高興看到……）＋ that 子句（more people work on solving pollution problems，更多人投入解決污染問題）。\n\n完整句：It is good to see that more people work on solving pollution problems.（句尾加句號）。\n\n111 學年度無官方學習指引，參考答案由 executor 草擬，待人審抽查核對。",
+      "answer": "Many scientists are conducting research to stop the spread of fatal diseases.",
+      "explanationMd": "**解題：** 依主詞＋進行式動詞＋目的不定詞結構重組：\n\n- 主詞：Many scientists（許多科學家）\n- 動詞＋受詞：are conducting research（正在進行研究）\n- 目的不定詞片語：to stop（以阻止）＋ the spread of（……的擴散）＋ fatal diseases（致命疾病）\n\n完整句：Many scientists are conducting research to stop the spread of fatal diseases.（句尾加句號）。\n\n111 學年度無官方學習指引，參考答案依官方試題本 PDF（111-4y-00-e.pdf 第 9 頁）重組草擬。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "勘誤：修正原本誤植之 113 學年度重組題內容（It is good to see that...），依 111 學年度官方試題本 PDF 第 9 頁還原為 Many scientists are conducting research to stop the spread of fatal diseases。"
     },
     {
       "id": "english-111-nc3-1",

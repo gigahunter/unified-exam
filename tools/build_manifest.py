@@ -14,6 +14,7 @@ CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
 QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
 AI_QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/ai-[a-z0-9\-]+\.json$")
 WRITING_FILE_RE = re.compile(r"^data/writing/([a-z0-9\-]+)\.json$")
+BLUEPRINT_FILE_RE = re.compile(r"^data/blueprints/([a-z0-9\-]+)/(\d{3})\.json$")
 ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\-_]+\.webp$")
 
 # repo-only 資產目錄：不進 App manifest（D-07/D-11/D-37/D-20；Pitfall 1）。
@@ -60,6 +61,14 @@ def classify_file(rel_path: str) -> dict[str, Any]:
     if m_writing:
         return {"kind": "writing", "subject": m_writing.group(1)}
 
+    m_bp = BLUEPRINT_FILE_RE.match(rel_path)
+    if m_bp:
+        return {
+            "kind": "blueprint",
+            "subject": m_bp.group(1),
+            "year": int(m_bp.group(2)),
+        }
+
     m_img = ASSET_IMAGE_FILE_RE.match(rel_path)
     if m_img:
         return {
@@ -75,7 +84,7 @@ def build_manifest(
     repo_root: Path,
     *,
     bundle_version: str,
-    min_app_schema_version: int = 2,
+    min_app_schema_version: int = 8,
     generated_at: str | None = None,
 ) -> dict[str, Any]:
     root = repo_root.resolve()
@@ -178,8 +187,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--min-app-schema-version",
         type=int,
-        default=2,
-        help="最低需求 App Drift schemaVersion（預設 2）",
+        default=8,
+        help="最低需求 App Drift schemaVersion（預設 8）",
     )
     parser.add_argument(
         "--out",
