@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-c",
+  "generation": "108",
+  "appliesToYears": [
+    111,
+    112,
+    113,
+    114
+  ],
+  "provenance": {
+    "sourceUrl": "https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf",
+    "retrievedAt": "2026-12-24"
+  },
+  "chapters": [
+    {
+      "id": "math-c:coordinates-and-functions",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "坐標系與函數圖形",
+      "sortOrder": 1,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「坐標系與函數圖形」，涵蓋：實數、絕對值、平面坐標系、函數及其圖形。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:coordinates-and-functions:kp-1",
+          "chapterId": "math-c:coordinates-and-functions",
+          "subject": "math-c",
+          "title": "實數",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-1-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-1-1）：** 實數。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:coordinates-and-functions:kp-2",
+          "chapterId": "math-c:coordinates-and-functions",
+          "subject": "math-c",
+          "title": "絕對值",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-1-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-1-2）：** 絕對值。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:coordinates-and-functions:kp-3",
+          "chapterId": "math-c:coordinates-and-functions",
+          "subject": "math-c",
+          "title": "平面坐標系",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-1-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-1-3）：** 平面坐標系。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:coordinates-and-functions:kp-4",
+          "chapterId": "math-c:coordinates-and-functions",
+          "subject": "math-c",
+          "title": "函數及其圖形",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-1-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-1-4）：** 函數及其圖形。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:trig",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "三角函數",
+      "sortOrder": 2,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「三角函數」，涵蓋：有向角及其度量、銳角的三角函數、三角函數的基本性質、任意角的三角函數、三角函數的圖形與週期、正弦與餘弦定理。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:trig:kp-1",
+          "chapterId": "math-c:trig",
+          "subject": "math-c",
+          "title": "有向角及其度量",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-2-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-2-1）：** 有向角及其度量。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 二、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig:kp-2",
+          "chapterId": "math-c:trig",
+          "subject": "math-c",
+          "title": "銳角的三角函數",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-2-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-2-2）：** 銳角的三角函數。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 二、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig:kp-3",
+          "chapterId": "math-c:trig",
+          "subject": "math-c",
+          "title": "三角函數的基本性質",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-2-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-2-3）：** 三角函數的基本性質。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 二、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig:kp-4",
+          "chapterId": "math-c:trig",
+          "subject": "math-c",
+          "title": "任意角的三角函數",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-2-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-2-4）：** 任意角的三角函數。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 二、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig:kp-5",
+          "chapterId": "math-c:trig",
+          "subject": "math-c",
+          "title": "三角函數的圖形與週期",
+          "sortOrder": 5,
+          "tcteCodes": [
+            "math-c-2-5"
+          ],
+          "contentMd": "**官方學習重點（math-c-2-5）：** 三角函數的圖形與週期。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 二、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig:kp-6",
+          "chapterId": "math-c:trig",
+          "subject": "math-c",
+          "title": "正弦與餘弦定理",
+          "sortOrder": 6,
+          "tcteCodes": [
+            "math-c-2-6"
+          ],
+          "contentMd": "**官方學習重點（math-c-2-6）：** 正弦與餘弦定理。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 二、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:plane-vectors",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "平面向量",
+      "sortOrder": 3,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「平面向量」，涵蓋：向量及其基本運算、向量的內積、內積的應用。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:plane-vectors:kp-1",
+          "chapterId": "math-c:plane-vectors",
+          "subject": "math-c",
+          "title": "向量及其基本運算",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-3-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-3-1）：** 向量及其基本運算。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 三、平面向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:plane-vectors:kp-2",
+          "chapterId": "math-c:plane-vectors",
+          "subject": "math-c",
+          "title": "向量的內積",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-3-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-3-2）：** 向量的內積。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 三、平面向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:plane-vectors:kp-3",
+          "chapterId": "math-c:plane-vectors",
+          "subject": "math-c",
+          "title": "內積的應用",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-3-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-3-3）：** 內積的應用。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 三、平面向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:polynomials",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "式的運算",
+      "sortOrder": 4,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「式的運算」，涵蓋：多項式的四則運算、餘式與因式定理、多項式方程式、分式與根式的運算。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:polynomials:kp-1",
+          "chapterId": "math-c:polynomials",
+          "subject": "math-c",
+          "title": "多項式的四則運算",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-4-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-4-1）：** 多項式的四則運算。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 四、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:polynomials:kp-2",
+          "chapterId": "math-c:polynomials",
+          "subject": "math-c",
+          "title": "餘式與因式定理",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-4-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-4-2）：** 餘式與因式定理。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 四、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:polynomials:kp-3",
+          "chapterId": "math-c:polynomials",
+          "subject": "math-c",
+          "title": "多項式方程式",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-4-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-4-3）：** 多項式方程式。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 四、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:polynomials:kp-4",
+          "chapterId": "math-c:polynomials",
+          "subject": "math-c",
+          "title": "分式與根式的運算",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-4-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-4-4）：** 分式與根式的運算。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 四、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:lines-and-circles",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "直線與圓",
+      "sortOrder": 5,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「直線與圓」，涵蓋：直線方程式、圓方程式、圓與直線的關係。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:lines-and-circles:kp-1",
+          "chapterId": "math-c:lines-and-circles",
+          "subject": "math-c",
+          "title": "直線方程式",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-5-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-5-1）：** 直線方程式。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 五、直線與圓\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:lines-and-circles:kp-2",
+          "chapterId": "math-c:lines-and-circles",
+          "subject": "math-c",
+          "title": "圓方程式",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-5-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-5-2）：** 圓方程式。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 五、直線與圓\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:lines-and-circles:kp-3",
+          "chapterId": "math-c:lines-and-circles",
+          "subject": "math-c",
+          "title": "圓與直線的關係",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-5-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-5-3）：** 圓與直線的關係。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 五、直線與圓\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:sequences-and-series",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "數列與級數",
+      "sortOrder": 6,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「數列與級數」，涵蓋：等差數列與等差級數、等比數列與等比級數。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:sequences-and-series:kp-1",
+          "chapterId": "math-c:sequences-and-series",
+          "subject": "math-c",
+          "title": "等差數列與等差級數",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-6-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-6-1）：** 等差數列與等差級數。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 六、數列與級數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:sequences-and-series:kp-2",
+          "chapterId": "math-c:sequences-and-series",
+          "subject": "math-c",
+          "title": "等比數列與等比級數",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-6-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-6-2）：** 等比數列與等比級數。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 六、數列與級數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:combinatorics",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "排列組合",
+      "sortOrder": 7,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「排列組合」，涵蓋：排列、組合。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:combinatorics:kp-1",
+          "chapterId": "math-c:combinatorics",
+          "subject": "math-c",
+          "title": "排列",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-7-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-7-1）：** 排列。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 七、排列組合\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:combinatorics:kp-2",
+          "chapterId": "math-c:combinatorics",
+          "subject": "math-c",
+          "title": "組合",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-7-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-7-2）：** 組合。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 七、排列組合\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:trig-applications",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "三角函數的應用",
+      "sortOrder": 8,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「三角函數的應用」，涵蓋：和差角公式、複數平面、極式的應用。) 考、三角測量。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:trig-applications:kp-1",
+          "chapterId": "math-c:trig-applications",
+          "subject": "math-c",
+          "title": "和差角公式",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-8-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-8-1）：** 和差角公式。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 八、三角函數的應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig-applications:kp-2",
+          "chapterId": "math-c:trig-applications",
+          "subject": "math-c",
+          "title": "複數平面",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-8-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-8-2）：** 複數平面。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 八、三角函數的應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig-applications:kp-3",
+          "chapterId": "math-c:trig-applications",
+          "subject": "math-c",
+          "title": "極式的應用。) 考",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-8-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-8-3）：** 極式的應用。) 考\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 八、三角函數的應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:trig-applications:kp-4",
+          "chapterId": "math-c:trig-applications",
+          "subject": "math-c",
+          "title": "三角測量",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-8-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-8-4）：** 三角測量。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 八、三角函數的應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:exponentials-and-logarithms",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "指數與對數",
+      "sortOrder": 9,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「指數與對數」，涵蓋：指數函數及其圖形、對數函數及其圖形、常用對數及其應用。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:exponentials-and-logarithms:kp-1",
+          "chapterId": "math-c:exponentials-and-logarithms",
+          "subject": "math-c",
+          "title": "指數函數及其圖形",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-9-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-9-1）：** 指數函數及其圖形。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 九、指數與對數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:exponentials-and-logarithms:kp-2",
+          "chapterId": "math-c:exponentials-and-logarithms",
+          "subject": "math-c",
+          "title": "對數函數及其圖形",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-9-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-9-2）：** 對數函數及其圖形。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 九、指數與對數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:exponentials-and-logarithms:kp-3",
+          "chapterId": "math-c:exponentials-and-logarithms",
+          "subject": "math-c",
+          "title": "常用對數及其應用",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-9-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-9-3）：** 常用對數及其應用。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 九、指數與對數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:space-vectors",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "空間向量",
+      "sortOrder": 10,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「空間向量」，涵蓋：空間概念、空間坐標系、空間向量、空間中的平面。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:space-vectors:kp-1",
+          "chapterId": "math-c:space-vectors",
+          "subject": "math-c",
+          "title": "空間概念",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-10-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-10-1）：** 空間概念。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十、空間向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:space-vectors:kp-2",
+          "chapterId": "math-c:space-vectors",
+          "subject": "math-c",
+          "title": "空間坐標系",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-10-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-10-2）：** 空間坐標系。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十、空間向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:space-vectors:kp-3",
+          "chapterId": "math-c:space-vectors",
+          "subject": "math-c",
+          "title": "空間向量",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-10-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-10-3）：** 空間向量。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十、空間向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:space-vectors:kp-4",
+          "chapterId": "math-c:space-vectors",
+          "subject": "math-c",
+          "title": "空間中的平面",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-10-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-10-4）：** 空間中的平面。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十、空間向量\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:linear-systems-and-matrices",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "一次聯立方程式與矩陣",
+      "sortOrder": 11,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「一次聯立方程式與矩陣」，涵蓋：一次方程組與矩陣列運算、矩陣的運算。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:linear-systems-and-matrices:kp-1",
+          "chapterId": "math-c:linear-systems-and-matrices",
+          "subject": "math-c",
+          "title": "一次方程組與矩陣列運算",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-11-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-11-1）：** 一次方程組與矩陣列運算。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十一、一次聯立方程式與矩陣\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:linear-systems-and-matrices:kp-2",
+          "chapterId": "math-c:linear-systems-and-matrices",
+          "subject": "math-c",
+          "title": "矩陣的運算",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-11-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-11-2）：** 矩陣的運算。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十一、一次聯立方程式與矩陣\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:inequalities-and-lp",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "二元一次不等式與線性規劃",
+      "sortOrder": 12,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「二元一次不等式與線性規劃」，涵蓋：二元一次不等式與線性規劃。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:inequalities-and-lp:kp-1",
+          "chapterId": "math-c:inequalities-and-lp",
+          "subject": "math-c",
+          "title": "二元一次不等式與線性規劃",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-12-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-12-1）：** 二元一次不等式與線性規劃。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十二、二元一次不等式與線性規劃\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:conic-sections",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "二次曲線",
+      "sortOrder": 13,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「二次曲線」，涵蓋：拋物線、橢圓、雙曲線。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:conic-sections:kp-1",
+          "chapterId": "math-c:conic-sections",
+          "subject": "math-c",
+          "title": "拋物線",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-13-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-13-1）：** 拋物線。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十三、二次曲線\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:conic-sections:kp-2",
+          "chapterId": "math-c:conic-sections",
+          "subject": "math-c",
+          "title": "橢圓",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-13-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-13-2）：** 橢圓。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十三、二次曲線\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:conic-sections:kp-3",
+          "chapterId": "math-c:conic-sections",
+          "subject": "math-c",
+          "title": "雙曲線",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-13-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-13-3）：** 雙曲線。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十三、二次曲線\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:differentiation",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "微分",
+      "sortOrder": 14,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「微分」，涵蓋：函數的極限、多項式函數的導數與導函數、微分公式、微分的應用。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:differentiation:kp-1",
+          "chapterId": "math-c:differentiation",
+          "subject": "math-c",
+          "title": "函數的極限",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-14-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-14-1）：** 函數的極限。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十四、微分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:differentiation:kp-2",
+          "chapterId": "math-c:differentiation",
+          "subject": "math-c",
+          "title": "多項式函數的導數與導函數",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-14-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-14-2）：** 多項式函數的導數與導函數。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十四、微分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:differentiation:kp-3",
+          "chapterId": "math-c:differentiation",
+          "subject": "math-c",
+          "title": "微分公式",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-14-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-14-3）：** 微分公式。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十四、微分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:differentiation:kp-4",
+          "chapterId": "math-c:differentiation",
+          "subject": "math-c",
+          "title": "微分的應用",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-14-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-14-4）：** 微分的應用。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十四、微分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-c:integration",
+      "subject": "math-c",
+      "subSubject": "數學(C)",
+      "title": "積分",
+      "sortOrder": 15,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「積分」，涵蓋：數列的極限、積分的概念、多項式函數的積分、積分的應用。",
+      "knowledgePoints": [
+        {
+          "id": "math-c:integration:kp-1",
+          "chapterId": "math-c:integration",
+          "subject": "math-c",
+          "title": "數列的極限",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-c-15-1"
+          ],
+          "contentMd": "**官方學習重點（math-c-15-1）：** 數列的極限。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十五、積分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:integration:kp-2",
+          "chapterId": "math-c:integration",
+          "subject": "math-c",
+          "title": "積分的概念",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-c-15-2"
+          ],
+          "contentMd": "**官方學習重點（math-c-15-2）：** 積分的概念。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十五、積分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:integration:kp-3",
+          "chapterId": "math-c:integration",
+          "subject": "math-c",
+          "title": "多項式函數的積分",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-c-15-3"
+          ],
+          "contentMd": "**官方學習重點（math-c-15-3）：** 多項式函數的積分。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十五、積分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        },
+        {
+          "id": "math-c:integration:kp-4",
+          "chapterId": "math-c:integration",
+          "subject": "math-c",
+          "title": "積分的應用",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-c-15-4"
+          ],
+          "contentMd": "**官方學習重點（math-c-15-4）：** 積分的應用。\n\n- **科目別：** 數學(C)\n- **單元歸屬：** 十五、積分\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-mc-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-mc-range.pdf)"
+        }
+      ]
+    }
+  ]
+}

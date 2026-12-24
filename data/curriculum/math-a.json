@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-a",
+  "generation": "108",
+  "appliesToYears": [
+    111,
+    112,
+    113,
+    114
+  ],
+  "provenance": {
+    "sourceUrl": "https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf",
+    "retrievedAt": "2026-12-24"
+  },
+  "chapters": [
+    {
+      "id": "math-a:coordinates-and-functions",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "坐標系與函數圖形",
+      "sortOrder": 1,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「坐標系與函數圖形」，涵蓋：數線、絕對值、平面坐標系、配方法、線型函數、二次函數。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:coordinates-and-functions:kp-1",
+          "chapterId": "math-a:coordinates-and-functions",
+          "subject": "math-a",
+          "title": "數線",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-1-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-1-1）：** 數線。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:coordinates-and-functions:kp-2",
+          "chapterId": "math-a:coordinates-and-functions",
+          "subject": "math-a",
+          "title": "絕對值",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-1-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-1-2）：** 絕對值。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:coordinates-and-functions:kp-3",
+          "chapterId": "math-a:coordinates-and-functions",
+          "subject": "math-a",
+          "title": "平面坐標系",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-1-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-1-3）：** 平面坐標系。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:coordinates-and-functions:kp-4",
+          "chapterId": "math-a:coordinates-and-functions",
+          "subject": "math-a",
+          "title": "配方法",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-a-1-4"
+          ],
+          "contentMd": "**官方學習重點（math-a-1-4）：** 配方法。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:coordinates-and-functions:kp-5",
+          "chapterId": "math-a:coordinates-and-functions",
+          "subject": "math-a",
+          "title": "線型函數",
+          "sortOrder": 5,
+          "tcteCodes": [
+            "math-a-1-5"
+          ],
+          "contentMd": "**官方學習重點（math-a-1-5）：** 線型函數。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:coordinates-and-functions:kp-6",
+          "chapterId": "math-a:coordinates-and-functions",
+          "subject": "math-a",
+          "title": "二次函數",
+          "sortOrder": 6,
+          "tcteCodes": [
+            "math-a-1-6"
+          ],
+          "contentMd": "**官方學習重點（math-a-1-6）：** 二次函數。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 一、坐標系與函數圖形\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:lines",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "直線方程式",
+      "sortOrder": 2,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「直線方程式」，涵蓋：斜率、直線方程式。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:lines:kp-1",
+          "chapterId": "math-a:lines",
+          "subject": "math-a",
+          "title": "斜率",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-2-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-2-1）：** 斜率。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 二、直線方程式\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:lines:kp-2",
+          "chapterId": "math-a:lines",
+          "subject": "math-a",
+          "title": "直線方程式",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-2-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-2-2）：** 直線方程式。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 二、直線方程式\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:polynomials",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "式的運算",
+      "sortOrder": 3,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「式的運算」，涵蓋：多項式的基本概念、餘式定理與因式定理、因式分解。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:polynomials:kp-1",
+          "chapterId": "math-a:polynomials",
+          "subject": "math-a",
+          "title": "多項式的基本概念",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-3-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-3-1）：** 多項式的基本概念。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 三、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:polynomials:kp-2",
+          "chapterId": "math-a:polynomials",
+          "subject": "math-a",
+          "title": "餘式定理與因式定理",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-3-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-3-2）：** 餘式定理與因式定理。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 三、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:polynomials:kp-3",
+          "chapterId": "math-a:polynomials",
+          "subject": "math-a",
+          "title": "因式分解",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-3-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-3-3）：** 因式分解。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 三、式的運算\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:trig",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "三角函數",
+      "sortOrder": 4,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「三角函數」，涵蓋：角度的基本性質、比與比值、銳角三角函數(sin,cos,tan)、任意角的三角函數(sin,cos,tan)、正弦函數、餘弦函數週期現象的表徵、三角測量。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:trig:kp-1",
+          "chapterId": "math-a:trig",
+          "subject": "math-a",
+          "title": "角度的基本性質",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-4-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-4-1）：** 角度的基本性質。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 四、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:trig:kp-2",
+          "chapterId": "math-a:trig",
+          "subject": "math-a",
+          "title": "比與比值",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-4-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-4-2）：** 比與比值。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 四、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:trig:kp-3",
+          "chapterId": "math-a:trig",
+          "subject": "math-a",
+          "title": "銳角三角函數(sin,cos,tan)",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-4-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-4-3）：** 銳角三角函數(sin,cos,tan)。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 四、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:trig:kp-4",
+          "chapterId": "math-a:trig",
+          "subject": "math-a",
+          "title": "任意角的三角函數(sin,cos,tan)",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-a-4-4"
+          ],
+          "contentMd": "**官方學習重點（math-a-4-4）：** 任意角的三角函數(sin,cos,tan)。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 四、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:trig:kp-5",
+          "chapterId": "math-a:trig",
+          "subject": "math-a",
+          "title": "正弦函數、餘弦函數週期現象的表徵",
+          "sortOrder": 5,
+          "tcteCodes": [
+            "math-a-4-5"
+          ],
+          "contentMd": "**官方學習重點（math-a-4-5）：** 正弦函數、餘弦函數週期現象的表徵。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 四、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:trig:kp-6",
+          "chapterId": "math-a:trig",
+          "subject": "math-a",
+          "title": "三角測量",
+          "sortOrder": 6,
+          "tcteCodes": [
+            "math-a-4-6"
+          ],
+          "contentMd": "**官方學習重點（math-a-4-6）：** 三角測量。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 四、三角函數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:circles-and-lines",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "圓與直線",
+      "sortOrder": 5,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「圓與直線」，涵蓋：圓方程式、圓與直線的關係。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:circles-and-lines:kp-1",
+          "chapterId": "math-a:circles-and-lines",
+          "subject": "math-a",
+          "title": "圓方程式",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-5-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-5-1）：** 圓方程式。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 五、圓與直線\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:circles-and-lines:kp-2",
+          "chapterId": "math-a:circles-and-lines",
+          "subject": "math-a",
+          "title": "圓與直線的關係",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-5-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-5-2）：** 圓與直線的關係。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 五、圓與直線\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:sequences-and-series",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "數列與級數",
+      "sortOrder": 6,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「數列與級數」，涵蓋：等差數列與等差級數、等比數列與等比級數。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:sequences-and-series:kp-1",
+          "chapterId": "math-a:sequences-and-series",
+          "subject": "math-a",
+          "title": "等差數列與等差級數",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-6-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-6-1）：** 等差數列與等差級數。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 六、數列與級數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:sequences-and-series:kp-2",
+          "chapterId": "math-a:sequences-and-series",
+          "subject": "math-a",
+          "title": "等比數列與等比級數",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-6-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-6-2）：** 等比數列與等比級數。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 六、數列與級數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:inequalities",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "不等式及其應用",
+      "sortOrder": 7,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「不等式及其應用」，涵蓋：一元一次不等式、一元二次不等式、絕對值不等式、二元一次不等式、線性規劃。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:inequalities:kp-1",
+          "chapterId": "math-a:inequalities",
+          "subject": "math-a",
+          "title": "一元一次不等式",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-7-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-7-1）：** 一元一次不等式。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 七、不等式及其應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:inequalities:kp-2",
+          "chapterId": "math-a:inequalities",
+          "subject": "math-a",
+          "title": "一元二次不等式",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-7-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-7-2）：** 一元二次不等式。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 七、不等式及其應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:inequalities:kp-3",
+          "chapterId": "math-a:inequalities",
+          "subject": "math-a",
+          "title": "絕對值不等式",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-7-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-7-3）：** 絕對值不等式。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 七、不等式及其應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:inequalities:kp-4",
+          "chapterId": "math-a:inequalities",
+          "subject": "math-a",
+          "title": "二元一次不等式",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-a-7-4"
+          ],
+          "contentMd": "**官方學習重點（math-a-7-4）：** 二元一次不等式。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 七、不等式及其應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:inequalities:kp-5",
+          "chapterId": "math-a:inequalities",
+          "subject": "math-a",
+          "title": "線性規劃",
+          "sortOrder": 5,
+          "tcteCodes": [
+            "math-a-7-5"
+          ],
+          "contentMd": "**官方學習重點（math-a-7-5）：** 線性規劃。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 七、不等式及其應用\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:exponentials-and-logarithms",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "指數與對數",
+      "sortOrder": 8,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「指數與對數」，涵蓋：指數與指數函數。) 考、對數與對數函數、常用對數及其應用。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:exponentials-and-logarithms:kp-1",
+          "chapterId": "math-a:exponentials-and-logarithms",
+          "subject": "math-a",
+          "title": "指數與指數函數。) 考",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-8-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-8-1）：** 指數與指數函數。) 考\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 八、指數與對數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:exponentials-and-logarithms:kp-2",
+          "chapterId": "math-a:exponentials-and-logarithms",
+          "subject": "math-a",
+          "title": "對數與對數函數",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-8-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-8-2）：** 對數與對數函數。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 八、指數與對數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:exponentials-and-logarithms:kp-3",
+          "chapterId": "math-a:exponentials-and-logarithms",
+          "subject": "math-a",
+          "title": "常用對數及其應用",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-8-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-8-3）：** 常用對數及其應用。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 八、指數與對數\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:combinatorics",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "排列組合",
+      "sortOrder": 9,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「排列組合」，涵蓋：直線排列、重複排列、組合。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:combinatorics:kp-1",
+          "chapterId": "math-a:combinatorics",
+          "subject": "math-a",
+          "title": "直線排列",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-9-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-9-1）：** 直線排列。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 九、排列組合\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:combinatorics:kp-2",
+          "chapterId": "math-a:combinatorics",
+          "subject": "math-a",
+          "title": "重複排列",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-9-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-9-2）：** 重複排列。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 九、排列組合\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:combinatorics:kp-3",
+          "chapterId": "math-a:combinatorics",
+          "subject": "math-a",
+          "title": "組合",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-9-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-9-3）：** 組合。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 九、排列組合\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "math-a:probability-and-statistics",
+      "subject": "math-a",
+      "subSubject": "數學(A)",
+      "title": "機率與統計",
+      "sortOrder": 10,
+      "summaryMd": "本單元依技專校院入學測驗中心官方 108 課綱考試大綱收錄「機率與統計」，涵蓋：集合的基本概念、機率的運算、數學期望值、統計的基本概念、統計資料整理、統計量分析。",
+      "knowledgePoints": [
+        {
+          "id": "math-a:probability-and-statistics:kp-1",
+          "chapterId": "math-a:probability-and-statistics",
+          "subject": "math-a",
+          "title": "集合的基本概念",
+          "sortOrder": 1,
+          "tcteCodes": [
+            "math-a-10-1"
+          ],
+          "contentMd": "**官方學習重點（math-a-10-1）：** 集合的基本概念。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 十、機率與統計\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:probability-and-statistics:kp-2",
+          "chapterId": "math-a:probability-and-statistics",
+          "subject": "math-a",
+          "title": "機率的運算",
+          "sortOrder": 2,
+          "tcteCodes": [
+            "math-a-10-2"
+          ],
+          "contentMd": "**官方學習重點（math-a-10-2）：** 機率的運算。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 十、機率與統計\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:probability-and-statistics:kp-3",
+          "chapterId": "math-a:probability-and-statistics",
+          "subject": "math-a",
+          "title": "數學期望值",
+          "sortOrder": 3,
+          "tcteCodes": [
+            "math-a-10-3"
+          ],
+          "contentMd": "**官方學習重點（math-a-10-3）：** 數學期望值。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 十、機率與統計\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:probability-and-statistics:kp-4",
+          "chapterId": "math-a:probability-and-statistics",
+          "subject": "math-a",
+          "title": "統計的基本概念",
+          "sortOrder": 4,
+          "tcteCodes": [
+            "math-a-10-4"
+          ],
+          "contentMd": "**官方學習重點（math-a-10-4）：** 統計的基本概念。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 十、機率與統計\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:probability-and-statistics:kp-5",
+          "chapterId": "math-a:probability-and-statistics",
+          "subject": "math-a",
+          "title": "統計資料整理",
+          "sortOrder": 5,
+          "tcteCodes": [
+            "math-a-10-5"
+          ],
+          "contentMd": "**官方學習重點（math-a-10-5）：** 統計資料整理。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 十、機率與統計\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        },
+        {
+          "id": "math-a:probability-and-statistics:kp-6",
+          "chapterId": "math-a:probability-and-statistics",
+          "subject": "math-a",
+          "title": "統計量分析",
+          "sortOrder": 6,
+          "tcteCodes": [
+            "math-a-10-6"
+          ],
+          "contentMd": "**官方學習重點（math-a-10-6）：** 統計量分析。\n\n- **科目別：** 數學(A)\n- **單元歸屬：** 十、機率與統計\n- **適用課綱：** 108 課綱（111–114 學年度）\n- **官方出處：** [115-4y-00-ma-range.pdf](https://www.tcte.edu.tw/doc/115Range_4y/115-4y-00-ma-range.pdf)"
+        }
+      ]
+    }
+  ]
+}
