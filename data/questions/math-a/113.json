@@ -1,0 +1,1154 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-a",
+  "year": 113,
+  "tctePaperCode": "113-4y-00-ma",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-a-113-1",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-1"
+      ],
+      "stemMd": "滿足不等式 \\(3x-2<x+3\\) 之最大整數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 一元一次不等式移項求解。\n\n1. 將 \\(3x-2<x+3\\) 移項得 \\(2x<5\\)。\n2. 兩邊同除以 \\(2\\) 得 \\(x<\\dfrac{5}{2}=2.5\\)。\n3. 小於 \\(2.5\\) 的最大整數為 \\(2\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-2",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-3"
+      ],
+      "stemMd": "在 \\(\\triangle ABC\\) 中，若 \\(\\dfrac{1}{\\tan B}=\\dfrac{3}{4}\\)，則 \\(\\cos B\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{1}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{3}{5}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{4}{5}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 三角形內角正切為正必為銳角，並利用直角三角形邊長比求餘弦。\n\n1. 由 \\(\\dfrac{1}{\\tan B}=\\dfrac{3}{4}\\) 得 \\(\\tan B=\\dfrac{4}{3}>0\\)。\n2. 因 \\(B\\) 為三角形內角且 \\(\\tan B>0\\)，故 \\(B\\) 為銳角（\\(0^\\circ<B<90^\\circ\\)）。\n3. 構造對邊 \\(4\\)、鄰邊 \\(3\\) 的直角三角形，斜邊為 \\(\\sqrt{3^2+4^2}=5\\)，故 \\(\\cos B=\\dfrac{3}{5}\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-3",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-2"
+      ],
+      "stemMd": "某產品的價格預估每年增加 \\(10\\%\\)。若今年的價格是 \\(200\\) 元，明年的價格預估為 \\(200\\times 1.1\\) 元，則後年的價格為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(242\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(264\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(286\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(310\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 每年固定成長率構成公比為 \\(1+r\\) 的等比數列。\n\n1. 每年增加 \\(10\\%\\)，即公比 \\(r=1+0.1=1.1\\)。\n2. 後年（第 2 年後）價格為 \\(200\\times 1.1^2=200\\times 1.21=242\\) 元。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-4",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-2"
+      ],
+      "stemMd": "試求多項式 \\(f(x)=3x^5(x^2+1)(x^3-1)+2(x-1)(3x^2+5)-2x+7\\) 除以 \\((x-1)\\) 的餘式為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(9\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 餘式定理：多項式 \\(f(x)\\) 除以 \\((x-1)\\) 的餘式為 \\(f(1)\\)。\n\n1. 代入 \\(x=1\\)，注意到 \\(1^3-1=0\\) 且 \\(1-1=0\\)。\n2. \\(f(1)=3\\cdot 1^5\\cdot 2\\cdot 0+2\\cdot 0\\cdot 8-2(1)+7=0+0-2+7=5\\)。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-5",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-1"
+      ],
+      "stemMd": "運動會的大隊接力有 6 組進入決賽，且大會設備可精準判斷成績之差異，今取決賽成績前三名授與冠軍、亞軍和季軍，則前三名獲獎隊伍共有幾種可能情況？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(30\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(120\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(720\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 名次有順序差異，屬於直線排列 \\(P^n_k\\)。\n\n1. 從 6 組中依序選出冠軍、亞軍、季軍，共有 \\(P^6_3=6\\times 5\\times 4=120\\) 種。\n2. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-6",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-3"
+      ],
+      "stemMd": "試求 \\(\\log 3^{10}\\) 的首數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 常用對數性質與首數定義（卷首參考數值：\\(\\log_{10} 3\\approx 0.4771\\)）。\n\n1. \\(\\log 3^{10}=10\\log 3\\approx 10\\times 0.4771=4.771\\)。\n2. 因 \\(4\\le 4.771<5\\)，故首數（整數部分）為 \\(4\\)。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-7",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-2-2"
+      ],
+      "stemMd": "已知直線 \\(L\\) 的 \\(x\\) 截距與 \\(y\\) 截距分別為 \\(a\\) 與 \\(b\\)，且 \\(ab\\neq 0\\)。若直線 \\(L\\) 通過第一、二、三象限，則點 \\((a,b)\\) 落在第幾象限？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第一象限",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "第二象限",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "第三象限",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "第四象限",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 由直線通過之象限判斷 \\(x\\)、\\(y\\) 截距的正負。\n\n1. 直線 \\(L\\) 通過第一、二、三象限而不通過第四象限，其圖形必由左下往右上傾斜。\n2. 直線與 \\(x\\) 軸負半軸交於 \\((a,0)\\)，故 \\(a<0\\)；與 \\(y\\) 軸正半軸交於 \\((0,b)\\)，故 \\(b>0\\)。\n3. 因 \\(a<0\\) 且 \\(b>0\\)，故點 \\((a,b)\\) 落在第二象限。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-8",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-2"
+      ],
+      "stemMd": "已知 \\(a\\) 為實數，若 \\(|a+11|=|a-1|=k\\)，則 \\(k\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(8\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 絕對值的幾何意義：數線上兩點之間的距離。\n\n1. \\(|a+11|=|a-(-11)|\\) 表示 \\(a\\) 到 \\(-11\\) 的距離；\\(|a-1|\\) 表示 \\(a\\) 到 \\(1\\) 的距離。\n2. 到兩點距離相等的實數為其中點：\\(a=\\dfrac{-11+1}{2}=-5\\)。\n3. 距離 \\(k=|-5-1|=|-6|=6\\)（檢查 \\(|-5+11|=6\\) 亦相符）。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-9",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-2"
+      ],
+      "stemMd": "已知直線 \\(L: x-y+1=0\\) 與圓 \\(C: x^2+y^2=25\\)，下列何者為直線 \\(L\\) 與圓 \\(C\\) 之交點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((-4,3)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((-4,-3)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((2,3)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((-3,-2)\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 兩圖形的交點須同時滿足直線與圓的方程式，直接代入檢驗最迅速。\n\n1. 代入 (A) \\((-4,3)\\)：\\(-4-3+1=-6\\neq 0\\)，不在 \\(L\\) 上。\n2. 代入 (B) \\((-4,-3)\\)：\\(-4-(-3)+1=0\\) 且 \\((-4)^2+(-3)^2=16+9=25\\)，同時在 \\(L\\) 與 \\(C\\) 上。\n3. 代入 (C) \\((2,3)\\)：\\(2^2+3^2=13\\neq 25\\)；代入 (D) \\((-3,-2)\\)：\\((-3)^2+(-2)^2=13\\neq 25\\)，皆不在 \\(C\\) 上。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-10",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-6"
+      ],
+      "stemMd": "曉欣在岸邊游泳，以仰角 \\(45^\\circ\\) 望向水面上一艘船的最高點。若曉欣與船最高點的水平距離是 \\(20\\) 公尺，則船的最高點在水面上高度約多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(20\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(20\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(20\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(45\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 仰角測量與直角三角形正切函數 \\(\\tan\\theta=\\dfrac{\\text{對邊}}{\\text{鄰邊}}\\)。\n\n1. 設船最高點在水面上的高度為 \\(h\\) 公尺。\n2. 由題意得 \\(\\tan 45^\\circ=\\dfrac{h}{20}\\)。\n3. 因 \\(\\tan 45^\\circ=1\\)，故 \\(h=20\\times 1=20\\) 公尺。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-11",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-1"
+      ],
+      "stemMd": "若 \\(8^1\\cdot 4^4\\cdot 2^3\\cdot\\left(\\dfrac{1}{2}\\right)^a\\cdot\\left(\\dfrac{1}{4}\\right)^4=1\\)，則 \\(a\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(9\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 將各項統一化為以 \\(2\\) 為底的指數式，再利用指數律合併指數。\n\n1. \\(8^1=2^3\\)，\\(4^4=(2^2)^4=2^8\\)，\\(2^3=2^3\\)，\\(\\left(\\dfrac{1}{2}\\right)^a=2^{-a}\\)，\\(\\left(\\dfrac{1}{4}\\right)^4=(2^{-2})^4=2^{-8}\\)。\n2. 左式 \\(=2^{3+8+3-a-8}=2^{6-a}\\)。\n3. 由 \\(2^{6-a}=1=2^0\\) 得 \\(6-a=0\\)，即 \\(a=6\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-12",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-2"
+      ],
+      "stemMd": "試求 \\(\\log_3 4+\\log_3 2+\\log_3 1+\\log_3 \\dfrac{1}{2}+\\log_3 \\dfrac{1}{4}\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\log_3 4\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\log_3 3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\log_3 2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\log_3 1\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 對數加法法則：\\(\\log_b x+\\log_b y=\\log_b(xy)\\)。\n\n1. 原式 \\(=\\log_3\\left(4\\times 2\\times 1\\times \\dfrac{1}{2}\\times \\dfrac{1}{4}\\right)=\\log_3 1\\)。\n2. （其數值為 \\(0\\)，對應選項 (D)。）\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-13",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-2"
+      ],
+      "stemMd": "一個半徑為 \\(5\\) 的圓，其圓心為 \\((3,-4)\\)。若一直線通過原點 \\((0,0)\\) 且與此圓相切，則直線斜率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{3}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{4}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 過圓上一點的切線必垂直於該點與圓心的連線（半徑）。\n\n1. 檢查原點 \\((0,0)\\) 到圓心 \\((3,-4)\\) 的距離：\\(\\sqrt{(3-0)^2+(-4-0)^2}=\\sqrt{9+16}=5\\)，恰等於半徑，故原點在圓上。\n2. 圓心與切點連線的斜率為 \\(m_r=\\dfrac{-4-0}{3-0}=-\\dfrac{4}{3}\\)。\n3. 切線斜率 \\(m\\) 滿足 \\(m\\cdot m_r=-1\\)，故 \\(m=\\dfrac{3}{4}\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-14",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-1"
+      ],
+      "stemMd": "已知大笠每次至健身中心健身 \\(30\\) 分鐘，若甲健身中心每月收費 \\(900\\) 元，每健身 \\(1\\) 分鐘需付費 \\(1\\) 元；乙健身中心每月收費 \\(1380\\) 元，每次健身限 \\(30\\) 分鐘，但不收取其他額外費用。試問大笠每月健身維持下列哪個次數時，選擇甲健身中心會比選擇乙健身中心省錢？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(24\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(21\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(18\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(15\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 一元一次不等式列式與比較。\n\n1. 設大笠每月健身 \\(x\\) 次，每次 \\(30\\) 分鐘，則甲方案月費為 \\(900+30x\\) 元；乙方案固定為 \\(1380\\) 元。\n2. 甲比乙省錢須滿足 \\(900+30x<1380\\)，解得 \\(30x<480\\)，即 \\(x<16\\)。\n3. 選項中僅 \\(15<16\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-15",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-1"
+      ],
+      "stemMd": "有一等差數列 \\(\\langle a_n\\rangle\\)，其中 \\(a_n=3n+2\\)，則 \\(a_1+a_2+\\cdots+a_{10}\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(167\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(185\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(217\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(235\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 等差級數求和公式 \\(S_n=\\dfrac{n(a_1+a_n)}{2}\\)。\n\n1. 由 \\(a_n=3n+2\\) 得首項 \\(a_1=3(1)+2=5\\)，末項 \\(a_{10}=3(10)+2=32\\)。\n2. 前 10 項之和 \\(S_{10}=\\dfrac{10(5+32)}{2}=5\\times 37=185\\)。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-16",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-1"
+      ],
+      "stemMd": "已知 \\(f(x)=3x^2-bx-1\\)、\\(g(x)=ax^2+2x+c\\)。若 \\(f(x)-g(x)\\) 為零多項式，則 \\(2f(-1)-3g(-1)\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 零多項式的定義：兩多項式差為零多項式，則對應項係數完全相等。\n\n1. 由 \\(f(x)-g(x)=0\\) 得 \\(a=3\\)、\\(-b=2\\)（即 \\(b=-2\\)）、\\(c=-1\\)，且對任意 \\(x\\) 均有 \\(f(x)=g(x)\\)。\n2. 計算 \\(f(-1)=3(-1)^2-(-2)(-1)-1=3-2-1=0\\)，故 \\(g(-1)=f(-1)=0\\)。\n3. 因此 \\(2f(-1)-3g(-1)=2(0)-3(0)=0\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-17",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-4"
+      ],
+      "stemMd": "若二元一次聯立不等式 \\(\\begin{cases} 3x+2y-6\\le 0 \\\\ 3x-2y-6\\le 0 \\\\ x\\ge 0 \\end{cases}\\) 的圖解區域為 \\(M\\)，則圖形 \\(M\\) 所圍的面積為多少平方單位？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 求出三條邊界直線的交點，計算封閉三角形面積。\n\n1. \\(x=0\\) 與 \\(3x+2y=6\\) 交於 \\((0,3)\\)。\n2. \\(x=0\\) 與 \\(3x-2y=6\\) 交於 \\((0,-3)\\)。\n3. \\(3x+2y=6\\) 與 \\(3x-2y=6\\) 相加得 \\(6x=12\\Rightarrow x=2\\)，代入得 \\(y=0\\)，交於 \\((2,0)\\)。\n4. 三角形底邊在 \\(y\\) 軸上，長度為 \\(3-(-3)=6\\)；對應高為點 \\((2,0)\\) 到 \\(y\\) 軸距離 \\(2\\)。\n5. 面積 \\(=\\dfrac{1}{2}\\times 6\\times 2=6\\) 平方單位，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-18",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-4"
+      ],
+      "stemMd": "大功公司的品檢員每日從 \\(500\\) 個產品中抽出 \\(50\\) 個檢驗，先將這 \\(500\\) 個產品依生產時序從 \\(001\\) 至 \\(500\\) 進行編號，再從 \\(0,\\cdots,9\\) 這 \\(10\\) 個阿拉伯數字中依隨機亂數選出一個數字，並檢驗所有個位數與之相同的產品。例如，選出數字為 \\(3\\)，則檢驗所有編號個位數為 \\(3\\) 的產品。試問品檢員使用的抽樣方法為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "系統抽樣",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "簡單隨機抽樣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "分層隨機抽樣",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "部落抽樣",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 系統抽樣（等距抽樣）的定義：先編號排序，隨機決定起始編號後，每隔固定間距 \\(k\\) 抽取一個樣本。\n\n1. 產品依生產時序編號 \\(001\\) 至 \\(500\\)，樣本間距 \\(k=\\dfrac{500}{50}=10\\)。\n2. 隨機選出個位數（如 \\(3\\)）後，抽取 \\(003, 013, 023, \\cdots, 493\\) 等固定間隔的樣本，符合系統抽樣定義。\n3. （官方確認說明：本題並非事先將母體分群後再隨機抽部落普查之部落抽樣。）\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-19",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-5",
+        "math-a:probability-and-statistics:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-5",
+        "math-a-10-6"
+      ],
+      "stemMd": "某一鄰共有 \\(20\\) 戶，每戶最少 \\(1\\) 人。若表(一)為其每戶人數的以下累積次數分配表，試問該鄰每戶人口數的眾數為何？\n\n表(一)\n| 每戶人數 | 以下累積次數 |\n| :---: | :---: |\n| 1 | 3 |\n| 2 | 9 |\n| 3 | 17 |\n| 4 | 19 |\n| 5 | 20 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(8\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 由以下累積次數還原各組次數，次數最多者即為眾數。\n\n1. 每戶 \\(1\\) 人：\\(3\\) 戶。\n2. 每戶 \\(2\\) 人：\\(9-3=6\\) 戶。\n3. 每戶 \\(3\\) 人：\\(17-9=8\\) 戶。\n4. 每戶 \\(4\\) 人：\\(19-17=2\\) 戶。\n5. 每戶 \\(5\\) 人：\\(20-19=1\\) 戶。\n6. 次數最多為 \\(8\\) 戶，對應之每戶人數為 \\(3\\) 人，故眾數為 \\(3\\)，選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-20",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-1"
+      ],
+      "stemMd": "茜茜與珊珊和其他 3 位同學相約出國畢業旅行，已知旅行社分配第 11 排的 \\(A\\)、\\(B\\) 及第 13 排的 \\(C\\)、\\(D\\)、\\(E\\) 五個機位給這 5 位同學，如圖(一)位置。若茜茜與珊珊要求坐在相鄰位置，則旅行社共有幾種滿足此要求的機位分配方法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(12\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(24\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(36\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(48\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 相鄰排列採「先選相鄰配對、內部排列、再排其餘人」的分類計數法。\n\n1. 由圖(一)可知，相鄰座位配對只有 \\(3\\) 組：\\((A,B)\\)、\\((C,D)\\)、\\((D,E)\\)。\n2. 茜茜與珊珊選定一組相鄰座位後，兩人互換有 \\(2!=2\\) 種方式。\n3. 其餘 \\(3\\) 位同學排入剩下 \\(3\\) 個座位，有 \\(3!=6\\) 種方式。\n4. 總方法數為 \\(3\\times 2\\times 6=36\\) 種，故選 (C)。",
+      "images": [
+        {
+          "id": "math-a-113-20-fig1",
+          "role": "stem",
+          "path": "assets/images/math-a/113/math-a-113-20-fig1.webp",
+          "sha256": "da60f86ed8a18b54879e143726fc76c35abd782c840e1dc59916f558ede3786c",
+          "width": 1146,
+          "height": 345,
+          "caption": "圖(一) 機位配置圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-21",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:lines:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-2-1"
+      ],
+      "stemMd": "在坐標平面上，直角三角形三邊所在直線的斜率為 \\(m_1\\)、\\(m_2\\)、\\(m_3\\)，若 \\(m_1>m_2>m_3\\) 且 \\(m_1m_2m_3\\neq 0\\)，則下列敘述何者恆正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(m_1m_2m_3>0\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(m_1m_2m_3<0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(m_1m_3>0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(m_1m_3<0\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 兩非鉛直、非水平直線垂直時，斜率乘積為 \\(-1\\)（必一正一負）。\n\n1. 直角三角形中有兩股互相垂直，且題意 \\(m_1m_2m_3\\neq 0\\)，故兩股斜率乘積為 \\(-1\\)，代表其中必有一正一負。\n2. 已知 \\(m_1>m_2>m_3\\)，因此最大值 \\(m_1>0\\)，最小值 \\(m_3<0\\)。\n3. 至於斜邊斜率 \\(m_2\\) 可正可負，故 \\(m_1m_2m_3\\) 正負不定，但 \\(m_1m_3<0\\) 恆成立。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-22",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-4"
+      ],
+      "stemMd": "假設每人每天至少需要攝取 35 毫克的營養成分 A 及 25 毫克的營養成分 B。已知市面上有甲、乙兩種食品，甲食品每單位含有 15 毫克的營養成分 A，5 毫克的營養成分 B；乙食品每單位含有 5 毫克的營養成分 A，15 毫克的營養成分 B。若購買 \\(x\\) 單位甲食品、\\(y\\) 單位乙食品且符合每日所需攝取的營養成分，則下列何者為滿足題意之聯立不等式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\begin{cases} 15x+5y\\le 25 \\\\ 5x+15y\\le 35 \\\\ x\\ge 0 \\\\ y\\ge 0 \\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\begin{cases} 15x+5y\\le 35 \\\\ 5x+15y\\le 25 \\\\ x\\ge 0 \\\\ y\\ge 0 \\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\begin{cases} 15x+5y\\ge 25 \\\\ 5x+15y\\ge 35 \\\\ x\\ge 0 \\\\ y\\ge 0 \\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\begin{cases} 15x+5y\\ge 35 \\\\ 5x+15y\\ge 25 \\\\ x\\ge 0 \\\\ y\\ge 0 \\end{cases}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 線性規劃應用問題列式，「至少」對應「\\(\\ge\\)」。\n\n1. 營養成分 A 總量為 \\(15x+5y\\)，至少 \\(35\\) 毫克，故 \\(15x+5y\\ge 35\\)。\n2. 營養成分 B 總量為 \\(5x+15y\\)，至少 \\(25\\) 毫克，故 \\(5x+15y\\ge 25\\)。\n3. 購買數量非負，故 \\(x\\ge 0\\)、\\(y\\ge 0\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-23",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-6"
+      ],
+      "stemMd": "已知 5 筆數據依序由小到大排列如下：\\(100, a, 200, 300, 400\\)，其中 \\(a\\) 為實數，試求下列何者可能為這組數據的算術平均數？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(150\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(210\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(230\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(250\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 利用排序條件限制未知數範圍，再求算術平均數的可能區間。\n\n1. 數據由小到大排列，故 \\(100\\le a\\le 200\\)。\n2. 算術平均數 \\(\\mu=\\dfrac{100+a+200+300+400}{5}=\\dfrac{1000+a}{5}=200+\\dfrac{a}{5}\\)。\n3. 由 \\(100\\le a\\le 200\\) 得 \\(20\\le \\dfrac{a}{5}\\le 40\\)，故 \\(220\\le \\mu\\le 240\\)。\n4. 選項中僅 \\(230\\) 落在 \\([220,240]\\) 內，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-24",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-3",
+        "math-a:probability-and-statistics:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-3",
+        "math-a-10-6"
+      ],
+      "stemMd": "有 7 位籃球隊隊員的身高依序為 \\(165, 170, 173, 175, 177, 180, 185\\)。今從中選出 5 位隊員為先發且身高中位數仍為 \\(175\\)，試求有多少種可能的先發組合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(9\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 5 筆資料的中位數為由小到大第 3 筆，故須選定中位數並於兩側各取 2 人。\n\n1. 先發必須包含身高 \\(175\\) 的隊員（1 種選法）。\n2. 從小於 \\(175\\) 的 3 人 \\(\\{165, 170, 173\\}\\) 中選 2 人：\\(C^3_2=3\\) 種。\n3. 從大於 \\(175\\) 的 3 人 \\(\\{177, 180, 185\\}\\) 中選 2 人：\\(C^3_2=3\\) 種。\n4. 共有 \\(1\\times 3\\times 3=9\\) 種組合，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-113-25",
+      "subject": "math-a",
+      "year": 113,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-2"
+      ],
+      "stemMd": "假設某村落只有二條對外聯絡道路，分別稱為 A 和 B。根據過去經驗，當颱風行經該村落之後，A 可以通行的機率為 \\(0.6\\)，B 可以通行的機率為 \\(0.7\\)，二條皆可以通行的機率為 \\(0.5\\)。試問某次颱風過後，該村落聯外道路完全中斷的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0.4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(0.5\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 排容原理 \\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\) 與餘事件機率。\n\n1. 至少有一條道路可以通行的機率為 \\(P(A\\cup B)=0.6+0.7-0.5=0.8\\)。\n2. 聯外道路完全中斷（兩條皆不通）為上述事件之餘事件，機率為 \\(1-0.8=0.2\\)。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

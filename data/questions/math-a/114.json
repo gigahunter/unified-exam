@@ -1,0 +1,1232 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-a",
+  "year": 114,
+  "tctePaperCode": "114-4y-00-ma",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-a-114-1",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-3"
+      ],
+      "stemMd": "已知 \\(\\triangle ABC\\) 中，\\(\\angle A=45^\\circ\\)，試求 \\(\\sin A=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{1}{\\sqrt{3}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{1}{\\sqrt{2}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 特殊角 \\(45^\\circ\\) 的三角函數值。\n\n1. 等腰直角三角形三邊比為 \\(1:1:\\sqrt{2}\\)。\n2. 故 \\(\\sin 45^\\circ=\\dfrac{1}{\\sqrt{2}}\\)。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-2",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-1"
+      ],
+      "stemMd": "已知不等式 \\(4x-5<4+x\\) 與不等式 \\(5-x>a\\) 有相同的解，試求 \\(a=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 分別解出一元一次不等式並比較邊界值。\n\n1. 解 \\(4x-5<4+x\\)：移項得 \\(3x<9\\)，即 \\(x<3\\)。\n2. 解 \\(5-x>a\\)：移項得 \\(x<5-a\\)。\n3. 兩不等式有相同的解，故 \\(5-a=3\\)，解得 \\(a=2\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-3",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-2"
+      ],
+      "stemMd": "已知 \\(\\langle a_n\\rangle\\) 為等比數列。若 \\(a_4=8\\)、\\(a_6=18\\)，且 \\(a_5>0\\)，則 \\(a_5=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(11\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(13\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(14\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 等比中項性質：\\(a_5^2=a_4\\cdot a_6\\)。\n\n1. 由題意 \\(a_5^2=8\\times 18=144\\)。\n2. 因為 \\(a_5>0\\)，故 \\(a_5=\\sqrt{144}=12\\)。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-4",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-3"
+      ],
+      "stemMd": "已知 \\(n\\)、\\(m\\) 為正整數，\\(n\\ge m\\)，且 \\(C_m^n\\) 為從 \\(n\\) 中取 \\(m\\) 的不重複組合數。若 \\(4\\times C_4^{n+1}=11\\times C_3^{n+1}\\)，則 \\(n=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(10\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(11\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(12\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(13\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 組合公式 \\(C_m^n=\\dfrac{n!}{m!(n-m)!}\\) 與相鄰組合數比值。\n\n1. \\(4\\cdot\\dfrac{(n+1)!}{4!(n-3)!}=11\\cdot\\dfrac{(n+1)!}{3!(n-2)!}\\)。\n2. 約去 \\((n+1)!\\) 與 \\(3!\\)、\\((n-3)!\\)，得 \\(\\dfrac{4}{4}=\\dfrac{11}{n-2}\\)，即 \\(n-2=11\\)。\n3. 解得 \\(n=13\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-5",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-4",
+        "math-a:coordinates-and-functions:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-4",
+        "math-a-1-6"
+      ],
+      "stemMd": "棋祥使用人工智慧模擬出投球的軌跡，其軌跡恰好落在二次函數 \\(f(x)=-x^2+8x+9\\) 的圖形上，其中 \\(-1\\le x\\le 9\\)，試問棋祥投球的最高點坐標為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((4,25)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((5,49)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((0,9)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((9,0)\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 配方法求開口向下二次函數的頂點（最大值）。\n\n1. \\(f(x)=-(x^2-8x)+9=-(x^2-8x+16)+16+9=-(x-4)^2+25\\)。\n2. 頂點 \\((4,25)\\) 的 \\(x=4\\) 落在區間 \\([-1,9]\\) 內，故最高點坐標為 \\((4,25)\\)。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-6",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-4"
+      ],
+      "stemMd": "某市需要清運颱風造成的垃圾雜物約 \\(7200\\) 噸。已知小卡車一次可清運 \\(3\\) 噸，大卡車一次可清運 \\(6\\) 噸。若 \\(x,y\\) 皆為非負整數，則下列哪一個不等式較能說明「需使用 \\(x\\) 台小卡車和 \\(y\\) 台大卡車，才能一次清運掉至少 \\(7200\\) 噸的垃圾雜物」？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3x+6y\\le 7200\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6x+3y\\le 7200\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3x+6y\\ge 7200\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6x+3y\\ge 7200\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 二元一次不等式列式，「至少」表示「\\(\\ge\\)」。\n\n1. \\(x\\) 台小卡車可清運 \\(3x\\) 噸，\\(y\\) 台大卡車可清運 \\(6y\\) 噸，合計 \\(3x+6y\\) 噸。\n2. 至少清運 \\(7200\\) 噸，即 \\(3x+6y\\ge 7200\\)。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-7",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-2",
+        "math-a:probability-and-statistics:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-2",
+        "math-a-10-2"
+      ],
+      "stemMd": "若投擲一顆公正的骰子二次，且第一次跟第二次的點數和為 \\(4\\) 的倍數，則共有幾種不同的情形？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(18\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(9\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 兩顆骰子點數和介於 \\(2\\) 到 \\(12\\) 之間，窮舉符合 \\(4\\) 的倍數之有序數對。\n\n1. 點數和為 \\(4\\)：\\((1,3), (2,2), (3,1)\\)，共 \\(3\\) 種。\n2. 點數和為 \\(8\\)：\\((2,6), (3,5), (4,4), (5,3), (6,2)\\)，共 \\(5\\) 種。\n3. 點數和為 \\(12\\)：\\((6,6)\\)，共 \\(1\\) 種。\n4. 合計 \\(3+5+1=9\\) 種，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-8",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-2",
+        "math-a:combinatorics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-2",
+        "math-a-9-3"
+      ],
+      "stemMd": "已知 \\(1\\) 到 \\(30\\) 的正整數中有 \\(10\\) 個質數。若從 \\(1\\) 到 \\(30\\) 中任取兩相異整數，則兩數均為質數的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{29}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{3}{29}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{5}{29}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{7}{29}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 古典機率 \\(P=\\dfrac{n(E)}{n(S)}\\)，配合組合數計算。\n\n1. 樣本空間數 \\(n(S)=C^{30}_2=\\dfrac{30\\times 29}{2}=435\\)。\n2. 事件數 \\(n(E)=C^{10}_2=\\dfrac{10\\times 9}{2}=45\\)。\n3. 機率 \\(P=\\dfrac{45}{435}=\\dfrac{3}{29}\\)，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-9",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:lines:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-2-1"
+      ],
+      "stemMd": "設坐標平面上有 \\(A(2,3)\\)、\\(B(5,7)\\)、\\(C(4,a)\\) 三點，且 \\(\\overline{AC}\\) 斜率為 \\(m_1\\)、\\(\\overline{BC}\\) 斜率為 \\(m_2\\)。若 \\(m_2=-m_1\\)，則 \\(a=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{11}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{17}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(11\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 兩點斜率公式 \\(m=\\dfrac{y_2-y_1}{x_2-x_1}\\)。\n\n1. \\(m_1=\\dfrac{a-3}{4-2}=\\dfrac{a-3}{2}\\)，\\(m_2=\\dfrac{a-7}{4-5}=7-a\\)。\n2. 由 \\(m_2=-m_1\\) 得 \\(7-a=-\\dfrac{a-3}{2}\\)。\n3. 兩邊同乘 \\(2\\)：\\(14-2a=3-a\\)，解得 \\(a=11\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-10",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-2-2"
+      ],
+      "stemMd": "搜救員在田野尋得一位昏迷路人，想將昏迷路人送往一條直線的道路上，方便救護車能將昏迷路人送往醫院治療與照顧，經量測後繪製出以公尺為單位的圖(一)。已知昏迷路人在點 \\((-3,5)\\) 處，搜救員想要前往的道路在直線 \\(4x-3y-13=0\\) 上，試求搜救員送昏迷路人到道路最少需要走多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(8\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 點到直線的最短距離即為垂線段長，公式 \\(d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}\\)。\n\n1. 代入點 \\((-3,5)\\) 與直線 \\(4x-3y-13=0\\)：\n   \\[d=\\dfrac{|4(-3)-3(5)-13|}{\\sqrt{4^2+(-3)^2}}=\\dfrac{|-12-15-13|}{5}=\\dfrac{40}{5}=8\\text{（公尺）}\\]\n2. 故選 (D)。",
+      "images": [
+        {
+          "id": "math-a-114-10-fig1",
+          "role": "stem",
+          "path": "assets/images/math-a/114/math-a-114-10-fig1.webp",
+          "sha256": "88fcc2f81dd8ea44f4168eab7715a6a8731418b261f6e9c4b3b0f16936fc8347",
+          "width": 687,
+          "height": 549,
+          "caption": "圖(一) 點 (-3,5) 與直線 4x-3y-13=0 示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-11",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-2"
+      ],
+      "stemMd": "已知三次多項式 \\(f(x)=x^3+2x^2+bx+c\\)。若 \\(f(0)=f(1)=0\\)，則 \\(b-c=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 直接代入函數值求解未知係數。\n\n1. 由 \\(f(0)=0\\) 得 \\(c=0\\)。\n2. 由 \\(f(1)=0\\) 得 \\(1+2+b+0=0\\)，故 \\(b=-3\\)。\n3. 因此 \\(b-c=-3-0=-3\\)，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-12",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-1",
+        "math-a:coordinates-and-functions:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-1",
+        "math-a-1-2"
+      ],
+      "stemMd": "已知國道一號高速公路里程數由北至南遞增標示，最北端標示為 \\(0\\) 公里，最南端標示為 \\(374.3\\) 公里。已知曉明開車從標示 \\(192\\) 公里處進入高速公路向北行駛，並從標示 \\(x\\) 公里處離開，需繳交通行費 \\(84\\) 元。若高速公路通行費每公里 \\(0.9\\) 元，則 \\(x\\) 值最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(99\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(116\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(268\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(285\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 數線上兩點距離；里程由北至南遞增，向北行駛代表里程數減少。\n\n1. 曉明向北行駛，故 \\(x<192\\)，行駛距離為 \\(192-x\\) 公里。\n2. 依題意 \\(0.9(192-x)=84\\)，得 \\(192-x=\\dfrac{84}{0.9}\\approx 93.33\\)。\n3. 解得 \\(x\\approx 192-93.33=98.67\\)，最接近 \\(99\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-13",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-3"
+      ],
+      "stemMd": "保險公司針對某校教職員工生推出一年期意外死亡險，每張保單保費為 \\(500\\) 元，意外死亡時賠償 \\(100\\) 萬元。若該校教職員工生每年發生意外死亡的機率約為 \\(0.03\\%\\)，在不考慮其它成本的情形下，則該保險公司每賣 1 張此保單，獲利的期望值約為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(100\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(200\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(300\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(400\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 數學期望值：保費收入扣除預期理賠支出。\n\n1. 意外死亡機率為 \\(0.03\\%=0.0003\\)。\n2. 每張保單預期理賠金額為 \\(1{,}000{,}000\\times 0.0003=300\\) 元。\n3. 獲利期望值為 \\(500-300=200\\) 元，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-14",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-6"
+      ],
+      "stemMd": "小夫班上某次考試分數的算術平均數為 \\(50\\)，標準差為 \\(10\\)。若老師將每個人的分數乘以 \\(0.7\\)，再加上 \\(30\\)，則調整後全班分數的算術平均數和標準差分別為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "算術平均數為 \\(80\\)，標準差為 \\(10\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "算術平均數為 \\(80\\)，標準差為 \\(7\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "算術平均數為 \\(65\\)，標準差為 \\(10\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "算術平均數為 \\(65\\)，標準差為 \\(7\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 線性變換 \\(y=ax+b\\) 下，\\(\\mu_y=a\\mu_x+b\\)，\\(\\sigma_y=|a|\\sigma_x\\)。\n\n1. 調整後算術平均數：\\(\\mu'=0.7\\times 50+30=35+30=65\\)。\n2. 調整後標準差：\\(\\sigma'=|0.7|\\times 10=7\\)（平移常數 \\(30\\) 不影響標準差）。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-15",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-1"
+      ],
+      "stemMd": "大雄班上有 \\(60\\) 位同學參加考試，已知班上數學及格的同學佔 \\(70\\%\\)，英文及格的同學佔 \\(60\\%\\)，數學和英文都及格的同學佔 \\(45\\%\\)，試求數學和英文都不及格的同學有多少位？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(9\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(12\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(15\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 集合排容原理與補集計算。\n\n1. 至少有一科及格的比例為 \\(70\\%+60\\%-45\\%=85\\%\\)。\n2. 兩科都不及格的比例為 \\(100\\%-85\\%=15\\%\\)。\n3. 人數為 \\(60\\times 15\\%=9\\) 位，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-16",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-1"
+      ],
+      "stemMd": "由 \\(0\\)、\\(1\\)、\\(2\\)、\\(3\\)、\\(4\\)、\\(5\\)、\\(6\\) 七個數字中，任取四個相異數字排成四位數，則這些四位數中有幾個為 \\(5\\) 的倍數？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(120\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(180\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(220\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(280\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** \\(5\\) 的倍數個位數必為 \\(0\\) 或 \\(5\\)，且首位（千位）不可為 \\(0\\)，須分類討論。\n\n1. 個位數為 \\(0\\)：前三位由剩下 \\(6\\) 個非零數字任選排列，有 \\(P^6_3=6\\times 5\\times 4=120\\) 個。\n2. 個位數為 \\(5\\)：千位不可為 \\(0\\) 也不可為 \\(5\\)（\\(5\\) 種），百位可為剩餘 \\(5\\) 個數字（\\(5\\) 種），十位 \\(4\\) 種，共 \\(5\\times 5\\times 4=100\\) 個。\n3. 合計 \\(120+100=220\\) 個，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-17",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-1"
+      ],
+      "stemMd": "某籃球隊的五位先發球員，身高由高到矮排列後恰好是一個等差數列，其公差不等於 \\(0\\)。若此五位球員的身高總和為 \\(900\\) 公分，則五位球員中身高最高與最矮兩位球員的身高總和為多少公分？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(350\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(355\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(360\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(365\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 等差數列等差中項與總和性質：\\(S_5=\\dfrac{5(a_1+a_5)}{2}\\)。\n\n1. 依題意 \\(\\dfrac{5(a_1+a_5)}{2}=900\\)。\n2. 解得最高與最矮兩人之和 \\(a_1+a_5=\\dfrac{900\\times 2}{5}=360\\) 公分。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-18",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-5"
+      ],
+      "stemMd": "若 \\(f(x)=2\\sin x+1\\)，則下列何者最有可能為函數 \\(y=f(x)\\) 之圖形？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-114-18-opt-a",
+              "role": "option",
+              "optionKey": "A",
+              "path": "assets/images/math-a/114/math-a-114-18-opt-a.webp",
+              "sha256": "fb0573968999bccff0d173fa0bb8d523f57e061ad464121a97877ec0676773a9",
+              "width": 825,
+              "height": 376,
+              "caption": "選項(A)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-114-18-opt-b",
+              "role": "option",
+              "optionKey": "B",
+              "path": "assets/images/math-a/114/math-a-114-18-opt-b.webp",
+              "sha256": "4a1464f1a2ec89fd3057b8e2d3fcbf666d70fb91562560933b00e39a9dddfd16",
+              "width": 822,
+              "height": 376,
+              "caption": "選項(B)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-114-18-opt-c",
+              "role": "option",
+              "optionKey": "C",
+              "path": "assets/images/math-a/114/math-a-114-18-opt-c.webp",
+              "sha256": "806159b1209a87aadf9f674bd9bc96d7687b841aebf28bc696d59d59bc364308",
+              "width": 827,
+              "height": 377,
+              "caption": "選項(C)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-114-18-opt-d",
+              "role": "option",
+              "optionKey": "D",
+              "path": "assets/images/math-a/114/math-a-114-18-opt-d.webp",
+              "sha256": "39dee3912d2ac99df72472176d765567ec8bfc24de20044b1711831276ed7945",
+              "width": 820,
+              "height": 377,
+              "caption": "選項(D)圖形",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 正弦函數 \\(y=A\\sin(\\omega x)+k\\) 的週期、振幅與鉛直平移。\n\n1. 週期 \\(T=\\dfrac{2\\pi}{1}=2\\pi\\)（排除週期為 \\(\\pi\\) 的 (B)）。\n2. 振幅 \\(A=2\\)、中心線 \\(y=1\\)，故值域為 \\([-1,3]\\)。\n3. \\(x=0\\) 時 \\(f(0)=2\\sin 0+1=1\\)，圖形通過 \\((0,1)\\)，且 \\(x=\\dfrac{\\pi}{2}\\) 達最大值 \\(3\\)，\\(x=\\dfrac{3\\pi}{2}\\) 達最小值 \\(-1\\)（排除 (C) 與 (D) 的 \\(f(0)=2\\) 且最小值非 \\(-1\\)）。\n4. 僅圖 (A) 符合，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-19",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-2"
+      ],
+      "stemMd": "若圓 \\(C: x^2+4x+y^2-6y+k=0\\) 與 \\(x\\) 軸相切，則 \\(k=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-4\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 配方法求圓心與半徑；圓與 \\(x\\) 軸相切時，半徑等於圓心縱坐標的絕對值。\n\n1. 配方得 \\((x+2)^2+(y-3)^2=4+9-k=13-k\\)，圓心為 \\((-2,3)\\)，半徑 \\(r=\\sqrt{13-k}\\)。\n2. 圓與 \\(x\\) 軸相切，故 \\(r=|3|=3\\)，即 \\(\\sqrt{13-k}=3\\)。\n3. 平方得 \\(13-k=9\\)，解得 \\(k=4\\)，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-20",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-5"
+      ],
+      "stemMd": "奕星預計烘烤葡萄餅乾 \\(x\\) 盒和奶油餅乾 \\(y\\) 盒，而奶油餅乾的數量至少是葡萄餅乾的兩倍，且葡萄餅乾至少要 \\(6\\) 盒、奶油餅乾最多 \\(20\\) 盒。已知圖(二)為二元一次聯立不等式 \\(\\begin{cases} y\\ge 2x \\\\ x\\ge 6 \\\\ 0\\le y\\le 20 \\end{cases}\\) 的圖解，若烘烤每盒葡萄餅乾的成本為 \\(50\\) 元、每盒奶油餅乾的成本為 \\(36\\) 元，則奕星烘烤餅乾預計的最低成本是多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(618\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(732\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(816\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1020\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 線性規劃目標函數的極值發生在可行解區域的頂點。\n\n1. 目標成本函數為 \\(C(x,y)=50x+36y\\)。\n2. 代入三個頂點計算成本：\n   - \\((6,20)\\)：\\(50(6)+36(20)=300+720=1020\\) 元。\n   - \\((10,20)\\)：\\(50(10)+36(20)=500+720=1220\\) 元。\n   - \\((6,12)\\)：\\(50(6)+36(12)=300+432=732\\) 元。\n3. 最低成本為 \\(732\\) 元，故選 (B)。",
+      "images": [
+        {
+          "id": "math-a-114-20-fig1",
+          "role": "stem",
+          "path": "assets/images/math-a/114/math-a-114-20-fig1.webp",
+          "sha256": "9d35b5a8d6c837722ae0d045432aa2b68cc98c6c04a71fa9af8e209b979bfe79",
+          "width": 574,
+          "height": 912,
+          "caption": "圖(二) 可行解區域頂點示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-21",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-2"
+      ],
+      "stemMd": "已知 \\(a=\\log_3 4\\)、\\(b=2\\log_3 5\\)、\\(c=\\log_3 16\\)，試求 \\(a\\)、\\(b\\)、\\(c\\) 大小順序為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a>b>c\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a>c>b\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(b>c>a\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(c>b>a\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 底數 \\(3>1\\) 的對數函數嚴格遞增，比較真數大小即可。\n\n1. 將 \\(b\\) 改寫為單一對數：\\(b=2\\log_3 5=\\log_3 5^2=\\log_3 25\\)。\n2. 比較真數：\\(25>16>4\\)。\n3. 因底數 \\(3>1\\)，故 \\(\\log_3 25>\\log_3 16>\\log_3 4\\)，即 \\(b>c>a\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-22",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-1"
+      ],
+      "stemMd": "已知 \\(1\\) 米（meter，符號 \\(\\text{m}\\)）\\(=10^9\\) 奈米（nanometer，符號 \\(\\text{nm}\\)）\\(=10^{12}\\) 皮米（picometer，符號 \\(\\text{pm}\\)）。若人類免疫缺陷病毒直徑約為 \\(120\\,\\text{nm}\\)、水分子直徑約為 \\(280\\,\\text{pm}\\)，則人類免疫缺陷病毒直徑約為水分子直徑的多少倍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.4\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(40\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(400\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 指數單位換算後再求比值。\n\n1. 由 \\(10^9\\,\\text{nm}=10^{12}\\,\\text{pm}\\) 得 \\(1\\,\\text{nm}=10^3\\,\\text{pm}=1000\\,\\text{pm}\\)。\n2. 病毒直徑 \\(=120\\,\\text{nm}=120\\times 10^3\\,\\text{pm}=120000\\,\\text{pm}\\)。\n3. 倍數 \\(=\\dfrac{120000}{280}=\\dfrac{3000}{7}\\approx 428.6\\)，最接近 \\(400\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-23",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-3"
+      ],
+      "stemMd": "已知芮氏地震規模 \\(M\\)（級）與能量 \\(E\\)（焦耳）的關係式為：\\(M=\\dfrac{\\log E-4.8}{1.5}\\)。若第二次世界大戰時，美軍在長崎投下的原子彈所釋放之能量約為 \\(8.4\\times 10^{13}\\) 焦耳，則此能量大約為多少級芮氏地震規模？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5.3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6.1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7.2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(8.4\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 常用對數拆解運算（卷首參考數值：\\(\\log 2=0.3010\\)、\\(\\log 2.1=0.3222\\)）。\n\n1. 將 \\(8.4=2^2\\times 2.1\\)，得 \\(\\log(8.4\\times 10^{13})=13+2\\log 2+\\log 2.1\\approx 13+0.6020+0.3222=13.9242\\)。\n2. 代入公式：\\(M\\approx\\dfrac{13.9242-4.8}{1.5}=\\dfrac{9.1242}{1.5}\\approx 6.08\\)，最接近 \\(6.1\\)。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-24",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-5",
+        "math-a:coordinates-and-functions:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-5",
+        "math-a-1-6"
+      ],
+      "stemMd": "已知某工廠根據過去製造產品的經驗，歸納出成本 \\(y\\)（千元）與產量 \\(x\\)（單位）的兩種關係函數，並用來預估成本：\\(y=f(x)=10x+200\\) 和 \\(y=g(x)=0.0025x^2+8x+200\\)，其中 \\(0<x<1000\\)。試問當產量 \\(x\\) 為多少時，由這兩種函數估計出來的成本會相等？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(200\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(400\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(600\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(800\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 令兩函數相等並解一元二次方程式。\n\n1. 令 \\(f(x)=g(x)\\)：\\(10x+200=0.0025x^2+8x+200\\)。\n2. 移項整理得 \\(0.0025x^2-2x=0\\)，提出公因式得 \\(x(0.0025x-2)=0\\)。\n3. 因 \\(0<x<1000\\)，故 \\(x\\neq 0\\)，解得 \\(x=\\dfrac{2}{0.0025}=800\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-114-25",
+      "subject": "math-a",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:lines:kp-2",
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-2-2",
+        "math-a-5-2"
+      ],
+      "stemMd": "某美術館有一個三角形展廳，經量測後可繪製出以公尺為單位的圖(三)，三個牆面如圖中虛線所示，且皆與地板垂直。若設計師想在展廳中以點 \\(A(3,4)\\) 為圓心，設置一個半徑為 \\(a\\) 公尺的圓形展台，而且為了保留通道，展台至任何一面牆的距離最少要有 \\(2.5\\) 公尺。試問 \\(a\\) 之最大值約為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1.8\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2.1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2.3\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 圓心到三條邊界直線的距離須均 \\(\\ge a+2.5\\)，因此取最小距離限制 \\(a\\)。\n\n1. \\(A(3,4)\\) 到 \\(L_1: 4x-3y+24=0\\) 的距離：\\(d_1=\\dfrac{|12-12+24|}{\\sqrt{4^2+(-3)^2}}=\\dfrac{24}{5}=4.8\\) 公尺。\n2. \\(A(3,4)\\) 到 \\(L_2: 3x+4y-48=0\\) 的距離：\\(d_2=\\dfrac{|9+16-48|}{\\sqrt{3^2+4^2}}=\\dfrac{23}{5}=4.6\\) 公尺。\n3. \\(A(3,4)\\) 到 \\(L_3: y=0\\) 的距離：\\(d_3=4\\) 公尺。\n4. 最短距離為 \\(\\min(4.8, 4.6, 4)=4\\) 公尺，須滿足 \\(a+2.5\\le 4\\)，故 \\(a\\le 1.5\\)。\n5. 因此 \\(a\\) 之最大值為 \\(1.5\\)，故選 (A)。",
+      "images": [
+        {
+          "id": "math-a-114-25-fig1",
+          "role": "stem",
+          "path": "assets/images/math-a/114/math-a-114-25-fig1.webp",
+          "sha256": "2e132051a05ec83a3a5d65c42364f0c46a94d07259b8829adbb4272074d934fb",
+          "width": 1124,
+          "height": 604,
+          "caption": "圖(三) 三角形展廳與圓形展台示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
