@@ -1,0 +1,2351 @@
+{
+ "schemaVersion": 1,
+ "subject": "hosp-prof-2",
+ "year": 112,
+ "tctePaperCode": "112-4y-17-2",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+  "retrievedAt": "2026-12-24"
+ },
+ "curriculumGeneration": "108",
+ "groups": [
+  {
+   "id": "hosp-prof-2-112-g24",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "title": "閱讀下文，回答第 24-25 題",
+   "contextMd": "阿翰除了一位 Youtuber 外，更是一位國際觀光旅館優秀的員工。這天，他帶領實習生進行餐桌的鋪設與更換。首先，他選用的檯布尺寸為 \\(160 \\times 160\\) 公分，將乾淨檯布放置於餐桌邊緣，檢視檯布後將檯布開口朝向自己，先以大拇指、食指夾住第一層，接著運用中指、無名指與小指夾布與拉布，動作俐落的完成新舊檯布更換，接著以「星光燦爛」造型的餐巾摺疊營造用餐的氛圍。",
+   "images": [],
+   "questionIds": [
+    "hosp-prof-2-112-24-s1",
+    "hosp-prof-2-112-25-s2"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "hosp-prof-2-112-g49",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "title": "閱讀下文，回答第 49-50 題",
+   "contextMd": "小杰向 Bartender 點了一款雞尾酒，Bartender 向小杰敘述了這款調酒的特色與故事：「成品在不攪動的情況下飲用，從口感方面，最上層是烈酒刺激味，上層的視覺感彷彿置身在寸草不生、荒涼而破曉時刻前的沙漠，浮冰則帶著一絲冷冽的氛圍，接著伴隨著酸甜的口感，最終是紅石榴糖漿甜美的滋味，而柳橙汁渲染紅石榴糖漿則呈現曙光絢麗的視覺效果。」",
+   "images": [],
+   "questionIds": [
+    "hosp-prof-2-112-49-s1",
+    "hosp-prof-2-112-50-s2"
+   ],
+   "revision": 1
+  }
+ ],
+ "questions": [
+  {
+   "id": "hosp-prof-2-112-1",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-equipment",
+   "topicTags": [
+    "hosp-prof-2:fbs-equipment:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-B-a"
+   ],
+   "stemMd": "經營餐廳所使用的設備與器皿，設計規劃時必須考量許多不同因素，最終以滿足顧客的需求為目的，且不同功能的服勤設備有助於服務人員服勤時更加順利。下列各式推車的名稱與功能用途何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "dessert trolley 如同小型活動吧檯，多為展示或促銷各式酒類，能提供現場酒水服務",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "flambé trolley 附有保溫設備，提供現場切割肉類服務，常用於法式餐廳或歐式自助餐",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "roast beef wagon 設有瓦斯爐的活動餐車，在桌邊進行現場烹調服務，顧客能欣賞食材烹調過程",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "service trolley 通常附有一活動延伸板，上頭不需要有設備，只需放置服務時所需要的器皿",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "service trolley（服務推車／餐車）常附活動延伸板以擺放餐具器皿與餐點，(D) 正確。(A) 應為 liquor/beverage trolley；(B) 與 (C) 敘述互換（flambé trolley 設瓦斯爐做桌邊火焰烹調，roast beef wagon 附保溫罩切割烤牛肉）。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-2",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-equipment",
+   "topicTags": [
+    "hosp-prof-2:fbs-equipment:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-B-c"
+   ],
+   "stemMd": "關於布巾材質的特性，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Cotton 不易縮水變型",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Nylon 不易縮水起皺且價格昂貴",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Linen 觸感是最柔軟的",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Polyester 質地光滑且吸水性差",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "聚酯纖維（Polyester）質地光滑、不易起皺且價格平實，但吸水性較差，(D) 正確。(A) 純棉易縮水起皺；(B) Nylon 價格低廉；(C) 亞麻（Linen）質地較挺硬、吸水性佳但非最柔軟。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-3",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-skills",
+   "topicTags": [
+    "hosp-prof-2:fbs-skills:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-C-a"
+   ],
+   "stemMd": "阿信利用暑假期間到國際觀光旅館餐飲部宴會廳打工，學習餐桌架設、拆除與檯布鋪設技巧。下列他的操作方式何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "不論操作餐桌架設或拆除時，都不應該用腳來做輔助",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "對於場地及桌面較小時，以「拉鋪式」作為圓桌檯布鋪設方式",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "搬運餐桌時，方桌、長桌通常用「滾桌」移動，圓桌則以「推車」搬運",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "不論是長桌、方桌、固定式圓桌或分離式圓桌，架設最後步驟都需要檢查平穩度",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "所有餐桌架設完成後的最後步驟皆須檢查桌面與桌腳是否平穩安全，(D) 正確。(A) 展開或收合部分折疊桌時可適度用腳輕抵固定；(B) 小空間宜採「推鋪式」；(C) 圓桌常以滾桌移動，方長桌用推車搬運。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-4",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-skills",
+   "topicTags": [
+    "hosp-prof-2:fbs-skills:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-C-c"
+   ],
+   "stemMd": "Sandy 是西餐廳外場服務人員，她即將做營業前的準備工作，首先要進行餐桌布置與擺設。主管交代，今日用的餐巾以簡潔造型，能符合宴會主人低調高雅之氣質，並且以盤花做裝飾。下列是 Sandy 選用的餐廳器具何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "用展示盤做為今日宴會餐桌擺設定位",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "用花蝴蝶造型作為今日宴會的餐巾",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "適合選用純棉材質作為盤花的餐巾",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "用典雅的淡色系作為今日宴會用的餐巾",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "題目要求「簡潔、低調高雅」且「以盤花做裝飾」，而花蝴蝶造型繁複花俏且通常屬杯花而非簡潔盤花，故 (B) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-5",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-prep-and-close",
+   "topicTags": [
+    "hosp-prof-2:fbs-prep-and-close:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-D-a"
+   ],
+   "stemMd": "關於餐廳營業後的收善工作之敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "要避免將含有油脂的汙水直接排入下水道，必須先經過「截油槽」設施處理",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "餐具清潔洗滌路徑應由「清潔區」往「汙染區」移動",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "無論人工洗滌或機器洗滌，清洗餐具前，應先將餐具上殘留物用餐刀叉刮除",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "餐具清洗後，用攝氏 100 °C 沸水浸泡 1 分鐘，稱為熱水殺菌法",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "含油脂污水須經「截油槽」處理再排放，(A) 正確。(B) 動線應由汙染區往清潔區移動；(C) 刮除殘留物應使用橡皮刮刀或廚餘刮除器，不可用餐刀叉；(D) 熱水殺菌法為攝氏 80 °C 以上熱水浸泡 2 分鐘以上（或 100 °C 沸水煮沸 1 分鐘稱煮沸殺菌法）。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-6",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-menus",
+   "topicTags": [
+    "hosp-prof-2:fbs-menus:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-E-a"
+   ],
+   "stemMd": "關於 À la Carte 的敘述，下列何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "適用於團體客人，能夠供應快速出餐的品項，如：今日特餐",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "源自於法語，人們可依自己喜好從多種菜單品項中做選擇",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "每道菜餚皆單獨訂價，個別提供如前菜、主菜、甜點的價格",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "對於喜愛嚐鮮的觀光客群，可為其建議店家特色的招牌菜餚",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "À la Carte（單點菜單）每道菜分開計價、現點現做，較不適合團體快速大量出餐（團體客宜用套餐 Table d’hôte 或宴會菜單 Banquet menu），故 (A) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-7",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-menus",
+   "topicTags": [
+    "hosp-prof-2:fbs-menus:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-E-a"
+   ],
+   "stemMd": "關於宗教菜單的敘述，下列何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Judaism：不食無鱗、無鰭之魚類及帶殼的水產貝類（如蝦、蟹、蠔）",
+     "images": [
+      {
+       "id": "hosp-prof-2-112-7-opt-a",
+       "role": "option",
+       "optionKey": "A",
+       "path": "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-a.webp",
+       "sha256": "40e3ae04d56001af6680e6cc0416df5613fe9b31a1751c6d2d9b6dc2f9b481e2",
+       "width": 179,
+       "height": 172,
+       "caption": "Judaism",
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "textMd": "Islam：不食豬肉及相關製品，禁止飲酒或用酒烹調料理",
+     "images": [
+      {
+       "id": "hosp-prof-2-112-7-opt-b",
+       "role": "option",
+       "optionKey": "B",
+       "path": "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-b.webp",
+       "sha256": "97f22f2a36415f8af80c6a9b43d24ee54aeef1c1e62f7bc8641d1b91c596e184",
+       "width": 179,
+       "height": 156,
+       "caption": "Islam",
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "textMd": "Hinduism：不食牛肉、豬肉、魚類及不可飲酒",
+     "images": [
+      {
+       "id": "hosp-prof-2-112-7-opt-c",
+       "role": "option",
+       "optionKey": "C",
+       "path": "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-c.webp",
+       "sha256": "818773d2a6a8e52b19457887df8fda32fde2596b8ff8820259c3dd5d12886723",
+       "width": 179,
+       "height": 150,
+       "caption": "Hinduism",
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "textMd": "Buddhism：以素食為主，不食具辛香味的蔬菜（如蔥、蒜、韭菜、洋蔥）",
+     "images": [
+      {
+       "id": "hosp-prof-2-112-7-opt-d",
+       "role": "option",
+       "optionKey": "D",
+       "path": "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-d.webp",
+       "sha256": "8aedb983d11cb550d1e624fb9475b33801dc0043a5809162a7e2467c5acc0d15",
+       "width": 179,
+       "height": 151,
+       "caption": "Buddhism",
+       "required": true
+      }
+     ]
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "印度教（Hinduism）視牛為聖物不食牛肉，但並無嚴格全面禁止魚類、豬肉或飲酒（禁豬禁酒為伊斯蘭教規範），故 (C) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-8",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-table-setting",
+   "topicTags": [
+    "hosp-prof-2:fbs-table-setting:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-F-a"
+   ],
+   "stemMd": "小旻剛到飯店中餐廳實習，經理告訴小旻餐桌布置與擺設需快速也要注意衛生及美觀，同時考量顧客用餐空間舒適，若以定位的角度整齊擺設，小旻擺設下列餐具的順序應以何者為最佳？\n①筷子湯匙、筷架　　②味碟、湯碗　　③骨盤　　④果汁杯　　⑤茶杯",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① ② ③ ④ ⑤",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① ③ ② ⑤ ④",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "③ ② ① ④ ⑤",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "③ ① ⑤ ④ ②",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "中餐擺設由中心定位點向外擴展：先放骨盤（③）作為基準定位點 → 再擺味碟、湯碗（②）→ 接著筷子湯匙與筷架（①）→ 最後擺杯皿（果汁杯 ④、茶杯 ⑤），故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-9",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-table-setting",
+   "topicTags": [
+    "hosp-prof-2:fbs-table-setting:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-F-a"
+   ],
+   "stemMd": "有關中餐廳的餐桌擺設及備品需求，下列何者最為合適？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "熱茶服務應選用保溫座及精緻刻花的水晶玻璃水杯，以顯餐宴高貴",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "餐巾摺疊造型應選用花俏且大於盤面的樣式，以顯餐宴貴氣及大方",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "桌花及醬油、醋等調味罐均應該整齊放置在轉盤的正中央，以顯整齊一致性",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "烈酒服務應將烈酒杯、公杯整齊排列在轉盤外側邊緣，杯嘴朝左，以顯專業",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "中式宴席擺設烈酒杯與公杯整齊置於轉盤外側邊緣且杯嘴朝左（不擋賓客視線且方便取用），(D) 正確。(A) 熱茶應用瓷杯而非水晶玻璃水杯；(B) 餐巾造型宜雅緻不阻擋視線；(C) 轉盤中央擺桌花，調味罐通常放於服務檯或桌旁備用。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-10",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-table-setting",
+   "topicTags": [
+    "hosp-prof-2:fbs-table-setting:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-F-b"
+   ],
+   "stemMd": "餐桌擺設以餐巾為中心定位點時，有關餐廳的餐桌擺設及備品需求說明，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "顧客點取牛排，牛排刀在左、餐叉在右",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "顧客點取義大利麵，餐匙在右、餐叉在左",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "顧客點取帶殼龍蝦，龍蝦鉗在左、龍蝦叉在右",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "顧客點取帶殼田螺，田螺夾在右、田螺叉在左",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "帶殼龍蝦擺設為左手持龍蝦鉗（左鉗）、右手持龍蝦叉（右叉），(C) 正確。(A) 牛排刀在右、餐叉在左；(B) 義大利麵叉在右、匙在左；(D) 帶殼田螺夾在左、田螺叉在右。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-11",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-table-setting",
+   "topicTags": [
+    "hosp-prof-2:fbs-table-setting:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-F-b"
+   ],
+   "stemMd": "西式餐宴餐桌預先擺設沙拉刀、沙拉叉，在服務下列哪一項開胃菜餐食，需要更換餐具？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Artichokes",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Asparagus",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Oyster",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Smoked Salmon",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "生蠔（Oyster）屬於貝類海鮮開胃菜，需使用專用的生蠔叉（oyster fork）置於右側，故需更換餐具，選 (C)。其餘三者一般可用沙拉刀叉或專用夾具。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-12",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-etiquette",
+   "topicTags": [
+    "hosp-prof-2:fbs-etiquette:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-G-a"
+   ],
+   "stemMd": "福爾摩沙資訊公司陳總經理（甲）與夫人（乙）宴請合作廠家林總經理（丙）與夫人（丁），也邀請公司業務部蔡經理（戊）與夫人（己）一同出席，預約飯店法式餐廳，安排餐宴在設有一長桌的包廂內（席次如下圖所示），安排席次座位時依下圖（1→6）席次入座，何者最適合？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙、丙、丁、戊、己",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲、丙、戊、乙、丁、己",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙、乙、戊、己、甲、丁",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丙、甲、戊、丁、乙、己",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "西式長桌採「面門為尊、男主人與女主人對坐、男女交錯、夫妻分坐」原則：男主人甲坐 5（背門中央或對坐），女主人乙坐 2（面門中央）；主客男丙坐女主人右側（1）、主客女丁坐男主人右側（6）；次客戊坐 3、己坐 4。依 1→6 順序為丙、乙、戊、己、甲、丁，故選 (C)。",
+   "images": [
+    {
+     "id": "hosp-prof-2-112-12-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/hosp-prof-2/112/hosp-prof-2-112-12-fig1.webp",
+     "sha256": "09336465aac3f0688947a7107ca8b3d4ef9059723370590ad0a411b9d0b66368",
+     "width": 745,
+     "height": 571,
+     "caption": "席次圖",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-13",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-etiquette",
+   "topicTags": [
+    "hosp-prof-2:fbs-etiquette:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-G-b"
+   ],
+   "stemMd": "隨著國際交流機會增多及生活品質提高，熟悉及實踐西式餐宴的用餐禮儀更是代表現代公民生活智慧及品味，下列關於用餐禮儀敘述何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "使用餐刀、餐叉切割排餐時，應由右上角開始切割，切下一小塊後，再由餐叉插取食用",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "應使用左側麵包盤，於盤上徒手剝取小塊麵包避免碎屑散落桌上，再以奶油刀塗抹奶油食用",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "餐桌上餐具的使用為右手持餐刀、左手持餐叉；使用順序由外側餐具先使用再依序使用至內側",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "食用全魚時，不宜將魚身翻面，應先將上層魚肉循頭至尾方向食用完畢，將魚骨切斷取出後，再食用下層魚肉",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "切割排餐應由「左上角」開始切取一小塊食用（右撇子左手持叉固定、右手持刀從左邊或左下／左上依順手方向切一兩口大小），而非右上角，故 (A) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-14",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-types",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-types:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-H-b"
+   ],
+   "stemMd": "饗食天堂為國內知名的連鎖自助餐廳（buffet service），有關該餐廳提供餐飲服務的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "是以取用餐食的種類、重量或數量計算價格",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "餐檯設計與配置，必須兼顧視覺的美觀與實用性的要求",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "菜單內容固定、來客數穩定，食物成本較低且容易掌控",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "越來越多的學校餐廳引進此種餐飲服務方式",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "自助餐廳（buffet）餐檯擺設須兼顧視覺陳列美觀與取餐動線實用性，(B) 正確。(A)、(D) 屬 cafeteria service（計件或秤重式自助餐）；(C) buffet 食物耗損較高且不易精準控管。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-15",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-types",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-types:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-H-a"
+   ],
+   "stemMd": "旁桌服務（guéridon service）華麗而優雅，是一種具有表演性質的服務方式。常見的操作方式與菜餚或材料的搭配，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "boning：Caesar Salad",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "carving：Peach Flambé",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "flaming：Crêpes Suzette",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "tossing：Roasted Chicken",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "Crêpes Suzette（火焰柑橘可麗餅）為經典桌邊火焰表演菜餚（flaming），(C) 正確。(A) 凱撒沙拉為 tossing；(B) 蜜桃火焰秀為 flaming；(D) 烤雞為 carving。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-16",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-types",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-types:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-H-a"
+   ],
+   "stemMd": "阿文是餐廳的經理，臨時接下一場用餐時間有限的工商午宴，外場現有人力有限且多為無餐飲相關經驗的新進員工，當天主菜為菲力鱈魚排。如果阿文想更容易掌控當天餐點的份量，下列何種服務方式最適合？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "俄式服務",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "英式服務",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "法式服務",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "美式服務",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "美式服務（American / plate service）由內場統一擺盤定量出菜，最節省外場人力、上菜快速且容易控制份量與成本，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-17",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-types",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-types:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-H-d"
+   ],
+   "stemMd": "一般供應早餐居多、菜單內容選擇性較少並由服務人員專門送餐的餐飲服務方式，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "buffet service",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "counter service",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "room service",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "table service",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "客房餐飲服務（room service）常見於早餐時段（如門把早餐卡），菜單品項相對精簡且由專人送至客房，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-18",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-beverage-service",
+   "topicTags": [
+    "hosp-prof-2:fbs-beverage-service:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-I-a"
+   ],
+   "stemMd": "關於飲料服務依據酒精性飲品飲用時機說明，下列何者**不適合**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "餐後服務咖啡、茶類飲料，餐廳附上小點（Petit Fours），通常是用巧克力、堅果或水果裝飾的烘焙小品",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "餐前酒即所謂開胃酒，一般是帶有濃郁香氣、口感香甜的飲料，推薦客人餐前飲用可以刺激味蕾，增加食慾",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "餐後酒的飲用可以讓饗宴有最佳的結尾，更讓賓客心滿意足，餐後酒一般是選擇較高酒精濃度或是利口酒類飲品",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "佐餐酒的選用可考量烹調的方式、料理酒類入菜與食材風味等，作為用餐期間的飲品選擇參考，合適的佐餐酒品可以讓食物的風味更加豐富",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "餐前酒（開胃酒）應選擇口感清爽、不甜（dry）或略帶微苦香氣的飲品（如 Dry Sherry、Campari、Vermouth）以開胃刺激食慾；過於香甜濃郁反而會壓抑食慾，故 (B) 不適合。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-19",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-beverage-service",
+   "topicTags": [
+    "hosp-prof-2:fbs-beverage-service:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-I-a"
+   ],
+   "stemMd": "個性活潑的國華是美式餐廳的服務人員，在客人入座後遞上菜單，國華都會熱情的推薦餐廳的開胃酒，下列哪一種酒類飲品較**不適合**餐前飲用？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Baileys",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Campari",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Dubonnet",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Vermouth",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "Baileys（貝禮詩奶酒）為甜膩濃郁的鮮奶油利口酒，適合作為餐後酒；Campari、Dubonnet、Vermouth 均為常見餐前開胃酒，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-20",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-flow",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-flow:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-J-a"
+   ],
+   "stemMd": "中餐廳服務流程中，有關正式服務菜餚的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "服務菜餚時可以分為四個階段：傳菜、上菜、秀菜、分菜",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "傳菜員將廚房烹調好的菜餚送至餐廳服務檯稱之上菜",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "分菜方式有轉檯分菜、桌旁分菜以及包廂分菜三種方式",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "菜餚放置轉檯後，以右手順時鐘緩緩轉動稱之傳菜",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "中餐廳正式菜餚服務四大階段依序為：傳菜、上菜、秀菜、分菜，(A) 正確。(B) 廚房送至服務檯稱傳菜；(C) 包廂分菜非標準分類；(D) 放置轉檯後順時鐘轉動應屬展示／分菜動作。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-21",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-flow",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-flow:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-J-b"
+   ],
+   "stemMd": "關於西餐服務流程的敘述，下列何者正確？\n甲、站於客人右側，右手在前左手在後，將口布輕放於客人大腿上\n乙、倒水時應將水杯端起或靠在杯緣上，以防倒水時滴到或濺到客人\n丙、點菜前需要給予客人合理的時間，點菜後不宜複誦避免造成客人困擾\n丁、餐後點心叉應置於客人左側，點心匙應置於右側，擺設時以不跨越為原則",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲、丁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "乙、丙",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丙、丁",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "甲（右側以右手在前左手在後鋪口布）與丁（點心叉左、點心匙右，擺設不跨越餐盤）正確。乙：倒水不可端起水杯或靠在杯緣；丙：點菜後必須複誦確認品項與份數，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-22",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-service-flow",
+   "topicTags": [
+    "hosp-prof-2:fbs-service-flow:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-J-b"
+   ],
+   "stemMd": "西餐服務的流程中，有關先後順序的排列，下列何者正確？\n甲、接受點酒　　乙、調整餐具　　丙、服務沙碧（Sorbet）　　丁、服務熱開胃菜",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲 → 乙 → 丙 → 丁",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲 → 乙 → 丁 → 丙",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "乙 → 甲 → 丙 → 丁",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "乙 → 甲 → 丁 → 丙",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "正式西餐服務順序為：點菜與接受點酒（甲）→ 依點餐內容調整餐具（乙）→ 服務熱開胃菜（丁）→ 主菜前清口服務沙碧 Sorbet（丙），故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-23",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-complaints-emergencies",
+   "topicTags": [
+    "hosp-prof-2:fbs-complaints-emergencies:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-K-b"
+   ],
+   "stemMd": "老王下班後，跟同事到公司附近的小美快炒店吃宵夜，吃到一半，餐廳的抽油煙機竟然發生火災。有關前項火災種類與滅火方式的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "A 類火災，應直接利用水的冷卻作用使溫度降低而滅火",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "B 類火災，應先切斷電源再以水的冷卻作用使溫度降低而滅火",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "C 類火災，應先切斷電源再以二氧化碳滅火器來滅火",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "D 類火災，應先切斷電源再以不鏽鋼專用金屬滅火器來滅火",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "抽油煙機屬通電之電氣設備火災（C 類火災），應先切斷電源再以二氧化碳或乾粉滅火器撲救，切忌用水，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-24-s1",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 24,
+   "groupId": "hosp-prof-2-112-g24",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-skills",
+   "topicTags": [
+    "hosp-prof-2:fbs-skills:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-C-b"
+   ],
+   "stemMd": "依題意內容，下列敘述何者正確？\n① 鋪設檯布的桌面尺寸為 \\(100 \\times 100\\) 公分\n② 為強調餐巾摺痕與立體感，宜選用純棉材質\n③ 鋪設檯布可美化桌面及降低擺設餐具所造成的聲響\n④ 星光燦爛造型的餐巾摺疊完成後，直接置入玻璃杯\n⑤ 選用的檯布尺寸，長寬至少要比桌面的長寬多出 30 公分",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "① ② ③",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "① ③ ⑤",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "② ③ ④",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "③ ④ ⑤",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "正方形餐桌檯布下垂約 25～30 公分（每邊），故桌面 \\(100 \\times 100\\) 公分兩邊各垂 30 公分恰好為 \\(160 \\times 160\\) 公分（①正確，⑤敘述不精確，應為「各邊多出 25～30 公分」即總長寬多出 50～60 公分）；純棉或亞麻漿燙後易塑形立體（②正確）；鋪設檯布可美化與吸音減噪（③正確）；星光燦爛屬盤花非杯花（④錯），故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-25-s2",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 25,
+   "groupId": "hosp-prof-2-112-g24",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:fbs-basics",
+   "topicTags": [
+    "hosp-prof-2:fbs-basics:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-餐服-A-c"
+   ],
+   "stemMd": "依阿翰的工作性質，他在國際觀光旅館擔任的職稱，下列何者最為合適？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Expediter",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Junior Captain",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Receptionist",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Sommelier",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "阿翰帶領實習生進行外場餐桌鋪設與更換檯布等工作，屬外場基層督導職稱「助理領班（Junior Captain）」，故選 (B)。(A) 出菜協調員；(C) 接待員；(D) 侍酒師。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-26",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 26,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-mixed-drinks",
+   "topicTags": [
+    "hosp-prof-2:bev-mixed-drinks:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-G-a"
+   ],
+   "stemMd": "小明與多年不見的好友晚餐吃完飯後，想要繼續換個地方聊聊以前高中時期的時光，因此選擇了一家 Lounge Bar 喝個雞尾酒。兩個人坐在吧檯一邊聊天一邊詢問 Bartender 他們還要繼續聊天等其他的朋友來，請 Bartender 推薦他們長時間聊天飲用的雞尾酒。若你是 Bartender 你會建議他們喝什麼品項呢？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "B-52",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Angelś Kiss",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Gin Tonic",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Martini",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "長時間聊天飲用適合酒精濃度較低、清爽解渴且加冰的長飲類（long drink），Gin Tonic 最合適，故選 (C)。B-52、Angelś Kiss（Angel’s Kiss）與 Martini 均為短飲（short drink）且酒精濃度較高。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-27",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 27,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-standards",
+   "topicTags": [
+    "hosp-prof-2:bev-standards:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-A-a"
+   ],
+   "stemMd": "下列哪一個選項對於 soft drink 與 hard drink 敘述是正確的？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "hard drink 屬於非酒精性飲料，soft drink 屬於酒精性飲料",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "soft drink 屬於非酒精性飲料，hard drink 屬於酒精性飲料",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "soft drink 屬於酒精性較高的飲料，hard drink 屬於酒精性較低的飲料",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "hard drink 屬於酒精性較高的飲料，soft drink 屬於酒精性較低的飲料",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "soft drink（軟性飲料）指非酒精性飲料；hard drink（硬性飲料）指含酒精之飲料，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-28",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 28,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tools-methods",
+   "topicTags": [
+    "hosp-prof-2:bev-tools-methods:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-B-b"
+   ],
+   "stemMd": "Bartender 在吧檯上工作除了調製的相關工具很重要外，包括調製材料等都需要經過慎選，其中冷飲中不可或缺的冰塊也是非常重要，影響著整杯飲品最後口感的呈現。今天有三位客人上門，分別為甲、乙、丙三位，甲客人想要加冰塊的 Whisky，乙客人想要飲用 Long Island Iced Tea，丙客人想要飲用 Martini。根據三位客人所點的飲品，最後完成的飲品，成品杯中的冰塊依序為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "大顆球形冰塊、方形冰塊、不須添加",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "碎冰、片冰、方形冰塊",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "大顆球形冰塊、片冰、方形冰塊",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "不須添加、方形冰塊、片冰",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "加冰威士忌（Whisky on the rocks）常用融冰慢的大顆球形冰塊或大冰塊；長島冰茶（Long Island Iced Tea）用一般方形冰塊（cubed ice）；馬丁尼（Martini）調製後濾冰倒入冰鎮雞尾酒杯，成品不須加冰塊，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-29",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 29,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tools-methods",
+   "topicTags": [
+    "hosp-prof-2:bev-tools-methods:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-B-a"
+   ],
+   "stemMd": "有關吧檯的器具、設備與調製法，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "toddy glass 中文稱之為托地杯，常用於盛裝熱飲的杯皿",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "blend 調製法可以加入 Ginger Ale，當作調味材料進行調製",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "decoration 為可食用的裝飾物，garnish 為不可食用的裝飾物",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "speed rack 設置於酒吧前檯，專供服務生快速取用飲料成品給客人飲用",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "toddy glass（托地杯）具把手耐熱，常用於盛裝熱飲（如 Hot Toddy、熱水果茶），(A) 正確。(B) 含氣泡的 Ginger Ale 不可放入電動攪拌機（blend）攪打；(C) garnish 為可食用裝飾，decoration 為不可食用裝飾；(D) speed rack 置於吧檯內側供調酒師快速拿取常用基酒。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-30",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 30,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-drinks",
+   "topicTags": [
+    "hosp-prof-2:bev-drinks:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-C-a"
+   ],
+   "stemMd": "大華在家族聚餐時，到附近大賣場採購一些飲品。他買了沛綠雅（Perrier）、全脂牛奶（Whole Milk）、優格（Yogurt）、養樂多（Yakult）。這些飲品的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "沛綠雅（Perrier）是法國生產的無氣泡礦泉水",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "全脂牛奶（Whole Milk）乳脂含量在 0.5 ～ 1.5 % 之間",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "優格（Yogurt）是屬於濃稠發酵乳製品",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "養樂多（Yakult）是屬於稀釋發酵乳製品",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "養樂多（Yakult）屬於稀釋發酵乳（CNS 規定），(D) 正確。(A) Perrier 是法國天然氣泡礦泉水；(B) 全脂牛奶乳脂含量應為 3.0% 以上；(C) 優格通常分類為凝態／發酵乳（非 CNS 所稱單純「濃稠發酵乳」項目定義，依國內考題標準選 (D)）。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-31",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 31,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tools-methods",
+   "topicTags": [
+    "hosp-prof-2:bev-tools-methods:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-B-c"
+   ],
+   "stemMd": "飲料調製方法，由①②③順序配對，下列何者正確？\n甲、電動攪拌法（blend）\n乙、直接注入法（build）\n丙、搖盪法（shake）\n丁、攪拌法（stir）\n\n| 飲品名稱 | 調製方法 |\n| :--- | :--- |\n| 木瓜牛奶 | ① |\n| 灰姑娘 | ② |\n| 冰金桔檸檬汁 | ③ |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙、丙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲、丙、丁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙、丁、甲",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丁、乙、丙",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "木瓜牛奶需以果汁機打勻（電動攪拌法，甲）；灰姑娘（Cinderella）等果汁類飲品官方答案配對為直接注入法（乙）；冰金桔檸檬汁採搖盪法（丙）。依①②③順序為甲、乙、丙，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-32",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 32,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tea",
+   "topicTags": [
+    "hosp-prof-2:bev-tea:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-D-b"
+   ],
+   "stemMd": "臺灣近年來非常風行地區特色茶種，地區的產茶受到人文歷史及自然的結合，創造出獨特的風味。擁有近百年歷史，據說來自武夷的茶農朱振淮帶來的中國茶種，包含雪梨、武夷、青心烏龍，在台灣環境的種植特色為海拔低、緯度低、日照長、海風強。上述的內容為台灣哪種茶葉？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "烏龍茶",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "膨風茶",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "上將茶",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "港口茶",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "屏東滿州鄉「港口茶」海拔低、緯度低、日照長、海風強，具特殊微鹹海風風味與百年歷史，據傳由武夷茶農朱振淮引進，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-33",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 33,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tea",
+   "topicTags": [
+    "hosp-prof-2:bev-tea:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-D-c"
+   ],
+   "stemMd": "製茶流程繁瑣複雜，工序影響著茶湯的表現，下列對於殺菁的製作敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "茶葉水分持續消散又稱為「走水」",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "破壞酵素活性，抑制茶葉氧化發酵",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "將茶葉細胞揉破，茶的汁液溢出表層並定型",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "兒茶素進行氧化作用，轉化各種風味及物質",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "殺菁是利用高溫炒菁或蒸菁破壞茶葉中氧化酵素活性，以停止發酵作用並去除菁味，(B) 正確。(A) 為萎凋；(C) 為揉捻；(D) 為發酵。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-34",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 34,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tea",
+   "topicTags": [
+    "hosp-prof-2:bev-tea:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-D-d"
+   ],
+   "stemMd": "沖泡茶葉的水溫須依據茶葉特性、外觀形狀、發酵程度以及烘焙等因素有所改變，下列的敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "水溫越高，沖泡時也越容易有苦澀味",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "嫩芽越多的茶葉，需要用越高溫沖泡出風味",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "發酵越重的茶葉顏色越深，因此通常用越低溫的水沖泡",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "輕發酵茶因為發酵程度相當低，需要越高溫沖泡才能萃取出風味",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "水溫越高越易釋出單寧酸與咖啡因，使茶湯偏苦澀，(A) 正確。(B) 嫩芽多的茶宜用較低水溫；(C) 重發酵茶宜用較高水溫；(D) 輕發酵或未發酵茶（如綠茶）宜用較低水溫。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-35",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 35,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tea",
+   "topicTags": [
+    "hosp-prof-2:bev-tea:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-D-b"
+   ],
+   "stemMd": "小賴是紅茶愛好者，進口世界各地紅茶開設了一家紅茶專賣店。某天下午一位顧客來電，想要宅配兩款紅茶，一款為調味的紅茶做為日常家人飲用，一款號稱為香檳紅茶做為送禮使用。小賴要協助顧客挑選哪兩款紅茶是正確的？\n甲：Assam Tea　　乙：Darjeeling Tea　　丙：Uva Tea　　丁：Earl Grey Tea　　戊：Nuwara Eliya Tea",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、丙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "乙、丁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "乙、戊",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丙、戊",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "Earl Grey Tea（伯爵茶，丁）為添加佛手柑精油之調味紅茶；Darjeeling Tea（大吉嶺紅茶，乙）被譽為「紅茶中的香檳」，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-36",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 36,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-tea",
+   "topicTags": [
+    "hosp-prof-2:bev-tea:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-D-b"
+   ],
+   "stemMd": "關於茶葉成品外形及風味特性，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "碎形綠茶外形破碎，不容易沖泡出風味",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "普洱茶茶葉以球形居多，沖泡風味極佳",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "烏龍茶通常可做為茶磚，剝碎沖泡風味淡雅",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "紅茶可分為碎形及條形，沖法不同，風味也不同",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "紅茶常見外觀分為條形（OP/BOP）與碎形（CTC/BOPF 等），碎形浸出速度較快、適合奶茶或冷泡等，條形適合清飲，(D) 正確。(A) 碎形較易快速釋出風味；(B)(C) 多為緊壓茶磚／餅茶者是普洱茶。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-37",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 37,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-coffee",
+   "topicTags": [
+    "hosp-prof-2:bev-coffee:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-E-b"
+   ],
+   "stemMd": "小劉成立了一家專營進口咖啡豆業務的貿易公司。因疫情趨緩，小劉想拓展非洲與阿拉伯半島進口咖啡豆的來源地區。從臺灣坐飛機到衣索比亞，除了安排參觀當地的咖啡產業，亦另行安排探訪位於咖啡生長帶（Coffee Belt）的其他國家，下列哪個行程組合是符合小劉他要去探訪的城市或國家？\n甲：肯亞（Kenya）　　乙：摩納哥（Monaco）　　丙：坦尚尼亞（Tanzania）　　丁：葉門（Yemen）",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙、丙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲、乙、丁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "甲、丙、丁",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "乙、丙、丁",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "肯亞、坦尚尼亞（非洲）與葉門（阿拉伯半島）皆位於咖啡帶（南北迴歸線之間）；摩納哥位於南歐地中海沿岸，不屬於咖啡帶，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-38",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 38,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-coffee",
+   "topicTags": [
+    "hosp-prof-2:bev-coffee:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-E-b"
+   ],
+   "stemMd": "下列咖啡，何者是以咖啡出口港命名？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Blue Mountain Coffee",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Kona Coffee",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Mandheling Coffee",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Santos Coffee",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "巴西山度士／桑托斯咖啡（Santos Coffee）係以巴西重要出口港桑托斯港命名，故選 (D)。(A)(B) 為產地山區／地區；(C) 為當地民族名。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-39",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 39,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-coffee",
+   "topicTags": [
+    "hosp-prof-2:bev-coffee:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-E-c"
+   ],
+   "stemMd": "咖啡的烘焙程度是影響咖啡味道重要的因素，咖啡的烘焙程度大致可分為輕度烘焙（淺焙）、中度烘焙（中焙）及深度烘焙（深焙）三種。烘焙程度的界定，國際上多採用美國慣用的八個標準。有關咖啡烘焙的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "city roast 和 full city roast 屬於中度烘焙（中焙）",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "high roast 和 french roast 屬於深度烘焙（深焙）",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "light roast 和 cinnamon roast 屬於輕度烘焙（淺焙）",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "medium roast 和 cinnamon roast 屬於中度烘焙（中焙）",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "八段烘焙由淺至深為：Light → Cinnamon（淺焙）；Medium → High（中焙）；City → Full City → French → Italian（深焙／中深至深）。故 light roast 與 cinnamon roast 皆屬輕度烘焙（淺焙），選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-40",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 40,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-coffee",
+   "topicTags": [
+    "hosp-prof-2:bev-coffee:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-E-d"
+   ],
+   "stemMd": "下列咖啡研磨度與適用萃取法，何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "細研磨顆粒適合虹吸式賽風壺（Syphon）的萃取方法",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "粗研磨顆粒適合法式濾壓壺（French Press）的萃取方法",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "粗研磨顆粒適合土耳其式（Turkish Coffee）咖啡的萃取方法",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "中研磨顆粒適合義式濃縮咖啡機（Espresso Machine）的萃取方法",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "法式濾壓壺（French Press）採浸泡濾壓，適用粗研磨顆粒以避免過萃與細粉穿網，(B) 正確。(A) 賽風壺用中研磨；(C) 土耳其式用極細研磨；(D) 義式濃縮機用細研磨。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-41",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 41,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-coffee",
+   "topicTags": [
+    "hosp-prof-2:bev-coffee:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-E-e"
+   ],
+   "stemMd": "小明和小華相約在週末到咖啡廳喝咖啡，小明分享上次到咖啡廳時朋友介紹他享用的咖啡，內容有濃縮咖啡、牛奶和厚實的奶泡，最特別的是上面有加肉桂粉和檸檬皮絲。小華要享用他從國外帶回來的巧克力，他希望能夠搭配有巧克力風味的咖啡。他們請咖啡廳店內的服務人員推薦。若你是服務人員，店內五種咖啡品項，下列哪兩種是小明和小華適合點的咖啡品項？\n甲：拿鐵咖啡（Café Latte）　　乙：焦糖瑪奇朵咖啡（Caramel Macchiato）　　丙：卡布奇諾咖啡（Cappuccino）　　丁：摩卡咖啡（Mocha）　　戊：皇家咖啡（Royal Coffee）",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "乙、丙",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙、丁",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丁、戊",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "濃縮咖啡搭配牛奶與厚奶泡並可撒肉桂粉／檸檬皮絲者為卡布奇諾（Cappuccino，丙）；含巧克力風味糖漿／可可粉者為摩卡咖啡（Mocha，丁），故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-42",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 42,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-coffee",
+   "topicTags": [
+    "hosp-prof-2:bev-coffee:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-E-e"
+   ],
+   "stemMd": "小張是一位喝咖啡不喜歡加泡沫鮮奶油的消費者，小張來到咖啡廳用餐並點咖啡飲用。下列何種咖啡是服務人員適合推薦給小張飲用？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "亞歷山大冰咖啡（Alexander Iced Coffee）",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "法式歐蕾咖啡（Café au Lait）",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "爪哇式咖啡（Java Coffee）",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "墨西哥冰咖啡（Mexico Iced Coffee）",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "法式歐蕾咖啡（Café au Lait）為咖啡與熱牛奶對等混合，表面不擠發泡鮮奶油，(B) 正確；其餘三款花式咖啡通常會加上鮮奶油裝飾。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-43",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 43,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-alcohol",
+   "topicTags": [
+    "hosp-prof-2:bev-alcohol:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-F-a"
+   ],
+   "stemMd": "氣候溫度會影響葡萄酒品質。一般而言，紅葡萄品種多種植在比較暖和的區域；而白葡萄品種則種植於相對比較冷一些的地區。下列的葡萄品種，請依法國種植的產區域由南至北排列出正確的順序？\n甲：Pinot Noir　　乙：Riesling　　丙：Syrah / Shiraz",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙、丙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲、丙、乙",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙、甲、乙",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丙、乙、甲",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "法國著名產區由南至北依序為：隆河谷（Rhône，代表 Syrah，丙）→ 勃根地（Burgundy，代表 Pinot Noir，甲）→ 阿爾薩斯（Alsace，代表 Riesling，乙）。故順序為丙、甲、乙，選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-44",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 44,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-alcohol",
+   "topicTags": [
+    "hosp-prof-2:bev-alcohol:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-F-a"
+   ],
+   "stemMd": "強化酒精葡萄酒（fortified wine），又稱強化葡萄酒、加烈葡萄酒，是一種加入蒸餾酒的葡萄酒。關於強化酒精葡萄酒，下列敘述何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "雪莉酒（Sherry）被譽為「裝在瓶子裡的西班牙陽光」",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "馬德拉酒（Maderia），有「太平洋珍珠」的稱號",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "波特酒（Port），產於葡萄牙，以波特（Porto）港命名，具特殊口感",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "菲諾（Fino）是屬於不甜的雪莉酒（Dry Sherry），通常適合餐前飲用",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "馬德拉酒（Madeira，原卷印作 Maderia）產於大西洋馬德拉島，被譽為「大西洋珍珠」而非「太平洋珍珠」，故 (B) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-45",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 45,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-alcohol",
+   "topicTags": [
+    "hosp-prof-2:bev-alcohol:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-F-a"
+   ],
+   "stemMd": "法國境內享負盛名的葡萄酒法定大產區包括勃根地 Burgundy，而在 Burgundy 南方頗具特色的次產區稱為薄酒萊區 Beaujolais，下列有關該區 Beaujolais Nouveau 的敘述哪些正確？\n甲：每年 11 月第四個星期四全球同步上市\n乙：採用嘉美（Gamay）品種葡萄釀造\n丙：適合飲用的溫度約在 14 ～ 16 °C 間，故有冰紅酒之稱\n丁：果香顯著、單寧質少、酸性低且具新鮮口感，遂有「新酒」之稱\n戊：酒瓶設計採勃根地型，平肩斜緩而降，又稱為「女人肩」瓶型",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙、丁",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲、丙、丁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "乙、丙、戊",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "乙、丁、戊",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "薄酒萊新酒（Beaujolais Nouveau）採 Gamay 葡萄（乙）、果香豐富低單寧新鮮口感稱「新酒」（丁）、採勃根地圓滑斜肩瓶型（戊）。甲：法定上市日為每年 11 月「第三個」星期四（非第四個）；丙：適飲溫度約 10～13 °C 微冰。故官方答案選 (D) 乙、丁、戊。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-46",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 46,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-alcohol",
+   "topicTags": [
+    "hosp-prof-2:bev-alcohol:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-F-b"
+   ],
+   "stemMd": "威士忌是世界著名的蒸餾酒之一，下列關於它的敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "愛爾蘭威士忌於全世界最負盛名，製造流程須以泥煤（peat）烘烤，口感帶有煙燻味",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "日本威士忌的製法較接近蘇格蘭威士忌，大部份屬於調和威士忌，口感較柔和順口",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "英文源自於古愛爾蘭語，經過時間的演變，愛爾蘭寫成 Whisky，加拿大則為 Whiskey",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "美國威士忌以大麥為主要原料，以連續式蒸餾器蒸餾，並在橡木桶內至少陳化兩年",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "日本威士忌師法蘇格蘭工藝，以調和式為主、口感柔和順口，(B) 正確。(A) 以泥煤烘烤具煙燻味為蘇格蘭威士忌；(C) 愛爾蘭與美國拼作 Whiskey，蘇格蘭、加拿大與日本拼作 Whisky；(D) 美國波本威士忌以玉米（51% 以上）為主要原料。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-47",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 47,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-alcohol",
+   "topicTags": [
+    "hosp-prof-2:bev-alcohol:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-F-a"
+   ],
+   "stemMd": "關於啤酒的敘述，下列何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "生啤酒（Draft Beer）因未經巴氏低溫殺菌，不適合長期保存",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "拉格啤酒（Lager），是屬於上層發酵的啤酒，其起源於德國",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "啤酒的苦味與香氣來自啤酒花（Hops），又可稱之為蛇麻草",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Stout 屬於黑啤酒，源自愛爾蘭，口感厚實，且有烘焙香氣",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "拉格啤酒（Lager）為「下層／底層發酵」啤酒；愛爾蘭與英國常見的愛爾啤酒（Ale）與司陶特（Stout）才是上層發酵，故 (B) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-48",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 48,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-alcohol",
+   "topicTags": [
+    "hosp-prof-2:bev-alcohol:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-F-c"
+   ],
+   "stemMd": "合成酒（compounded alcoholic beverage）又稱「再製酒」或「加味烈酒」，而香甜酒即是其中的一種，又可音譯為利口酒（liqueur），下列敘述何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Benedictine D.O.M 來自義大利修道院的神秘利口酒，又稱為靈酒或聖酒",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Galliano 產於義大利，為紀念守城英雄而命名，又稱為「加里安諾香草酒」",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "艾碧斯（Absinthe），以苦艾草、茴香、薄荷等草藥釀成",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Cointreau 是橙皮酒中的極品，為法國君度家族所獨家釀造發明，遂以此命名",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "依官方確認說明，Benedictine D.O.M 產自「法國」諾曼第地區的修道院，而非義大利，故 (A) 明顯錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-49-s1",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 49,
+   "groupId": "hosp-prof-2-112-g49",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-mixed-drinks",
+   "topicTags": [
+    "hosp-prof-2:bev-mixed-drinks:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-G-b"
+   ],
+   "stemMd": "小杰點了下列哪一款雞尾酒？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Golden Dream",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Magarita",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Mai Tai",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Tequila Sunrise",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "龍舌蘭日出（Tequila Sunrise）以龍舌蘭、柳橙汁與紅石榴糖漿呈現漸層曙光視覺效果，符合題意敘述，故選 (D)。（選項 (B) 原卷印作 Magarita，正拼為 Margarita。）",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-2-112-50-s2",
+   "subject": "hosp-prof-2",
+   "year": 112,
+   "questionNumber": 50,
+   "groupId": "hosp-prof-2-112-g49",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-2:bev-mixed-drinks",
+   "topicTags": [
+    "hosp-prof-2:bev-mixed-drinks:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-飲料-G-b"
+   ],
+   "stemMd": "小杰點的這款雞尾酒所使用的基酒、調製方法、盛裝杯皿，下列何者完全正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Brandy、shake + layer、瑪格莉特杯",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Rum、build + float、可林杯",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Tequila、build + float、高飛球杯",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Vodka、build + layer、雞尾酒杯",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "Tequila Sunrise（龍舌蘭日出）基酒為 Tequila（龍舌蘭酒），調製法採直接注入與浮沉漸層（build + float），盛裝杯皿為高飛球杯／高球杯（highball glass），故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}
