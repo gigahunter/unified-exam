@@ -1,0 +1,2612 @@
+{
+  "schemaVersion": 1,
+  "subject": "mach-prof-2",
+  "year": 114,
+  "tctePaperCode": "114-4y-01-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "mach-prof-2-114-g47",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "title": "閱讀下文,回答第 47-50 題",
+      "contextMd": "某工程師計畫製造一批零件,該零件為軸與孔配合,其繪製的圖面如圖(四)之零件 1 與零件 2 所示。",
+      "images": [
+        {
+          "id": "mach-prof-2-114-g47-fig1",
+          "role": "context",
+          "path": "assets/images/mach-prof-2/114/mach-prof-2-114-g47-fig1.webp",
+          "sha256": "6a421592c1c33e1d50d56fcd3ca6653235ba847114aa978533cf15f93acb69e7",
+          "width": 1440,
+          "height": 600,
+          "caption": "圖(四) 軸(零件 1)與孔(零件 2)之零件圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "mach-prof-2-114-47-s1",
+        "mach-prof-2-114-48-s2",
+        "mach-prof-2-114-49-s3",
+        "mach-prof-2-114-50-s4"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "mach-prof-2-114-1",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-1",
+      "topicTags": [
+        "mach-prof-2:manufacturing-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-A-d"
+      ],
+      "stemMd": "有關切削刀具的敘述,下列何者正確?\n\n- 1 陶瓷刀具硬度高,通常刀口斜角為 5°~7° 的負斜角\n- 2 工具鋼刀具有良好韌性與紅熱硬性,適合高速切削\n- 3 工具鋼刀具為避免高溫氧化,通常含碳量需小於 0.3%\n- 4 碳化物刀具耐熱溫度可達 1000°C,號數小者硬度較高\n- 5 高速鋼刀具經熱處理後硬度高,適用於間斷性及成形切削\n- 6 添加 2%~10% 碳的高速鋼,又稱為超級高速鋼,適用於高速重切削",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、4、5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2、3、4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1、4、6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4、5、6",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 各類刀具材料的性能與適用場合。\n\n- **1 正確:** 陶瓷刀具硬度高、耐高溫,刀口多採 \\(5^\\circ\\sim7^\\circ\\) 負斜角以增加刃口強度。\n- **2 錯誤:** 工具鋼紅熱硬度僅約 \\(200^\\circ\\text{C}\\),不適合高速切削。\n- **3 錯誤:** 碳工具鋼含碳量約 \\(0.6\\%\\sim1.5\\%\\),並非小於 \\(0.3\\%\\)。\n- **4 正確:** 碳化物刀具耐熱可達約 \\(1000^\\circ\\text{C}\\),P01、K01 等號數小者較硬而較脆。\n- **5 正確:** 高速鋼韌性佳、可熱處理硬化,適用於間斷切削與成形刀具。\n- **6 錯誤:** 超級高速鋼係添加 **鈷(Co) 5%~12%**,並非添加碳。\n\n故選 (A) 1、4、5。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-2",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-2",
+      "topicTags": [
+        "mach-prof-2:manufacturing-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-B-b"
+      ],
+      "stemMd": "欲調製含碳量 0.45% 的鋼鐵 10 kg,若製程中碳不會有任何損耗,使用下列何種組合最合適?(調製公式:A 含碳量 × A 重量 + B 含碳量 × B 重量 = C 含碳量 × C 重量)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "6 kg 的 SNC 631、4 kg 的 SCM 430",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "8 kg 的 SCr 430、2 kg 的 SNCM 439",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2.5 kg 的 SAE 1030、7.5 kg 的 S 50 C",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.5 kg 的 SMn 443、8.5 kg 的 SAE 8660",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 鋼材編號末兩位數字代表平均含碳量(0.01% 為單位),依調製公式求混合後含碳量。\n\n- **(A)** SNC 631 約 \\(0.31\\%\\)、SCM 430 約 \\(0.30\\%\\),混合後約 \\(0.31\\%\\)。\n- **(B)** SCr 430 約 \\(0.30\\%\\)、SNCM 439 約 \\(0.39\\%\\),混合後約 \\(0.32\\%\\)。\n- **(C)** SAE 1030 為 \\(0.30\\%\\)、S 50 C 為 \\(0.50\\%\\):\n\\[\\frac{0.30\\times2.5+0.50\\times7.5}{10}=\\frac{0.75+3.75}{10}=0.45\\%\\]\n- **(D)** SMn 443 約 \\(0.43\\%\\)、SAE 8660 約 \\(0.60\\%\\),混合後約 \\(0.57\\%\\)。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-3",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-2",
+      "topicTags": [
+        "mach-prof-2:manufacturing-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-B-d"
+      ],
+      "stemMd": "選用 SAE 1040 加工製作太陽能光電系統的鋼結構,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "材料中除鐵外,主要含有 1% 鉻、1% 鎳及 4% 碳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "使用滲碳處理,通常能獲得比熱浸鍍鋅更好的耐蝕性",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "直流電弧銲時,正極法相較負極法工件有較大的熱量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以 300°C 熱加工成形方式,比室溫冷加工成形方式有較高的硬度",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** SAE 1040 為含碳量約 \\(0.40\\%\\) 的普通碳鋼。\n\n- **(A) 錯誤:** SAE 10xx 系列為普通碳鋼,不含鉻、鎳,碳含量僅約 \\(0.4\\%\\)。\n- **(B) 錯誤:** 滲碳為表面硬化處理,不能提升耐蝕性;熱浸鍍鋅才是防鏽蝕處理。\n- **(C) 正確:** 直流電弧銲採正極性(工件接正極)時,電子撞擊工件,工件熱量較大、穿透較深。\n- **(D) 錯誤:** 冷加工產生加工硬化,硬度高於熱加工。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-4",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-3",
+      "topicTags": [
+        "mach-prof-2:manufacturing-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-C-b"
+      ],
+      "stemMd": "使用鋁合金鑄造方式製造電動車馬達殼體,若考慮冷縮量,則選擇下列何種收縮尺最合適?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "收縮尺 0.5 m,實際長度是 0.5065 m",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "收縮尺 1.0 m,實際長度是 1.2505 m",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "收縮尺 1.5 m,實際長度是 1.1255 m",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "收縮尺 2.0 m,實際長度是 1.9255 m",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 鋁合金鑄造收縮率約 \\(1.3\\%\\);收縮尺實際長度 \\(=\\) 標示長度 \\(+\\) 收縮量,收縮量 \\(=\\) 收縮率 \\(\\times\\) 標示長度。\n\n- (A) \\(0.5+0.013\\times0.5=0.5065\\,\\text{m}\\),與選項相符。\n- (B) \\(1.0+0.013=1.013\\,\\text{m}\\ne1.2505\\)。\n- (C) \\(1.5+0.0195=1.5195\\,\\text{m}\\ne1.1255\\)。\n- (D) \\(2.0+0.026=2.026\\,\\text{m}\\ne1.9255\\)。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-5",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-3",
+      "topicTags": [
+        "mach-prof-2:manufacturing-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-C-f"
+      ],
+      "stemMd": "有關各鑄造方式及其對應的加工特性組合如表(一)所示,下列何者完全正確?\n\n表(一)\n\n| 代碼 | 鑄造方式 | 優點 | 缺點 |\n| :---: | :--- | :--- | :--- |\n| 1 | 呋喃模鑄造 | 舊砂可回收使用 | 不適用複雜形狀的零件 |\n| 2 | 金屬模鑄造 | 精度高、適於小鑄件大量生產 | 成本較高 |\n| 3 | 石膏模鑄造 | 適合大批量生產 | 不適於製造高精度零件 |\n| 4 | 壓力鑄造 | 精度高、適於大量生產 | 模具成本較高 |\n| 5 | 脫蠟鑄造 | 能夠生產複雜形狀的零件 | 需考慮拔模裕度 |\n| 6 | 離心鑄造 | 可不使用砂心製作中空鑄件 | 不適合非圓形或複雜形狀零件 |\n| 7 | 重力鑄造 | 適合薄鑄件生產 | 不適合大量生產 |\n| 8 | 連續鑄造 | 高效率生產斷面形狀均一鑄件 | 不適合特殊複雜形狀 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、3、5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4、6、8",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3、4、8",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2、5、7",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 比較各種鑄造法的優缺點。\n\n- **4 正確:** 壓力鑄造(壓鑄)精度高、適合大量生產,但金屬模具成本高。\n- **6 正確:** 離心鑄造利用離心力成形,可不用砂心製作中空鑄件,適用於圓形或旋轉對稱件,不適合非圓形或複雜形狀(官方疑義確認亦說明此敘述正確)。\n- **8 正確:** 連續鑄造可高效率生產斷面形狀均一的長形鑄件,不適合特殊複雜形狀。\n- **1、3、5 錯誤:** 呋喃模砂型可成形複雜形狀;石膏模鑄造不適合大批量生產;脫蠟鑄造(精密鑄造)模型為蠟模熔失,不需拔模裕度。\n- **7 錯誤:** 重力鑄造設備簡單,可大量生產,並非不適合大量生產。\n\n故選 (B) 4、6、8。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-6",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-4",
+      "topicTags": [
+        "mach-prof-2:manufacturing-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-D-a"
+      ],
+      "stemMd": "已知各種材料的性質如表(二)所示,則表(三)材料對應成形的加工條件代碼 1 到 4 中,下列何者正確?\n\n表(二)\n\n| 材料 | 降伏強度 (MPa) | 極限強度 (MPa) | 熔點 (°C) | 再結晶溫度 (°C) |\n| :--- | :---: | :---: | :---: | :---: |\n| 中碳鋼 | 425 | 650 | 1495 | 600 |\n| 鋁合金 | 29.4 | 78.4 | 655 | 150 |\n| 銅合金 | 140 | 220 | 1083 | 220 |\n| 鋅合金 | 200 | 275 | 385 | 20 |\n\n表(三)\n\n| 代碼 | 材料 | 冷加工應力 (MPa) | 熱加工溫度 (°C) | 鑄造澆鑄溫度 (°C) |\n| :---: | :--- | :---: | :---: | :---: |\n| 1 | 中碳鋼 | 680 | 800 | 1500 |\n| 2 | 鋁合金 | 40 | 300 | 700 |\n| 3 | 銅合金 | 180 | 150 | 1200 |\n| 4 | 鋅合金 | 150 | 100 | 450 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 冷加工應力須介於降伏強度與極限強度之間;熱加工溫度須高於再結晶溫度;澆鑄溫度須高於熔點。\n\n- **1 錯誤:** 冷加工應力 \\(680>650\\,\\text{MPa}\\)(超過極限強度會斷裂)。\n- **2 正確:** \\(29.4<40<78.4\\);熱加工 \\(300>150^\\circ\\text{C}\\);澆鑄 \\(700>655^\\circ\\text{C}\\)。\n- **3 錯誤:** 熱加工溫度 \\(150<220^\\circ\\text{C}\\)(低於再結晶溫度,屬冷加工)。\n- **4 錯誤:** 冷加工應力 \\(150<200\\,\\text{MPa}\\)(低於降伏強度,不會塑性變形)。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-7",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-5",
+      "topicTags": [
+        "mach-prof-2:manufacturing-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-E-a"
+      ],
+      "stemMd": "有關銲接的敘述,下列何者正確?\n\n- 1 電弧銲接時,採用高電壓與大電流\n- 2 電弧銲之電弧長度與電壓成反比,與電流成正比\n- 3 電阻銲通常使用高電壓與大電流,施銲時先通電流再加壓\n- 4 進行氧乙炔銲接時,若工件厚度較厚,應選擇較大號數的火嘴\n- 5 火炬銲接使用碳化焰(又稱為還原焰),乙炔與氧氣混合比為 1:2\n- 6 直流電弧銲時,當工件接於正極,有較強的穿透力,適合銲接厚件",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4、6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2、5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1、2",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 各種銲接法的電氣條件與火焰特性。\n\n- **1 錯誤:** 電弧銲採 **低電壓、大電流**。\n- **2 錯誤:** 電弧長度與電壓成 **正比**。\n- **3 錯誤:** 電阻銲採低電壓、大電流,施銲順序為 **先加壓再通電**。\n- **4 正確:** 工件愈厚所需熱量愈大,應選號數較大(孔徑較大)的火嘴。\n- **5 錯誤:** 碳化焰為乙炔過量,氧與乙炔比小於 1,並非 1:2。\n- **6 正確:** 直流正極性(工件接正極)熱量集中於工件,穿透力強,適合厚件。\n\n故選 (A) 4、6。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-8",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-6",
+      "topicTags": [
+        "mach-prof-2:manufacturing-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-F-d"
+      ],
+      "stemMd": "欲於工具鋼扳手表面電鍍鎳,下列操作何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-8-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-8-opt-a.webp",
+              "sha256": "3e982d2ea0522a2257c57a00dc80571140d2588d018d7e9f03a6293f3913c1b4",
+              "width": 574,
+              "height": 634,
+              "caption": "選項 (A) 左右兩側皆為鎳板、扳手居中",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-8-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-8-opt-b.webp",
+              "sha256": "380552e55e51911b9050f0740f38e1ee0258104611b21fab0d95a2b39bd2398d",
+              "width": 582,
+              "height": 648,
+              "caption": "選項 (B) 鎳板接負極、扳手接正極",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-8-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-8-opt-c.webp",
+              "sha256": "7190cf670a4e458f70ff497743c790dc5341ad80c00c64a0dd3e04565c604221",
+              "width": 570,
+              "height": 633,
+              "caption": "選項 (C) 扳手接負極、鎳板接正極",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-8-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-8-opt-d.webp",
+              "sha256": "086fd705b7c662aacacd1b3b87202718b0439accd36d299e2e24d9d6408172db",
+              "width": 585,
+              "height": 644,
+              "caption": "選項 (D) 扳手接負極與正極、無鎳板",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 電鍍時被鍍物(工件)為 **陰極(接電源負極)**,鍍層金屬(鎳板)為 **陽極(接電源正極)**,電解液為硫酸鎳溶液。\n\n- **(A) 錯誤:** 兩側均為鎳板,扳手未接電源。\n- **(B) 錯誤:** 扳手接正極、鎳板接負極,極性相反。\n- **(C) 正確:** 扳手接負極(陰極),鎳板接正極(陽極),且皆浸於硫酸鎳溶液中,鎳離子還原析出於扳手表面。\n- **(D) 錯誤:** 未使用鎳板作陽極,無法持續供應鎳離子。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-9",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-7",
+      "topicTags": [
+        "mach-prof-2:manufacturing-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-G-a"
+      ],
+      "stemMd": "有關公差配合與品管的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\varnothing 28\\,\\text{G}8/\\text{h}7\\) 之機件配合為基孔制",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\varnothing 28\\,\\text{G}8/\\text{h}7\\) 軸孔加工件為餘隙配合",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "ISO 9000 屬於國際性環境管理標準",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "ISO 9000 有八項基本原理與管理原則",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 配合制度的判別與 ISO 9000 的性質。\n\n- **(A) 錯誤:** 軸為 h(基本偏差為 0)屬 **基軸制**;基孔制孔為 H。\n- **(B) 正確:** 孔 G 的基本偏差為正值(孔尺寸恆大於軸最大尺寸),與 h 軸配合必為 **餘隙配合**。\n- **(C) 錯誤:** ISO 9000 為品質管理標準;環境管理為 ISO 14000。\n- **(D) 錯誤:** ISO 9000 現行為七項品質管理原則。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-10",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-8",
+      "topicTags": [
+        "mach-prof-2:manufacturing-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-H-c"
+      ],
+      "stemMd": "有關金屬材質與各種切削劑的選用下列何者正確?\n\n1 乾切削或壓縮空氣、2 水溶性油或硫化油、3 礦豬油混合劑、4 煤油基潤滑劑",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鑄鐵 -3,黃銅 -4,鋼 -1,鋁 -2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鑄鐵 -4,黃銅 -3,鋼 -2,鋁 -1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鑄鐵 -1,黃銅 -2,鋼 -4,鋁 -3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鑄鐵 -1,黃銅 -3,鋼 -2,鋁 -4",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 依被切削材料選用切削劑。\n\n- **鑄鐵:** 切屑呈粉末狀,宜用 **乾切削或壓縮空氣**(1)。\n- **黃銅:** 可用 **礦豬油混合劑**(3)。\n- **鋼:** 需冷卻與潤滑,用 **水溶性油或硫化油**(2)。\n- **鋁:** 易生積屑刀口,用 **煤油基潤滑劑**(4)。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-11",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-9",
+      "topicTags": [
+        "mach-prof-2:manufacturing-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-I-a"
+      ],
+      "stemMd": "有關車床工件加工的敘述,下列何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "長 100 mm 工件欲製作錐度 1/20,其尾座偏置量為 5 mm",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "直徑 \\(\\varnothing 42\\,\\text{mm}\\) 圓柱壓花應選用紋距 1.0 mm 以上粗壓花刀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "車削 M 18 × 2.5 螺紋時,車刀的直進進刀深度為 1.625 mm",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "車削偏心工作的調整校正偏量是兩個圓柱偏心距離的 2 倍",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 尾座偏置量 \\(S=\\dfrac{D-d}{2}\\times\\dfrac{L_0}{L_1}\\);螺紋牙深(公制)\\(h=0.6495P\\approx0.65P\\)。\n\n- **(A) 錯誤:** 全長 100 mm 均車成 \\(1/20\\) 錐度,\\(D-d=100/20=5\\,\\text{mm}\\),\\(S=\\dfrac{5}{2}\\times\\dfrac{100}{100}=2.5\\,\\text{mm}\\),並非 5 mm。\n- **(B) 正確:** 大直徑工件宜用粗紋距壓花刀。\n- **(C) 正確:** \\(h=0.65\\times2.5=1.625\\,\\text{mm}\\)。\n- **(D) 正確:** 百分表校正偏心時,指示偏量(總讀數差)為偏心距的 2 倍。\n\n本題問「錯誤」,故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-12",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-8",
+      "topicTags": [
+        "mach-prof-2:manufacturing-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-H-b"
+      ],
+      "stemMd": "有關切削刀具的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "公制麻花鑽頭之直徑在 13 mm 以下者為直柄,鑽唇角為 108°",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "車刀斜角(Rake Angle)為避免切削磨擦損耗刀具所採的角度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "帶鋸機鋸條長度縮短約 25 mm,目的為調整鋸條與導輪張力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "砂輪組織結構數字越小,則磨粒結構愈寬鬆,愈適用軟材料",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 各類刀具的規格與角度功能。\n\n- **(A) 錯誤:** 標準麻花鑽頭鑽唇角為 \\(118^\\circ\\)(\\(108^\\circ\\) 為其他材料之特殊角度)。\n- **(B) 錯誤:** 斜角的功用為使切屑順利流出、減少切削阻力;避免摩擦損耗刀具者為 **間隙角**。\n- **(C) 正確:** 依公告答案,帶鋸機鋸條長度縮短約 25 mm,目的為調整鋸條與導輪之張力。\n- **(D) 錯誤:** 砂輪組織數字越小,磨粒排列越 **緊密**,適用於硬脆材料;組織號數越大越寬鬆,適用軟材料。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-13",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-9",
+      "topicTags": [
+        "mach-prof-2:manufacturing-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-I-d"
+      ],
+      "stemMd": "如圖(一)所示,若欲使用 \\(\\varnothing 12\\,\\text{mm}\\) 四刃端銑刀對 \\(50\\times100\\times10\\,\\text{mm}\\) 之工件長邊 100 mm 開槽加工,每刃進刀 0.28 mm,進刀切速為 9.42 m/min,則銑刀進給量(mm/min)與單趟工時(sec)為多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "250,24",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "250,27",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "280,21.5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "280,24",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 銑刀轉速 \\(N=\\dfrac{1000V}{\\pi D}\\);進給量 \\(f_m=f_t\\times Z\\times N\\);銑削時間 \\(T=\\dfrac{L+D}{f_m}\\)(自側邊切入,需計入銑刀直徑)。\n\n1. \\(N=\\dfrac{1000\\times9.42}{\\pi\\times12}=250\\,\\text{rpm}\\)\n2. \\(f_m=0.28\\times4\\times250=280\\,\\text{mm/min}\\)\n3. \\(T=\\dfrac{100+12}{280}=0.4\\,\\text{min}=24\\,\\text{sec}\\)\n\n故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-2-114-13-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-2/114/mach-prof-2-114-13-fig1.webp",
+          "sha256": "91cd56cca5fc08c6da2ab0b5bf9c0c2e13fda894a8294e2c17bcf3651aced36a",
+          "width": 782,
+          "height": 737,
+          "caption": "圖(一) 四刃端銑刀對工件長邊開槽示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-14",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-10",
+      "topicTags": [
+        "mach-prof-2:manufacturing-10:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-J-c"
+      ],
+      "stemMd": "甲、乙兩外接標準正齒輪,已知模數 M 為 3 mm/齒,齒數分別為甲 60 齒、乙 40 齒,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩齒輪之嚙合中心距離長度為 150 mm",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙兩齒輪之周節為 1/3,徑節為 \\(3\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲、乙兩齒輪轉速比等於齒數比 3:2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "兩齒輪外徑甲為 180 mm、乙為 120 mm",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 中心距 \\(C=\\dfrac{M(T_1+T_2)}{2}\\);周節 \\(p=\\pi M\\);外徑 \\(D_o=M(T+2)\\);轉速與齒數成反比。\n\n- **(A) 正確:** \\(C=\\dfrac{3\\times(60+40)}{2}=150\\,\\text{mm}\\)。\n- **(B) 錯誤:** 周節 \\(=3\\pi\\,\\text{mm}\\),徑節 \\(=\\dfrac{25.4}{M}\\)(或與周節乘積為 \\(\\pi\\)),敘述顛倒。\n- **(C) 錯誤:** \\(N_1:N_2=40:60=2:3\\),轉速比為齒數比之反比。\n- **(D) 錯誤:** \\(D_{o1}=3\\times62=186\\,\\text{mm}\\)、\\(D_{o2}=3\\times42=126\\,\\text{mm}\\)。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-15",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-11",
+      "topicTags": [
+        "mach-prof-2:manufacturing-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-K-a"
+      ],
+      "stemMd": "下列何者為鋼鐵材料粉末冶金燒結製程中使用之還原氣體或惰性氣體?\n\n1 氫 \\(\\text{H}_2\\)、2 氮 \\(\\text{N}_2\\)、3 氧 \\(\\text{O}_2\\)、4 一氧化碳 CO、5 二氧化碳 \\(\\text{CO}_2\\)、6 分解氨 \\(\\text{NH}_3\\)、7 氦 He",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2、3、6、7",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2、4、5、7",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3、5、6、7",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1、2、4、6",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 燒結須在保護氣氛中進行,以防止粉末氧化,常用 **還原性氣體(氫、一氧化碳、分解氨)** 或 **惰性/中性氣體(氮)**。\n\n- 氧 \\(\\text{O}_2\\)、二氧化碳 \\(\\text{CO}_2\\) 為氧化性氣體,會使金屬氧化,不可使用。\n- 故可用者為 1 氫、2 氮、4 一氧化碳、6 分解氨。\n\n故選 (D) 1、2、4、6。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-16",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-11",
+      "topicTags": [
+        "mach-prof-2:manufacturing-11:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-K-g"
+      ],
+      "stemMd": "有關非傳統加工的應用與製程,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "寶特瓶為聚酯材料,可用吹製成型製作,屬第二類回收材料",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "雷射加工的雷射光束可集中在奈米(0.001 μm)左右的直徑範圍",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電積成型又名電鑄,在電解液中用導電模型為陽極、純金屬桿為陰極",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "選擇性雷射燒結使用粉末為原料,立體光刻技術使用光固化樹脂為原料",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 積層製造與電積成型的原料及電極配置。\n\n- **(A) 錯誤:** 寶特瓶(PET)為第 **1 類** 回收塑膠。\n- **(B) 錯誤:** 雷射光束聚焦直徑約為微米級,並非奈米級。\n- **(C) 錯誤:** 電積成型以 **導電模型為陰極**、純金屬為陽極。\n- **(D) 正確:** 選擇性雷射燒結(SLS)以粉末為原料;立體光刻(SLA)以光固化樹脂為原料。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-17",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-12",
+      "topicTags": [
+        "mach-prof-2:manufacturing-12:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-L-a"
+      ],
+      "stemMd": "有關五軸加工機的敘述,下列何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "五軸加工機可一次夾持,進行多面加工或五軸同動加工",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "五軸加工機的線性軸決定刀具方向,旋轉軸決定刀具位置",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "繞 X 軸旋轉的軸向為 A 軸,繞 Y 軸旋轉的軸向為 B 軸,繞 Z 軸旋轉的軸向為 C 軸",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "五軸加工機是三個直線移動軸(X、Y、Z 軸)和兩個旋轉軸(A、B 軸或 B、C 軸或 A、C 軸)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 五軸加工機的軸向定義。\n\n- **(B) 錯誤:** 應為 **線性軸(X、Y、Z)決定刀具位置,旋轉軸決定刀具方向**,選項敘述顛倒。\n- (A)(C)(D) 皆為五軸機的正確定義:一次夾持完成多面加工,A、B、C 軸分別繞 X、Y、Z 軸旋轉,由三個直線軸加兩個旋轉軸組成。\n\n本題問「錯誤」,故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-18",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-1",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-A-c"
+      ],
+      "stemMd": "游標卡尺主尺每一刻度為 1 mm,下列何者精度為 0.05 mm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "主尺上 9 格,在副尺上分成 10 小格",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "主尺上 19 格,在副尺上分成 20 小格",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "主尺上 29 格,在副尺上分成 25 小格",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "主尺上 49 格,在副尺上分成 50 小格",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 游標卡尺最小讀數 \\(=\\) 主尺一格長度 \\(\\div\\) 副尺等分數。\n\n- (A) \\(1/10=0.1\\,\\text{mm}\\)。\n- (B) 主尺 19 格 = 副尺 20 格,每格 \\(19/20=0.95\\,\\text{mm}\\),與主尺差 \\(1-0.95=0.05\\,\\text{mm}\\),精度 \\(1/20=0.05\\,\\text{mm}\\)。\n- (C) \\(29/25\\) 不成整數格差,精度非 0.05。\n- (D) \\(1/50=0.02\\,\\text{mm}\\)。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-19",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-3",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-C-c"
+      ],
+      "stemMd": "同學以手弓鋸鋸切長 25 mm、直徑 20 mm、厚度 1.3 mm 的小鐵管,應選用下列何種規格之鋸條且每分鐘鋸切次數為多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "50 × 3 × 0.08 - 14 T,30 次",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "100 × 6 × 0.16 - 18 T,25 次",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "200 × 9 × 0.32 - 24 T,10 次",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "300 × 12 × 0.64 - 32 T,55 次",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 手弓鋸條規格為 長 × 寬 × 厚 - 每吋齒數;薄管件(厚度小於約 3 mm)需用 **細齒(32 T)** 鋸條,使同時至少有 3 齒以上接觸工件;鋸切鋼料每分鐘約 50~60 次。\n\n- 四個選項中 (D) 的 32 T 齒數最細,最適合鋸切薄壁(厚 1.3 mm)管件,且手弓鋸每分鐘鋸切約 50~60 次,與 (D) 的 55 次相符。\n- (A)(B)(C) 齒數過粗(14~24 T),薄管鋸切易卡齒、崩齒,且鋸切次數不合鋼料常用範圍。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-20",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-4",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-D-f"
+      ],
+      "stemMd": "有關操作鑽床進行工件鑽孔加工的敘述,下列何者正確?\n\n- 1 工作者需戴上手套避免受傷\n- 2 可用倒角刀將工件毛邊去除\n- 3 小直徑鑽頭採用高轉速加工\n- 4 工件鑽孔前可用中心衝打出中心眼\n- 5 試鑽與檢驗圓如不同心,無須修正可繼續鑽孔\n- 6 鑽大直徑孔時,先鑽導孔再更換為大直徑的鑽頭",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2、3、4、6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1、3、5、6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1、2、5、6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2、3、5、6",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 鑽床操作安全與鑽孔步驟。\n\n- **1 錯誤:** 操作旋轉機械不可戴手套,以免捲入。\n- **2 正確:** 鑽孔後以倒角刀去除毛邊。\n- **3 正確:** 鑽頭直徑越小,轉速越高(\\(N=\\dfrac{1000V}{\\pi D}\\))。\n- **4 正確:** 以中心衝打中心眼可導引鑽頭定位。\n- **5 錯誤:** 試鑽後若與檢驗圓不同心,必須先修正(以鏨槽等方式)再繼續鑽孔。\n- **6 正確:** 大孔先鑽導孔再換大鑽頭,可減少軸向推力。\n\n故選 (A) 2、3、4、6。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-21",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-2",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-B-d"
+      ],
+      "stemMd": "有關銼削操作的敘述,下列何者正確?\n\n- 1 無銼齒的邊稱為安全邊\n- 2 銼刀面塗粉筆可以防鏽\n- 3 觀察紅丹分布,沾有紅丹表示低點\n- 4 用刀口直尺檢測工件透光處表示高處\n- 5 鑄鐵工件的胚面應該先去除再進行銼削\n- 6 工件測量前先修除毛邊,以免影響檢測結果",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2、4、6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1、5、6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1、3、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3、4、5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 銼削工具使用與平面檢測。\n\n- **1 正確:** 銼刀無齒的邊稱為安全邊,避免銼削鄰面。\n- **2 錯誤:** 銼刀面塗粉筆(白堊)是為防止銼屑嵌入齒溝(防阻塞),並非防鏽。\n- **3 錯誤:** 紅丹沾於工件表示該處為 **高點**。\n- **4 錯誤:** 刀口直尺檢測時透光處為 **低處**。\n- **5 正確:** 鑄鐵胚面有硬皮,須先去除再銼削,以免損傷銼刀。\n- **6 正確:** 測量前應先去毛邊,避免影響量測結果。\n\n故選 (B) 1、5、6。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-22",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-7",
+      "topicTags": [
+        "mach-prof-2:manufacturing-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-G-a"
+      ],
+      "stemMd": "有關符合 CNS 規定之標準公差分級且精度由高至低排序,下列何者正確?\n\n1 IT 0、2 IT 01、3 IT 02、4 IT 1、5 IT 5、6 IT 10、7 IT 18、8 IT 20",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2、1、4、5、6、7",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1、2、3、4、5、6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2、1、4、5、7、8",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4、2、3、5、6、8",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** CNS 標準公差等級共 20 級,為 \\(\\text{IT}01,\\text{IT}0,\\text{IT}1,\\dots,\\text{IT}18\\);等級數字愈小,公差愈小,精度愈高。\n\n- 精度由高至低:IT 01 \\(>\\) IT 0 \\(>\\) IT 1 \\(>\\) IT 5 \\(>\\) IT 10 \\(>\\) IT 18。\n- IT 02、IT 20 並不存在於 CNS 公差等級,故(B)(C)(D)均含錯誤項目。\n\n故選 (A) 2、1、4、5、6、7。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-23",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-7",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-G-a"
+      ],
+      "stemMd": "欲車削一個中碳鋼棒材,由外徑 \\(\\varnothing 60\\,\\text{mm}\\) 加工到目標尺寸 \\(\\varnothing 50\\,\\text{mm}\\),如表(四)所示下列何組加工程序規劃最合適?\n\n表(四)\n\n| 加工程序 | 切削深度 (mm) | 進給速度 (mm/rev) | 主軸迴轉速 (rpm) |\n| :---: | :---: | :---: | :---: |\n| 1 | 2.5 | 0.1~0.2 | 600~800 |\n| 2 | 2.5 | 0.2~0.4 | 600~800 |\n| 3 | 2.0 | 0.2~0.4 | 600~800 |\n| 4 | 0.4 | 0.1~0.2 | 1000~1400 |\n| 5 | 0.1 | 0.2~0.4 | 600~800 |\n| 6 | 0.1 | 0.1~0.2 | 1000~1400 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2→3→4→6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1→2→3→5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3→2→4→5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2→3→4→5",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 粗車採大切深、大進給、低轉速;精車採小切深、小進給、高轉速。直徑車削量 \\(60-50=10\\,\\text{mm}\\),單邊切深合計須為 \\(5\\,\\text{mm}\\)。\n\n- 程序 2(粗車 2.5 mm)\\(+\\) 程序 3(粗車 2.0 mm)\\(+\\) 程序 4(半精車 0.4 mm)\\(+\\) 程序 6(精車 0.1 mm)\\(=2.5+2.0+0.4+0.1=5.0\\,\\text{mm}\\)。\n- 最後精車須用小進給 0.1~0.2 mm/rev、高轉速 1000~1400 rpm(程序 6),程序 5 以大進給、低轉速精車,不合適。\n- 程序 1 粗車卻用小進給,效率低;(C) 順序亦不合理。\n\n故選 (A) 2→3→4→6。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-24",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-7",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-G-a"
+      ],
+      "stemMd": "有關影響車削進給率選擇的因素,下列何者正確?\n\n- 1 刀具材質越硬,進給率越大\n- 2 工件材質越硬,進給率越大\n- 3 切削深度越深,則採大進給率\n- 4 切削速度越快,則進給率越大\n- 5 粗切削進給率約為 0.25 mm~0.5 mm\n- 6 使用切削劑,可以增加進給率",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、2、3、6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1、4、5、6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2、3、4、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1、3、4、5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 進給率依刀具、工件、切削條件與切削劑選定。\n\n- **1 正確:** 刀具材質愈硬(耐磨),可採較大進給率。\n- **2 錯誤:** 工件材質愈硬,應減小進給率。\n- **3 錯誤:** 切削深度愈深,切削阻力愈大,宜採較小進給率。\n- **4 正確:** 依公告答案,切削速度提高時可搭配較大進給率。\n- **5 正確:** 粗車進給率約 \\(0.25\\sim0.5\\,\\text{mm/rev}\\)。\n- **6 正確:** 使用切削劑降低摩擦與溫度,可提高進給率。\n\n故選 (B) 1、4、5、6。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-25",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-9",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-I-c"
+      ],
+      "stemMd": "有關鑄造所使用之工具及其敘述,下列何者正確?\n\n- 1 鏝刀:用於壓平砂模內的散砂\n- 2 搗砂錘:可分為平底和尖底兩類\n- 3 砂篩:用來篩除砂中雜質或篩出分模砂\n- 4 通氣針:主要排除熔融金屬和空氣所產生之氣體",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1、3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2、4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2、3",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 造模工具之用途。\n\n- **1 錯誤:** 鏝刀用於 **修光砂模表面**、修整模穴,而非壓平散砂。\n- **2 正確:** 搗砂錘一端平底(搗緊模砂)、一端尖底(搗緊角隅),可分為平底與尖底。\n- **3 正確:** 砂篩用於篩除雜質或篩出細砂作分模砂。\n- **4 錯誤:** 通氣針用於在砂模上刺出通氣孔,使澆鑄時模穴內的氣體排出,不是「排除熔融金屬和空氣產生之氣體」的工具。\n\n故選 (D) 2、3。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-26",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-10",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-J-a"
+      ],
+      "stemMd": "有關模砂特性的描述,下列何者正確?\n\n- 1 模砂使用前含水量越多越好\n- 2 模砂要有好的崩散性以利模具清洗\n- 3 耐熱性要高才能抵抗熔融狀態的金屬熔液\n- 4 鑄造過程中會產生氣體,故模砂需高通氣性\n- 5 鑄造完後為避免汙染,模砂不可回收再使用",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、2、3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2、3、4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1、3、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3、4、5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**【官方公告送分題】** 依據 `114-4y-01-2-confirm.pdf` 試題疑義確認說明:\n\n- **1 錯誤:** 含水量過多會降低模砂強度,導致砂模鬆軟、塌陷或變形。\n- **3 正確:** 模砂須具高耐熱性,才能抵抗熔融金屬。\n- **4 正確:** 鑄造過程會產生氣體,模砂需高通氣性。\n- **5 錯誤:** 使用過的模砂經再生處理後可重複使用。\n- **2 爭議:** 良好崩散性有利鑄件脫模與清箱,技術上並無明顯錯誤,但「崩散性佳」與「利於模具清洗」缺乏明確因果,且「模具」、「清洗」語意模糊(無法判斷指鑄模或砂模、清理或洗淨)。\n\n因此官方認定本題無最適當答案,公告答案由原答案變更為 **送分**。題檔主答案暫填 (B) 以符合 schema,獨立答案鍵 `answers[\"26\"]` 設為 `[\"A\",\"B\",\"C\",\"D\"]`(任一選項均給分)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": "114 官方疑義確認（114-4y-01-2-confirm.pdf）：第 26 題公告答案變更為送分。選項 2「模砂要有好的崩散性以利模具清洗」技術上無明顯錯誤，但崩散性與模具清洗缺乏直接因果且「模具」「清洗」語意模糊，加上其餘選項組合均含錯誤敘述，故本題無最適當答案一律給分。"
+    },
+    {
+      "id": "mach-prof-2-114-27",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-3",
+      "topicTags": [
+        "mach-prof-2:manufacturing-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-C-g"
+      ],
+      "stemMd": "有關鑄造的敘述,下列何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "機械加工的工作母機機台座是以鑄造方式製作",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "澆鑄薄件時的澆鑄速度應比澆鑄厚件時來得快",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "澆鑄時,金屬熔融狀態溫度高低不影響鑄造品質",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "搗砂過程若模砂搗製越緊密,則模砂通氣性越低",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 澆鑄溫度與速度的控制。\n\n- **(A) 正確:** 工作母機機台座體積大、形狀複雜,適合以鑄造(鑄鐵)製作。\n- **(B) 正確:** 薄件散熱快,須快速澆鑄以免未充滿(冷隔)。\n- **(C) 錯誤:** 澆鑄溫度過低易產生冷隔、澆不足;過高則易生氣孔、縮孔與砂模燒結,**直接影響鑄造品質**。\n- **(D) 正確:** 搗砂愈緊密,砂粒間隙愈小,通氣性愈低。\n\n本題問「錯誤」,故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-28",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-5",
+      "topicTags": [
+        "mach-prof-2:manufacturing-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-E-a"
+      ],
+      "stemMd": "有關鑄造和銲接的敘述,下列何者正確?\n\n- 1 銲接的工法可以進行碳鋼和鋁材的接合\n- 2 鑄造後鑄件不需後處理而銲接件需去除毛邊\n- 3 銲接不需要模型及砂心,同時作業場所較小\n- 4 機械基座或機架用鋼構銲接之強度低於鑄件之強度\n- 5 銲接因受熱而產生殘留應力,而鑄造則是金屬在凝固時有熱脹冷縮",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、2、3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2、4、5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1、3、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2、3、4",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 鑄造與銲接製程的特性比較。\n\n- **1 正確:** 銲接法(如摩擦銲、擴散銲等)可接合異種金屬。\n- **2 錯誤:** 鑄件亦需清砂、去除澆冒口、毛邊等後處理。\n- **3 正確:** 銲接不需模型與砂心,作業場所較小。\n- **4 錯誤:** 鋼構銲接機架強度通常 **高於** 鑄鐵件。\n- **5 正確:** 銲接受熱產生殘留應力;鑄造則因凝固熱脹冷縮產生收縮與應力。\n\n故選 (C) 1、3、5。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-29",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-3",
+      "topicTags": [
+        "mach-prof-2:manufacturing-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-C-g"
+      ],
+      "stemMd": "有關熔解爐的敘述,下列何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "坩堝爐適合熔解低熔點的金屬",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "感應爐的加熱效率低且速度慢",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "坩堝爐的坩堝號數越大、熔解量越大",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "感應爐以導電線圈通電加熱熔解金屬",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 各種熔解爐的特性。\n\n- **(A) 正確:** 坩堝爐適合熔解銅、鋁等低熔點非鐵金屬。\n- **(B) 錯誤:** 感應爐利用電磁感應加熱,**加熱效率高、速度快**,且熔液成分均勻、污染少。\n- **(C) 正確:** 坩堝號數代表可熔解的金屬量,號數越大熔解量越大。\n- **(D) 正確:** 感應爐以通電線圈產生交變磁場,使金屬內產生渦流熔解。\n\n本題問「錯誤」,故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-30",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-3",
+      "topicTags": [
+        "mach-prof-2:manufacturing-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-C-g"
+      ],
+      "stemMd": "在澆鑄過程中,下列敘述何者正確?\n\n- 1 砂模鑄造鑄件有中空部分則須置放砂心\n- 2 澆桶在盛裝熔融金屬要保持乾燥和清潔\n- 3 澆鑄鑄件重量越重則所需澆鑄時間越短\n- 4 鑄件大小、材質和形狀對澆鑄時間和速度沒有影響\n- 5 為使澆鑄時產生的氣體排出,需用通氣針製作通氣孔",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、2、5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1、4、5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3、4、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2、3、4",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 澆鑄前準備與澆鑄速度控制。\n\n- **1 正確:** 中空鑄件須以砂心形成內腔。\n- **2 正確:** 澆桶須乾燥清潔,避免水氣遇熔湯爆濺或混入雜質。\n- **3 錯誤:** 鑄件愈重,澆鑄所需時間愈 **長**。\n- **4 錯誤:** 鑄件大小、材質與形狀皆會影響澆鑄時間與速度。\n- **5 正確:** 以通氣針刺出通氣孔,使氣體順利排出。\n\n故選 (A) 1、2、5。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-31",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:manufacturing-5",
+      "topicTags": [
+        "mach-prof-2:manufacturing-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-製造-E-d"
+      ],
+      "stemMd": "有關銲接產生熱輸入量的說明,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "熱輸入量小時,較會形成凝固裂紋",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "熱輸入量小時,會使冷卻速度較慢",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "熱輸入量大時,容易造成較窄的熱影響區",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "熱輸入量與銲接的電壓、電流成反比,而與銲接速度成正比",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 熱輸入量 \\(H=\\dfrac{E\\cdot I}{v}\\),與電壓 \\(E\\)、電流 \\(I\\) 成 **正比**,與銲接速度 \\(v\\) 成 **反比**。\n\n- **(A) 正確:** 熱輸入量小時,熔池過早凝固、冷卻快,易產生凝固裂紋(官方疑義確認:判斷邏輯成立,答案維持 (A))。\n- **(B) 錯誤:** 熱輸入量小時,冷卻速度較 **快**。\n- **(C) 錯誤:** 熱輸入量大時,熱影響區較 **寬**。\n- **(D) 錯誤:** 與電壓、電流成正比,與銲接速度成反比。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-32",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-12",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-12:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-L-c"
+      ],
+      "stemMd": "在銲接時銲條所包覆銲藥的功能,下列敘述何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "改善銲道之機械性質",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銲接時穩定電弧改善銲珠形狀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "保護熔融金屬在銲接過程中不被氧化",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "銲條編號 E 4313 代表降伏強度為 \\(43\\,\\text{kg/mm}^2\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 銲藥(被覆劑)功能與銲條編號意義。\n\n- (A)(B)(C) 皆為銲藥的功能:產生保護氣體與熔渣隔絕空氣、穩定電弧、改善銲珠外形並添加合金元素以改善機械性質。\n- **(D) 錯誤:** 銲條編號 E 4313 中 E 代表電銲條,前兩碼 43 代表 **抗拉強度** \\(43\\,\\text{kg/mm}^2\\)(最低),並非降伏強度。\n\n本題問「錯誤」,故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-33",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-13",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-13:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-M-a"
+      ],
+      "stemMd": "有關銲接的敘述,下列何者正確?\n\n- 1 平銲簡稱為「F」\n- 2 \\(\\text{CO}_2\\) 銲接時,需在通風良好處以避免中毒\n- 3 平銲時,電弧長短不影響銲道紋路及長寬\n- 4 平銲產生電弧之起點約在前端 10 mm~20 mm 處\n- 5 TIG 法的鎢棒電極在使用交流電或直流電時,其端頭的形狀相同",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1、2、4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2、3、4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1、4、5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2、3、5",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 銲接姿勢代號與運行操作要點。\n\n- **1 正確:** 平銲(Flat)簡稱 F。\n- **2 正確:** \\(\\text{CO}_2\\) 銲接產生 CO 等有害氣體,需在通風良好處施工。\n- **3 錯誤:** 電弧長度直接影響銲道的紋路、寬度與滲透。\n- **4 正確:** 起弧點約在銲道前端 10~20 mm 處,再回到起點開始運行。\n- **5 錯誤:** TIG 使用直流電時鎢棒端磨尖,使用交流電時端頭呈半球形,形狀不同。\n\n故選 (A) 1、2、4。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-34",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-1",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-A-b"
+      ],
+      "stemMd": "有關工程圖的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "國際標準化組織的英文縮寫為 JIS",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "製圖最重要的原則是要求圖面的正確性",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "工作圖是設計者表示初步構想所繪製的圖面",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "表示機械各零件位置及其關係之圖,稱為零件圖",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 工程圖之種類與製圖基本原則。\n\n- **(A) 錯誤:** 國際標準化組織為 ISO;JIS 為日本工業標準。\n- **(B) 正確:** 製圖最重要的原則為圖面的正確性,其次為清晰、迅速。\n- **(C) 錯誤:** 設計者表示初步構想者為 **草圖(計畫圖)**,工作圖為供製造用之圖面。\n- **(D) 錯誤:** 表示各零件位置與關係者為 **組合圖(裝配圖)**,零件圖表示單一零件。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-35",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-1",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-A-d"
+      ],
+      "stemMd": "根據中華民國國家標準(CNS)規定,有關製圖用紙的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 0 規格圖紙面積為 \\(0.75\\,\\text{m}^2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "A 1 圖紙之長與寬比為 1.618:1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "A 2 圖紙面積為 A 3 圖紙面積的 2 倍",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "A 4 圖紙之尺寸為 \\(420\\,\\text{mm}\\times297\\,\\text{mm}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** CNS 圖紙 A 系列尺寸:A0 為面積 \\(1\\,\\text{m}^2\\)、長寬比 \\(\\sqrt2:1\\);每增加一號,面積減半。\n\n- **(A) 錯誤:** A0 面積為 \\(1\\,\\text{m}^2\\)(\\(841\\times1189\\,\\text{mm}\\))。\n- **(B) 錯誤:** 長寬比為 \\(\\sqrt2:1\\approx1.414:1\\),非黃金比例 1.618。\n- **(C) 正確:** A2(\\(420\\times594\\))面積為 A3(\\(297\\times420\\))的 2 倍。\n- **(D) 錯誤:** A4 為 \\(297\\times210\\,\\text{mm}\\);\\(420\\times297\\) 為 A3。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-36",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-3",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-C-a"
+      ],
+      "stemMd": "繪製某一零件圖需要使用之線條,依用途可區分為:圖框線、可見輪廓線、尺度線、尺度界線、隱藏線、剖面線、中心線、節線及假想線,上述線條共含有幾種式樣?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "7",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 依 CNS 3-B-1001,線條式樣共 9 種(A~H 及 J),依用途對應如下:\n\n- 圖框線、可見輪廓線 \\(\\to\\) A 粗實線\n- 尺度線、尺度界線、剖面線 \\(\\to\\) B 細實線\n- 隱藏線 \\(\\to\\) E 中虛線\n- 中心線、節線 \\(\\to\\) F 一點細鏈線\n- 假想線 \\(\\to\\) J 兩點細鏈線\n\n共 A、B、E、F、J 五種式樣(官方疑義確認答案維持 (B))。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-37",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-4",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-4:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-D-h"
+      ],
+      "stemMd": "有關應用幾何畫法的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "圓柱上之螺旋線是斜面原理的應用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "一點保持一定方向運動,其形成的軌跡為圓",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "橢圓上任一點至二焦點距離之和,等於長軸與短軸之和",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "一直線與一圓相切,切點和圓心之連線與該直線的夾角為 \\(120^\\circ\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 基本幾何軌跡的定義。\n\n- **(A) 正確:** 圓柱上的螺旋線,將圓柱面展開為直角三角形之斜邊,為斜面原理的應用。\n- **(B) 錯誤:** 一點保持一定方向運動,軌跡為 **直線**。\n- **(C) 錯誤:** 橢圓上任一點至二焦點距離之和等於 **長軸長**。\n- **(D) 錯誤:** 切線垂直於切點與圓心之連線,夾角為 \\(90^\\circ\\)。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-38",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-5",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-E-d"
+      ],
+      "stemMd": "下列何者為正確的正投影三視圖(第三角法)?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-38-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-38-opt-a.webp",
+              "sha256": "20d4e89644d53cb1c1e944c03e0ccc68ed783798aa6cec1bccae660e45757936",
+              "width": 666,
+              "height": 535,
+              "caption": "選項 (A) 第三角法三視圖",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-38-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-38-opt-b.webp",
+              "sha256": "1c7c107e2a885bbfa88fe9d52dd477dbfed83a4d6aaec6061f36921226228f61",
+              "width": 689,
+              "height": 552,
+              "caption": "選項 (B) 第三角法三視圖",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-38-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-38-opt-c.webp",
+              "sha256": "c5f2f2540d27c55978bafffe422a1c4867dc53d95317d298167f93dbeb2eb693",
+              "width": 686,
+              "height": 549,
+              "caption": "選項 (C) 第三角法三視圖",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-38-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-38-opt-d.webp",
+              "sha256": "c960a29a5e5294de9f18519ad980e89619860b8b085259a514ca36e150d00746",
+              "width": 685,
+              "height": 565,
+              "caption": "選項 (D) 第三角法三視圖",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 第三角法配置為俯視圖在上、前視圖在下、右側視圖在前視圖右方,三視圖須長對正、寬相等、高平齊。\n\n- 前視圖與右側視圖須「高平齊」:(C) 前視圖的兩條水平線高度,恰與右側視圖左柱頂端與缺口底部的高度對應。\n- 前視圖與俯視圖須「長對正」,俯視圖與右側視圖須「寬相等」。\n- 依公告答案,四組視圖中僅 (C) 的三視圖互相投影一致。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-39",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-5",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-E-c"
+      ],
+      "stemMd": "圖面上如有多種線條重疊時,其繪製之優先次序為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "輪廓線>剖面線>隱藏線>中心線>尺度線",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "輪廓線>中心線>剖面線>尺度線>隱藏線",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "輪廓線>尺度線>隱藏線>剖面線>中心線",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "輪廓線>隱藏線>中心線>尺度線>剖面線",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 線條重疊時的優先順序為:\n\n可見輪廓線 \\(>\\) 隱藏線 \\(>\\) 割面線 \\(>\\) 中心線 \\(>\\) 尺度界線與尺度線 \\(>\\) 剖面線。\n\n本題各選項中僅 (D) 符合「輪廓線 \\(>\\) 隱藏線 \\(>\\) 中心線 \\(>\\) 尺度線 \\(>\\) 剖面線」的順序。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-40",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-5",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-E-b"
+      ],
+      "stemMd": "如圖(二)所示,立方體之六面展開圖,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-40-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-40-opt-a.webp",
+              "sha256": "d51cf8c7ab013ed02b0b9516fbe0820e6d4202a1b47217497912a7ac57b95ee0",
+              "width": 716,
+              "height": 546,
+              "caption": "選項 (A) 立方體六面展開圖",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-40-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-40-opt-b.webp",
+              "sha256": "6a3cd7b0269920b3404b12f9ba55306115aa953de9ab6520dc2e75300914bd91",
+              "width": 731,
+              "height": 558,
+              "caption": "選項 (B) 立方體六面展開圖",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-40-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-40-opt-c.webp",
+              "sha256": "5d5ab4aac56c04d50e776396e08b20210e11f3f0700a096479f8691ff62e5379",
+              "width": 731,
+              "height": 558,
+              "caption": "選項 (C) 立方體六面展開圖",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-40-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-40-opt-d.webp",
+              "sha256": "60faeedf6a49fee44a1c235a298677915573e242d8441dc9cbbcbbb606eac441",
+              "width": 731,
+              "height": 558,
+              "caption": "選項 (D) 立方體六面展開圖",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 立方體展開圖的鄰接關係——展開圖中相鄰的面,摺合後亦為相鄰面,且圖案方位須與立體圖一致。\n\n- 由圖(二)可知:頂面為三角形,左前面為正方形,右前面為圓形,三面共用同一頂點,由頂點外側觀察時,依順時針為 三角形 \\(\\to\\) 圓形 \\(\\to\\) 正方形。\n- (D) 展開圖中,三角形與中央空白面相對,正方形在中央面之上、圓形在中央面之右,摺合後三面相交於同一頂點,且順時針順序為 圓形 \\(\\to\\) 正方形 \\(\\to\\) 三角形,與圖(二)一致。\n- 其餘選項摺合後之相鄰關係或旋轉方向與圖(二)不符。\n\n故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-2-114-40-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-2/114/mach-prof-2-114-40-fig1.webp",
+          "sha256": "7982e6f8f154279a97159793557bc60da595d2b6dff8dd040f6cdff4fbc7e47a",
+          "width": 340,
+          "height": 388,
+          "caption": "圖(二) 立方體立體圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-41",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-6",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-F-a"
+      ],
+      "stemMd": "如圖(三)所示,標註尺度中,屬於位置尺度的共有幾個?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "9",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 尺度依功能分為 **大小尺度**(形狀大小)、**位置尺度**(特徵位置)與總體尺度。\n\n- 大小尺度:\\(\\varnothing12\\)、\\(\\varnothing18\\)、\\(\\varnothing14\\)、\\(\\varnothing8\\)、\\(\\varnothing10\\)(孔徑)與 70、50(板之長寬)。\n- 位置尺度:水平方向 15、35、55(上排三孔中心)與 24、44(下排二孔中心);垂直方向 13、34(上、下排孔中心位置),共 \\(3+2+2=7\\) 個。\n\n故選 (B)。",
+      "images": [
+        {
+          "id": "mach-prof-2-114-41-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-2/114/mach-prof-2-114-41-fig1.webp",
+          "sha256": "2629204093e478e7ba8159379d1822e16ef7ee3acb5bca29eccc5a1009876db9",
+          "width": 897,
+          "height": 939,
+          "caption": "圖(三) 板件孔位尺度標註圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-42",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-6",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-F-a"
+      ],
+      "stemMd": "根據 CNS 規範繪製工程製圖尺度標註,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-42-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-42-opt-a.webp",
+              "sha256": "f0fbfa6ee92539f8360c743ddbbca85ecef830898da9322e7ebd5a7a27b4b05c",
+              "width": 514,
+              "height": 743,
+              "caption": "選項 (A) 圓環與長圓孔件尺度標註",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-42-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-42-opt-b.webp",
+              "sha256": "a90d148ab046fde42b45c1c63eaca977213df9d65b1fdfc355681a904fe1e9d6",
+              "width": 1031,
+              "height": 543,
+              "caption": "選項 (B) 階級圓柱件尺度標註",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-42-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-42-opt-c.webp",
+              "sha256": "7b4afe0ee48868ba36ac3645802a739de2aac10446932ccf010f78d71d06ebf5",
+              "width": 781,
+              "height": 564,
+              "caption": "選項 (C) 板件開槽圓孔尺度標註",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-42-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-42-opt-d.webp",
+              "sha256": "cfa6401060fc54d1b89a3e9a38bccbee6eb4fa1e4edf3d3a7b64db333ea08546",
+              "width": 796,
+              "height": 657,
+              "caption": "選項 (D) 表面硬化軸件尺度標註",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 尺度標註應清晰、完整,不重複標註;不同單位時須標註單位(CNS 3-B-1001-1)。\n\n- **(C) 正確:** 總長 \\(1.2\\,\\text{m}\\) 與其他尺度(mm)單位不同,依規定須於數字後標註單位「m」;尺度 25 與 3 的尺度線與尺度界線雖有交叉,但規範僅要求「非必要時應避免交叉」,並非錯誤(官方疑義確認說明)。\n- **(B) 錯誤:** 右側視圖為方形截面,方形特徵應以方形符號 □ 標註,不可用 \\(\\varnothing\\)。\n- **(A)、(D)** 依公告答案為錯誤,其尺度標註之配置或標註方式不符 CNS 規範。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-43",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-7",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-G-b"
+      ],
+      "stemMd": "有關工程製圖的剖面視圖畫法,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-43-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-43-opt-a.webp",
+              "sha256": "9324a5db981ea70cb2036739524880c010eaed934ae93cc75725dd54bf264cd7",
+              "width": 821,
+              "height": 514,
+              "caption": "選項 (A) 剖面視圖畫法",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-43-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-43-opt-b.webp",
+              "sha256": "ccd7e8f8d8c3467b86a75959b70ca6e29413eeff24dfc4ec6221361d9acff364",
+              "width": 807,
+              "height": 505,
+              "caption": "選項 (B) 剖面視圖畫法",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-43-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-43-opt-c.webp",
+              "sha256": "fb973fd21eff203676adb593eb3214f4a7a63b0740d4858c66a344ad7ff9ffb8",
+              "width": 807,
+              "height": 505,
+              "caption": "選項 (C) 剖面視圖畫法",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-43-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-43-opt-d.webp",
+              "sha256": "9e5f22cfde92343439179598d65d5d98daf5687c68afbd187df6cfd278090e93",
+              "width": 816,
+              "height": 512,
+              "caption": "選項 (D) 剖面視圖畫法",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 剖面線為與主要輪廓成 \\(45^\\circ\\) 的細實線;同一零件剖面線方向與間距一致;軸、銷、鍵、肋、輪臂等縱向剖切時不加剖面線;剖面視圖中隱藏線通常省略。\n\n依公告答案,四個選項中僅 (C) 的剖面區域、剖面線與輪廓畫法完全符合規定,其餘選項至少有一處(剖面線範圍、不剖切零件或隱藏線表示)不符合規定。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-44",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-7",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-G-a"
+      ],
+      "stemMd": "有關剖面視圖的繪製,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "局部剖面視圖中,隱藏輪廓的所有虛線通常予以省略不畫",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "割面線乃用於呈現割面邊視圖的線,割面線必要時可配合物體形狀轉折",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "組合件被剖切處,若遇到軸、銷、鍵、螺栓、凸緣、輪臂等,均不予剖切",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "移轉剖面視圖之繪製原理與旋轉剖面視圖相同,但須移出原視圖外,並以細實線表達其輪廓",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 割面線與剖面視圖的規定。\n\n- **(A) 錯誤:** 局部剖面視圖中,隱藏線一般仍視需要保留或省略,不可一概而論,且「所有」虛線省略之敘述過於絕對。\n- **(B) 正確:** 割面線用以表示割面位置,可配合物體形狀轉折(階梯剖面、偏位剖面)。\n- **(C) 錯誤:** 軸、銷、鍵、螺栓、肋、輪臂等「縱向剖切時」不予剖切;凸緣則視情況而定,並非均不剖切。\n- **(D) 錯誤:** 移轉剖面之輪廓應以 **粗實線** 表示。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-45",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-8",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-8:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-H-g"
+      ],
+      "stemMd": "有關習用畫法及尺度標註方法的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "輥紋應詳細繪製每一條紋理,且加工面係以中線表示",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "局部視圖是用來表達視圖中並不存在之形狀、特徵與相關位置",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "實施特殊表面處理時,以兩點粗鏈線表示該位置與範圍,並以指線說明",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "半視圖可在對稱軸中心線兩端,以兩條平行且垂直中心線之細實線標明",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 習用畫法的規定。\n\n- **(A) 錯誤:** 輥紋(滾花)僅需局部示意,不需詳細繪製每一條紋理。\n- **(B) 錯誤:** 局部視圖用於表達 **已在視圖中存在** 之局部形狀,而非不存在者。\n- **(C) 錯誤:** 特殊表面處理範圍應以 **一點粗鏈線** 表示。\n- **(D) 正確:** 半視圖於對稱軸中心線兩端,以兩條與中心線垂直且平行的細實線標明(對稱符號)。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-46",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-9",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-I-d"
+      ],
+      "stemMd": "若加工兩零件,零件 1 採車床進行端面加工,且輪廓算術平均粗糙度為 3.2;零件 2 採刨床進行平面加工,且輪廓最大高度粗糙度為 3.2。則零件 1 與零件 2 表面織構符號下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-46-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-46-opt-a.webp",
+              "sha256": "9f2207f95bf4981f80332160579a75da29dcd71ee93de1c75be5072542ea63c6",
+              "width": 513,
+              "height": 194,
+              "caption": "選項 (A) 車:Ra 3.2 紋理 =;刨:Ra 3.2 紋理 R",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-46-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-46-opt-b.webp",
+              "sha256": "b6fbb76194feafa15f88767af300c009b3b6e643c3936176696169d2f1d4c944",
+              "width": 502,
+              "height": 190,
+              "caption": "選項 (B) 車:Rz 3.2 紋理 C;刨:Rz 3.2 紋理 ⊥",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-46-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-46-opt-c.webp",
+              "sha256": "de4710f1be0ace503d64adc2d14c61bdf2512e08db32e2c3e0019a1fe702dc09",
+              "width": 499,
+              "height": 190,
+              "caption": "選項 (C) 車:Ra 3.2 紋理 C;刨:Rz 3.2 紋理 ⊥",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-2-114-46-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-2/114/mach-prof-2-114-46-opt-d.webp",
+              "sha256": "8b974b7436b6b933238efa30300d3205ffcf754d37ccf29a41c5fc0f466959a6",
+              "width": 499,
+              "height": 190,
+              "caption": "選項 (D) 車:Ra 3.2 紋理 =;刨:Rz 3.2 紋理 R",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 表面織構符號中:\n\n- **粗糙度參數:** \\(Ra\\) 為輪廓算術平均粗糙度;\\(Rz\\) 為輪廓最大高度。\n- **紋理方向符號:** \\(=\\) 平行於投影面;\\(\\perp\\) 垂直於投影面;\\(\\text{C}\\) 近似同心圓;\\(\\text{R}\\) 近似放射狀。\n\n零件 1 車床端面加工,紋理呈同心圓(C),使用 \\(Ra\\,3.2\\);零件 2 刨床平面加工,紋理為平行或垂直直線(\\(\\perp\\)),使用 \\(Rz\\,3.2\\)。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-47-s1",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 47,
+      "groupId": "mach-prof-2-114-g47",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:basic-workshop-7",
+      "topicTags": [
+        "mach-prof-2:basic-workshop-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-基實-G-a"
+      ],
+      "stemMd": "欲車削零件 2 標註的內孔直徑時,若主軸轉速為 1200 rpm,則切削速度約為多少 m/min?(設圓周率:\\(\\pi=3\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "48",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "78",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "108",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "138",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 切削速度 \\(V=\\dfrac{\\pi D N}{1000}\\)。\n\n零件 2 內孔標註為 \\(\\varnothing30\\text{H}7\\),即 \\(D=30\\,\\text{mm}\\):\n\\[V=\\frac{3\\times30\\times1200}{1000}=108\\,\\text{m/min}\\]\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-48-s2",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 48,
+      "groupId": "mach-prof-2-114-g47",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-6",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-F-e"
+      ],
+      "stemMd": "如圖(四)之零件 1 所示,其圓錐體的小端半徑為多少 mm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 錐度 \\(C=\\dfrac{D-d}{L}\\)。\n\n圖中圓錐段長度 \\(L=30\\,\\text{mm}\\)、錐度 \\(1:3\\)、大端直徑 \\(D=30\\,\\text{mm}\\):\n\\[D-d=\\frac{30}{3}=10\\,\\text{mm}\\;\\Rightarrow\\;d=30-10=20\\,\\text{mm}\\]\n小端半徑 \\(r=\\dfrac{20}{2}=10\\,\\text{mm}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-49-s3",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 49,
+      "groupId": "mach-prof-2-114-g47",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-9",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-I-c"
+      ],
+      "stemMd": "若已製造完成之零件 2 成品四件,檢驗尺度標註為 35 的長度尺度,則下列實際尺度數值何者**不合格**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "34.950 mm",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "34.960 mm",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "34.970 mm",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "34.980 mm",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 尺度 \\(35^{-0.030}_{-0.050}\\) 的上限為 \\(35-0.030=34.970\\,\\text{mm}\\),下限為 \\(35-0.050=34.950\\,\\text{mm}\\),合格範圍 \\(34.950\\sim34.970\\,\\text{mm}\\)。\n\n- 34.950、34.960、34.970 均在範圍內(合格)。\n- **34.980 mm** 大於上限 34.970(不合格)。\n\n本題問「不合格」,故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-2-114-50-s4",
+      "subject": "mach-prof-2",
+      "year": 114,
+      "questionNumber": 50,
+      "groupId": "mach-prof-2-114-g47",
+      "groupOrder": 4,
+      "type": "single_choice",
+      "chapterId": "mach-prof-2:mech-drawing-9",
+      "topicTags": [
+        "mach-prof-2:mech-drawing-9:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "機械-實-製圖-I-f"
+      ],
+      "stemMd": "如圖(四)所示,有關零件 1 與零件 2 的圖說,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "零件 1 及零件 2 中的尺度標註均完整",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "零件 1 表面織構符號表示允許任何加工",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "零件 1 與零件 2 中的所有公差均為雙向公差",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "零件 2 中幾何公差框格第一格符號為同心度",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 讀懂工作圖的尺度、表面織構與幾何公差。\n\n- **(A) 錯誤:** 依公告答案,圖中部分尺度(如圓錐小端直徑)需經計算求得,並未直接標註。\n- **(B) 錯誤:** 零件 1 之符號為「車削 Ra 6.3」(以車削加工),並非允許任何加工(後者為無橫線之基本符號)。\n- **(C) 錯誤:** 如 \\(35^{-0.030}_{-0.050}\\)、\\(35^{+0.030}_{0}\\) 為單向公差,並非全部雙向。\n- **(D) 正確:** 幾何公差框格第一格符號 \\(\\circledcirc\\) 為 **同心度**(\\(\\varnothing0.03\\ \\text{A}\\))。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
