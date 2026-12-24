@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-c",
+  "year": 114,
+  "tctePaperCode": "114-4y-00-mc",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-c-114-1",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig-applications",
+      "topicTags": [
+        "math-c:trig-applications:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-8-2"
+      ],
+      "stemMd": "已知 \\(i=\\sqrt{-1}\\)。若將 \\((1+2i)(2-i)\\) 化成 \\(a+bi\\) 之形式，其中 \\(a\\)、\\(b\\) 為實數，則 \\(a+b=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(7\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 複數乘法展開與 \\(i^2=-1\\)。\n\n1. 展開：\\((1+2i)(2-i) = 2 - i + 4i - 2i^2 = 2 + 3i - 2(-1) = 4 + 3i\\)。\n2. 得 \\(a=4\\)、\\(b=3\\)，因此 \\(a+b=4+3=7\\)。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-2",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:plane-vectors",
+      "topicTags": [
+        "math-c:plane-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-3-2"
+      ],
+      "stemMd": "已知 \\(\\triangle ABC\\) 中，\\(\\angle A\\) 為直角，試問下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{BC}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(|\\overrightarrow{AB}|+|\\overrightarrow{AC}|=|\\overrightarrow{BC}|\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(|\\overrightarrow{AB}|\\cdot|\\overrightarrow{AC}|=0\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 兩非零向量垂直的充要條件為其內積為 \\(0\\)。\n\n1. (A) \\(\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{BC}\\)，而非相加，錯誤。\n2. (B) 由三角不等式（且畢氏定理），\\(|\\overrightarrow{AB}|+|\\overrightarrow{AC}|>|\\overrightarrow{BC}|\\)，錯誤。\n3. (C) 因為 \\(\\angle A=90^\\circ\\)，故 \\(\\overrightarrow{AB}\\perp\\overrightarrow{AC}\\)，內積 \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0\\)，正確。\n4. (D) 三角形邊長皆為正數，故兩邊長乘積大於 \\(0\\)，錯誤。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-3",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:integration",
+      "topicTags": [
+        "math-c:integration:kp-2",
+        "math-c:integration:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-15-2",
+        "math-c-15-3"
+      ],
+      "stemMd": "下列何者可為函數 \\(f(x)=x^3+2x-5\\) 的反導函數？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{x^4}{4}+2x^2-5x\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{x^4}{4}+2x^2-5\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{x^4}{4}+x^2-5x-3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{x^4}{4}+x^2-5\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 反導函數（不定積分）的求法：若 \\(F'(x)=f(x)\\)，則 \\(F(x)\\) 為 \\(f(x)\\) 的反導函數。\n\n1. 對 \\(f(x)=x^3+2x-5\\) 逐項積分得：\n\\[F(x) = \\int (x^3+2x-5)\\,dx = \\dfrac{x^4}{4} + x^2 - 5x + C\\]\n2. 其中 \\(C\\) 為任意常數。取 \\(C=-3\\) 得選項 (C)：\\(\\dfrac{x^4}{4}+x^2-5x-3\\)。\n3. 微分驗算：\\(\\left(\\dfrac{x^4}{4}+x^2-5x-3\\right)' = x^3+2x-5 = f(x)\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-4",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-1",
+        "math-c:trig:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-1",
+        "math-c-2-4"
+      ],
+      "stemMd": "試求 \\(\\tan 2025^\\circ+\\sec 2025^\\circ=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-1-\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1-\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-1+\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1+\\sqrt{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 同界角與特別角的任意角三角函數值。\n\n1. \\(2025^\\circ = 360^\\circ \\times 5 + 225^\\circ\\)，故 \\(2025^\\circ\\) 的最小正同界角為第三象限角 \\(225^\\circ\\)。\n2. \\(\\tan 225^\\circ = \\tan(180^\\circ+45^\\circ) = \\tan 45^\\circ = 1\\)。\n3. \\(\\sec 225^\\circ = \\dfrac{1}{\\cos 225^\\circ} = \\dfrac{1}{-\\frac{\\sqrt{2}}{2}} = -\\sqrt{2}\\)。\n4. 相加得 \\(\\tan 2025^\\circ + \\sec 2025^\\circ = 1 - \\sqrt{2}\\)。\n5. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-5",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-4"
+      ],
+      "stemMd": "若 \\(3+2\\sqrt{2}=\\dfrac{a}{\\sqrt{2}-1}+b(\\sqrt{2}-1)\\)，其中 \\(a\\)、\\(b\\) 為有理數，則 \\(a^2-b^2=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{49}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{23}{4}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 分母有理化與無理數相等的性質。\n\n1. \\(\\dfrac{1}{\\sqrt{2}-1}=\\sqrt{2}+1\\)，故右式化簡為：\n\\[a(\\sqrt{2}+1) + b(\\sqrt{2}-1) = (a-b) + (a+b)\\sqrt{2}\\]\n2. 因為 \\(a\\)、\\(b\\) 為有理數且 \\(\\sqrt{2}\\) 為無理數，比較兩邊係數得：\n\\[a-b=3, \\qquad a+b=2\\]\n3. 利用平方差公式直接求解：\n\\[a^2-b^2 = (a+b)(a-b) = 2 \\times 3 = 6\\]\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-6",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:exponentials-and-logarithms",
+      "topicTags": [
+        "math-c:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-9-3"
+      ],
+      "stemMd": "溶液酸鹼度的公式為 \\(\\mathrm{pH}=-\\log[H^+]\\)，其中 \\([H^+]\\) 為溶液中的氫離子濃度（單位：莫耳/升）。圖(一)為雨季中某日 \\(24\\) 小時內酸雨檢測站雨水 pH 值與時間之圖形。若當日檢測到氫離子濃度最小值為 \\(a\\)，則當日氫離子濃度最大值約為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.5a\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3a\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(100a\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1000a\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 對數與指數的互換關係（pH 值越小，氫離子濃度越大）。\n\n1. 由圖(一)讀得當日 pH 值最大值約為 \\(7\\)（約第 \\(22\\)–\\(23\\) 小時），最小值約為 \\(4\\)（約第 \\(2\\)–\\(3\\) 小時）。\n2. 由 \\(\\mathrm{pH}=-\\log[H^+]\\) 得 \\([H^+]=10^{-\\mathrm{pH}}\\)：\n   - 最小氫離子濃度（對應最大 pH 值）：\\(a \\approx 10^{-7}\\)。\n   - 最大氫離子濃度（對應最小 pH 值）：\\([H^+]_{\\max} \\approx 10^{-4}\\)。\n3. 兩者比值：\\(\\dfrac{[H^+]_{\\max}}{a} \\approx \\dfrac{10^{-4}}{10^{-7}} = 10^3 = 1000\\)，故最大值約為 \\(1000a\\)。\n4. 故選 (D)。",
+      "images": [
+        {
+          "id": "math-c-114-6-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-6-fig1.webp",
+          "sha256": "d696ac73fdf2c1294942d85a2c61fca70142f54a2fbd8a45be9982580db8807d",
+          "width": 704,
+          "height": 633,
+          "caption": "圖(一)：24 小時內酸雨檢測站雨水 pH 值與時間之圖形",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-7",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:sequences-and-series",
+      "topicTags": [
+        "math-c:sequences-and-series:kp-1",
+        "math-c:sequences-and-series:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-6-1",
+        "math-c-6-2"
+      ],
+      "stemMd": "若數列 \\(-2, a, b, 7\\) 成等差數列，且數列 \\(a, b, p, q\\) 成等比數列，則 \\(p+q=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(60\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(70\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(80\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(90\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 等差數列的公差與等比數列的公比。\n\n1. 由 \\(-2, a, b, 7\\) 成等差數列，公差 \\(d = \\dfrac{7-(-2)}{3} = 3\\)，故 \\(a = -2+3 = 1\\)、\\(b = 1+3 = 4\\)。\n2. 由 \\(1, 4, p, q\\) 成等比數列，公比 \\(r = \\dfrac{4}{1} = 4\\)。\n3. 故 \\(p = 4\\times 4 = 16\\)、\\(q = 16\\times 4 = 64\\)，因此 \\(p+q = 16+64 = 80\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-8",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-4"
+      ],
+      "stemMd": "試問點 \\((\\sin 155^\\circ-\\sin 55^\\circ,\\; \\cos 222^\\circ-\\cos 122^\\circ)\\) 在第幾象限？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "一",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "二",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "三",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "四",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 利用參考角與銳角三角函數的單調性判斷正負號。\n\n1. 判斷 \\(x\\) 坐標：\\(\\sin 155^\\circ = \\sin(180^\\circ-25^\\circ) = \\sin 25^\\circ\\)。因為在銳角範圍內 \\(\\sin\\theta\\) 嚴格遞增且 \\(25^\\circ < 55^\\circ\\)，故 \\(\\sin 25^\\circ - \\sin 55^\\circ < 0\\)。\n2. 判斷 \\(y\\) 坐標：\\(\\cos 222^\\circ = \\cos(180^\\circ+42^\\circ) = -\\cos 42^\\circ\\)，\\(\\cos 122^\\circ = \\cos(180^\\circ-58^\\circ) = -\\cos 58^\\circ\\)。\n   因此 \\(\\cos 222^\\circ - \\cos 122^\\circ = \\cos 58^\\circ - \\cos 42^\\circ\\)。因為在銳角範圍內 \\(\\cos\\theta\\) 嚴格遞減且 \\(58^\\circ > 42^\\circ\\)，故 \\(\\cos 58^\\circ - \\cos 42^\\circ < 0\\)。\n3. 兩坐標皆為負，故點在第三象限，選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-9",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-3"
+      ],
+      "stemMd": "已知 \\(k\\) 為實數，且一元二次方程式 \\(x^2+kx=k-3\\) 有兩個共軛虛根。若 \\(k\\) 之解的範圍為區間 \\((a,b)\\)，則 \\(b-a=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 一元二次方程式的判別式 \\(D = b^2-4ac < 0\\) 時有共軛虛根。\n\n1. 移項整理為標準式：\\(x^2+kx+(3-k)=0\\)。\n2. 判別式小於 \\(0\\)：\n\\[D = k^2 - 4(1)(3-k) = k^2 + 4k - 12 < 0\\]\n3. 因式分解得 \\((k+6)(k-2) < 0\\)，故 \\(-6 < k < 2\\)，即區間 \\((a,b)=(-6,2)\\)。\n4. 因此 \\(b-a = 2 - (-6) = 8\\)。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-10",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:inequalities-and-lp",
+      "topicTags": [
+        "math-c:inequalities-and-lp:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-12-1"
+      ],
+      "stemMd": "已知在坐標平面上有多筆物件資料，今將其分成三類，分別以 \\(\\blacktriangle\\)、\\(\\bullet\\)、\\(\\bigstar\\) 表示。若利用兩條直線 \\(L_1:2x-y=6\\) 與 \\(L_2:x+y=8\\) 切割分辨出三類物件資料所屬不同區域，如圖(二)所示，則下列哪一組不等式包含 \\(\\bigstar\\) 類所在的區域？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\begin{cases}2x-y\\ge 6 \\\\ x+y\\le 8\\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\begin{cases}2x-y\\le 6 \\\\ x+y\\ge 8\\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\begin{cases}2x-y\\ge 6 \\\\ x+y\\ge 8\\end{cases}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\begin{cases}2x-y\\le 6 \\\\ x+y\\le 8\\end{cases}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 利用測試點判斷二元一次不等式所代表的半平面區域。\n\n1. 由圖(二)可見 \\(\\bigstar\\) 類資料點位於 \\(L_1\\) 左上方、\\(L_2\\) 右上方（例如點 \\((3,6)\\) 與 \\((4,5)\\) 明顯落在 \\(\\bigstar\\) 區域內）。\n2. 將測試點 \\((3,6)\\) 代入兩直線左側：\n   - \\(2x-y = 2(3)-6 = 0 \\le 6\\)，故 \\(\\bigstar\\) 在 \\(2x-y \\le 6\\) 區域。\n   - \\(x+y = 3+6 = 9 \\ge 8\\)，故 \\(\\bigstar\\) 在 \\(x+y \\ge 8\\) 區域。\n3. 綜合得 \\(\\begin{cases}2x-y\\le 6 \\\\ x+y\\ge 8\\end{cases}\\)。\n4. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-114-10-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-10-fig1.webp",
+          "sha256": "74f62f9924a741815b54c854c6aa691359e9b61bf4e0da9fd29a9297f3abc513",
+          "width": 556,
+          "height": 724,
+          "caption": "圖(二)：直線 L1、L2 切割之三類資料分布區域",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-11",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:conic-sections",
+      "topicTags": [
+        "math-c:conic-sections:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-13-1"
+      ],
+      "stemMd": "茗茗幫家裡設計一款拋物線造型的裝飾品，在設計圖的坐標平面上，畫出此拋物線為 \\(\\Gamma:y^2=8x\\)，如圖(三)中的實線。但大家討論後認為 \\(\\Gamma\\) 開口太大，建議保持 \\(\\Gamma\\) 的頂點不變且仍維持拋物線造型，並調整開口如圖(三)中的虛線 \\(\\Gamma'\\)。若 \\(\\Gamma'\\) 的正焦弦長為 \\(4\\) 單位長，則下列有關 \\(\\Gamma'\\) 的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "焦點坐標為 \\((1,0)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "方程式為 \\(y^2=6x\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "焦距為 \\(2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "準線為 \\(x=-2\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 向右開口拋物線標準式 \\(y^2=4cx\\)（\\(c>0\\)）的幾何性質。\n\n1. 保持頂點 \\((0,0)\\) 不變且開口向右，設 \\(\\Gamma':y^2=4cx\\)（\\(c>0\\)）。\n2. 由正焦弦長 \\(4c=4\\)，得焦距 \\(c=1\\)。\n3. 因此 \\(\\Gamma'\\) 的方程式為 \\(y^2=4x\\)、焦點坐標為 \\((c,0)=(1,0)\\)、焦距為 \\(1\\)、準線方程式為 \\(x=-c=-1\\)。\n4. 只有 (A) 正確，故選 (A)。",
+      "images": [
+        {
+          "id": "math-c-114-11-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-11-fig1.webp",
+          "sha256": "681983b416c6bbebd91e430150163588367ce75db01514c3dc02728a108fc2d2",
+          "width": 437,
+          "height": 645,
+          "caption": "圖(三)：拋物線 Γ: y²=8x 與調整開口後之虛線拋物線 Γ'",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-12",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:differentiation",
+      "topicTags": [
+        "math-c:differentiation:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-14-4"
+      ],
+      "stemMd": "試問函數 \\(f(x)=2x^3-3x^2-12x+1\\) 在下列哪個區間內為遞增？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((-2,1)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((-1,2)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((-\\infty,1)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((2,\\infty)\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 函數遞增的條件為導函數 \\(f'(x)>0\\)。\n\n1. 求一階導函數並因式分解：\n\\[f'(x) = 6x^2 - 6x - 12 = 6(x^2-x-2) = 6(x+1)(x-2)\\]\n2. 解 \\(f'(x) > 0\\)，得 \\(x < -1\\) 或 \\(x > 2\\)。\n3. 因此 \\(f(x)\\) 在 \\((-\\infty,-1)\\) 與 \\((2,\\infty)\\) 上皆為遞增，在 \\((-1,2)\\) 上為遞減。\n4. 檢視各選項，僅 \\((2,\\infty)\\) 符合，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-13",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:linear-systems-and-matrices",
+      "topicTags": [
+        "math-c:linear-systems-and-matrices:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-11-2"
+      ],
+      "stemMd": "若 \\(x=a,\\; y=b\\) 為聯立方程組 \\(\\begin{cases}3x+4y=114 \\\\ 4x+5y=2025\\end{cases}\\) 的解，則 \\(\\begin{bmatrix}a \\\\ b\\end{bmatrix}=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\begin{bmatrix}5 & -4 \\\\ -4 & 3\\end{bmatrix}\\begin{bmatrix}114 \\\\ 2025\\end{bmatrix}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\begin{bmatrix}-5 & 4 \\\\ 4 & -3\\end{bmatrix}\\begin{bmatrix}114 \\\\ 2025\\end{bmatrix}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\begin{bmatrix}5 & 4 \\\\ -4 & 3\\end{bmatrix}\\begin{bmatrix}114 \\\\ 2025\\end{bmatrix}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\begin{bmatrix}-5 & -4 \\\\ -4 & -3\\end{bmatrix}\\begin{bmatrix}114 \\\\ 2025\\end{bmatrix}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 以反方陣求解二元一次聯立方程組。\n\n1. 將方程組寫為矩陣形式 \\(\\begin{bmatrix}3 & 4 \\\\ 4 & 5\\end{bmatrix}\\begin{bmatrix}a \\\\ b\\end{bmatrix}=\\begin{bmatrix}114 \\\\ 2025\\end{bmatrix}\\)。\n2. 計算係數矩陣行列式：\\(\\det(A)=3\\cdot 5 - 4\\cdot 4 = 15 - 16 = -1\\)。\n3. 求反方陣：\n\\[A^{-1} = \\dfrac{1}{-1}\\begin{bmatrix}5 & -4 \\\\ -4 & 3\\end{bmatrix} = \\begin{bmatrix}-5 & 4 \\\\ 4 & -3\\end{bmatrix}\\]\n4. 故 \\(\\begin{bmatrix}a \\\\ b\\end{bmatrix} = \\begin{bmatrix}-5 & 4 \\\\ 4 & -3\\end{bmatrix}\\begin{bmatrix}114 \\\\ 2025\\end{bmatrix}\\)，選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-14",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:combinatorics",
+      "topicTags": [
+        "math-c:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-7-1"
+      ],
+      "stemMd": "從 \\(1\\) 到 \\(9\\) 中取出兩個相異的奇數及兩個相異的偶數排成一個四位數。若要求兩個奇數不相鄰且兩個偶數也不相鄰，則滿足此條件的四位數共有幾個？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(120\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(480\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(720\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(800\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 奇偶交錯排列與乘法原理。\n\n1. \\(1\\) 到 \\(9\\) 中有 \\(5\\) 個奇數（\\(1,3,5,7,9\\)）與 \\(4\\) 個偶數（\\(2,4,6,8\\)）。\n2. 兩個奇數不相鄰且兩個偶數不相鄰，只有兩種奇偶位置型態：「奇－偶－奇－偶」或「偶－奇－偶－奇」，共 \\(2\\) 種。\n3. 依序填入兩個相異奇數有 \\(P^5_2 = 5\\times 4 = 20\\) 種，填入兩個相異偶數有 \\(P^4_2 = 4\\times 3 = 12\\) 種。\n4. 依乘法原理，共有 \\(2 \\times 20 \\times 12 = 480\\) 個四位數。\n5. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-15",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:linear-systems-and-matrices",
+      "topicTags": [
+        "math-c:linear-systems-and-matrices:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-11-2"
+      ],
+      "stemMd": "已知 \\(A\\) 為 \\(3\\times n\\) 階矩陣、\\(B\\) 為 \\(k\\times 4\\) 階矩陣，試問下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 \\(AB\\) 有意義，則 \\(n=k\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 \\(A+B\\) 有意義，則 \\(n=k\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 \\(AB\\) 有意義，則 \\(n=3\\) 且 \\(k=4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若 \\(A+B\\) 有意義，則 \\(n=3\\) 且 \\(k=4\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 矩陣加減法與乘法有意義的階數條件。\n\n1. 矩陣乘積 \\(AB\\) 有意義，必須 \\(A\\) 的行數等於 \\(B\\) 的列數，即 \\(n=k\\)，故 (A) 正確、(C) 錯誤。\n2. 矩陣相加 \\(A+B\\) 有意義，必須兩者同階，即 \\(3=k\\) 且 \\(n=4\\)，故 (B)、(D) 皆錯誤。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-16",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:exponentials-and-logarithms",
+      "topicTags": [
+        "math-c:exponentials-and-logarithms:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-9-1"
+      ],
+      "stemMd": "在某金屬容器中放置質量 \\(1\\) 公克的放射性物質 A。經過 \\(x\\) 年後，該容器中的物質 A 質量剩下 \\(f(x)\\) 公克。已知 \\(f(x)\\) 滿足關係式：\\(f(x)=a^x\\)，其中 \\(a>0\\)、\\(a\\neq 1\\)，且經過 \\(T\\) 年後，物質 A 質量剩下 \\(\\dfrac{1}{2}\\) 公克，試問下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "經過 \\(4T\\) 年後，物質 A 所剩質量大於 \\(\\dfrac{1}{10}\\) 公克",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "經過 \\(6T\\) 年後，物質 A 所剩質量大於 \\(\\dfrac{1}{50}\\) 公克",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "經過 \\(8T\\) 年後，物質 A 所剩質量少於 \\(\\dfrac{1}{500}\\) 公克",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "經過 \\(10T\\) 年後，物質 A 所剩質量少於 \\(\\dfrac{1}{1000}\\) 公克",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 半衰期指數模型 \\(f(mT)=(a^T)^m=\\left(\\dfrac{1}{2}\\right)^m\\)。\n\n1. 已知 \\(f(T)=a^T=\\dfrac{1}{2}\\)，則經過 \\(mT\\) 年後剩餘質量為 \\(f(mT)=\\dfrac{1}{2^m}\\)。\n2. 逐項檢驗：\n   - (A) \\(f(4T)=\\dfrac{1}{16}<\\dfrac{1}{10}\\)，錯誤。\n   - (B) \\(f(6T)=\\dfrac{1}{64}<\\dfrac{1}{50}\\)，錯誤。\n   - (C) \\(f(8T)=\\dfrac{1}{256}>\\dfrac{1}{500}\\)，錯誤。\n   - (D) \\(f(10T)=\\dfrac{1}{1024}<\\dfrac{1}{1000}\\)，正確。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-17",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:lines-and-circles",
+      "topicTags": [
+        "math-c:lines-and-circles:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-5-2"
+      ],
+      "stemMd": "已知坐標平面上三點 \\(A(1,4)\\)、\\(B(-3,-4)\\)、\\(C(5,2)\\) 形成一個直角三角形，如圖(四)所示，試問下列何者為 \\(\\triangle ABC\\) 的外接圓方程式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((x+1)^2+y^2=20\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((x+1)^2+y^2=25\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((x-1)^2+(y+1)^2=20\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((x-1)^2+(y+1)^2=25\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 直角三角形外接圓的圓心為斜邊中點，半徑為斜邊長的一半。\n\n1. 檢驗直角頂點：\\(\\overrightarrow{AB}=(-4,-8)\\)、\\(\\overrightarrow{AC}=(4,-2)\\)，內積 \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=-16+16=0\\)，故 \\(\\angle A=90^\\circ\\)，斜邊為 \\(\\overline{BC}\\)。\n2. 外接圓圓心為 \\(B(-3,-4)\\) 與 \\(C(5,2)\\) 之中點：\n\\[M = \\left(\\dfrac{-3+5}{2},\\, \\dfrac{-4+2}{2}\\right) = (1,-1)\\]\n3. 半徑平方為 \\(r^2 = \\overline{MB}^2 = (-3-1)^2+(-4-(-1))^2 = (-4)^2+(-3)^2 = 25\\)。\n4. 外接圓方程式為 \\((x-1)^2+(y+1)^2=25\\)，故選 (D)。",
+      "images": [
+        {
+          "id": "math-c-114-17-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-17-fig1.webp",
+          "sha256": "fe6e057963176896cf007c88a0ece9ff81b9c2408f9ddabd6ea9652e2f099fc8",
+          "width": 439,
+          "height": 412,
+          "caption": "圖(四)：直角三角形 ABC 及其三頂點坐標",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-18",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:coordinates-and-functions",
+      "topicTags": [
+        "math-c:coordinates-and-functions:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-1-3"
+      ],
+      "stemMd": "已知坐標平面上四點 \\(O, P, A(1,2), B(-3,4)\\)，其中 \\(O\\) 為原點，且點 \\(P\\) 在線段 \\(\\overline{AB}\\) 上，如圖(五)所示。若 \\(\\triangle OAP\\) 的面積：\\(\\triangle OBP\\) 的面積 \\(=2:7\\)，則點 \\(P\\) 的坐標為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\left(\\dfrac{1}{9},\\dfrac{22}{9}\\right)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\left(\\dfrac{-19}{9},\\dfrac{32}{9}\\right)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\left(\\dfrac{-23}{5},\\dfrac{24}{5}\\right)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\left(\\dfrac{13}{5},\\dfrac{6}{5}\\right)\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 同高三角形的面積比等於底邊長之比，以及內分點公式。\n\n1. \\(\\triangle OAP\\) 與 \\(\\triangle OBP\\) 共頂點 \\(O\\) 且底邊在同一直線 \\(\\overline{AB}\\) 上（同高），故：\n\\[\\overline{AP}:\\overline{BP} = \\triangle OAP:\\triangle OBP = 2:7\\]\n2. 利用分點公式求 \\(P\\) 點坐標：\n\\[P = \\dfrac{7A + 2B}{2+7} = \\dfrac{7(1,2) + 2(-3,4)}{9} = \\left(\\dfrac{7-6}{9},\\, \\dfrac{14+8}{9}\\right) = \\left(\\dfrac{1}{9},\\, \\dfrac{22}{9}\\right)\\]\n3. 故選 (A)。",
+      "images": [
+        {
+          "id": "math-c-114-18-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-18-fig1.webp",
+          "sha256": "425bb5fd3bb8a31507fec74cb9c4f5812856f749bb8da7c790235ca5860605c1",
+          "width": 456,
+          "height": 446,
+          "caption": "圖(五)：三角形 OAB 與線段 AB 上之點 P",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-19",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-6"
+      ],
+      "stemMd": "已知 \\(\\triangle ABC\\) 中，\\(\\overline{AB}=2\\) 且 \\(\\angle C=60^\\circ\\)。若 \\(\\overline{AC}:\\overline{BC}=1:3\\)，則 \\(\\triangle ABC\\) 的面積為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{2\\sqrt{3}}{7}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{3\\sqrt{3}}{7}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{4\\sqrt{3}}{7}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{5\\sqrt{3}}{7}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 餘弦定理與三角形面積公式 \\(\\dfrac{1}{2}ab\\sin C\\)。\n\n1. 設 \\(\\overline{AC}=t\\)、\\(\\overline{BC}=3t\\)（\\(t>0\\)）。由餘弦定理：\n\\[\\overline{AB}^2 = \\overline{AC}^2 + \\overline{BC}^2 - 2\\overline{AC}\\cdot\\overline{BC}\\cos 60^\\circ\\]\n\\[2^2 = t^2 + (3t)^2 - 2(t)(3t)\\left(\\dfrac{1}{2}\\right) = t^2 + 9t^2 - 3t^2 = 7t^2 \\implies t^2 = \\dfrac{4}{7}\\]\n2. 利用三角形面積公式：\n\\[\\triangle ABC = \\dfrac{1}{2}\\cdot\\overline{AC}\\cdot\\overline{BC}\\sin 60^\\circ = \\dfrac{1}{2}(t)(3t)\\cdot\\dfrac{\\sqrt{3}}{2} = \\dfrac{3\\sqrt{3}}{4}t^2 = \\dfrac{3\\sqrt{3}}{4}\\cdot\\dfrac{4}{7} = \\dfrac{3\\sqrt{3}}{7}\\]\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-20",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-6"
+      ],
+      "stemMd": "某攝影師參觀一棟圓樓建築，從地面上兩個不同位置點 \\(A\\)、\\(B\\) 拍攝一樓圓型展演劇場舞台上位於 \\(C\\) 點的擺飾，如圖(六)所示。已知 \\(A\\)、\\(B\\)、\\(C\\) 三點所在之圓的半徑為 \\(10\\) 公尺，且 \\(\\angle ACB=60^\\circ\\)，則 \\(A\\)、\\(B\\) 兩點的距離為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(10\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(20\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 正弦定理 \\(\\dfrac{c}{\\sin C}=2R\\)。\n\n1. 已知 \\(\\triangle ABC\\) 外接圓半徑 \\(R=10\\) 公尺、\\(\\angle C = 60^\\circ\\)。\n2. 由正弦定理得：\n\\[\\overline{AB} = 2R\\sin 60^\\circ = 2(10)\\cdot\\dfrac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{（公尺）}\\]\n3. 故選 (C)。",
+      "images": [
+        {
+          "id": "math-c-114-20-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-20-fig1.webp",
+          "sha256": "8b2f4c6d89e6b7bcc225812812935ddbcb402ae4089112a54bfd21f8dbdf21bf",
+          "width": 500,
+          "height": 529,
+          "caption": "圖(六)：圓樓建築與 A、B、C 三點位置示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-21",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:lines-and-circles",
+      "topicTags": [
+        "math-c:lines-and-circles:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-5-1"
+      ],
+      "stemMd": "已知 \\(L\\) 是坐標平面上通過點 \\((1,-1)\\) 的直線，且其 \\(x\\) 截距為 \\(a\\)，試問下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若 \\(L\\) 的 \\(y\\) 截距為正，則 \\(0<a<1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 \\(L\\) 的 \\(y\\) 截距為負，則 \\(a<-1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 \\(L\\) 的斜率為正，則 \\(a>2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若 \\(L\\) 的斜率為負，則 \\(a<0\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 直線截距式 \\(\\dfrac{x}{a}+\\dfrac{y}{b}=1\\) 與斜率關係。\n\n1. 直線通過 \\((1,-1)\\) 與 \\((a,0)\\)。設 \\(y\\) 截距為 \\(b\\)（\\(a\neq 0,\\; b\neq 0\\)），代入截距式得 \\(\\dfrac{1}{a}-\\dfrac{1}{b}=1 \\Rightarrow \\dfrac{1}{b}=\\dfrac{1-a}{a} \\Rightarrow b=\\dfrac{a}{1-a}\\)。\n2. (A) \\(b>0 \\iff \\dfrac{a}{1-a}>0 \\iff a(1-a)>0 \\iff 0<a<1\\)，正確。\n3. (B) \\(b<0 \\iff a<0\\) 或 \\(a>1\\)，反例：\\(a=2\\) 時 \\(b=-2<0\\)，錯誤。\n4. (C) 斜率 \\(m=\\dfrac{0-(-1)}{a-1}=\\dfrac{1}{a-1}>0 \\iff a>1\\)，反例：\\(a=\\dfrac{3}{2}\\) 時 \\(m=2>0\\)，錯誤。\n5. (D) 斜率 \\(m=\\dfrac{1}{a-1}<0 \\iff a<1\\)，反例：\\(a=\\dfrac{1}{2}\\) 時 \\(m=-2<0\\)，錯誤。\n6. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-22",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:space-vectors",
+      "topicTags": [
+        "math-c:space-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-10-2"
+      ],
+      "stemMd": "小華遙控一台空拍機。今空拍機從點 \\(A\\) 出發，首先垂直上升 \\(10\\) 公尺（至點 \\(B\\)），往東飛了 \\(5\\) 公尺（至點 \\(C\\)），再往南飛 \\(7\\) 公尺（至點 \\(D\\)），然後下降 \\(4\\) 公尺到達點 \\(E\\)，如圖(七)所示。試問此時空拍機和原出發點間的距離約為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sqrt{74}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\sqrt{110}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\sqrt{174}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\sqrt{270}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 空間坐標系中兩點的距離公式。\n\n1. 如圖(七)，以 \\(A(0,0,0)\\) 為原點，東為 \\(+x\\)、北為 \\(+y\\)、上為 \\(+z\\)，逐段移動得各點坐標：\n   - \\(B(0,0,10)\\)\n   - \\(C(5,0,10)\\)\n   - \\(D(5,-7,10)\\)\n   - \\(E(5,-7,6)\\)\n2. 計算 \\(\\overline{AE}\\) 距離：\n\\[\\overline{AE} = \\sqrt{5^2 + (-7)^2 + 6^2} = \\sqrt{25+49+36} = \\sqrt{110}\\text{（公尺）}\\]\n3. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-114-22-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-22-fig1.webp",
+          "sha256": "07030039de3f7292af89065174e2958e2550cdc26459cdd822da6a7a4e8e34a4",
+          "width": 739,
+          "height": 716,
+          "caption": "圖(七)：空拍機在空間坐標系中之飛行路徑",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-23",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:integration",
+      "topicTags": [
+        "math-c:integration:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-15-4"
+      ],
+      "stemMd": "已知直線 \\(L\\) 為函數 \\(f(x)=x^2\\) 圖形在 \\(P(4,16)\\) 的切線，\\(A\\) 點為 \\(L\\) 與 \\(x\\) 軸交點，且 \\(B\\) 點為 \\(P\\) 點在 \\(x\\) 軸上的投影點，如圖(八)所示。試問 \\(f(x)\\) 的圖形與 \\(x\\) 軸及直線 \\(L\\) 所圍成陰影區域之面積為多少平方單位？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{10}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{11}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{14}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{16}{3}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 切線方程式與定積分的面積應用。\n\n1. \\(f'(x)=2x\\)，在 \\(P(4,16)\\) 處的切線斜率為 \\(f'(4)=8\\)。\n2. 切線方程式 \\(L: y-16 = 8(x-4)\\)，即 \\(y=8x-16\\)。令 \\(y=0\\) 得 \\(x\\) 截距 \\(A(2,0)\\)。\n3. 由圖(八)可知陰影區域面積等於「拋物線在 \\([0,4]\\) 下方的面積」減去「直角三角形 \\(\\triangle ABP\\) 的面積」：\n\\[\\int_0^4 x^2\\,dx - \\dfrac{1}{2}\\cdot\\overline{AB}\\cdot\\overline{BP} = \\left[\\dfrac{x^3}{3}\\right]_0^4 - \\dfrac{1}{2}(4-2)(16) = \\dfrac{64}{3} - 16 = \\dfrac{16}{3}\\]\n4. 故選 (D)。",
+      "images": [
+        {
+          "id": "math-c-114-23-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-23-fig1.webp",
+          "sha256": "13ee1ee8048c75f33a2fb5e468baa319e5a1a6cb7450e2990b2b4ea8afffe5fb",
+          "width": 633,
+          "height": 649,
+          "caption": "圖(八)：f(x)=x²、x 軸與切線 L 所圍成之陰影區域",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-24",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:space-vectors",
+      "topicTags": [
+        "math-c:space-vectors:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-10-3"
+      ],
+      "stemMd": "已知空間中一梯形 \\(ABCD\\)，\\(\\overline{AB}\\) 與 \\(\\overline{CD}\\) 平行，且 \\(\\overline{BC}\\) 與 \\(\\overline{CD}\\) 垂直，其中三個頂點坐標分別為 \\(A(4,-3,-2)\\)、\\(C(3,0,2)\\)、\\(D(1,1,0)\\)，如圖(九)所示，試求 \\(\\overline{AB}=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{5}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{7}{3}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 空間向量內積與正射影長度的幾何應用。\n\n1. 計算向量：\\(\\overrightarrow{DC}=(3-1,\\,0-1,\\,2-0)=(2,-1,2)\\)，長度 \\(|\\overrightarrow{DC}|=\\sqrt{4+1+4}=3\\)。\n2. 計算向量 \\(\\overrightarrow{DA}=(4-1,\\,-3-1,\\,-2-0)=(3,-4,-2)\\)。\n3. 因為梯形中 \\(\\overline{AB}\\parallel\\overline{CD}\\) 且 \\(\\overline{BC}\\perp\\overline{CD}\\)，故 \\(\\overline{DA}\\) 在 \\(\\overrightarrow{DC}\\) 方向上的正射影長恰為 \\(\\overline{DC}-\\overline{AB}\\)：\n\\[\\dfrac{\\overrightarrow{DA}\\cdot\\overrightarrow{DC}}{|\\overrightarrow{DC}|} = \\dfrac{3(2)+(-4)(-1)+(-2)(2)}{3} = \\dfrac{6+4-4}{3} = 2\\]\n4. 因此 \\(\\overline{AB} = |\\overrightarrow{DC}| - 2 = 3 - 2 = 1\\)。\n5. 故選 (A)。",
+      "images": [
+        {
+          "id": "math-c-114-24-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-24-fig1.webp",
+          "sha256": "7152958d5ca2f921f9ec4d1330f1c80e13a2e55d093f0e1c7eafb1ae07527f58",
+          "width": 296,
+          "height": 408,
+          "caption": "圖(九)：空間中的直角梯形 ABCD",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-114-25",
+      "subject": "math-c",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:differentiation",
+      "topicTags": [
+        "math-c:differentiation:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-14-4"
+      ],
+      "stemMd": "芳芳用一張長度為 \\(3\\) 尺、寬度為 \\(2\\) 尺的紙板設計紙盒，從長度為 \\(3\\) 尺的兩邊 \\(A_i\\) 點剪至 \\(B_i\\) 點，再將 \\(A_i\\) 點對折至 \\(B_i\\) 點，並將長方形 \\(A_iB_iD_iC_i\\) 插入內部以固定紙盒，其中 \\(i=1,2,3,4\\)，作法如圖(十)所示。設 \\(\\overline{B_iD_i}=a\\) 尺，且 \\(\\overline{A_iB_i}=2a\\) 尺，\\(i=1,2,3,4\\)。若摺出的紙盒有最大體積，則 \\(a=?\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{3-\\sqrt{7}}{6}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{4-\\sqrt{7}}{6}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{5-\\sqrt{7}}{12}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{6-\\sqrt{7}}{12}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 三次多項式函數極值的微分應用。\n\n1. 由圖(十)摺盒方式，\\(A_i\\) 對折至 \\(B_i\\) 後形成雙層側壁，故紙盒高度為 \\(a\\) 尺（側壁寬度 \\(\\overline{A_iB_i}=2a\\) 尺對折為 \\(a\\) 尺）。\n2. 紙盒底面的長為 \\(3-2a\\) 尺（兩端各摺入 \\(\\overline{B_iD_i}=a\\)），寬為 \\(2-4a\\) 尺（兩側各摺入 \\(2a\\)），且需滿足 \\(0<a<\\dfrac{1}{2}\\)。\n3. 體積函數：\n\\[V(a) = a(3-2a)(2-4a) = 2a(3-2a)(1-2a) = 2(4a^3 - 8a^2 + 3a)\\]\n4. 對 \\(a\\) 微分並令 \\(V'(a)=0\\)：\n\\[V'(a) = 2(12a^2 - 16a + 3) = 0 \\implies a = \\dfrac{16\\pm\\sqrt{256-144}}{24} = \\dfrac{16\\pm 4\\sqrt{7}}{24} = \\dfrac{4\\pm\\sqrt{7}}{6}\\]\n5. 因為 \\(\\dfrac{4+\\sqrt{7}}{6} > 1 > \\dfrac{1}{2}\\) 不合，且在 \\(0<a<\\dfrac{4-\\sqrt{7}}{6}\\) 時 \\(V'(a)>0\\)、在 \\(\\dfrac{4-\\sqrt{7}}{6}<a<\\dfrac{1}{2}\\) 時 \\(V'(a)<0\\)，故最大值發生於 \\(a=\\dfrac{4-\\sqrt{7}}{6}\\)。\n6. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-114-25-fig1",
+          "role": "stem",
+          "path": "assets/images/math-c/114/math-c-114-25-fig1.webp",
+          "sha256": "076eacb63074d7d7bc0015c7c7b054519f6472775d45f50e7de14badcd82b65e",
+          "width": 1683,
+          "height": 612,
+          "caption": "圖(十)：3 尺 × 2 尺紙板裁剪與摺疊紙盒示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
