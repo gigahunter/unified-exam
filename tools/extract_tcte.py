@@ -29,6 +29,11 @@ DEFAULT_PAPER_CODES = {
     "hosp-prof-1": "{year}-4y-17-1",
     "hosp-prof-2": "{year}-4y-17-2",
     "design-prof-1": "{year}-4y-07-1",
+    "mach-prof-1": "{year}-4y-01-1",
+    "mach-prof-2": "{year}-4y-01-2",
+    "ee-prof-1": "{year}-4y-04-1",
+    "ee-elec-prof-2": "{year}-4y-03-2",
+    "ee-info-prof-2": "{year}-4y-04-2",
 }
 
 SAFE_FILENAME_RE = re.compile(r"^[A-Za-z0-9._-]+\.pdf$")
