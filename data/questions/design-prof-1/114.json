@@ -1,0 +1,2431 @@
+{
+ "schemaVersion": 1,
+ "subject": "design-prof-1",
+ "year": 114,
+ "tctePaperCode": "114-4y-07-1",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+  "retrievedAt": "2026-12-24"
+ },
+ "curriculumGeneration": "108",
+ "groups": [
+  {
+   "id": "design-prof-1-114-g49",
+   "subject": "design-prof-1",
+   "year": 114,
+   "title": "閱讀下文，回答第 49-50 題",
+   "contextMd": "威紋是一位 SOHO 族，平常會透過各種網路平台承接視覺傳達相關設計案。威紋最近承接了一個後現代主義(Post-modernism)傢俱展覽的活動主視覺設計。請依據上述內容，回答下列問題：",
+   "images": [],
+   "questionIds": [
+    "design-prof-1-114-49-s1",
+    "design-prof-1-114-50-s2"
+   ],
+   "revision": 1
+  }
+ ],
+ "questions": [
+  {
+   "id": "design-prof-1-114-1",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-application",
+   "topicTags": [
+    "design-prof-1:color-application:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-F-b"
+   ],
+   "stemMd": "圖(一)為臺灣道路常見的交通標誌，以下甲、乙、丙、丁各標誌之底色依序排列，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "橙、藍、綠、藍",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "橙、藍、棕、綠",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "紅、棕、綠、綠",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "紅、藍、棕、綠",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "依臺灣道路交通標誌色彩規定：甲「道路封閉」為施工警告標誌，採橙底；乙「泰安服務區」為國道服務設施標誌，採藍底；丙「日月潭」為觀光遊憩指引標誌，採棕底；丁「南 嘉義」為一般公路方向指引標誌，採綠底。故底色依序為橙、藍、棕、綠，選 (B)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-1-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-1-fig1.webp",
+     "width": 1528,
+     "height": 429,
+     "sha256": "e4d60b998c36d724fc7c823c38581145b8a3e5c7016817b9a95a985ee8a5d8ca",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-2",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-presentation",
+   "topicTags": [
+    "design-prof-1:color-presentation:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-B-a"
+   ],
+   "stemMd": "有關波長及振幅影響光與色彩呈現的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "無線電通訊電波的波長高於紅外線",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "振幅決定人們可見光範圍中的色相",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "不同色溫的人工光源不影響演色性",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "CIE 訂定的 A 型光源接近晴天時的日光",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "(A) 電磁波譜中波長由長至短依序為無線電波＞紅外線＞可見光＞紫外線，無線電通訊電波波長確實高於紅外線，正確。(B) 可見光色相由「波長」決定，振幅決定明度（亮度）。(C) 光源色溫會影響其演色性（光源色影響物體色的現象）。(D) CIE A 型光源為色溫約 2856K 之白熾燈光；接近晴天日光者為 D65 光源。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-3",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-presentation",
+   "topicTags": [
+    "design-prof-1:color-presentation:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-B-b"
+   ],
+   "stemMd": "有關光源 ①～⑤ 的色溫由低至高依序排列，下列何者正確？\n\n① 水銀燈、② CIE 標準 D65 光源、③ 汽車氙氣 HID 頭燈、④ 燭光、⑤ CIE 標準 A 光",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "④ → ⑤ → ① → ② → ③",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "⑤ → ④ → ② → ③ → ①",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "⑤ → ④ → ③ → ② → ①",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "④ → ⑤ → ③ → ① → ②",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "依審定版教科書色溫由低至高排序：④ 燭光（約 1900K）＜ ⑤ CIE 標準 A 光（約 2856K）＜ ③ 汽車氙氣 HID 頭燈（約 4000K–4600K）＜ ① 水銀燈（約 5700K–5900K）＜ ② CIE 標準 D65 光源（約 6500K）。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-4",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-presentation",
+   "topicTags": [
+    "design-prof-1:color-presentation:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-B-b"
+   ],
+   "stemMd": "圖(二)為甲、乙、丙、丁四種光源的波長與振幅分布，何者應用在蔬果攤上可以讓綠色蔬果看起來更具新鮮感？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "乙",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丁",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "綠色可見光波長約位於 500–560 nm。觀察圖(二)四條光譜分布曲線，乙光源在 500–550 nm 的綠光區間具有明顯高峰，照射綠色蔬果時能強化其綠色反射，使蔬果看起來更翠綠新鮮。故選 (B)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-4-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-4-fig1.webp",
+     "width": 945,
+     "height": 771,
+     "sha256": "cd5ad8b92316414e67e1bc794a9e0345fe0fb7170e8119e08621e5c3a1a6c1f5",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-5",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-cognition",
+   "topicTags": [
+    "design-prof-1:color-cognition:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-E-c"
+   ],
+   "stemMd": "有一款產品經過市場調查後，欲呈現出如圖(三)的色彩意象，下列哪一種色彩最符合此意象？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "紅色",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "藍色",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "綠色",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "黃色",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "觀察圖(三)雷達圖：高分項集中在「強烈、都市、理性、寒冷、沉靜」，低分項為「興奮、溫暖、感性、柔弱、鄉村」。在四個選項中，藍色屬冷色系，最能呈現理性、沉靜與都市科技感。故選 (B)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-5-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-5-fig1.webp",
+     "width": 787,
+     "height": 775,
+     "sha256": "0a45c6410ae3abbee8e1c3d7089087f49efa65291629d5574b6874286f7a91e7",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-6",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-presentation",
+   "topicTags": [
+    "design-prof-1:color-presentation:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-B-d"
+   ],
+   "stemMd": "西方繪畫中，點描派風格作品是透過色點的排列，讓觀者在視網膜中產生混色效果，此視覺表現稱為：",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "並置混合",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "旋轉混合",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "減法混合",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "加法混合",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "點描派（如秀拉）將純色小色點緊密排列於畫布上，使色光於距離外在人眼視網膜中產生視覺融合，稱為「並置混合」（亦屬空間混合／中間混合之一）。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-7",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-notation",
+   "topicTags": [
+    "design-prof-1:color-notation:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-C-c"
+   ],
+   "stemMd": "有關圖(四) PCCS 色彩體系各色調區域的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "I 為明亮(b)色調，其明度接近 7.5",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "K 為濁(d)色調，其彩度接近 3S-4S",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "L 為強(s)色調，其彩度高於 J 的鮮(v)色調",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "F 為柔(sf)色調，其明度高於 C 的暗(dk)色調",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "依 PCCS 色調圖配置：A=p（粉）、B=ltg（淺灰）、C=g（灰）、D=dkg（暗灰）、E=lt（淺）、F=sf（柔）、G=d（濁）、H=dk（暗）、I=b（明亮）、J=s（強）、K=dp（深）、L=v（鮮）。(A) I 為 b（明亮）色調，明度約 7.5，正確。(B) K 為 dp（深）而非 d（濁）。(C) L 為 v（鮮）、J 為 s（強），兩者敘述顛倒。(D) C 為 g（灰）而非 dk（暗），dk 為 H。故選 (A)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-7-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-7-fig1.webp",
+     "width": 708,
+     "height": 621,
+     "sha256": "054ac558885cfcd40492ad8ac2284ff0ab7d4e9143882aa0b1c7a3d5ea7282b7",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-8",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-notation",
+   "topicTags": [
+    "design-prof-1:color-notation:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-C-c"
+   ],
+   "stemMd": "NCS 色彩體系中 S 2060-Y70R 色彩的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "該色彩的色彩量為 40",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "該色彩的白色量為 20",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "與 R30B 形成對比色",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "紅色含量近似 R70B",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "NCS 表色法 S 2060-Y70R 中：20 代表黑量（S=20%），60 代表彩度／色彩量（C=60%），故白量 W = 100% − 20% − 60% = 20%。Y70R 代表以黃色為基色混入 70% 紅色（視覺偏紅）。(A) 色彩量應為 60；(B) 白色量為 20，正確。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-9",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-notation",
+   "topicTags": [
+    "design-prof-1:color-notation:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-C-c"
+   ],
+   "stemMd": "有關色彩 ①～④ 的明度由高至低排列，下列何者正確？\n\n① R 225 : G 225 : B 225、② C 20 : M 10 : Y 25 : K 80、③ #808080、④ L* = 100, a* = 0, b* = 0",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "③ → ④ → ① → ②",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "④ → ③ → ① → ②",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "④ → ① → ② → ③",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "④ → ① → ③ → ②",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "各色均為無彩色或深灰：④ CIE L*a*b* 之 L* = 100 為純白（明度 100%）；① R=G=B=225（滿值 255，約 88% 亮度，極淺灰）；③ 十六進位 #808080 等於 R=G=B=128（約 50% 中灰）；② K=80 含 80% 黑墨，為深灰（約 20% 以下亮度）。故明度由高至低為 ④ → ① → ③ → ②，選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-10",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-notation",
+   "topicTags": [
+    "design-prof-1:color-notation:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-C-c"
+   ],
+   "stemMd": "依據 PCCS 表色系統，甲色標示為「5O-4.5-9S」，乙色標示為「5O-3.5-2S」，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲乙兩色皆為淺色調",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "甲色的明度比乙色高",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "甲乙兩色的色相不同",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "甲色的彩度比乙色低",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "PCCS 表色格式為「色相 - 明度 - 彩度」。甲色為 5O-4.5-9S（色相 5O、明度 4.5、彩度 9S）；乙色為 5O-3.5-2S（色相 5O、明度 3.5、彩度 2S）。兩者色相相同（皆為 5O），甲明度（4.5）高於乙（3.5），甲彩度（9S）高於乙（2S）。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-11",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-notation",
+   "topicTags": [
+    "design-prof-1:color-notation:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-C-c"
+   ],
+   "stemMd": "圖(五)為透過 HSB 色彩模式，在飽和度(S)與亮度(B)皆固定的條件下，進行多色相的配色，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "色樣 C、J、H 分別為紅、藍、紫，形成銳角三角配色",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "色樣 K、A、I 可形成兩組對比色與一組類似色的配色",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "色樣 A、I、E 可形成具強烈鮮明的三組對比色的配色",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "色樣 G、J、D，其中色樣 G 與色樣 J、D 形成對立色",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "HSB 色相環 0°（A）為紅、60°（C）為黃、120°（E）為綠、180°（G）為青、240°（I）為藍、300°（K）為洋紅。(A) C、J、H 非紅藍紫。(B) K（300°）與 A（0°）差 60°、I（240°）與 K 差 60°、A 與 I 差 120°（非兩組對比色）。(C) A（0°）、I（240°）、E（120°）三色相各距 120°，形成強烈鮮明的三色組（正三角形）對比配色，正確。(D) G 的對立色（補色）應為 A（0°）。故選 (C)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-11-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-11-fig1.webp",
+     "width": 658,
+     "height": 696,
+     "sha256": "e565ee549d1208beaadc2407d7d77cc5a4b1d936a37ac00abc4043bbf8cc3606",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-12",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-perception",
+   "topicTags": [
+    "design-prof-1:color-perception:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-D-b"
+   ],
+   "stemMd": "明度與彩度會決定色彩面積的均衡感，依曼塞爾(Munsell)色彩面積調和理論，當甲色為 5P 4/12、乙色為 5YR 6/12、丙色為 5G 4/6，則甲：乙：丙三色的面積比為何？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "2：3：1",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "2：1：3",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "3：2：6",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "6：2：3",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "曼塞爾（Munsell）表色法為 H V/C，面積與「明度(V) × 彩度(C)」成反比。甲色：4 × 12 = 48；乙色：6 × 12 = 72；丙色：4 × 6 = 24。乘積比為 48 : 72 : 24 = 2 : 3 : 1，故面積比為 \\(\\frac{1}{2} : \\frac{1}{3} : \\frac{1}{1} = 3 : 2 : 6\\)。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-13",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-perception",
+   "topicTags": [
+    "design-prof-1:color-perception:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-D-b"
+   ],
+   "stemMd": "圖(六)甲、乙、丙、丁四組配色中，哪些配色組合符合哥德(Goethe)所提的色彩面積調和理論？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲、乙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "丙、丁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "乙、丙",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "甲、丁",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "哥德純色明度比為「紅：橙：黃：綠：藍：紫 = 6 : 8 : 9 : 6 : 4 : 3」，面積與明度成反比。甲圖（橙：藍）明度比 8:4 → 面積應為 1:2（圖中不符）；乙圖（黃：紫）明度比 9:3 → 面積應為 1:3（符合）；丙圖（紅：紫）明度比 6:3 → 面積應為 1:2（符合）；丁圖（綠：黃）明度比 6:9 → 面積應為 2:3（圖中不符）。僅乙、丙符合，故選 (C)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-13-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-13-fig1.webp",
+     "width": 1595,
+     "height": 412,
+     "sha256": "d9e418bc831fc115b3a0ff1597339679dda57154438b0ab0b82129bc1921f8dc",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-14",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-perception",
+   "topicTags": [
+    "design-prof-1:color-perception:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-D-b"
+   ],
+   "stemMd": "有關繼續對比的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "先看紅色再看黃色時，會看到帶紅色的黃色",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "先看紅色再看綠色時，綠色感覺會更為混濁",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "先看淺灰色再看中灰色，中灰色感覺會更為暗沉",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "先看深藍色再看淺藍色，淺藍色感覺會更為混濁",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "繼續對比係因視覺殘像（補色或相反明度）影響後續色彩知覺。(A) 先看紅會產生綠（青綠）殘像，再看黃會偏向黃綠。(B) 先看紅再看綠（補色），綠色會顯得更鮮豔。(C) 先看淺灰（較亮）再看中灰，受暗殘像影響，中灰會顯得更暗沉，正確。(D) 先看深藍再看淺藍，淺藍會更明亮。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-15",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-perception",
+   "topicTags": [
+    "design-prof-1:color-perception:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-D-b"
+   ],
+   "stemMd": "要設計一款具有高明視度的指引告示牌，下列何種色彩搭配組合的明視效果最佳？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "紅字綠底",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "黃字黑底",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "黃字白底",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "黑字紫底",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "明視度主要取決於前景色與背景色的「明度差」，明度差越大明視度越高。四組之中，高明度的黃色與極低明度的黑色搭配（黃字黑底）明度對比最強，明視度最佳（常應用於交通警告與工業安全標誌）。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-16",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-perception",
+   "topicTags": [
+    "design-prof-1:color-perception:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-D-b"
+   ],
+   "stemMd": "有甲、乙兩組色彩配色，甲組的明度為「N4-N5-N9」、乙組的明度為「N8-N9-N2」，有關甲乙兩組配色之明度差，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "中長調、高長調",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "高長調、低短調",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "低短調、中短調",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "高短調、低長調",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "明度調性由主調明度（多數色塊明度）與明度差（最高−最低：短調 1–2、中調 3–4、長調 5 以上）共同決定。甲組「N4-N5-N9」主調在 N4–N5（中明度），明度差 9 − 4 = 5（長調），屬「中長調」；乙組「N8-N9-N2」主調在 N8–N9（高明度），明度差 9 − 2 = 7（長調），屬「高長調」。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-17",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:color-cognition",
+   "topicTags": [
+    "design-prof-1:color-cognition:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-色彩-E-c"
+   ],
+   "stemMd": "有關中國傳統五行、神獸與色彩之對應，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "木-朱雀-紅",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "火-青龍-青",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "水-玄武-黑",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "土-白虎-白",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "中國傳統五方、五行、神獸與五色對應為：東—木—青龍—青；南—火—朱雀—紅；西—金—白虎—白；北—水—玄武—黑；中—土—黃龍（麒麟）—黃。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-18",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-basics",
+   "topicTags": [
+    "design-prof-1:form-basics:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-A-a"
+   ],
+   "stemMd": "有關造形定義的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "狹義的造形是指由自然生成的靜態物體外在形象",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "廣義的造形是指所有自然造形與人為造形的一切",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "中國的造形觀念來自「形而上者謂之器」的概念",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "西方的造形觀念最早可追溯到受仰韶文化的影響",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "(A) 狹義的造形指人為加工塑造的形體（非僅自然靜態物體）。(B) 廣義的造形涵蓋所有自然造形與人為造形的一切，正確。(C) 《易經》原文為「形而上者謂之道，形而下者謂之器」。(D) 仰韶文化屬於中國新石器時代文化。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-19",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-basics",
+   "topicTags": [
+    "design-prof-1:form-basics:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-A-b"
+   ],
+   "stemMd": "業者因應全球永續發展倡議所開發出來的「紙吸管」，應歸類於下列何種造形領域？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "純粹造形",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "實用造形",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "調和造形",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "有機造形",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "實用造形指具有功能性、目的性、條件性與實用性之創作活動。紙吸管係因應環保永續倡議與飲用需求而開發，具明確使用功能與目的性，故歸類於「實用造形」。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-20",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-basics",
+   "topicTags": [
+    "design-prof-1:form-basics:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-A-b"
+   ],
+   "stemMd": "傳統皮影戲的表演方式，屬於下列何種造形領域？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "自然造形",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "觸覺造形",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "光造形",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "實用造形",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "傳統皮影戲係透過光源照射雕鏤影偶，於白色布幕上投射出光影變化以呈現劇情，其核心視覺表現媒體為「光線」，屬於「光造形」。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-21",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-basics",
+   "topicTags": [
+    "design-prof-1:form-basics:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-A-b"
+   ],
+   "stemMd": "有關造形領域的配對，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "西周毛公鼎是屬純粹造形",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "可樂曲線瓶是屬實用造形",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "埃及金字塔是屬自然造形",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "日本富士山是屬環境造形",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "(A) 西周毛公鼎為禮器／器物，屬實用造形。(B) 可樂曲線瓶為工業包裝設計，屬實用造形，正確。(C) 埃及金字塔為人造建築，屬實用造形／環境造形，非自然造形。(D) 日本富士山為自然山岳，屬自然造形（環境造形以人為造形為前提）。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-22",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-and-culture",
+   "topicTags": [
+    "design-prof-1:form-and-culture:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-B-a"
+   ],
+   "stemMd": "有關臺灣原住民族群所對應的主要造形圖紋，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "達悟族-月亮紋",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "魯凱族-星星紋",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "排灣族-百步蛇紋",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "泰雅族-海浪紋",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "排灣族（與魯凱族）以百步蛇紋與陶壺、琉璃珠等為最具代表性的祖靈與貴族圖紋。達悟族代表圖紋為船眼紋、波浪紋、人形紋；泰雅族為菱形祖靈之眼織紋。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-23",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-and-culture",
+   "topicTags": [
+    "design-prof-1:form-and-culture:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-B-b"
+   ],
+   "stemMd": "下列何項工藝為《考工記》中所記載的六類工藝技術之一？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "石工",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "畫工",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "磚工",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "染色工",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "《周禮・考工記》記載百工之事分為六大類：攻木之工、攻金之工、攻皮之工、設色之工（染色／彩繪工）、刮摩之工、搏埴之工。對應選項僅 (D) 染色工屬「設色之工」。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-24",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 24,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-and-culture",
+   "topicTags": [
+    "design-prof-1:form-and-culture:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-B-c"
+   ],
+   "stemMd": "傢俱設計課程中，老師要求同學將以下甲、乙、丙、丁、戊五張圖所代表的設計風格，依其時間演進先後順序排列，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "乙 → 甲 → 丁 → 戊 → 丙",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "乙 → 丙 → 甲 → 丁 → 戊",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙 → 甲 → 乙 → 丁 → 戊",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丙 → 乙 → 丁 → 戊 → 甲",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "各經典椅年代依序為：乙「托內特 14 號曲木椅」（1859，工業革命曲木技術）→ 甲「紅藍椅」（1917，荷蘭風格派 De Stijl，里特維德）→ 丁「瓦西里鋼管椅」（1925，德國包浩斯，布勞耶）→ 戊「潘頓椅」（1960，一體成形塑膠現代椅）→ 丙「第一把椅」（1983，義大利曼菲斯後現代主義，德・盧奇）。故先後順序為 乙 → 甲 → 丁 → 戊 → 丙，選 (A)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-24-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-24-fig1.webp",
+     "width": 1700,
+     "height": 471,
+     "sha256": "9001b78ad6c5e88a3dbd767379fbc74816f2c6b049dc8295f576dacb6bfa9964",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-25",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 25,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-and-culture",
+   "topicTags": [
+    "design-prof-1:form-and-culture:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-B-c"
+   ],
+   "stemMd": "關於東方與西方藝術的比較敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "唐代繪畫與拜占庭藝術皆展現華麗的裝飾風格",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "宋代山水畫與中世紀宗教壁畫均重視立體風格",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "明代的瓷器與巴洛克藝術均強調精美繁複風格",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "清代宮廷畫與法國浪漫主義呈現莊嚴細膩風格",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "(A) 唐代繪畫色彩濃麗富貴，拜占庭藝術以金箔鑲嵌畫著稱，兩者皆展現華麗的裝飾風格，正確。(B) 宋代山水畫重意境與散點透視，中世紀宗教壁畫扁平化、不重立體寫實。(C) 明代瓷器風格多樣（早期樸素實用），巴洛克藝術以動態、戲劇與強烈對比著稱。(D) 法國浪漫主義重激情與動態，非莊嚴細膩。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-26",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 26,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-and-culture",
+   "topicTags": [
+    "design-prof-1:form-and-culture:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-B-d"
+   ],
+   "stemMd": "關於普普藝術(POP Art)和歐普藝術(Optical Art)的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "普普藝術注重抽象表現，以幾何線條和色彩對比為主題",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "普普藝術提倡極簡主義風格，強調作品的純粹性和中立性",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "歐普藝術使用日常生活為元素，描繪商業化的視覺形象",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "歐普藝術強調視覺錯覺效果，常運用幾何圖形與反覆圖案",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "普普藝術（POP Art）取材於大眾文化、商業廣告與日常消費品（如安迪・沃荷）；歐普藝術（Optical Art，光效應藝術）則運用精密的幾何圖形、色彩對比與反覆排列，製造強烈的視覺錯覺與動態閃爍感。故 (D) 正確，選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-27",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 27,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-elements",
+   "topicTags": [
+    "design-prof-1:form-elements:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-C-b"
+   ],
+   "stemMd": "圖(七)為日本設計師福田繁雄(Shigeo Fukuda)創作的雕塑作品，其視覺效果主要運用何種構成形式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "融合漸層效果引發出雕塑作品的空間感知",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "採用重複排列圖案強調雕塑作品的節奏感",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "利用比例和對稱配置創造穩定的視覺效果",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "透過形狀與空間配置引導多角度錯位視覺",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "福田繁雄擅長錯視與雙關藝術。圖(七)雕塑從不同視角觀看，可分別呈現「魚」的立體外形與漢字「鮪」的結構，係透過形狀與空間配置引導多角度錯位視覺（錯視構成）。故選 (D)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-27-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-27-fig1.webp",
+     "width": 1154,
+     "height": 792,
+     "sha256": "ddbf3fc97596b603b119b03900ede329d95957f6ebca2c7fe677c15171b8c07f",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-28",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 28,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-elements",
+   "topicTags": [
+    "design-prof-1:form-elements:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-C-b"
+   ],
+   "stemMd": "有關標誌甲、乙、丙、丁的造形構成方式，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "甲-漸變構成",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "乙-對稱構成",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "丙-律動構成",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "丁-錯視構成",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "甲（家樂福）利用左右箭頭中間的負空間構成英文字母「C」，屬圖地反轉／錯視；乙（農委會）採非對稱旋轉動勢構成；丙（FedEx）在「E」與「x」之間隱藏箭頭，屬負空間／圖地反轉；丁（台灣高鐵）透過多條斜線與留白形成高速列車車頭的錯視印象，屬錯視構成。故選 (D)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-28-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-28-fig1.webp",
+     "width": 1903,
+     "height": 483,
+     "sha256": "268189a356fcadac947af56003715ab7ac1f5e9271e19bcbbc5906136a89942c",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-29",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 29,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-elements",
+   "topicTags": [
+    "design-prof-1:form-elements:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-C-b"
+   ],
+   "stemMd": "有一面建築外牆的圖案構成如圖(八)，下列何者為其主要造形元素構成方式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "漸變(Gradation)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "平衡(Balance)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "對稱(Symmetry)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "重疊(Overlap)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "圖(八)建築外牆格柵圖案以規律的黑白方塊由左向右、由下向上依序改變寬窄／疏密比例，形成如同波浪起伏的連續秩序變化，屬於典型的「漸變（Gradation）」構成。故選 (A)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-29-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-29-fig1.webp",
+     "width": 962,
+     "height": 732,
+     "sha256": "cbca09cbe8686d59dd88d90c0c12e157339cefbaba054ce7c02167bc8375521c",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-30",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 30,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-elements",
+   "topicTags": [
+    "design-prof-1:form-elements:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-C-b"
+   ],
+   "stemMd": "下列何者屬於基本造形元素構成中重疊(Overlap)形式的表現？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "減缺",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "錯位",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "分割",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "複製",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "基本造形元素的重疊（Overlap）形式包含：覆疊、聯合、套疊、透疊、差疊與「減缺」等。錯位屬於位置偏移構成，分割與複製亦非重疊形式。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-31",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 31,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-3d-composition",
+   "topicTags": [
+    "design-prof-1:form-3d-composition:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-D-b"
+   ],
+   "stemMd": "有關圖(九)樂高(Lego)積木的加工成形方法，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "壓縮成形法",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "真空成形法",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "射出成形法",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "吹氣成形法",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "樂高積木以熱塑性 ABS 塑膠為原料，需極高尺寸精度與大批量生產，工業上係將熔融塑膠高壓射入精密金屬模具中冷卻成形，即「射出成形法（Injection Molding）」。故選 (C)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-31-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-31-fig1.webp",
+     "width": 862,
+     "height": 528,
+     "sha256": "68b1a5d6dcee46a566076b9c23212e4470a16f98eea9d37466786f59c80510e1",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-32",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 32,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-3d-composition",
+   "topicTags": [
+    "design-prof-1:form-3d-composition:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-D-d"
+   ],
+   "stemMd": "關於點立體構成的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "其特性是產生發散效果",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "其元素可以是不同形狀",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "不會產生連續動態變化",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "不會產生空間的層次感",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "點立體構成以獨立的點狀單元（不一定為正圓球，可以是方形、多面體等不同形狀）進行排列與組合，可產生聚合/發散、連續動態與空間層次感。故 (B) 正確，選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-33",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 33,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:form-3d-composition",
+   "topicTags": [
+    "design-prof-1:form-3d-composition:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-造形-D-b"
+   ],
+   "stemMd": "關於材料的加工方式對於產品性能與外觀影響的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "玻璃使用鍛造法加工，能製造外觀複雜的產品",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "陶瓷常用吹製法加工，能製造厚度均勻的產品",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "木材以接合加工法，能提高結構硬度與耐久性",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "塑膠採用射出成形法，效率高且適合大量生產",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "(A) 鍛造法用於金屬（玻璃常用吹製、壓製、拉絲）。(B) 吹製法用於玻璃（陶瓷常用拉坯、注漿、壓製成形）。(C) 接合加工法主要用於連接木構件，未必直接提高木材本身硬度。(D) 塑膠射出成形法成形快速、精度高、成本低，最適合大量生產，正確。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-34",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 34,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-discovery",
+   "topicTags": [
+    "design-prof-1:design-discovery:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-A-b"
+   ],
+   "stemMd": "圖(十)為日本川添登教授(Kawazoe Noboru)以「人-自然-社會」為構成世界的三要素，將設計區分為三個領域，從「甲 → 乙 → 丙」判斷這三個設計領域的關聯，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "產品設計 → 視覺傳達設計 → 空間設計",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "空間設計 → 產品設計 → 視覺傳達設計",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "視覺傳達設計 → 空間設計 → 產品設計",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "產品設計 → 空間設計 → 視覺傳達設計",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "依日本川添登的設計三角分類模型：甲介於「人」與「自然」之間，將自然資源轉化供人使用，為「產品設計」；乙介於「自然」與「社會」之間，處理建築與環境關係，為「空間設計」；丙介於「人」與「社會」之間，負責訊息溝通與傳遞，為「視覺傳達設計」。故甲→乙→丙依序為產品設計→空間設計→視覺傳達設計，選 (D)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-34-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-34-fig1.webp",
+     "width": 683,
+     "height": 649,
+     "sha256": "41982c950f3abe8c011bcfb3a7b1b118bf48b253576dcba5ab3cc1216cff3e6a",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-35",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 35,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-discovery",
+   "topicTags": [
+    "design-prof-1:design-discovery:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-A-a"
+   ],
+   "stemMd": "在設計概論課程中，老師要求同學進行設計與藝術關係的報告，下列敘述何者錯誤？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "設計的客觀性成分較高，而藝術則主觀性成分較高",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "藝術常會在創作前進行各項實用功能的市場性調查",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "設計是藝術的延伸，故在進行創作時仍須顧及美感",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "藝術較不受現實條件所限制，也會影響設計的走向",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "設計以解決問題與滿足使用者需求為目標，創作前常須進行市場與機能調查；藝術則著重個人情感與思想之自由抒發，較不受實用機能與市場性調查限制。故 (B) 敘述錯誤，選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-36",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 36,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-discovery",
+   "topicTags": [
+    "design-prof-1:design-discovery:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-A-d"
+   ],
+   "stemMd": "郁函是一位自然生態插畫家，2024 年她接受環境部的委託，繪製了一系列的插畫，環境部欲將這些插畫印製成月曆贈送民眾，依上所述，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "郁函擁有這些插畫的著作人格權，而且可以保護到 2074 年",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "郁函無須將這些插畫送主管機關申請，即有著作權的保護",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "郁函受著作權保護的內容，包括插畫圖像及欲表達的思想",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "郁函若於 2050 年去世，插畫著作權的保護期可以到 2080 年",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "依我國《著作權法》：(A) 著作人格權永久存續（不因死亡而消滅，無 2074 年截止期限）。(B) 採「創作保護主義」，著作完成時即自動享有著作權，無須申請註冊，正確。(C) 著作權僅保護「表達形式」，不保護概念與思想本身。(D) 自然人著作財產權保護至著作人終身加死亡後 50 年（若 2050 年去世，則保護至 2100 年）。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-37",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 37,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-discovery",
+   "topicTags": [
+    "design-prof-1:design-discovery:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-A-d"
+   ],
+   "stemMd": "有關智慧財產權的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "侵害專利權依法須負刑事責任",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "設計專利著重樣式創新，不須考慮實際應用",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "智慧財產權行政歸屬單位為法務部智慧財產局",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "智慧財產權中的專利種類有發明、新型、設計三種",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "(A) 臺灣已將侵害專利權除罪化，僅負民事損害賠償責任。(B) 設計專利仍須具備產業利用性。(C) 智慧財產局隸屬於「經濟部」，非法務部。(D) 我國《專利法》規定專利分為發明專利、新型專利、設計專利三種，正確。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-38",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 38,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-principles",
+   "topicTags": [
+    "design-prof-1:design-principles:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-B-b"
+   ],
+   "stemMd": "圖(十一)為攝影公司拍攝的商品照，攝影師把手錶放在粗糙的岩石上拍攝，藉此凸顯手錶的精緻感，從美的形式原理判斷，攝影師所使用的拍攝手法為下列何種原理？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "對稱(Symmetry)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "反覆(Repetition)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "次序(Order)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "對比(Contrast)",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "將表面粗糙粗獷的岩石與做工精緻細膩的金屬手錶並列，係利用材質肌理與質感的強烈差異互相襯托、凸顯主體特徵，屬於美的形式原理中的「對比（Contrast）」。故選 (D)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-38-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-38-fig1.webp",
+     "width": 703,
+     "height": 616,
+     "sha256": "015599f841701a17458b3acc1baafcb679f99a736c043d8bec74ef6ffd94bbd9",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-39",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 39,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-discovery",
+   "topicTags": [
+    "design-prof-1:design-discovery:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-A-b"
+   ],
+   "stemMd": "圖(十二)為公共場所常見的緊急出口標誌，從視覺傳達設計的觀點而言，此標誌設計的重點，應著重在下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "美感性與經濟性",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "獨特性與地域性",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "注目性與識別性",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "文化性與實用性",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "緊急出口標誌屬於公共安全指示標誌，功能在於發生災害時能立即吸引注意力並讓不同語言背景的使用者迅速辨識逃生方向，故設計重點首重「注目性與識別性」。故選 (C)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-39-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-39-fig1.webp",
+     "width": 729,
+     "height": 341,
+     "sha256": "98e88fbcba0f04136c2cbf3ab2c7853e98835e1e195b51ae22e7aa8a0d0e680a",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-40",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 40,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-principles",
+   "topicTags": [
+    "design-prof-1:design-principles:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-B-b"
+   ],
+   "stemMd": "在產品設計課程中，老師要求同學設計一款獨特的蛙鏡，小惠的創意發想過程是「蛙鏡 → 海豚 → 黑夜 → 龍捲風 → 切洋蔥」，小賴的是「蛙鏡 → 夏天 → 太陽 → 紫外線 → 抗 UV」，兩位學生所採用的創意思考方法，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "小惠正在使用垂直思考法",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "小賴正在使用水平思考法",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "小惠正在使用語意差異法",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "小賴正在使用聚斂思考法",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "水平思考法（擴散思考）為跳躍式、天馬行空、非邏輯性的點狀聯想（小惠）；垂直思考法（聚斂思考）則強調條理清楚、因果邏輯一致的直線推理（小賴）。語意差異法係以正反形容詞量表測量態度，與本題無關。故小賴使用聚斂思考法，選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-41",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 41,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-principles",
+   "topicTags": [
+    "design-prof-1:design-principles:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-B-b"
+   ],
+   "stemMd": "圖(十三)為建於西元前 5 世紀的帕特農神殿(Parthenon)，是古希臘祭祀雅典娜女神之殿；此神殿屋頂最高點到地面高度、以及建築物的寬度，二者的結構比例約為 1 : 1.618，下列何者與此比例有關？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "蜜蜂築巢的六角蜂房結構",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "A3 影印紙長度與寬度的比例",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "鸚鵡螺外殼切面螺旋結構",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "貝魯數列前項與後項的比值",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "1 : 1.618 為黃金比例（Golden Ratio，\\(\\phi \\approx 1.618\\)）。鸚鵡螺外殼切面之對數螺線符合黃金螺線與黃金比例關係；A3 影印紙長寬比為 \\(1:\\sqrt{2}\\)（白銀比例），貝魯數列前項與後項比值亦趨近於 \\(\\sqrt{2}\\)；六角蜂房結構則關乎空間利用率。故選 (C)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-41-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-41-fig1.webp",
+     "width": 941,
+     "height": 645,
+     "sha256": "801f76a9bd992917f9d7dfee0a721d09617a34aa73f8af3b1ab94fd5d0c8214c",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-42",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 42,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-a"
+   ],
+   "stemMd": "有關建築師和其代表建築作品的配對，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "高第(Antoni Gaudi)-聖家堂(Sagrada Familia)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "蘇利文(Louis Sullivan)-艾菲爾鐵塔(Eiffel Tower)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "柯比意(Le Corbusier)-克萊斯勒大廈(Chrysler Building)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "格羅佩斯(Walter Gropius)-廊香教堂(Capela de Ronchamp)",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "(A) 西班牙建築師高第代表作為巴塞隆納聖家堂，正確。(B) 艾菲爾鐵塔為居斯塔夫・艾菲爾設計（蘇利文為芝加哥學派摩天樓之父）。(C) 克萊斯勒大廈為威廉・范・阿倫設計之 Art Deco 建築。(D) 廊香教堂為柯比意代表作（非格羅佩斯）。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-43",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 43,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-c"
+   ],
+   "stemMd": "下列哪位建築師曾參與東海大學的路思義教堂設計？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "貝聿銘",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "李祖原",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "姚仁喜",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "王大閎",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "臺中東海大學路思義教堂（1963 年落成）係由華裔美籍建築大師貝聿銘與臺灣建築師陳其寬共同設計，採四片雙曲面薄殼結構，為臺灣戰後現代建築經典地標。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-44",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 44,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-b"
+   ],
+   "stemMd": "兒福聯盟欲設計一款二手玩具的 APP，民眾可將要轉送的玩具拍照上傳到 APP 平台，讓有需要的人透過此平台挑選；此款 APP 的設計理念，屬於綠色設計 3R 的哪一項原則？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Replace",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Reduce",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Reuse",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Renew",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "綠色設計 3R 原則為 Reduce（減量）、Reuse（重複使用）、Recycle（回收再製）。透過二手玩具轉送平台讓原有物品直接延續生命週期、再次被利用，符合「Reuse（重複使用）」原則。故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-45",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 45,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-a"
+   ],
+   "stemMd": "有關設計流派代表人物的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "後現代風格設計師雷蒙德．羅威(Raymond Loewy)是奠基美國工業設計的重要人物之一",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "現代主義大師亨利．羅特列克(Henri de Toulouse Lautrec)被稱為「近代海報之父」",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "美術工藝運動倡議人威廉．莫里斯(Willian Morris)的代表作之一為「紅藍椅」(Red and Blue Chair)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "現代主義設計師密斯．凡德羅(Ludwig Mies van der Rohe)曾任德國包浩斯(Bauhaus)學校校長",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "(A) 雷蒙德・羅威為「流線形風格」（非後現代風格）代表人物。(B) 羅特列克活躍於新藝術時期（非現代主義）。(C)「紅藍椅」為荷蘭風格派里特維德代表作（莫里斯代表作為紅屋等）。(D) 密斯・凡德羅為包浩斯第三任（末任）校長，提出「Less is more」，正確。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-46",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 46,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-a"
+   ],
+   "stemMd": "圖(十四)為設計博物館展出的一張蒸汽火車照片，此張照片大約拍攝於 1940 年代左右，與這張照片有關的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "從蒸汽火車的造形推斷，應屬於新藝術時期的設計風格",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "此蒸汽火車的設計者曾提出「Less is more」的設計名言",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "此蒸汽火車的圓弧狀造形，曾被視為後現代主義的象徵",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "蒸汽火車的外形設計具流線型特徵，有仿生設計的形式",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "圖(十四)為 1930–1940 年代美國典型「流線形（Streamline）」蒸汽機車，模仿自然界魚類與水滴之流體外形以降低風阻，屬仿生與空氣動力學結合之設計。(A) 非新藝術時期。(B)「Less is more」為密斯・凡德羅所提。(C) 非後現代主義。故選 (D)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-46-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-46-fig1.webp",
+     "width": 1108,
+     "height": 666,
+     "sha256": "76f8217719d7c192e913cb6139d6a359138c4c7923be118794a8f177a9c089da",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-47",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 47,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-b"
+   ],
+   "stemMd": "使用者在電腦的資源回收桶內，選擇之前已被刪除的檔案，再按下 Delete 鍵後，系統會跳出「您確定要永久刪除這個檔案嗎？」的訊息，此介面設計符合通用設計(Universal Design)的何種原則？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "具彈性的使用方式(Flexibility Use)",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "容許錯誤操作的設計(Tolerance for Error)",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "迅速理解必要的資訊(Perceptible Information)",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "簡單且直覺性的操作(Simple and Intuitive Use)",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "通用設計七原則中，「容許錯誤操作的設計（Tolerance for Error）」強調降低誤觸或意外操作造成之危害與不可逆後果；刪除檔案前跳出再次確認視窗即避免誤刪，屬於該原則。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-48",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 48,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-b"
+   ],
+   "stemMd": "甲、乙、丙、丁、戊為國內、外設計競賽的標誌，按競賽主辦國依序排列，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "德國、臺灣、德國、美國、日本",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "臺灣、德國、美國、日本、德國",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "德國、美國、日本、德國、臺灣",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "美國、日本、德國、臺灣、德國",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "五個國際設計獎標誌與主辦國依序為：甲「iF 設計獎（iF Design Award）」—德國；乙「金點設計獎（Golden Pin）」—臺灣；丙「紅點設計獎（Red Dot）」—德國；丁「IDEA 傑出工業設計獎」—美國；戊「Good Design Award（G-Mark）」—日本。故選 (A)。",
+   "images": [
+    {
+     "id": "design-prof-1-114-48-fig1",
+     "path": "assets/images/design-prof-1/114/design-prof-1-114-48-fig1.webp",
+     "width": 1842,
+     "height": 379,
+     "sha256": "c1a63d6d370748a03a8b0eb72a29d1852019957c6dcc3716b19640442af0c66b",
+     "role": "stem"
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-49-s1",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 49,
+   "groupId": "design-prof-1-114-g49",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-knowledge-and-industry",
+   "topicTags": [
+    "design-prof-1:design-knowledge-and-industry:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-E-a"
+   ],
+   "stemMd": "有關威紋目前所處的設計產業服務型態，下列敘述何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "威紋不隸屬任何的設計公司，以個人工作的名義承接設計案",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "威紋在一家小型的傢俱公司，所屬的視覺設計部承接設計案",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "威紋在專業的設計服務公司，所屬的視覺設計部承接設計案",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "威紋自行開設一家設計公司，成立很多設計部門承接設計案",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "題幹指出威紋為「SOHO 族」（Small Office, Home Office），係指獨立作業、不隸屬任何公司行號，以個人工作者名義透過網路平台承接專案之自由接案型態。故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "design-prof-1-114-50-s2",
+   "subject": "design-prof-1",
+   "year": 114,
+   "questionNumber": 50,
+   "groupId": "design-prof-1-114-g49",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "design-prof-1:design-history-and-trends",
+   "topicTags": [
+    "design-prof-1:design-history-and-trends:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "設計-專-設概-D-a"
+   ],
+   "stemMd": "為了執行這個設計案，威紋上網查詢相關的設計文獻與資料；有關後現代主義設計理念及風格特色的敘述，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "主張採用單純幾何圖案構成，呈現出規律的造形特徵",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "主張採用色塊的週期性組合，引起觀賞者的視覺錯覺",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "主張採用鳥類或植物紋樣，在設計中加入理性與簡潔",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "主張採用歷史與人文元素，在設計中加入幽默與調侃",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "後現代主義（Post-modernism）反對現代主義「形隨機能」的單調與教條，主張折衷主義、歷史與人文符號之挪用，並以拼貼、隱喻、幽默與調侃展現多元趣味。(A) 偏現代主義／極簡；(B) 為歐普藝術；(C) 植物紋樣屬新藝術時期且與理性簡潔矛盾。故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}
