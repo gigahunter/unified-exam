@@ -1,0 +1,2391 @@
+{
+ "schemaVersion": 1,
+ "subject": "hosp-prof-1",
+ "year": 111,
+ "tctePaperCode": "111-4y-17-1",
+ "provenance": {
+  "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+  "retrievedAt": "2026-12-24"
+ },
+ "curriculumGeneration": "108",
+ "groups": [
+  {
+   "id": "hosp-prof-1-111-g41",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "title": "閱讀下文，回答第 41-43 題",
+   "contextMd": "一群好友相約出遊，選擇住宿國內連鎖旅館，為減少一次性備品的使用，該旅館鼓勵房客若自行準備牙刷、牙膏等盥洗用品，即贈送雙人下午茶。入住當天在電梯裏看到館內的宣傳海報，推出下午茶餐券，原價一客 $499，買一本 10 張餐券送 2 張餐券且全臺分館適用，只要 $4,990；當日晚上選擇餐廳時，看到館內時尚米其林餐廳，推出一客 $8,800 起的各式套餐。同行好友陷入在館內享用高檔精緻美食，或外出品嚐在地特色小吃的兩難中。",
+   "images": [],
+   "questionIds": [
+    "hosp-prof-1-111-41-s1",
+    "hosp-prof-1-111-42-s2",
+    "hosp-prof-1-111-43-s3"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "hosp-prof-1-111-g44",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "title": "閱讀下文，回答第 44-46 題",
+   "contextMd": "小江舉辦到澎湖的家族旅遊，因考量交通時間，決定搭乘飛機從高雄出發至澎湖。",
+   "images": [],
+   "questionIds": [
+    "hosp-prof-1-111-44-s1",
+    "hosp-prof-1-111-45-s2",
+    "hosp-prof-1-111-46-s3"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "hosp-prof-1-111-g47",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "title": "閱讀下文，回答第 47-48 題",
+   "contextMd": "小千為一家五星級旅館內特色料理餐廳的外場服務生，向顧客推薦該餐廳的招牌料理為紅酒燉牛肉、烤田螺、馬賽海鮮湯及舒芙蕾等，同時也向客人介紹上述經典料理的起源國家及其飲食文化。",
+   "images": [],
+   "questionIds": [
+    "hosp-prof-1-111-47-s1",
+    "hosp-prof-1-111-48-s2"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "hosp-prof-1-111-g49",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "title": "閱讀下文，回答第 49-50 題",
+   "contextMd": "受嚴重特殊傳染性肺炎（COVID-19）疫情之影響，某星級旅館之旅客住宿人數銳減，因此旅館總經理召開會議，討論如何調整與規劃未來旅館經營方式。",
+   "images": [],
+   "questionIds": [
+    "hosp-prof-1-111-49-s1",
+    "hosp-prof-1-111-50-s2"
+   ],
+   "revision": 1
+  }
+ ],
+ "questions": [
+  {
+   "id": "hosp-prof-1-111-1",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 1,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-d"
+   ],
+   "stemMd": "中華民國副總統賴清德先生於 2022 年 1 月 25 日，以總統特使身分出席友邦宏都拉斯新任總統的就職典禮，其出訪時所持有的護照是屬於下列哪一種？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "禮遇護照",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "外交護照",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "公務護照",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "普通護照",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "我國護照分為外交護照、公務護照與普通護照（無「禮遇護照」）。總統、副總統及其特使因公務出訪友邦應持外交護照，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-2",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 2,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-b"
+   ],
+   "stemMd": "餐酒館不僅提供酒精性飲料，也會提供無酒精性飲料和餐點，下列何者為此類型餐飲場所最早的代表稱呼？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "bistro",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "lounge",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "pub",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "tavern",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "tavern 源於古羅馬與中世紀時期，是最早提供酒精與非酒精飲料及簡餐的餐飲場所（酒館／客棧）代表稱呼。bistro 為法式小酒館，lounge 為休憩酒吧，pub 為英式酒吧，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-3",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 3,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:career-ethics",
+   "topicTags": [
+    "hosp-prof-1:career-ethics:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-B-a"
+   ],
+   "stemMd": "王同學希望未來成為五星級國際觀光旅館的客務部經理，除了其本身的人格特質與工作態度外，下列何者是屬於王同學所需持續精進的條件？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "具有服務熱忱",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "重視團隊精神",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "具備職業道德",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "外語溝通能力",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "(A)(B)(C) 皆屬人格特質與工作態度；(D) 外語溝通能力屬專業知能與技能，是國際觀光旅館客務部經理應持續精進的條件，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-4",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 4,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:current-status-and-future",
+   "topicTags": [
+    "hosp-prof-1:current-status-and-future:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-H-b"
+   ],
+   "stemMd": "臺灣觀光餐旅業目前所面臨的課題，下列敘述何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "基層就業人員的流動率高",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "應開拓潛在來臺旅客市場",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "永續發展的觀念有待落實",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "觀光旅遊產品的差異性高",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "臺灣觀光餐旅業面臨的課題包含基層流動率高、客源過度集中須開拓新市場、永續觀念待落實，以及旅遊產品同質性高（差異性低），故 (D) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-5",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 5,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:industry-basics",
+   "topicTags": [
+    "hosp-prof-1:industry-basics:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-A-b"
+   ],
+   "stemMd": "臺南市政府推廣七股騎單車一日遊行程，路線包括參訪鹿耳門聖母廟、觀賞黑面琵鷺及四草紅樹林，藉由鼓勵民眾參與低碳旅遊，上述行程的觀光旅遊類型**不包含**下列哪一種？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "產業觀光",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "生態觀光",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "運動觀光",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "宗教觀光",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "鹿耳門聖母廟屬宗教觀光，賞黑面琵鷺與四草紅樹林屬生態觀光，騎單車屬運動觀光；題幹未提及工廠、農場等產業體驗活動，故不包含產業觀光 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-6",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 6,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-c"
+   ],
+   "stemMd": "美國國會議員來臺進行訪問，隨行人員包含保鑣及幕僚數人，為禮遇貴賓，除安排豪華氣派之 100 坪的住宿空間外，也會特別注意貴賓的安全與隱私性，亦提供專屬管家服務。為滿足上述需求，旅館應安排下列哪一種房型較為合適？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "executive suite",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "inside room",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "presidential suite",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "standard room",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "presidential suite（總統套房）空間最寬敞豪華，具備高度隱私、安全措施與專屬管家服務，專供元首、政要或頂級貴賓入住，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-7",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 7,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-e"
+   ],
+   "stemMd": "科技公司每年至少需安排 200 間住房數量以招待來訪客戶住宿，因此業務部門應與旅館商討下列哪一種房價計價方式較為合適？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "commercial rate",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "high season room rate",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "standard rate",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "time limited rate",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "commercial rate（商業合約價／公司價）係旅館給予長期簽約、穩定訂房量企業客戶的優惠價格，故選 (A)。high season room rate 為旺季價，standard rate 為標準價，time limited rate 為限時優惠價。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-8",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 8,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-a"
+   ],
+   "stemMd": "張同學於暑假期間前往中部知名景點遊玩，景點中有幸福摩天輪可鳥瞰風景，大船塢可進行水戰迷宮，搭乘擎天飛梭可以挑戰極速落體的快感，飛越恐龍谷則可享受沉浸式虛擬體驗。依觀光遊樂服務業之經營類型，此知名景點應屬於下列哪一種？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "自然賞景型",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "海濱遊憩型",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "綜合遊樂園區型",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "動物展示型",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "結合機械遊樂設施、水上活動、主題體驗與摩天輪等多樣娛樂的場所屬綜合遊樂園區型（題目情境對應麗寶樂園／義大等型態之複合主題樂園），故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-9",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 9,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:current-status-and-future",
+   "topicTags": [
+    "hosp-prof-1:current-status-and-future:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-H-c"
+   ],
+   "stemMd": "下列何者為設計 ecotourism 觀光活動的主要目的？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "推廣各地傳統節慶活動",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "發展景點周邊購物商場",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "重視資源保育降低衝擊",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "規劃銀髮樂齡旅遊行程",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "ecotourism（生態旅遊）核心理念在於重視自然環境與生態資源保育、降低人類旅遊活動對環境的衝擊並兼顧地方永續發展，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-10",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 10,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-d"
+   ],
+   "stemMd": "星空餐廳預計新聘工作人員，貼出以下人才招募海報如圖(一)所示，下列何種職務名稱符合公告內容？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "cashier",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "chef",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "greeter",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "runner",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "圖(一)工作內容強調「現場帶位、接待 & 指引客人」、「接聽電話及線上訂位」，此為餐廳接待領位員 greeter（host/hostess）之職責。cashier 為收銀員，chef 為廚師，runner 為傳菜生，故選 (C)。",
+   "images": [
+    {
+     "id": "hosp-prof-1-111-10-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/hosp-prof-1/111/hosp-prof-1-111-10-fig1.webp",
+     "sha256": "15a8d0464d097524b5c3ebfa022b5541a6058c1ec000cc5d7c74ce871dae27c8",
+     "width": 801,
+     "height": 1028,
+     "caption": "圖(一)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-11",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 11,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-d"
+   ],
+   "stemMd": "下列哪一項旅館工作職務屬於 housekeeping department？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "door man",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "floor supervisor",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "night manager",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "operator",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "floor supervisor（樓層領班／督導）負責監督客房清潔整備，隸屬房務部（housekeeping department）。door man（門僮）、night manager（夜間值班經理）、operator（電話總機）皆屬客務部，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-12",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 12,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-e"
+   ],
+   "stemMd": "旅宿業是為公眾提供住宿、餐飲以及休閒活動的場所，經營者有責任為旅客提供安全的環境與服務，下列何者較**不屬於**維護旅客住宿安全的事項？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "房務人員整理清潔客房",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "旅館提供客衣送洗服務",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "旅館游泳池設有救生員",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "客用電梯設有樓層管制",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "客房清潔衛生、泳池設置救生員及電梯樓層門禁管制皆攸關旅客衛生與人身財產安全；客衣送洗屬於便利性付費服務，與維護住宿安全較無直接關聯，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-13",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 13,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-d"
+   ],
+   "stemMd": "2022 年 2 月，俄羅斯與烏克蘭之間的緊張局勢，是國際上最受矚目的焦點。隨後俄羅斯於 2 月 24 日向烏克蘭發動「特殊軍事行動」，此時我國外交部應對國人發布烏克蘭的哪一種旅遊警示？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "紅色警示",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "橙色警示",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "黃色警示",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "灰色警示",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "我國外交部國外旅遊警示分級中，「紅色警示」代表不宜前往、宜儘速離境（適用於戰爭、嚴重動亂等高度危安地區）。烏克蘭遭軍事入侵應發布紅色警示，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-14",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 14,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-b"
+   ],
+   "stemMd": "會議展覽產業具有「三高三大」特徵，關於會議展覽產業的特徵敘述，下列何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "高成長潛力、產值大",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "高創新效益、產業關聯大",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "高報酬率、經濟發展限制大",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "高附加價值、創造就業機會大",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "會展產業（MICE）之「三高」為高成長潛力、高附加價值、高創新效益（或高報酬率）；「三大」為產值大、產業關聯大、創造就業機會大，非「經濟發展限制大」，故 (C) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-15",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 15,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-e"
+   ],
+   "stemMd": "Sangria Grille 餐廳承接元宇宙科技公司的感恩餐會並預訂 100 份的沙朗牛排，每份牛排成品重為 300 克，烹調耗損率為 25%，牛肉每公斤成本為 $500，採購此肉類食材的成本為多少元？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "$15,000",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "$20,000",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "$25,000",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "$27,500",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "成品總重 = 100 × 300 克 = 30,000 克 = 30 公斤。烹調耗損率為 25%，代表成品率為 1 - 25% = 75%。須採購原重 = 30 ÷ 0.75 = 40 公斤。食材總成本 = 40 × $500 = $20,000，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-16",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 16,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-e"
+   ],
+   "stemMd": "關於旅行業的未來發展趨勢，下列敘述何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "旅行社的經營規模將只朝向小型化發展",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "旅行社重視旅客需求而發展多元化產品",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "網路旅行社興起，提供消費者多樣選擇",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "旅行業者與不同的行業別建立合作關係",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "未來旅行社經營規模呈現兩極化發展：一方面大型集團合併擴大經濟規模，另一方面小型專業旅行社走利基客製化路線，並非「只朝向小型化發展」，故 (A) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-17",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 17,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:career-ethics",
+   "topicTags": [
+    "hosp-prof-1:career-ethics:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-B-a"
+   ],
+   "stemMd": "小華是餐廳的服務人員，當為客人點餐時，發現在場的兒童和長輩比例較高，所以會建議客人不要點難咀嚼的菜色，並且避開辛辣的菜餚，另外在上熱菜時也會避開小朋友坐的位置，下列哪一種人格特質較**不符合**小華貼心的舉動？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "展現親和力",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "富有同理心",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "具高度抗壓性",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "重視人際互動",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "依兒童與長輩需求主動推薦合適菜色並注意上菜安全，展現親和力、同理心與良好人際互動，與「具高度抗壓性」較無關聯，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-18",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 18,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:hospitality-marketing",
+   "topicTags": [
+    "hosp-prof-1:hospitality-marketing:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-G-c"
+   ],
+   "stemMd": "連鎖咖啡廳調查顧客的生活型態與購買頻率，將客群分為重視產品價格與重視咖啡廳氛圍的消費者，之後決定將主力客群鎖定在享受氛圍的消費者，所以將咖啡廳打造成為家與辦公室之外的第三個好去處。此連鎖咖啡廳是採用下列哪一種行銷策略？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "4P",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "PEST",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "STP",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "SWOT",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "STP 策略依序為市場區隔（Segmentation：分為重視價格與氛圍）、目標市場選擇（Targeting：鎖定享受氛圍者）、市場定位（Positioning：第三個好去處），故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-19",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 19,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-c"
+   ],
+   "stemMd": "下列哪一道料理**不屬於**江浙菜的知名菜餚？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "東坡肉",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "紅燒下巴",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "宋嫂魚羹",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "豆豉蒸魚",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "東坡肉、紅燒下巴（紅燒甩水）、宋嫂魚羹皆為著名江浙菜；豆豉蒸魚屬粵菜（廣東菜）經典料理，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-20",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 20,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-c"
+   ],
+   "stemMd": "截至 2022 年 2 月止，下列哪一個國家**尚未**設立合法化的賭場？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "泰國",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "韓國",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "新加坡",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "菲律賓",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "韓國（如華克山莊、江原樂園）、新加坡（聖淘沙名勝世界、濱海灣金沙）及菲律賓皆已設有合法賭場；截至 2022 年 2 月泰國尚未合法化設立賭場，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-21",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 21,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-c"
+   ],
+   "stemMd": "旅行社專為鐵道攝影協會的會員設計出日本北海道 JR 七日行程，此種依顧客需求安排設計的旅遊行程，是屬於下列哪一種類型？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "charter tour",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "incentive tour",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "ready made tour",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "tailor made tour",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "tailor made tour（量身訂製行程／客製化旅遊）係針對特定客戶或團體需求量身規劃之行程。charter tour 為包機旅遊，incentive tour 為獎勵旅遊，ready made tour 為套裝成品行程，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-22",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 22,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:hospitality-marketing",
+   "topicTags": [
+    "hosp-prof-1:hospitality-marketing:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-G-d"
+   ],
+   "stemMd": "好棒棒連鎖炸雞竹北店新開幕，推出臉書打卡即送大杯紅茶活動，或拍照上傳社群平台即可獲得神秘好禮。好棒棒連鎖炸雞的行銷方式屬於下列哪一種？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Direct marketing",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "Hunger marketing",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Internet marketing",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Personal sales",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "利用 Facebook 等社群平台進行打卡促銷與口碑擴散，屬於網路行銷（Internet marketing）範疇，故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-23",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 23,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:industry-basics",
+   "topicTags": [
+    "hosp-prof-1:industry-basics:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-A-a"
+   ],
+   "stemMd": "小名在家族聚會中分享歐洲十天旅遊行程的經驗，其中對法國的巴黎鐵塔印象深刻，且對當地導遊的導覽解說感到滿意，回國後也與同行團員成為好朋友。小名的旅遊分享經驗中，哪一項**不屬於**觀光構成要素？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "法國的當地導遊",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "法國的巴黎鐵塔",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "歐洲的十天行程",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "小名及同行團員",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "觀光構成三要素為「人（觀光客：小名及同行團員）」、「空間（觀光目的地：巴黎鐵塔）」與「時間（停留期間：十天行程）」。法國當地導遊屬觀光服務從業人員，非觀光構成三要素，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-24",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 24,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-a"
+   ],
+   "stemMd": "鄉村慢食餐館只有 16 個座位，每週營業三天且只供應晚餐一個餐期，號稱中臺灣最難訂的無菜單料理餐廳；主打澎湖海產當日新鮮直送，所有菜色均為現點現烹調；餐廳採預約制，每月 10 號開始接受下個月的訂位，開放當日即預約額滿。此餐廳**不具有**下列哪一種餐飲業特性？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "消費即時性",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "食材限時性",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "生產時間短",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "銷售難預估",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "該餐廳採預約制且開放當日即全數額滿，代表來客數與銷售量極為確定、易於預估，故不具有「銷售難預估」(D) 之特性。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-25",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 25,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-a"
+   ],
+   "stemMd": "聖誕節假期旅客入住 W Taipei Hotel，此期間該旅館連續一週住房率都達 100%，房間雖供不應求但也無法增加銷售量，根據上述客房銷售情形，**不包含**下列哪一項旅館特性？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "供給無彈性",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "需求波動高",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "經營合作性",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "銷售季節性",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "聖誕假期一房難求體現銷售季節性與需求波動高，滿房無法臨時增設客房體現供給無彈性（僵固性）；題幹未提及與他業合作或聯盟關係，故不包含「經營合作性」(C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-26",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 26,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-d"
+   ],
+   "stemMd": "依據行政院主計總處的「中華民國行業標準分類」，下列敘述哪一項**不屬於**國內交通運輸業？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "小琉球旅遊搭乘透明式設計玻璃船一覽海底風情",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "年節期間採用黑貓宅急便服務寄送伴手禮給親友",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "天際航空俱樂部推出直升機空中飛行的體驗活動",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "香香中餐廳提供五公里內員工親自外送到府服務",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "水上客運（玻璃船）、貨物宅配（黑貓宅急便）與航空載客活動皆屬交通運輸及倉儲業；餐廳員工親自外送屬於餐飲業之附帶服務，非運輸業，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-27",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 27,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-e"
+   ],
+   "stemMd": "下列敘述中，何者**不屬於**旅行業旅遊產品的未來發展趨勢？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "參考網路旅遊平臺推出的體驗活動與價格來規劃行程",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "參加尊貴旅行社所推出的歐洲七國 12 日精緻套裝行程",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "參加法國五大酒莊的品酒體驗與米其林餐廳饗宴之旅",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "參加義大利的保格利小鎮深度旅遊體驗當地人文風情",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "未來旅遊產品趨向主題化、深度化、體驗化與善用網路平台資源；「歐洲七國 12 日」屬傳統走馬看花的長天數多國套裝行程，非未來主流趨勢，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-28",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 28,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-d"
+   ],
+   "stemMd": "世界知名賭場所在地包括：美國的拉斯維加斯、摩納哥的蒙地卡羅、澳洲的墨爾本及馬來西亞的雲頂高原，下列哪一個賭場位於飛航區 TC 2？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "墨爾本",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "雲頂高原",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "蒙地卡羅",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "拉斯維加斯",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "IATA 飛航區劃分：TC1 為美洲（拉斯維加斯），TC2 為歐洲、非洲與中東（摩納哥蒙地卡羅），TC3 為亞太地區（澳洲墨爾本、馬來西亞雲頂高原），故選 (C)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-29",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 29,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-c"
+   ],
+   "stemMd": "截至 2022 年 2 月止，進駐臺灣的國際連鎖旅館集團之中，哪二個集團目前在臺灣已擁有四間以上的旅館？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "Hilton Hotels & Resorts、InterContinental Hotels Group",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "InterContinental Hotels Group、Marriott International",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "Marriott International、Shangri-La Group",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "Shangri-La Group、Hilton Hotels & Resorts",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "截至 2022 年 2 月，萬豪國際（Marriott International）與洲際酒店集團（IHG）在臺灣均已進駐四間以上據點；希爾頓（Hilton）與香格里拉（Shangri-La）當時在臺據點皆未達四間，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-30",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 30,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-d"
+   ],
+   "stemMd": "關於中華民國入境流程順序，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "人員檢疫→動植物檢疫→證照查驗→領取行李→海關行李檢查",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "人員檢疫→領取行李→動植物檢疫→證照查驗→海關行李檢查",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "人員檢疫→證照查驗→動植物檢疫→領取行李→海關行李檢查",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "人員檢疫→證照查驗→領取行李→動植物檢疫→海關行李檢查",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "我國入境標準通關順序為：人員檢疫（疾管署）→ 證照查驗（移民署）→ 領取行李 → 動植物檢疫（農委會防檢局）→ 海關行李檢查（關務署），故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-31",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 31,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-d"
+   ],
+   "stemMd": "下列哪兩種服務**皆不屬於**國際觀光旅館房務部所提供？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "butler service、room service",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "butler service、valet service",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "room service、uniformed service",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "uniformed service、valet service",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "依官方疑義確認公告，本題答案為 (A) 或 (C) 皆可。room service（客房餐飲服務）隸屬餐飲部，uniformed service（禮賓／制服服務）隸屬客務部；而 butler service（貼身管家服務）在部分旅館隸屬房務部、若精簡人事則由客務部服務中心兼任，故官方公告 (A) 與 (C) 皆視為正確。本檔以主答案 (A) 記錄。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": "依官方公告答案變更為 A 或 C 皆可；本檔以主答案 (A) 記錄。"
+  },
+  {
+   "id": "hosp-prof-1-111-32",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 32,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-c"
+   ],
+   "stemMd": "李同學與朋友到百貨公司美食街用餐，各自在喜歡的店家點餐結帳後，再自行找座位等待取餐享用。此種餐廳服務方式為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "櫃檯服務",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "餐桌服務",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "餐盤服務",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "半自助服務",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "顧客至櫃檯點餐付款後再自行取餐就座，屬櫃檯服務（counter service）。餐桌服務由專人桌邊服務，餐盤服務常用於自助餐或飛機餐，半自助服務則搭配部分桌邊服務與自助取餐，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-33",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 33,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:hospitality-marketing",
+   "topicTags": [
+    "hosp-prof-1:hospitality-marketing:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-G-a"
+   ],
+   "stemMd": "朱同學在速食餐廳的櫃檯前看著螢幕上的菜單猶豫不決，考慮選購何種套餐組合較為優惠，此為消費決策過程中的哪一步驟？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "蒐集資料",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "方案評估",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "購買決定",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "期望定位",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "消費決策五步驟為：需求確認 → 蒐集資料 → 方案評估 → 購買決策 → 購後行為。比較不同套餐組合何者較優惠，屬於「方案評估」階段，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-34",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 34,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-d"
+   ],
+   "stemMd": "因應未來疫情趨緩，天宇旅行社召開業務會議，依據各國解封情形擬訂可出團旅遊的地區及搭配航空公司的年度計畫，上述會議內容是團體旅遊作業中的哪一個流程？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "前置",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "參團",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "團控",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "出團",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "團體旅遊作業前置階段（規劃期）包含評估市場、決定目標旅遊地區、洽談航空公司年度機位計畫等，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-35",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 35,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-a"
+   ],
+   "stemMd": "楊同學規劃與家人自行開車，從雲林出發向南到屏東，經南迴公路到臺東、花蓮旅遊，再依原路返回雲林住家如圖(二)所示。下列何者是較適合安排於行程中的主題樂園？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "頑皮世界、麗寶樂園",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "怡園渡假村、大路觀主題樂園",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "香格里拉樂園、小墾丁渡假村",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "義大世界、綠舞莊園日式主題遊樂區",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "路線行經雲林、嘉義、臺南、高雄、屏東、臺東、花蓮。怡園渡假村位於花蓮縣，大路觀主題樂園位於屏東縣，皆在路線上。(A) 麗寶在臺中、(C) 香格里拉在苗栗、(D) 綠舞在宜蘭，皆不在行程路線上，故選 (B)。",
+   "images": [
+    {
+     "id": "hosp-prof-1-111-35-fig1",
+     "role": "stem",
+     "optionKey": null,
+     "path": "assets/images/hosp-prof-1/111/hosp-prof-1-111-35-fig1.webp",
+     "sha256": "1679c3a71172061d9ab7dba81ad5bda13df93ead941a0bbaeaf75fc13bd5ddf4",
+     "width": 746,
+     "height": 1269,
+     "caption": "圖(二)",
+     "required": true
+    }
+   ],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-36",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 36,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-e"
+   ],
+   "stemMd": "小可為餐廳廚房助廚，其工作職務需進行餐具消毒殺菌作業，依據食品良好衛生規範準則之內容，下列消毒方式何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "使用 60℃ 的熱水殺菌法，加熱 2 分鐘",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "使用 110℃ 的乾熱殺菌法，加熱 3 分鐘",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "使用 100℃ 的煮沸殺菌法，加熱 3 分鐘",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "使用 100 ppm 的氯液殺菌法，浸泡 2 分鐘",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "依《食品良好衛生規範準則》餐具消毒標準：煮沸殺菌法為 100℃ 煮沸 1 分鐘以上（毛巾 5 分鐘以上），故 (C) 3 分鐘符合規定。(A) 熱水殺菌法須 80℃ 以上 2 分鐘；(B) 乾熱殺菌法須 110℃ 以上 30 分鐘；(D) 氯液殺菌法須餘氯量 200 ppm 以上浸泡 2 分鐘。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-37",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 37,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-c"
+   ],
+   "stemMd": "小美想與年邁的雙親至花蓮度假，希望能選擇有獨立宅院的空間及一泊五食的住宿方案，該住宿設施除會提供私人廚師為房客烹調料理外，也擁有私人露天湯池讓雙親就近享受泡湯，綜合以上需求，下列哪一種旅館類型最適合小美與雙親？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "commercial",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "condominium",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "residential",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "villa",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "villa（別墅式旅館／獨棟度假屋）具備獨立庭院空間、高度隱私與專屬露天設施（如私人泳池或湯池），常提供客製餐飲與管家服務，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-38",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 38,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-1"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-a"
+   ],
+   "stemMd": "元宇宙科技公司於今日中午召開業務會報，承辦人員使用 foodpanda 外送服務訂購午餐餐盒，會議所需的餐盒是屬於下列哪一種餐飲業的構成要素？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "explicit services",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "facilitating goods",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "implicit services",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "supporting facilities",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "餐飲業服務套裝四要素中，facilitating goods（輔助性商品／有形產品）指顧客實際消費的食物與飲料（如餐盒）。supporting facilities 為硬體設施，explicit services 為外顯服務，implicit services 為內隱感受，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-39",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 39,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:travel-agency",
+   "topicTags": [
+    "hosp-prof-1:travel-agency:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-E-c"
+   ],
+   "stemMd": "在 2022 年 6 月初，小金預計自行從臺灣出發至美國紐約參加國際餐旅產業投資會議，委託旅行社訂購機票及安排招商會議行程。此趟旅遊行程的類型是屬於下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "business tour",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "cruise tour",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "familiarization tour",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "group inclusive tour",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "以參加國際會議、洽公投資為目的之行程屬於商務旅遊（business tour），故選 (A)。cruise tour 為郵輪旅遊，familiarization tour 為踩線團（FAM tour），group inclusive tour 為團體全包旅遊。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-40",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 40,
+   "groupId": null,
+   "groupOrder": null,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-b"
+   ],
+   "stemMd": "關於會議展覽業的說明，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "第一屆萬國(工業)博覽會為現今世界博覽會前身，在英國倫敦舉辦",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "臺灣會議展覽業可區分為：一般會議、特殊旅遊、大型會議及展覽",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "展覽稱為 convention，可分為以企業為主或一般消費大眾為主的展覽",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "依據中華民國行業標準分類，會議展覽業是屬於 X 大類之支援服務類",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "1851 年英國倫敦水晶宮舉辦的第一屆萬國工業博覽會即為現代世界博覽會前身，故 (A) 正確。(B) 「特殊旅遊」應為「獎勵旅遊」；(C) 展覽應為 exhibition，convention 指大型會議；(D) 會展業屬 N 大類支援服務業。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-41-s1",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 41,
+   "groupId": "hosp-prof-1-111-g41",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:hospitality-marketing",
+   "topicTags": [
+    "hosp-prof-1:hospitality-marketing:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-G-b"
+   ],
+   "stemMd": "若房客自備盥洗用品，旅館業者即贈送雙人下午茶，是屬於下列哪一種行銷方式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "market orientation",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "production orientation",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "selling orientation",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "social marketing orientation",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "為減少一次性備品浪費以兼顧環境保護與社會永續，鼓勵房客自備盥洗用品並給予回饋，符合「社會行銷導向」（social marketing orientation），故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-42-s2",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 42,
+   "groupId": "hosp-prof-1-111-g41",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:hospitality-marketing",
+   "topicTags": [
+    "hosp-prof-1:hospitality-marketing:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-G-c"
+   ],
+   "stemMd": "該旅館推出一本 10 張送 2 張的下午茶餐券，是屬於下列哪一種促銷方式？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "bundle selling",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "cross selling",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "down selling",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "up selling",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "bundle selling（綑綁銷售／組合銷售）指將多件商品或服務包裝成整組販售（如一本 10 張送 2 張餐券整組購買），故選 (A)。cross selling 為交叉銷售（加購其他品項），up selling 為向上銷售，down selling 為向下銷售。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-43-s3",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 43,
+   "groupId": "hosp-prof-1-111-g41",
+   "groupOrder": 3,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:hospitality-marketing",
+   "topicTags": [
+    "hosp-prof-1:hospitality-marketing:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-G-c"
+   ],
+   "stemMd": "該旅館時尚餐廳標榜為米其林星級餐廳，套餐一客 $8,800 起，是屬於下列哪一種訂價策略？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "discriminatory pricing",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "penetration pricing",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "prestige pricing",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "skimming pricing",
+     "images": []
+    }
+   ],
+   "answer": "C",
+   "explanationMd": "prestige pricing（聲望訂價）係藉由較高價格凸顯品牌地位、頂級品質與尊貴形象（如米其林星級餐廳高價套餐），故選 (C)。discriminatory pricing 為差別訂價，penetration pricing 為滲透訂價，skimming pricing 為吸脂訂價。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-44-s1",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 44,
+   "groupId": "hosp-prof-1-111-g44",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-d"
+   ],
+   "stemMd": "此趟去程登機證上顯示目的地的機場代碼為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "MIA",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "MZG",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "PEN",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "PER",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "澎湖機場（原馬公機場）之 IATA 三碼機場代碼為 MZG。(A) MIA 為邁阿密，(C) PEN 為檳城，(D) PER 為伯斯，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-45-s2",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 45,
+   "groupId": "hosp-prof-1-111-g44",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-d"
+   ],
+   "stemMd": "此趟旅程只能選擇搭乘下列哪一家航空公司？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "AE",
+     "images": [
+      {
+       "id": "hosp-prof-1-111-45-opt-a",
+       "role": "option",
+       "optionKey": "A",
+       "path": "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-a.webp",
+       "sha256": "1ce1ddb781508ef235870fa78ea194a76f42c9cd0763d0f4ed64323796640484",
+       "width": 425,
+       "height": 390,
+       "caption": "AE",
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "textMd": "SQ",
+     "images": [
+      {
+       "id": "hosp-prof-1-111-45-opt-b",
+       "role": "option",
+       "optionKey": "B",
+       "path": "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-b.webp",
+       "sha256": "75c63ad513b25a44639c3f831361643f896c2922fe7ef836953506852f86a39d",
+       "width": 329,
+       "height": 390,
+       "caption": "SQ",
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "textMd": "VN",
+     "images": [
+      {
+       "id": "hosp-prof-1-111-45-opt-c",
+       "role": "option",
+       "optionKey": "C",
+       "path": "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-c.webp",
+       "sha256": "58794d718c07a85382f7f0ff3f74c08ac98250854893bbf48bcec2a19a47c158",
+       "width": 464,
+       "height": 308,
+       "caption": "VN",
+       "required": true
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "textMd": "CX",
+     "images": [
+      {
+       "id": "hosp-prof-1-111-45-opt-d",
+       "role": "option",
+       "optionKey": "D",
+       "path": "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-d.webp",
+       "sha256": "f62e6a882b061aa7646198a5abf776b3c0a9f0506811119560082901c38c1a5f",
+       "width": 312,
+       "height": 308,
+       "caption": "CX",
+       "required": true
+      }
+     ]
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "高雄至澎湖屬臺灣國內航線，選項中僅 (A) AE（華信航空，Mandarin Airlines）經營此國內航線。(B) SQ 為新加坡航空，(C) VN 為越南航空，(D) CX 為國泰航空，故選 (A)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-46-s3",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 46,
+   "groupId": "hosp-prof-1-111-g44",
+   "groupOrder": 3,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:related-industries",
+   "topicTags": [
+    "hosp-prof-1:related-industries:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-F-d"
+   ],
+   "stemMd": "此趟旅遊的成員中，有五位成年人，未成年小孩有 1 位 11 個月、1 位 18 個月、2 位滿 2 歲、1 位 6 歲及 1 位 13 歲，此趟旅遊中，購買兒童票最經濟的選項為下列何者？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "2 張兒童票",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "3 張兒童票",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "4 張兒童票",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "5 張兒童票",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "國內航線機票規定：未滿 2 歲不占座位之嬰兒免費（11 個月、18 個月共 2 位，各由成人懷抱）；滿 2 歲未滿 12 歲購買兒童票（2 位滿 2 歲＋1 位 6 歲＝3 位）；滿 12 歲（13 歲）須購買全票。故最經濟方式為購買 3 張兒童票，選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-47-s1",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 47,
+   "groupId": "hosp-prof-1-111-g47",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-2"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-b"
+   ],
+   "stemMd": "關於此餐廳料理所屬國家的餐飲發展敘述，下列何者**錯誤**？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "西元 16 世紀，全世界第一家咖啡屋在此國家出現",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "西元 18 世紀末以後，此國家料理逐漸平民化，非貴族或皇室專屬",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "此國家有一道能使人恢復元氣的湯品，後來湯品名稱演變為 Restaurant",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "安東尼・卡雷姆（Marie Antoine Carême）為此國家名廚，為古典烹飪創始者",
+     "images": []
+    }
+   ],
+   "answer": "A",
+   "explanationMd": "題幹料理（紅酒燉牛肉、烤田螺、馬賽海鮮湯、舒芙蕾）皆源自法國。全世界第一家咖啡屋出現於 16 世紀的鄂圖曼土耳其（伊斯坦堡），而非法國，故 (A) 錯誤。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-48-s2",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 48,
+   "groupId": "hosp-prof-1-111-g47",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:food-and-beverage",
+   "topicTags": [
+    "hosp-prof-1:food-and-beverage:kp-3"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-C-c"
+   ],
+   "stemMd": "關於以此餐廳料理所屬國家為名的服務方式，下列何者正確？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "由服務人員持銀盤向客人呈現菜餚，再為顧客進行分菜",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "由服務人員持銀盤向客人呈現菜餚，再由顧客自行挾取",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "服務人員將顧客所點菜餚端上餐桌，再由顧客自行挾取",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "菜餚先行在廚房進行盛盤後，再由服務人員端盤上餐桌",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "法式服務（French service）由服務人員持銀盤自客人左側呈現菜餚，再由顧客自行使用服務叉匙挾取（或依現代簡化說法於餐車桌邊展示後分派）；(A) 為俄式服務，(C) 為英式服務，(D) 為美式服務。故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-49-s1",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 49,
+   "groupId": "hosp-prof-1-111-g49",
+   "groupOrder": 1,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-5"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-e"
+   ],
+   "stemMd": "關於該旅館 2020 年 2 月與 2021 年 2 月的房租總收入與住房銷售房間數如表(一)，整體平均房價的變化，下列何者正確？\n\n表(一)\n\n| 時間 | 該月房租總收入(元) | 該月平均每日銷售房間數(間) |\n|---|---|---|\n| 2020 年 2 月 | $31,320,000 | 300(間) |\n| 2021 年 2 月 | $15,680,000 | 200(間) |",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "減少 $660",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "減少 $800",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "減少 $900",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "減少 $1,280",
+     "images": []
+    }
+   ],
+   "answer": "B",
+   "explanationMd": "2020 年為閏年，2 月有 29 天，銷售總間夜數 = 300 × 29 = 8,700 間夜，平均房價（ADR）= $31,320,000 ÷ 8,700 = $3,600。2021 年為平年，2 月有 28 天，銷售總間夜數 = 200 × 28 = 5,600 間夜，ADR = $15,680,000 ÷ 5,600 = $2,800。變化為 $2,800 - $3,600 = 減少 $800，故選 (B)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  },
+  {
+   "id": "hosp-prof-1-111-50-s2",
+   "subject": "hosp-prof-1",
+   "year": 111,
+   "questionNumber": 50,
+   "groupId": "hosp-prof-1-111-g49",
+   "groupOrder": 2,
+   "type": "single_choice",
+   "chapterId": "hosp-prof-1:lodging",
+   "topicTags": [
+    "hosp-prof-1:lodging:kp-4"
+   ],
+   "tcteLearningCodes": [
+    "餐旅-專-觀光-D-d"
+   ],
+   "stemMd": "該旅館總經理欲商討疫情期間如何提高住房率，下列何者**不是**必要的參與人員？",
+   "options": [
+    {
+     "key": "A",
+     "textMd": "客務部主管",
+     "images": []
+    },
+    {
+     "key": "B",
+     "textMd": "訂房組主管",
+     "images": []
+    },
+    {
+     "key": "C",
+     "textMd": "行銷業務主管",
+     "images": []
+    },
+    {
+     "key": "D",
+     "textMd": "服務中心主管",
+     "images": []
+    }
+   ],
+   "answer": "D",
+   "explanationMd": "提高住房率涉及房價政策、通路行銷、客源開拓與訂房控管，須由客務部主管、訂房組主管與行銷業務主管共同討論；服務中心主管負責行李接待、代叫車、問訊與禮賓等現場服務，非提高住房率會議之必要核心決策人員，故選 (D)。",
+   "images": [],
+   "isDeprecated": false,
+   "revision": 1,
+   "errataNote": null
+  }
+ ]
+}
