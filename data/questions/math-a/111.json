@@ -1,0 +1,1265 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-a",
+  "year": 111,
+  "tctePaperCode": "111-4y-00-ma",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-a-111-1",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-3",
+        "math-a:coordinates-and-functions:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-3",
+        "math-a-1-2"
+      ],
+      "stemMd": "若 \\(x\\) 為整數，則滿足 \\(|x-1|<4\\) 的整數解共有幾個？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 絕對值不等式 \\(|x-a|<r \\iff a-r<x<a+r\\)。\n\n1. 由 \\(|x-1|<4\\) 得 \\(-4<x-1<4\\)，即 \\(-3<x<5\\)。\n2. 整數解為 \\(-2, -1, 0, 1, 2, 3, 4\\)，共 \\(7\\) 個。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-2",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-4"
+      ],
+      "stemMd": "下列哪一個陰影區域為聯立不等式 \\(\\begin{cases} x+y\\le 2 \\\\ 3x+y\\ge 3 \\end{cases}\\) 之圖解？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-111-2-opt-a",
+              "role": "option",
+              "optionKey": "A",
+              "path": "assets/images/math-a/111/math-a-111-2-opt-a.webp",
+              "sha256": "b248a0976a2f2bc4cdfab1a3c41d28e396fbd8e7245e6059f43b92e821324056",
+              "width": 400,
+              "height": 466,
+              "caption": "選項(A)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-111-2-opt-b",
+              "role": "option",
+              "optionKey": "B",
+              "path": "assets/images/math-a/111/math-a-111-2-opt-b.webp",
+              "sha256": "563fd6de0db590e32d000dcaa323e21c74d09ea194ee3661e1adfef1b06fc112",
+              "width": 433,
+              "height": 449,
+              "caption": "選項(B)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-111-2-opt-c",
+              "role": "option",
+              "optionKey": "C",
+              "path": "assets/images/math-a/111/math-a-111-2-opt-c.webp",
+              "sha256": "a5a2fa64d4b7758c17c35c8dedcdaffc5cb87b97f066c27a2da71988e6c3593a",
+              "width": 379,
+              "height": 474,
+              "caption": "選項(C)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-a-111-2-opt-d",
+              "role": "option",
+              "optionKey": "D",
+              "path": "assets/images/math-a/111/math-a-111-2-opt-d.webp",
+              "sha256": "a3d428a95412e876b30594324055b433e0935113c33d849b5033b4d3ddf8854d",
+              "width": 399,
+              "height": 487,
+              "caption": "選項(D)圖形",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 以邊界直線與測試點判定聯立不等式之半平面交集。\n\n1. 邊界線 \\(L_1: x+y=2\\) 通過 \\((2,0)\\) 與 \\((0,2)\\)；\\(x+y\\le 2\\) 表示 \\(L_1\\) 左下方。\n2. 邊界線 \\(L_2: 3x+y=3\\) 通過 \\((1,0)\\) 與 \\((0,3)\\)；\\(3x+y\\ge 3\\) 表示 \\(L_2\\) 右上方。\n3. 代入點 \\((1,0)\\)：\\(1+0\\le 2\\) 且 \\(3(1)+0\\ge 3\\) 皆成立；代入 \\((0,1)\\)：\\(3(0)+1=1<3\\) 不成立。\n4. 交集為兩線交點 \\(\\left(\\dfrac{1}{2},\\dfrac{3}{2}\\right)\\) 右下方、包含 \\((1,0)\\) 的陰影區域，對應圖 (D)。\n5. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-3",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-1"
+      ],
+      "stemMd": "設 \\(a=\\dfrac{1}{2}\\)，求 \\(a^2+2+a^{-2}\\) 之值？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{9}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{17}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{25}{4}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 負指數定義 \\(a^{-n}=\\dfrac{1}{a^n}\\)。\n\n1. 代入 \\(a=\\dfrac{1}{2}\\)：\\(a^2=\\dfrac{1}{4}\\)，\\(a^{-2}=\\left(\\dfrac{1}{2}\\right)^{-2}=4\\)。\n2. 原式 \\(=\\dfrac{1}{4}+2+4=\\dfrac{1}{4}+6=\\dfrac{25}{4}\\)。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-4",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-2",
+        "math-a:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-2",
+        "math-a-8-3"
+      ],
+      "stemMd": "已知 \\(a=\\log 5\\)，\\(b=\\log 2\\)，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a\\times b=\\log 5+\\log 2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a\\div b=\\dfrac{5}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(a+b=1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(a-b=\\dfrac{\\log 5}{\\log 2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 常用對數運算性質 \\(\\log M+\\log N=\\log(MN)\\)、\\(\\log 10=1\\)。\n\n1. \\(a+b=\\log 5+\\log 2=\\log(5\\times 2)=\\log 10=1\\)，(C) 正確。\n2. 檢查其餘選項：\\(\\log 5+\\log 2\\) 應為 \\(a+b\\) 而非 \\(a\\times b\\)；\\(\\log 5-\\log 2=\\log\\dfrac{5}{2}\\) 而非 \\(\\dfrac{\\log 5}{\\log 2}\\)；\\(a\\div b=\\dfrac{\\log 5}{\\log 2}\\ne\\dfrac{5}{2}\\)。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-5",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-3"
+      ],
+      "stemMd": "求 \\(\\left(\\dfrac{7}{8}\\right)^3-3\\times\\left(\\dfrac{7}{8}\\right)^2\\times\\dfrac{3}{8}+3\\times\\dfrac{7}{8}\\times\\left(\\dfrac{3}{8}\\right)^2-\\left(\\dfrac{3}{8}\\right)^3=？\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{8}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{5}{8}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 乘法公式 \\((x-y)^3=x^3-3x^2y+3xy^2-y^3\\)。\n\n1. 令 \\(x=\\dfrac{7}{8}\\)、\\(y=\\dfrac{3}{8}\\)，原式 \\(=\\left(\\dfrac{7}{8}-\\dfrac{3}{8}\\right)^3\\)。\n2. 化簡得 \\(\\left(\\dfrac{4}{8}\\right)^3=\\left(\\dfrac{1}{2}\\right)^3=\\dfrac{1}{8}\\)。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-6",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-1"
+      ],
+      "stemMd": "某醫生給他的病人開了數週的藥錠，每錠皆可切半。已知第一週病人每天服藥 \\(2\\) 錠，該週共服藥 \\(14\\) 錠，而醫生的處方為每週須比前一週減少 \\(3.5\\) 錠，最後一週每天僅需服藥半錠即可。試問該醫師總共開幾週的藥給病人？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 等差數列一般項 \\(a_n=a_1+(n-1)d\\)。\n\n1. 首項 \\(a_1=14\\)（錠／週），公差 \\(d=-3.5\\)（錠／週）。\n2. 最後一週每天 \\(0.5\\) 錠，故一週共 \\(a_n=0.5\\times 7=3.5\\) 錠。\n3. 由 \\(3.5=14+(n-1)(-3.5)\\) 得 \\(-10.5=-3.5(n-1)\\)，故 \\(n-1=3\\Rightarrow n=4\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-7",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-4"
+      ],
+      "stemMd": "若直線 \\(L:3x+4y+5=0\\) 將直角坐標平面分割成兩個半平面，則點 \\((1,1)\\) 與下列哪一點落在同一側半平面？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((-1,-1)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((1,-3)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((-1,-2)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((-2,1)\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 兩點在直線 \\(ax+by+c=0\\) 同側，代入左側之值同號。\n\n1. 令 \\(f(x,y)=3x+4y+5\\)，代入 \\((1,1)\\) 得 \\(f(1,1)=3+4+5=12>0\\)。\n2. 逐一代入選項：\n   - (A) \\(f(-1,-1)=-3-4+5=-2<0\\)\n   - (B) \\(f(1,-3)=3-12+5=-4<0\\)\n   - (C) \\(f(-1,-2)=-3-8+5=-6<0\\)\n   - (D) \\(f(-2,1)=-6+4+5=3>0\\)\n3. 僅 \\((-2,1)\\) 與 \\((1,1)\\) 同號（皆大於 \\(0\\)），落在同一側。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-8",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-6"
+      ],
+      "stemMd": "老師在段考後宣布班上同學成績的最高分與最低分，欲利用此資訊探討成績的分散程度。試問應該用哪一種統計量？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "全距",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "四分位距",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "標準差",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "變異數",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 全距（Range）\\(=\\) 最大值 \\(-\\) 最小值，只需最高分與最低分即可計算。\n\n1. 四分位距需 \\(Q_1, Q_3\\)，標準差與變異數需所有資料與平均數，皆無法僅由最高分與最低分求得。\n2. 僅有全距可直接由「最高分 \\(-\\) 最低分」衡量資料的分散程度（111 年官方試題疑義確認說明亦維持答案 (A)）。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-9",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-4",
+        "math-a:coordinates-and-functions:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-4",
+        "math-a-1-6"
+      ],
+      "stemMd": "已知二次函數 \\(f(x)=x^2+6x-3\\)。若 \\(f(x)\\) 圖形的頂點坐標為 \\((m,n)\\)，則 \\(2m-n\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 配方法求二次函數頂點。\n\n1. \\(f(x)=x^2+6x-3=(x^2+6x+9)-9-3=(x+3)^2-12\\)。\n2. 頂點坐標為 \\((m,n)=(-3,-12)\\)。\n3. \\(2m-n=2(-3)-(-12)=-6+12=6\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-10",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-5"
+      ],
+      "stemMd": "已知某日天氣中午 12 點與夜間 12 點的攝氏溫差 \\(9\\) 度。試求此二時間點的溫差大約為華氏幾度？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "16",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "47",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "48",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 參考公式：華氏 \\(y\\) 與攝氏 \\(x\\) 滿足線型函數 \\(y=\\dfrac{9}{5}x+32\\)，斜率決定溫差比例。\n\n1. 溫差 \\(\\Delta y=\\dfrac{9}{5}\\Delta x=\\dfrac{9}{5}\\times 9=\\dfrac{81}{5}=16.2\\)（度）。\n2. 最接近的選項為 \\(16\\) 度。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-11",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-2",
+        "math-a:trig:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-2",
+        "math-a-4-3"
+      ],
+      "stemMd": "如圖（一）所示，賈警探想在 \\(C\\) 點架設攝影機觀測 \\(T\\) 點的活動，但無法將鏡頭直接面向 \\(T\\) 點，所幸 \\(A\\) 點位於類似鏡面一般的光亮大型帷幕，因此可將鏡頭面向 \\(A\\) 點利用其反射來記錄 \\(T\\) 點處之活動。已知 \\(T\\) 點距離街角 \\(S\\) 點約 \\(120\\) 公尺，\\(A\\) 點距離 \\(S\\) 點約 \\(250\\) 公尺，以及 \\(A\\) 點距離另一街角 \\(B\\) 點約 \\(450\\) 公尺，且 \\(\\angle TSA=\\angle CBA=90^\\circ\\)。若 \\(C\\) 點應滿足 \\(\\angle CAB=\\angle TAS\\)，則攝影機應架設在距離 \\(B\\) 點約多少公尺之處？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "216",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "240",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "288",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "320",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 相似直角三角形之對應邊成比例（或 \\(\\tan\\angle TAS=\\tan\\angle CAB\\)）。\n\n1. 因為 \\(\\angle TSA=\\angle CBA=90^\\circ\\) 且 \\(\\angle TAS=\\angle CAB\\)，故 \\(\\triangle TSA\\sim\\triangle CBA\\)。\n2. 由對應邊比例得 \\(\\dfrac{\\overline{TS}}{\\overline{SA}}=\\dfrac{\\overline{CB}}{\\overline{BA}}\\Rightarrow \\dfrac{120}{250}=\\dfrac{\\overline{CB}}{450}\\)。\n3. 解得 \\(\\overline{CB}=\\dfrac{120\\times 450}{250}=120\\times\\dfrac{9}{5}=216\\)（公尺）。\n4. 故選 (A)。",
+      "images": [
+        {
+          "id": "math-a-111-11-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/111/math-a-111-11-fig1.webp",
+          "sha256": "f7819bb63acc41a141ae28e0b789a1954bcab60e8fb7cfd918e9b90285b1981b",
+          "width": 899,
+          "height": 408,
+          "caption": "圖（一）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-12",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-2"
+      ],
+      "stemMd": "已知 \\(f(x)\\) 除以 \\((x-2)(x-3)\\) 的商式為 \\((2x-3)(x-1)\\)，餘式為 \\(2x+3\\)。若 \\(f(x)\\) 除以 \\((x-1)(x-3)\\) 的餘式為 \\(ax+b\\)，則 \\(a-b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 餘式定理：設 \\(f(x)=(x-1)(x-3)Q(x)+(ax+b)\\)，代入 \\(x=1\\) 與 \\(x=3\\) 求解。\n\n1. 由題意 \\(f(x)=(x-2)(x-3)(2x-3)(x-1)+(2x+3)\\)。\n2. 代入 \\(x=1\\)：\\(f(1)=0+2(1)+3=5\\Rightarrow a+b=5\\)。\n3. 代入 \\(x=3\\)：\\(f(3)=0+2(3)+3=9\\Rightarrow 3a+b=9\\)。\n4. 兩式相減得 \\(2a=4\\Rightarrow a=2\\)，代回得 \\(b=3\\)。\n5. 因此 \\(a-b=2-3=-1\\)，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-13",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-5",
+        "math-a:trig:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-5",
+        "math-a-4-3"
+      ],
+      "stemMd": "已知 \\(y=f(x)=\\dfrac{1296-216\\sqrt{3}\\pi-18\\pi^2+\\sqrt{3}\\pi^3}{2592}+\\dfrac{(72\\sqrt{3}+12\\pi-\\sqrt{3}\\pi^2)x}{144}-\\dfrac{(6-\\sqrt{3}\\pi)x^2}{24}-\\dfrac{\\sqrt{3}x^3}{12}\\) 與 \\(y=\\sin x\\) 在 \\(-0.4<x<1.3\\) 之間很接近（亦即 \\(|f(x)-\\sin x|<0.03\\)），如圖（二）所示。試求 \\(f\\left(\\dfrac{\\pi}{6}\\right)\\) 最接近下列何值？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{\\sqrt{2}}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 函數圖形逼近與特別角三角函數值 \\(\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}\\)。\n\n1. 因為 \\(\\dfrac{\\pi}{6}\\approx 0.524\\) 落在區間 \\(-0.4<x<1.3\\) 內，且在此區間 \\(|f(x)-\\sin x|<0.03\\)。\n2. 故 \\(f\\left(\\dfrac{\\pi}{6}\\right)\\approx \\sin\\dfrac{\\pi}{6}=\\sin 30^\\circ=\\dfrac{1}{2}\\)（此多項式實為 \\(\\sin x\\) 在 \\(x=\\dfrac{\\pi}{6}\\) 處的三次泰勒多項式，代入恰為 \\(\\dfrac{1}{2}\\)）。\n3. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-a-111-13-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/111/math-a-111-13-fig1.webp",
+          "sha256": "d82f7fa9578b97cbcf950eb951de2d5745fa2a39fd22db6a647af103c569152e",
+          "width": 866,
+          "height": 483,
+          "caption": "圖（二）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-14",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-2"
+      ],
+      "stemMd": "衛福部因桃機群聚事件，建議已施打 \\(2\\) 劑新冠疫苗且間隔滿 \\(12\\) 週以上的 \\(18\\) 歲民眾可施打追加劑。衛福部建議方案為：前兩劑施打 AZ 者，追加劑可選莫德納、BNT 或高端；前兩劑施打莫德納、BNT 或高端者，追加劑可選莫德納、BNT、高端或 AZ。現有甲、乙、丙、丁四人要施打追加劑，若甲已施打兩劑莫德納、乙已施打兩劑 BNT、丙已施打兩劑高端及丁已施打兩劑 AZ，則依衛福部之建議，此四人施打追加劑的方法數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "81",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "192",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "256",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 乘法原理（分步計數，可重複選擇）。\n\n1. 甲（兩劑莫德納）、乙（兩劑 BNT）、丙（兩劑高端）每人皆有 \\(4\\) 種選擇（莫德納、BNT、高端、AZ）。\n2. 丁（兩劑 AZ）有 \\(3\\) 種選擇（莫德納、BNT、高端）。\n3. 總方法數為 \\(4\\times 4\\times 4\\times 3=192\\) 種。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-15",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-4"
+      ],
+      "stemMd": "某校欲進行齲齒調查，先將全校班級編號，進而製作籤筒，讓每個班級被抽中的機會均等；之後抽出 \\(5\\) 個班級，再對這 \\(5\\) 個班級的同學進行普查。試問此抽樣方式屬於下列哪一種抽取樣本的方法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "簡單隨機抽樣",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "系統抽樣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "分層隨機抽樣",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "部落抽樣",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 抽樣方法辨識。\n\n1. 先將母體分為若干群體（班級），再隨機抽出部分群體，並對被抽中之群體進行普查，此為「部落抽樣」（Cluster Sampling）。\n2. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-16",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-3"
+      ],
+      "stemMd": "桌上有四杯不同濃度的咖啡與四塊不同口味的酥餅。若不考慮選取的順序時，則咖啡與酥餅各選出兩個的結果有多少種？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "16",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "36",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "256",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 組合公式 \\(C^n_k=\\dfrac{n!}{k!(n-k)!}\\) 與乘法原理。\n\n1. 四杯咖啡選兩杯：\\(C^4_2=6\\) 種。\n2. 四塊酥餅選兩塊：\\(C^4_2=6\\) 種。\n3. 總結果數為 \\(6\\times 6=36\\) 種。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-17",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-3"
+      ],
+      "stemMd": "投擲一枚公正的骰子，每一面朝上的機率皆為 \\(\\dfrac{1}{6}\\)，且出現面朝上點數的數學期望值為 \\(3.5\\)。若小茜可獲得投擲此骰子出現面點數乘以 \\(80\\) 再加 \\(5\\) 的金額（元），則小茜獲得金額的期望值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "280",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "283.5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "285",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "288.5",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 期望值線性性質 \\(E(aX+b)=aE(X)+b\\)。\n\n1. 已知點數期望值 \\(E(X)=3.5\\)。\n2. 金額期望值 \\(E(80X+5)=80\\times 3.5+5=280+5=285\\)（元）。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-18",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-1",
+        "math-a:sequences-and-series:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-1",
+        "math-a-6-1"
+      ],
+      "stemMd": "已知大圓、中圓、小圓的面積成等差數列，大圓半徑為 \\(3\\)、小圓半徑為 \\(1\\)。若中圓圓心為 \\((1,-1)\\)，則中圓的方程式為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((x-1)^2+(y+1)^2=4\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((x-1)^2+(y+1)^2=5\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((x+1)^2+(y-1)^2=4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((x+1)^2+(y-1)^2=5\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 等差中項與圓的標準式 \\((x-h)^2+(y-k)^2=r^2\\)。\n\n1. 大圓面積 \\(9\\pi\\)、小圓面積 \\(\\pi\\)，設中圓半徑為 \\(r\\)，則中圓面積為 \\(\\pi r^2\\)。\n2. 三者面積成等差數列：\\(2\\pi r^2=9\\pi+\\pi=10\\pi\\Rightarrow r^2=5\\)。\n3. 圓心為 \\((1,-1)\\)，故中圓方程式為 \\((x-1)^2+(y+1)^2=5\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-19",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-2"
+      ],
+      "stemMd": "如圖（三）所示，剪紙活動中將原有的一正方形色紙，第 \\(1\\) 次將各邊折成三等分，展開後形成 \\(9\\) 個邊長為原來邊長三分之一的小正方形，並將中間的正方形裁剪掉；第 \\(2\\) 次將前次裁剪後色紙所剩下的 \\(8\\) 個小正方形，各自裁剪掉各邊三等分連線圍成的中間正方形；第 \\(3\\) 次將前次裁剪後色紙所剩下的 \\(64\\) 個更小的正方形，各自裁剪掉各邊三等分連線圍成的中間正方形…，試問依據上述步驟進行 \\(6\\) 次裁剪後，所剩色紙面積為原有正方形色紙面積的幾倍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{2}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\left(\\dfrac{2}{3}\\right)^{18}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\left(\\dfrac{8}{9}\\right)^6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\left(\\dfrac{4}{9}\\right)^6\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 等比數列比例模型。\n\n1. 每次裁剪會去除每個現存正方形面積的 \\(\\dfrac{1}{9}\\)，保留原面積的 \\(\\dfrac{8}{9}\\)。\n2. 進行 \\(6\\) 次裁剪後，剩餘面積比例為公比 \\(\\dfrac{8}{9}\\) 的 \\(6\\) 次方，即 \\(\\left(\\dfrac{8}{9}\\right)^6\\)。\n3. 故選 (C)。",
+      "images": [
+        {
+          "id": "math-a-111-19-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/111/math-a-111-19-fig1.webp",
+          "sha256": "7ac46107029c814c9ff73a62dd0e45618fe63d3a6db6127832f9620fda7592c3",
+          "width": 1374,
+          "height": 404,
+          "caption": "圖（三）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-20",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-3",
+        "math-a:lines:kp-1",
+        "math-a:lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-3",
+        "math-a-2-1",
+        "math-a-2-2"
+      ],
+      "stemMd": "已知 \\(\\triangle ABC\\) 的三個頂點坐標分別為 \\(A(8,7)\\)、\\(B(2,1)\\)、\\(C(12,3)\\)。若 \\(D\\) 為 \\(\\overline{AB}\\) 上一點且 \\(\\overline{AD}:\\overline{DB}=1:2\\)，如圖（四）所示，則下列何者為通過點 \\(D\\) 且與 \\(\\overline{AC}\\) 平行的直線方程式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x-y+1=0\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x-y-1=0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x+y+11=0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x+y-11=0\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 內分點公式與平行線斜率相等。\n\n1. 由內分點公式，\\(D=\\dfrac{2A+1B}{1+2}=\\left(\\dfrac{2(8)+2}{3},\\dfrac{2(7)+1}{3}\\right)=(6,5)\\)。\n2. 直線 \\(AC\\) 的斜率 \\(m=\\dfrac{3-7}{12-8}=\\dfrac{-4}{4}=-1\\)。\n3. 過 \\(D(6,5)\\) 且斜率為 \\(-1\\) 的直線為 \\(y-5=-1(x-6)\\)，整理得 \\(x+y-11=0\\)。\n4. 故選 (D)。",
+      "images": [
+        {
+          "id": "math-a-111-20-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/111/math-a-111-20-fig1.webp",
+          "sha256": "529aab93dfd507f39c65ce2f6c67728e44979b868d65daf774e5f3e4818ad77d",
+          "width": 841,
+          "height": 524,
+          "caption": "圖（四）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-21",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-3"
+      ],
+      "stemMd": "松埔設計公司在四月份能承攬三種不同金額的預算案，其中每案預算金為十萬者最多能處理 \\(4\\) 案，每案預算金為二十萬者最多能處理 \\(3\\) 案，而每案預算金為三十萬者最多能處理 \\(2\\) 案。已知該月共處理 \\(5\\) 個案件，且不同預算案最少有一件。試問有多少種承攬案件的方法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "9",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 限制條件下的正整數解計數。\n\n1. 設十萬、二十萬、三十萬案件數分別為 \\(x, y, z\\)，則 \\(x+y+z=5\\)，且 \\(1\\le x\\le 4\\)、\\(1\\le y\\le 3\\)、\\(1\\le z\\le 2\\)。\n2. 依 \\(z\\) 值分類列舉：\n   - \\(z=1\\) 時，\\(x+y=4\\)：\\((3,1,1)\\)、\\((2,2,1)\\)、\\((1,3,1)\\)，共 \\(3\\) 種。\n   - \\(z=2\\) 時，\\(x+y=3\\)：\\((2,1,2)\\)、\\((1,2,2)\\)，共 \\(2\\) 種。\n3. 合計 \\(3+2=5\\) 種。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-22",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-2"
+      ],
+      "stemMd": "在某偏遠地區僅設有一處基地台，其通訊服務範圍為距離該基地台不超過 \\(9\\) 公里的地方，超出此範圍手機便無訊號。志惠知道該基地台位於其所在位置 \\(A\\) 往東行 \\(12\\) 公里後再往北行 \\(5\\) 公里處，且由該基地台再往北 \\(11\\) 公里處有一秘境 \\(B\\)，如圖（五）所示。若志惠由 \\(A\\) 沿直線小路前行至 \\(B\\)，則沿路上手機接收訊號的情形為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "僅有一段路程會在該基地台的通訊服務範圍，此路段外則非屬通訊服務範圍",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "沿路上僅有一個特定點位於該基地台的通訊服務範圍",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "沿路皆不在該基地台的通訊服務範圍",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "沿路皆在該基地台的通訊服務範圍",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 點到直線距離與圓和直線的關係（比較距離 \\(d\\) 與半徑 \\(r=9\\)）。\n\n1. 建坐標系：設 \\(A(0,0)\\)，則基地台 \\(T(12,5)\\)、\\(B(12,16)\\)。\n2. 計算端點到基地台距離：\n   - \\(\\overline{TA}=\\sqrt{12^2+5^2}=13>9\\)（不在範圍內）\n   - \\(\\overline{TB}=11>9\\)（不在範圍內）\n3. 直線 \\(AB\\) 方程式為 \\(4x-3y=0\\)。基地台 \\(T(12,5)\\) 到直線 \\(AB\\) 的距離 \\(d=\\dfrac{|4(12)-3(5)|}{\\sqrt{4^2+(-3)^2}}=\\dfrac{33}{5}=6.6<9\\)。\n4. 垂足參數 \\(t=\\dfrac{(12,5)\\cdot(12,16)}{12^2+16^2}=\\dfrac{224}{400}=0.56\\in(0,1)\\)，故垂足落在線段 \\(\\overline{AB}\\) 內。\n5. 因此圓與線段 \\(\\overline{AB}\\) 相交於兩點，僅中間一段路程位於通訊服務範圍內。\n6. 故選 (A)。",
+      "images": [
+        {
+          "id": "math-a-111-22-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/111/math-a-111-22-fig1.webp",
+          "sha256": "8b0c10ee2c9126facafe4080b3fd1cd62b75528a24d5b3f4343adcac989af7b0",
+          "width": 712,
+          "height": 827,
+          "caption": "圖（五）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-23",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-2",
+        "math-a:combinatorics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-2",
+        "math-a-9-3"
+      ],
+      "stemMd": "某箱子中放有編號 \\(7\\) 號至 \\(12\\) 號的乒乓球各 \\(1\\) 個，且每球被抽取的機會相等。若自箱中同時取出 \\(3\\) 球，則取出球中最小編號為 \\(9\\) 號的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{3}{20}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{1}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{2}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{4}{5}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 古典機率 \\(P(E)=\\dfrac{n(E)}{n(S)}\\)。\n\n1. 共有 \\(7,8,9,10,11,12\\) 六顆球，任取 \\(3\\) 球的總數 \\(n(S)=C^6_3=20\\)。\n2. 最小編號為 \\(9\\) 號，表示必取 \\(9\\) 號，另外 \\(2\\) 球須從 \\(\\{10,11,12\\}\\) 中選取，方法數 \\(n(E)=C^3_2=3\\)。\n3. 機率 \\(P=\\dfrac{3}{20}\\)，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-24",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-1"
+      ],
+      "stemMd": "已知 \\(x^2+x-1=0\\) 的兩根分別為 \\(\\alpha\\)、\\(\\beta\\)。試問下列哪一個方程式的兩根為 \\(\\left(\\dfrac{\\beta}{\\alpha}+1\\right)\\) 與 \\(\\left(\\dfrac{\\alpha}{\\beta}+1\\right)\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x^2-x+1=0\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x^2-x-1=0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x^2+x+1=0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x^2+x-1=0\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 根與係數關係（韋達定理）：若 \\(ax^2+bx+c=0\\) 之兩根為 \\(\\alpha,\\beta\\)，則 \\(\\alpha+\\beta=-\\dfrac{b}{a}\\)、\\(\\alpha\\beta=\\dfrac{c}{a}\\)。\n\n1. 由題意 \\(\\alpha+\\beta=-1\\)、\\(\\alpha\\beta=-1\\)。\n2. 化簡兩新根：\n   - \\(\\dfrac{\\beta}{\\alpha}+1=\\dfrac{\\beta+\\alpha}{\\alpha}=\\dfrac{-1}{\\alpha}=\\beta\\)（因為 \\(\\alpha\\beta=-1\\)）\n   - \\(\\dfrac{\\alpha}{\\beta}+1=\\dfrac{\\alpha+\\beta}{\\beta}=\\dfrac{-1}{\\beta}=\\alpha\\)\n3. 新方程式兩根仍為 \\(\\alpha,\\beta\\)，故新方程式仍為 \\(x^2+x-1=0\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-111-25",
+      "subject": "math-a",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-5"
+      ],
+      "stemMd": "已知 \\(x\\)、\\(y\\) 滿足不等式 \\(x+y\\le 1\\)，\\(3x+y\\le 3\\)。試求 \\(f(x,y)=2x+y\\) 的最大值？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{5}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 線性規劃目標函數之線性組合求上界（頂點法）。\n\n1. 注意 \\(2x+y=\\dfrac{1}{2}(x+y)+\\dfrac{1}{2}(3x+y)\\)。\n2. 由 \\(x+y\\le 1\\) 與 \\(3x+y\\le 3\\) 得 \\(f(x,y)\\le \\dfrac{1}{2}(1)+\\dfrac{1}{2}(3)=2\\)。\n3. 聯立 \\(x+y=1\\) 與 \\(3x+y=3\\) 解得交點 \\((1,0)\\)，代入得 \\(f(1,0)=2\\)，確可達到最大值 \\(2\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

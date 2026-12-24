@@ -1,0 +1,1179 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-a",
+  "year": 112,
+  "tctePaperCode": "112-4y-00-ma",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-a-112-1",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-1"
+      ],
+      "stemMd": "試問多項式 \\(f(x)=(9x^2+1)(2x-3)+6\\) 除以 \\(9x^2+1\\) 的商式為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2x+3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2x-3\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 多項式除法原理 \\(f(x)=g(x)Q(x)+R(x)\\)，其中 \\(\\deg R < \\deg g\\)。\n\n1. 除式 \\(g(x)=9x^2+1\\) 為二次式，常數 \\(6\\) 次數小於 \\(2\\)，故餘式 \\(R(x)=6\\)。\n2. 因此商式 \\(Q(x)=2x-3\\)。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-2",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-1"
+      ],
+      "stemMd": "國民健康署建議我國成人身體質量指數（BMI）應維持在 \\(18.5\\,(\\text{kg/m}^2)\\) 及 \\(24\\,(\\text{kg/m}^2)\\) 之間，\\(\\text{BMI}=\\text{體重}/\\text{身高平方}\\,(\\text{kg/m}^2)\\)。若某籃球隊隊員身高為 \\(2\\) 公尺（\\(\\text{m}\\)）、體重為 \\(x\\) 公斤（\\(\\text{kg}\\)），則 \\(x\\) 在下列哪一個範圍時，其 BMI 一定落在前述建議範圍內？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(74<x<96\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(80<x<102\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(88<x<110\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(96<x<118\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 一元一次不等式列式與同乘正數不變號。\n\n1. 依題意 \\(18.5<\\dfrac{x}{2^2}<24\\)，即 \\(18.5<\\dfrac{x}{4}<24\\)。\n2. 三邊同乘 \\(4\\) 得 \\(74<x<96\\)。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-3",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-4"
+      ],
+      "stemMd": "下列不等式的圖解何者<u>沒有</u>經過第二象限？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(y\\ge 2x-3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(y\\ge 2x+3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(y\\le 2x-3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(y\\le 2x+3\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 第二象限滿足 \\(x<0\\) 且 \\(y>0\\)。\n\n1. 對 (C) \\(y\\le 2x-3\\)：若 \\(x<0\\)，則 \\(2x-3<-3<0\\)，故必有 \\(y<0\\)，不可能同時滿足 \\(y>0\\)。\n2. 檢驗其餘選項皆可取點落在第二象限：(A) \\((-1,0.5)\\)、(B) \\((-1,2)\\)、(D) \\((-1,0.5)\\) 皆滿足（或 \\((-1,1)\\) 滿足 (B)(D)，(A) 取 \\((-1,1)\\) 亦滿足）。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-4",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-1"
+      ],
+      "stemMd": "曉鈴要去參加某部落的聚會，她有黃、綠、紅三頂小花帽，也有長袖與短袖兩件衣服，以及單片和雙片兩件圍裙。若曉鈴穿戴一頂小花帽、一件衣服及一件圍裙時，則曉鈴有幾種不同的搭配方式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "24",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "36",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "48",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 乘法原理。\n\n1. 小花帽 \\(3\\) 種、衣服 \\(2\\) 種、圍裙 \\(2\\) 種。\n2. 不同搭配方式共有 \\(3\\times 2\\times 2=12\\) 種。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-5",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:lines",
+      "topicTags": [
+        "math-a:lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-2-2"
+      ],
+      "stemMd": "若直線 \\(L:\\dfrac{x}{\\sqrt{2}}+\\dfrac{y}{\\sqrt{2}}=1\\)，則點 \\((-1,-1)\\) 至直線 \\(L\\) 的距離為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1+\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2+\\sqrt{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 點到直線距離公式 \\(d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}\\)。\n\n1. 將 \\(L\\) 化為一般式：兩邊同乘 \\(\\sqrt{2}\\) 得 \\(x+y-\\sqrt{2}=0\\)。\n2. 代入點 \\((-1,-1)\\)：\\(d=\\dfrac{|-1+(-1)-\\sqrt{2}|}{\\sqrt{1^2+1^2}}=\\dfrac{2+\\sqrt{2}}{\\sqrt{2}}=\\sqrt{2}+1=1+\\sqrt{2}\\)。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-6",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-1",
+        "math-a:coordinates-and-functions:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-1",
+        "math-a-1-2"
+      ],
+      "stemMd": "下列何者在數線上與 \\(-2\\) 的距離為 \\(3\\)，與 \\(3\\) 的距離為 \\(2\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 數線上兩點距離 \\(|x-a|\\)。\n\n1. 與 \\(-2\\) 距離為 \\(3\\)：\\(|x+2|=3\\Rightarrow x=1\\) 或 \\(x=-5\\)。\n2. 與 \\(3\\) 距離為 \\(2\\)：\\(|x-3|=2\\Rightarrow x=5\\) 或 \\(x=1\\)。\n3. 兩條件同時成立者為 \\(x=1\\)，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-7",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-4"
+      ],
+      "stemMd": "若 \\(a=\\sin 137^\\circ\\)，則 \\(a\\) 與下列哪一個數值相等？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sin 43^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\cos 43^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-\\sin 43^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-\\cos 43^\\circ\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 補角公式 \\(\\sin(180^\\circ-\\theta)=\\sin\\theta\\)。\n\n1. \\(\\sin 137^\\circ=\\sin(180^\\circ-43^\\circ)=\\sin 43^\\circ\\)。\n2. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-8",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:trig",
+      "topicTags": [
+        "math-a:trig:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-a-4-5"
+      ],
+      "stemMd": "圖（一）與下列哪一個函數之圖形相同？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sin 2x\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\sin x\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\cos 2x\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2\\cos x\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 餘弦函數 \\(y=A\\cos(\\omega x)\\) 之振幅 \\(|A|\\) 與週期 \\(\\dfrac{2\\pi}{|\\omega|}\\)。\n\n1. 由圖（一）觀察：當 \\(x=0\\) 時，\\(y=2\\)，符合餘弦函數特徵（排除 \\(\\sin\\) 選項 (A)(B)）。\n2. 最大值為 \\(2\\)、最小值為 \\(-2\\)，故振幅 \\(A=2\\)。\n3. 相鄰兩波峰分別在 \\(x=0\\) 與 \\(x\\approx 6.28=2\\pi\\)，故週期為 \\(2\\pi\\)，函數為 \\(y=2\\cos x\\)。\n4. 故選 (D)。",
+      "images": [
+        {
+          "id": "math-a-112-8-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/112/math-a-112-8-fig1.webp",
+          "sha256": "59bfe72bb8c8dfe4eae2b5f096e43aca9382fdff44f744aadf771cb40e8191ad",
+          "width": 1041,
+          "height": 600,
+          "caption": "圖（一）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-9",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-1"
+      ],
+      "stemMd": "若 \\(\\langle a_n\\rangle\\) 為一數列，且其前 \\(n\\) 項和為 \\(S_n=n^2+n-4\\)，則 \\(a_9=？\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "18",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "9",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 數列第 \\(n\\) 項與前 \\(n\\) 項和之關係：\\(a_n=S_n-S_{n-1}\\)（\\(n\\ge 2\\)）。\n\n1. \\(S_9=9^2+9-4=81+9-4=86\\)。\n2. \\(S_8=8^2+8-4=64+8-4=68\\)。\n3. \\(a_9=S_9-S_8=86-68=18\\)，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-10",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:inequalities",
+      "topicTags": [
+        "math-a:inequalities:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-7-2"
+      ],
+      "stemMd": "學生會舉辦電影欣賞，場地最多容納 \\(200\\) 人，依經驗每張門票定價 \\(50\\) 元，可將 \\(200\\) 張全數售出，但會虧損 \\(5400\\) 元。已知將門票定價每提高 \\(1\\) 元，售出門票就會減少 \\(1\\) 張。若學生會不想虧損，且每張門票訂為 \\(x\\) 元，則 \\(x\\) 應滿足下列哪一個不等式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x>140\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x<110\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((x-50)(200-x)\\ge 15400\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x(250-x)\\ge 15400\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 總收入 \\(\\ge\\) 總成本即不虧損。\n\n1. 定價 \\(50\\) 元售出 \\(200\\) 張時收入為 \\(50\\times 200=10000\\) 元，虧損 \\(5400\\) 元，故總成本 \\(=10000+5400=15400\\) 元。\n2. 每張定價 \\(x\\) 元（提高 \\(x-50\\) 元）時，售出張數為 \\(200-(x-50)=250-x\\)。\n3. 總收入為 \\(x(250-x)\\)，不想虧損即 \\(x(250-x)\\ge 15400\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-11",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-3"
+      ],
+      "stemMd": "某醫院有實習醫師 \\(5\\) 人，實習護理師 \\(6\\) 人。若從中選派 \\(3\\) 人到偏鄉服務，其中實習醫師最多派 \\(2\\) 人，則有多少種選派方法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "155",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "165",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "175",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "185",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 反向扣除法與組合公式。\n\n1. 任意從 \\(11\\) 人中選派 \\(3\\) 人：\\(C^{11}_3=\\dfrac{11\\times 10\\times 9}{6}=165\\) 種。\n2. 扣除「\\(3\\) 人皆為實習醫師」之不合情形：\\(C^5_3=10\\) 種。\n3. 所求方法數為 \\(165-10=155\\) 種，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-12",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:coordinates-and-functions",
+      "topicTags": [
+        "math-a:coordinates-and-functions:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-1-6"
+      ],
+      "stemMd": "若 \\(f(x)=a(x-1)^2+2\\)，其中 \\(a<0\\)，則下列何者可能為 \\(f(x)\\) 之函數圖形上的點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((0,0)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\((1,0)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((3,2)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\((3,4)\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 拋物線開口向下（\\(a<0\\)）時，頂點 \\((1,2)\\) 為最高點，其餘點之 \\(y\\) 坐標必嚴格小於 \\(2\\)。\n\n1. (A) \\((0,0)\\)：代入得 \\(0=a(0-1)^2+2\\Rightarrow a=-2<0\\)，符合條件。\n2. (B) \\((1,0)\\)：\\(x=1\\) 時 \\(y=2\\ne 0\\)；(C) \\((3,2)\\)：\\(a=0\\) 不合；(D) \\((3,4)\\)：\\(4>2\\) 不合。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-13",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-2"
+      ],
+      "stemMd": "若直線 \\(L:y-3=m(x-2)\\) 與圓 \\(C:(x-2)^2+(y-8)^2=5\\) 相切，則 \\(|m|=？\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 直線與圓相切 \\(\\iff\\) 圓心到直線距離 \\(d=\\) 半徑 \\(r\\)。\n\n1. 圓心為 \\((2,8)\\)，半徑 \\(r=\\sqrt{5}\\)。\n2. 將 \\(L\\) 化為一般式：\\(mx-y+(3-2m)=0\\)。\n3. \\(d=\\dfrac{|2m-8+3-2m|}{\\sqrt{m^2+1}}=\\dfrac{5}{\\sqrt{m^2+1}}=\\sqrt{5}\\)。\n4. 兩邊平方得 \\(\\dfrac{25}{m^2+1}=5\\Rightarrow m^2+1=5\\Rightarrow m^2=4\\Rightarrow |m|=2\\)。\n5. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-14",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-1"
+      ],
+      "stemMd": "若 \\(f(x)\\) 與 \\(g(x)\\) 皆為二次多項式，\\(f(x)-g(x)=2(x-1)\\)，\\(f(x)+g(x)=2x(x-1)\\)，則 \\(3f(-1)+2g(-1)=？\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 直接代入 \\(x=-1\\) 解二元一次聯立方程式。\n\n1. 代入 \\(x=-1\\) 得：\n   - \\(f(-1)-g(-1)=2(-2)=-4\\)\n   - \\(f(-1)+g(-1)=2(-1)(-2)=4\\)\n2. 兩式相加得 \\(2f(-1)=0\\Rightarrow f(-1)=0\\)；代回得 \\(g(-1)=4\\)。\n3. 所求 \\(3f(-1)+2g(-1)=3(0)+2(4)=8\\)，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-15",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:polynomials",
+      "topicTags": [
+        "math-a:polynomials:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-3-2"
+      ],
+      "stemMd": "若 \\(x^3+9x^2+26x+24\\) 除以 \\(x-1\\) 之餘式為 \\(a\\)，除以 \\(x+1\\) 之餘式為 \\(b\\)，則 \\(a-b=？\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "33",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "54",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "66",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 餘式定理：\\(f(x)\\) 除以 \\(x-c\\) 的餘式為 \\(f(c)\\)。\n\n1. 設 \\(f(x)=x^3+9x^2+26x+24\\)。\n2. \\(a=f(1)=1+9+26+24=60\\)。\n3. \\(b=f(-1)=-1+9-26+24=6\\)。\n4. \\(a-b=60-6=54\\)，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-16",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-1"
+      ],
+      "stemMd": "設 \\(a>0\\) 且 \\(a\\ne 1\\)，\\(x\\) 為實數，則型如 \\(f(x)=a^x\\) 之函數，稱為以 \\(a\\) 為底數的指數函數。下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當 \\(a>1\\) 時，\\(f(x)=a^x\\) 為遞減函數",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "當 \\(0<a<1\\) 時，\\(f(x)=a^{-x}\\) 為遞減函數",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(f(x)=a^{-x}<0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(f(x)=a^x\\) 與 \\(f(x)=a^{-x}\\) 的圖形對稱於 \\(y\\) 軸",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 指數函數的單調性、正值性與對稱性。\n\n1. (A) 錯：\\(a>1\\) 時，\\(a^x\\) 為遞增函數。\n2. (B) 錯：\\(0<a<1\\) 時，\\(\\dfrac{1}{a}>1\\)，故 \\(a^{-x}=\\left(\\dfrac{1}{a}\\right)^x\\) 為遞增函數。\n3. (C) 錯：指數函數恆正，即 \\(a^{-x}>0\\)。\n4. (D) 對：以 \\(-x\\) 取代 \\(x\\) 得 \\(a^{-x}\\)，故兩圖形對稱於 \\(y\\) 軸。\n5. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-17",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:exponentials-and-logarithms",
+      "topicTags": [
+        "math-a:exponentials-and-logarithms:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-8-2"
+      ],
+      "stemMd": "試求 \\(\\log_9 49\\times\\log_8 25\\times\\log_7 4\\times\\log_5 3=？\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{2}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{4}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 換底公式 \\(\\log_a b=\\dfrac{\\log b}{\\log a}\\) 與對數次方性質。\n\n1. 原式 \\(=\\dfrac{\\log 7^2}{\\log 3^2}\\times\\dfrac{\\log 5^2}{\\log 2^3}\\times\\dfrac{\\log 2^2}{\\log 7}\\times\\dfrac{\\log 3}{\\log 5}\\)。\n2. 提出次方：\\(=\\dfrac{2\\log 7}{2\\log 3}\\times\\dfrac{2\\log 5}{3\\log 2}\\times\\dfrac{2\\log 2}{\\log 7}\\times\\dfrac{\\log 3}{\\log 5}\\)。\n3. 約分消去 \\(\\log 7,\\log 5,\\log 3,\\log 2\\)，得 \\(\\dfrac{2}{2}\\times\\dfrac{2}{3}\\times 2=\\dfrac{4}{3}\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-18",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-1"
+      ],
+      "stemMd": "投擲一粒公正骰子之樣本空間為 \\(S=\\{1,2,3,4,5,6\\}\\)。已知 \\(A\\) 為點數大於或等於 \\(4\\) 的事件，\\(B\\) 是點數不為 \\(3\\) 的倍數的事件，\\(C\\) 為偶數點數的事件，試求 \\(A\\cap B\\cap C\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\phi\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\{4\\}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\{2,6\\}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\{2,4,5,6\\}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 集合交集運算。\n\n1. \\(A=\\{4,5,6\\}\\)、\\(B=\\{1,2,4,5\\}\\)、\\(C=\\{2,4,6\\}\\)。\n2. 三集合共同元素僅有 \\(4\\)，故 \\(A\\cap B\\cap C=\\{4\\}\\)。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-19",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-3"
+      ],
+      "stemMd": "今有一圓盤如圖（二）標號為 \\(1\\)、\\(2\\)、\\(3\\) 及 \\(4\\) 的四個區域。若隨機旋轉圓盤後，右方箭頭指向 \\(x\\) 標號區域之機率為 \\(\\dfrac{x}{10}\\)，即可得 \\(2x\\) 分，則旋轉一次可得分數的期望值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "9",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 數學期望值定義 \\(E=\\sum p_i v_i\\)。\n\n1. 各區域機率與得分分別為：\n   - \\(x=1\\)：機率 \\(\\dfrac{1}{10}\\)，得分 \\(2\\)\n   - \\(x=2\\)：機率 \\(\\dfrac{2}{10}\\)，得分 \\(4\\)\n   - \\(x=3\\)：機率 \\(\\dfrac{3}{10}\\)，得分 \\(6\\)\n   - \\(x=4\\)：機率 \\(\\dfrac{4}{10}\\)，得分 \\(8\\)\n2. \\(E=\\dfrac{1}{10}(2)+\\dfrac{2}{10}(4)+\\dfrac{3}{10}(6)+\\dfrac{4}{10}(8)=\\dfrac{2+8+18+32}{10}=\\dfrac{60}{10}=6\\)（分）。\n3. 故選 (C)。",
+      "images": [
+        {
+          "id": "math-a-112-19-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/112/math-a-112-19-fig1.webp",
+          "sha256": "05a25cf800cc6690b108c94e9033e9ce22ceab388adf83e2ede48cee860cfb5b",
+          "width": 562,
+          "height": 482,
+          "caption": "圖（二）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-20",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-5",
+        "math-a:probability-and-statistics:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-5",
+        "math-a-10-6"
+      ],
+      "stemMd": "根據交通部中央氣象局 2022 年 6 月份四個都市氣溫觀測站的資料，製成如表（一）之氣溫（\\(^\\circ\\text{C}\\)）統計摘要表，試問哪一個都市氣溫觀測站在該月份的氣溫變化最小？\n\n**表（一） 2022 年 6 月份氣溫（\\(^\\circ\\text{C}\\)）**\n\n| 統計量 | 臺北 | 臺中 | 臺南 | 高雄 |\n| :--- | :---: | :---: | :---: | :---: |\n| 最大值 | 35.8 | 34.6 | 33.8 | 34.8 |\n| 最小值 | 20.2 | 22.6 | 23.9 | 23.7 |\n| 平均數 | 28.1 | 28.0 | 29.2 | 28.6 |\n| 中位數 | 28.5 | 28.2 | 29.8 | 28.8 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "臺北",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "臺中",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺南",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "高雄",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 全距（最大值 \\(-\\) 最小值）衡量資料變化幅度；全距越小，變化越小。\n\n1. 計算四都市全距：\n   - 臺北：\\(35.8-20.2=15.6\\,^\\circ\\text{C}\\)\n   - 臺中：\\(34.6-22.6=12.0\\,^\\circ\\text{C}\\)\n   - 臺南：\\(33.8-23.9=9.9\\,^\\circ\\text{C}\\)\n   - 高雄：\\(34.8-23.7=11.1\\,^\\circ\\text{C}\\)\n2. 臺南的全距最小（\\(9.9\\,^\\circ\\text{C}\\)），故氣溫變化最小。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-21",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:probability-and-statistics",
+      "topicTags": [
+        "math-a:probability-and-statistics:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-a-10-4"
+      ],
+      "stemMd": "某公司有兩種不同工作屬性的員工，分別為行銷業務員 \\(500\\) 名與作業員 \\(1000\\) 名。假設不同工作屬性的員工對同一件事的意見差異較大，且相同工作屬性的員工對同一件事的意見差異較小。今欲選取 \\(300\\) 名員工對公司滿意度進行調查，老闆利用隨機亂數表分別在行銷業務員中抽出 \\(100\\) 名，在作業員中抽出 \\(200\\) 名。試問此抽樣方式屬於下列哪一種方法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "部落抽樣",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "分層隨機抽樣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "簡單隨機抽樣",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "系統抽樣",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 分層隨機抽樣強調「層內同質性高、層間異質性高」，再依比例從各層隨機抽取。\n\n1. 依工作屬性分為兩層（\\(500\\) 名與 \\(1000\\) 名，比例 \\(1:2\\)），並按同比例分別隨機抽出 \\(100\\) 名與 \\(200\\) 名。\n2. 此為「分層隨機抽樣」，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-22",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-1"
+      ],
+      "stemMd": "若以點 \\((-2,-2)\\) 與點 \\((4,6)\\) 為直徑的圓方程式為 \\(C:(x-a)^2+(y-b)^2=c^2\\)，則 \\(a+b+c\\) 之值可能為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "9",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 直徑兩端點之中點為圓心，直徑之半為半徑。\n\n1. 圓心 \\((a,b)=\\left(\\dfrac{-2+4}{2},\\dfrac{-2+6}{2}\\right)=(1,2)\\)。\n2. 直徑長 \\(=\\sqrt{(4-(-2))^2+(6-(-2))^2}=\\sqrt{6^2+8^2}=10\\)，故半徑 \\(r=5\\)，即 \\(c=\\pm 5\\)。\n3. 因此 \\(a+b+c=1+2+5=8\\) 或 \\(1+2-5=-2\\)。\n4. 選項中符合者為 \\(8\\)，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-23",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:circles-and-lines",
+      "topicTags": [
+        "math-a:circles-and-lines:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-a-5-2"
+      ],
+      "stemMd": "因應某地下管線施工，施工單位繪製以公尺為單位的圖（三），其中道路邊線 \\(L_1\\) 為 \\(3x+4y=20\\) 和 \\(L_2\\) 為 \\(3x+4y=50\\)，道路中線 \\(M\\) 為 \\(3x+4y=35\\)。為配合工程安全，施工時須圍出一個以點 \\(P(2,1)\\) 為圓心、半徑為 \\(r\\) 的圓形區域。在圖（三）中圓形區域只能影響到一個車道的情況下，即圓形區域的半徑 \\(r\\) 滿足 \\(a<r\\le b\\)，試求 \\(a+b\\) 之最大值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "17",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "22",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 點到平行直線的距離公式。\n\n1. 影響到一個車道代表圓形區域須超過道路邊線 \\(L_1\\)，但不能超過道路中線 \\(M\\)，故 \\(d(P,L_1)<r\\le d(P,M)\\)。\n2. \\(d(P,L_1)=\\dfrac{|3(2)+4(1)-20|}{\\sqrt{3^2+4^2}}=\\dfrac{|-10|}{5}=2\\)。\n3. \\(d(P,M)=\\dfrac{|3(2)+4(1)-35|}{\\sqrt{3^2+4^2}}=\\dfrac{|-25|}{5}=5\\)。\n4. 故 \\(2<r\\le 5\\)，即 \\(a=2\\)、\\(b=5\\)（最大值），\\(a+b=2+5=7\\)。\n5. 故選 (A)。",
+      "images": [
+        {
+          "id": "math-a-112-23-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-a/112/math-a-112-23-fig1.webp",
+          "sha256": "1238183fc624775d8f8735bfc06f230d1465c28cf894bab5e7fe049cac27326a",
+          "width": 1566,
+          "height": 1082,
+          "caption": "圖（三）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-24",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:sequences-and-series",
+      "topicTags": [
+        "math-a:sequences-and-series:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-6-1"
+      ],
+      "stemMd": "某研討會會場有 \\(330\\) 個座位，且每一排座位數會比其前一排多 \\(3\\) 個。若第 \\(5\\) 排有 \\(27\\) 個座位，則此會場總計有幾排座位？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "14",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "13",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "11",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 等差數列一般項與級數求和公式 \\(S_n=\\dfrac{n[2a_1+(n-1)d]}{2}\\)。\n\n1. 公差 \\(d=3\\)，由 \\(a_5=a_1+4(3)=27\\) 得首項 \\(a_1=15\\)。\n2. 設總共有 \\(n\\) 排，則 \\(\\dfrac{n[30+3(n-1)]}{2}=330\\Rightarrow n(3n+27)=660\\)。\n3. 同除以 \\(3\\) 得 \\(n^2+9n-220=0\\Rightarrow (n+20)(n-11)=0\\)。\n4. 因 \\(n>0\\)，故 \\(n=11\\)，選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-a-112-25",
+      "subject": "math-a",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-a:combinatorics",
+      "topicTags": [
+        "math-a:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-a-9-1"
+      ],
+      "stemMd": "張同學從某個星期日開始，規劃連續 \\(7\\) 天來進行數學、英文及國文三科模擬測驗，每天只考一個科目，且不能連續兩天考同一個科目，試問星期一和星期五都考數學的規劃有幾種？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "32",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "24",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "18",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "12",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 乘法原理與分類討論（相鄰不同色問題）。\n\n1. 順序為：日、一（數）、二、三、四、五（數）、六。\n2. 星期日須異於星期一（數），有 \\(2\\) 種選擇；星期六須異於星期五（數），有 \\(2\\) 種選擇。\n3. 討論中間三天（二、三、四）：\n   - 星期二異於數，有 \\(2\\) 種選擇（英或國）。\n   - 若星期三考數學（\\(1\\) 種），則星期四異於數，有 \\(2\\) 種選擇，共 \\(2\\times 1\\times 2=4\\) 種。\n   - 若星期三不考數學（須異於二與數，僅 \\(1\\) 種），則星期四須異於三與數，僅 \\(1\\) 種，共 \\(2\\times 1\\times 1=2\\) 種。\n   - 中間三天合計 \\(4+2=6\\) 種。\n4. 總規劃方法數為 \\(2\\times 6\\times 2=24\\) 種，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
