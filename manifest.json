@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.23.1",
-  "generatedAt": "2026-12-23T00:23:57Z",
-  "minAppSchemaVersion": 8,
+  "bundleVersion": "2026.12.24.w1",
+  "generatedAt": "2026-12-24T14:10:22Z",
+  "minAppSchemaVersion": 10,
   "subjects": [
     {
       "slug": "chinese",
@@ -78,6 +78,86 @@
         114
       ],
       "questionCount": 292
+    },
+    {
+      "slug": "math-a",
+      "nameZh": "數學(A)",
+      "shortNameZh": "數學 A",
+      "tcteCode": "4-00-MA",
+      "sortOrder": 6,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 100
+    },
+    {
+      "slug": "math-c",
+      "nameZh": "數學(C)",
+      "shortNameZh": "數學 C",
+      "tcteCode": "4-00-MC",
+      "sortOrder": 7,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 100
+    },
+    {
+      "slug": "hosp-prof-1",
+      "nameZh": "專業科目(一)：觀光餐旅業導論",
+      "shortNameZh": "專一（觀光餐旅）",
+      "tcteCode": "4-17-1",
+      "sortOrder": 8,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "hosp-prof-2",
+      "nameZh": "專業科目(二)：餐飲服務技術、飲料實務",
+      "shortNameZh": "專二（餐服・飲料）",
+      "tcteCode": "4-17-2",
+      "sortOrder": 9,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "design-prof-1",
+      "nameZh": "專業科目(一)：色彩原理、造形原理、設計概論",
+      "shortNameZh": "專一（色彩・造形・設概）",
+      "tcteCode": "4-07-1",
+      "sortOrder": 10,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "design-prof-2",
+      "nameZh": "專業科目(二)：基本設計實習、繪畫基礎實習、基礎圖學實習（術科）",
+      "shortNameZh": "專二（術科參考）",
+      "tcteCode": "4-07-2",
+      "sortOrder": 11,
+      "availableYears": [],
+      "questionCount": 0,
+      "kind": "reference"
     }
   ],
   "files": {
@@ -655,6 +735,531 @@
       "sha256": "ad25497dd039d2f10bc7de502e99d074ffc115ca8ee527086af3f4311c702eef",
       "bytes": 34920
     },
+    "assets/images/design-prof-1/111/design-prof-1-111-11-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "df840ba9a092008e667a3d034c68ea84bbb3073e820eda4efc1b0d1e8ef036b1",
+      "bytes": 10654
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-13-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "04f273a36054a3a6cce9c7544d071a68f24df0f6cdd2e7568437cff35a455fb4",
+      "bytes": 40166
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-15-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "8f1685d2b0c7a7807bc21dd7cc19d2b5ce991fc3db5ea4c973e0b072513240bb",
+      "bytes": 45474
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-16-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "85a7e6b4a4970b1d6a94de9b744a2ff227d5f04f671eccd03e76000fedebb753",
+      "bytes": 19660
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-26-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "492c9785fa29b40e3ff1f4ac5ffd325c9e8d23ff31e42746fea169c7ddaf6839",
+      "bytes": 37616
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-26-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "e38090dca53dc0ad0d8c49a17a321c480074e50c7377c446a6e15b95e7a354e3",
+      "bytes": 23378
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-26-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "204682d7562216a5e3c862a2ac96816dae931898c1d0db05884eeb7805e97499",
+      "bytes": 50822
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-26-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "286023b638a85be0c699ab662020d56877df5ac546a838c1a6a74d3d2f5ed6ad",
+      "bytes": 34652
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-27-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "390eefba76bb1cdaa1360167d0bed27972bfa897487c16282768af32d00ce88b",
+      "bytes": 25288
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-31-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "f73417e42fa5fbd2592fcb93a5690a230b1b91ede1fe050c5534732caba733f1",
+      "bytes": 29096
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-31-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "370c4f579f60f30eca1ae049efdf872a9a0e821aaa5e101d57a0d403d16b8c60",
+      "bytes": 17370
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-31-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "7ef35709b2d641f918931934f27865176dcda8fa58c06c9fe0741429eda49ad7",
+      "bytes": 58330
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-31-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "6c31aae92df5f1e2ca40033a20f0aab360b84c1c2663e96a51bac005d3d82236",
+      "bytes": 33850
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-40-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "dca12320bc9c2fd279e2428805941d76ff551533a3c7ad7ac586ab11cbf1f6cf",
+      "bytes": 143398
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-48-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "fbf223afb887d2682c22a38441baa0f9f2ebe30fd92af5ed3de953f300d156dd",
+      "bytes": 109654
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-50-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "29f6a945791496e62fbb8030b05a1b2bc955e1bef82afe0096f2c566c57fb250",
+      "bytes": 45576
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-50-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "074f7b80d37368df610ac119f1d985cd2d2719d371c6a146019db59522b1655c",
+      "bytes": 54430
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-50-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "0278e0f228fcaff461ff8ae8f163ef5fdcdd5305d420ff2a1413c05e76aa60ff",
+      "bytes": 11970
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-50-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "100ceb01492e11522b1d048c515f8de224aa8f802f94eccd721aed4420d2d7ca",
+      "bytes": 25080
+    },
+    "assets/images/design-prof-1/111/design-prof-1-111-g49-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "6d0efcd46123e9eb2a0841fbe0a94571c1d5c7dfc6dbfdc278ec47545b7d6633",
+      "bytes": 138280
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-18-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "bc5e702bb709693fafc81be1292286627fdc56eaae2935a2ae3eb64f31e38325",
+      "bytes": 20274
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-18-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "d2b06437a32d432ac65e5c1dd088831bcbdb5fecbb2531644ec075886cf0a006",
+      "bytes": 38276
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-18-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "26a62469d7ab068d30db5fa480a8e69a9478467941f8a7e03c132f334cefcd79",
+      "bytes": 17672
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-18-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "f60b4761bc7da293187343719bbc28b96ab8633604f90092437a844c5ae58f1f",
+      "bytes": 39788
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-21-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "421d76a12d199fb82f7c3b18084cc98043905d8df520baef8f4d081349e9e011",
+      "bytes": 36948
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-23-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "78cb23e2d5c03207304510a226ec18d6951b594bc6dd0afa7e6d38676709242b",
+      "bytes": 49690
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-24-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "2c9fd0a760d715fffeb0d305a56aecb34599872a7abd2ff980487160d53936e3",
+      "bytes": 49974
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-25-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "ca1b1ef87f37cc872b806ac547dbae93d68725f7a43f080574b92113e10fc4e5",
+      "bytes": 226
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-26-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "a03bec9db8e14e1cfc9e68da3aed1115dc82f3d6835a07cfc3c03437764715bd",
+      "bytes": 60690
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-28-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "d33b7925504bb5fcc9658e014beda941fb566d61578a569d0377e763365cc42f",
+      "bytes": 49366
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-29-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "bac7aa18266ee0e6f45745da9a577d5fa4ba51caa9b5d5db896a17d1d5cb525f",
+      "bytes": 82140
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-30-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "90f28f614ff284501ee6dd44ed4613020656966f669e6130d244d1c1bc553d3c",
+      "bytes": 21876
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-33-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "c31dad9ded12b45925cdb4f28cad3c09561d61a0fce7d27f27007c84887e4616",
+      "bytes": 26048
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-34-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "a54dabd2279d64e2411e68ec8e37fcc11f704cb023f5685b6038f2bc3faaedd0",
+      "bytes": 7516
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-35-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "6f6090237af80faa0f52f719cc174acfffbc94e44e0aba7bb2e4d4276bd6d7bc",
+      "bytes": 19258
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-35-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "144adfb591a0fa74d7000950684af48dd46bfea3f771864908443dfcfe28caa2",
+      "bytes": 26382
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-35-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "6294f5f6b04e10c7504ec6add93ca3eb1cd6a57881d52c1ba949b8857226b041",
+      "bytes": 6660
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-35-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "f08844f26567622d288f371259b07d7e86edc7d4656b696de1cfe7ba3aecbc13",
+      "bytes": 1800
+    },
+    "assets/images/design-prof-1/112/design-prof-1-112-g49-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "9c9d2c3f4543b12f9c5ac16600e9dcf920998dd5871619dbbe70282eda758dab",
+      "bytes": 54250
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-14-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "321e3821065a59c988de2a915a890b4df94e6afa3928802f03254b8d988ecfc7",
+      "bytes": 35396
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-23-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "b32f590ddca90a2f3990a510a36021ba7c4671f3d20f58eff0c972450cb26573",
+      "bytes": 16388
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-24-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "fec825682a159415732b1ec970795f911da1401027930a4920fc3cd40f77128f",
+      "bytes": 5974
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-24-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "8a6a2e3220c8f55d91718ed771c7f466edc965d0c56b045261b69f1bcc8571aa",
+      "bytes": 10700
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-24-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "48bde58c82aae43ddfd6b952f0abc0f831f80c83bc80c7393ceb9a9ab7dc0dae",
+      "bytes": 2946
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-24-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "b97cc34aa3e53bd01c473300c447433be6978674ff928afccfb55fc11014c964",
+      "bytes": 11654
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-26-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "42a3c1c518045752f8a303f80230bd274742263f07b137f6246f8f6919d7b2e0",
+      "bytes": 42930
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-27-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "b5dd34abdaeb9e625adb16f8e1f667c905357f67c94732c8ffcacb5c73afaca2",
+      "bytes": 14306
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-3-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "b2df96deae75060c78c84fc775d9d9837c83229d566c16c5b00b71b8d13b81f8",
+      "bytes": 13128
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-3-opt-a.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "0c9b68e36d5ca3d21e8f171a64ddadd99a3faacb4ec44926aaae1ef56c61269f",
+      "bytes": 10960
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-3-opt-b.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "a7eec4a31df783c33435c4d60b31d3e9f934788d2345f3c89d2d55aedfc33546",
+      "bytes": 11778
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-3-opt-c.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "c6a7790cd444c5590b30cebef65c4fb3922836eaae7e9208f74a8963c4fb3a2a",
+      "bytes": 11406
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-3-opt-d.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "ad4fe16c5731998353e654b46eba0239acb905a8da602915a365b6ad5d6d3d65",
+      "bytes": 11164
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-40-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "06dd7959f9c8d0869aed24bbf36b4942d674e3db99e30c76b7658dea749493c1",
+      "bytes": 47206
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-41-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "2601d6080c7224c1a50fa5c2ac304cc35a37682fae65626fb312a390b6d75ce8",
+      "bytes": 38882
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-44-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "752a2a81df2ccf9237086acdb58a8143a4b512692de3fd074362885127f51eed",
+      "bytes": 19324
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-45-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "761f1f0bced85a8207298acbcf97e8473e4232a677221f50767c451804d451de",
+      "bytes": 9594
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-46-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "279d84a4866f7f809d3073c68ad320546db2def834bf62cab6678e79234d755f",
+      "bytes": 139596
+    },
+    "assets/images/design-prof-1/113/design-prof-1-113-47-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "3af85a10d1761ade05a6167f7ff605929bba243c55d2a5a4e14b61dee00aadd3",
+      "bytes": 18304
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-1-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "e4d60b998c36d724fc7c823c38581145b8a3e5c7016817b9a95a985ee8a5d8ca",
+      "bytes": 39456
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-11-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "e565ee549d1208beaadc2407d7d77cc5a4b1d936a37ac00abc4043bbf8cc3606",
+      "bytes": 14400
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-13-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "d9e418bc831fc115b3a0ff1597339679dda57154438b0ab0b82129bc1921f8dc",
+      "bytes": 17406
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-24-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "9001b78ad6c5e88a3dbd767379fbc74816f2c6b049dc8295f576dacb6bfa9964",
+      "bytes": 34654
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-27-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "ddbf3fc97596b603b119b03900ede329d95957f6ebca2c7fe677c15171b8c07f",
+      "bytes": 145962
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-28-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "268189a356fcadac947af56003715ab7ac1f5e9271e19bcbbc5906136a89942c",
+      "bytes": 33414
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-29-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "cbca09cbe8686d59dd88d90c0c12e157339cefbaba054ce7c02167bc8375521c",
+      "bytes": 89560
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-31-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "68b1a5d6dcee46a566076b9c23212e4470a16f98eea9d37466786f59c80510e1",
+      "bytes": 11742
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-34-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "41982c950f3abe8c011bcfb3a7b1b118bf48b253576dcba5ab3cc1216cff3e6a",
+      "bytes": 13472
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-38-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "015599f841701a17458b3acc1baafcb679f99a736c043d8bec74ef6ffd94bbd9",
+      "bytes": 34932
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-39-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "98e88fbcba0f04136c2cbf3ab2c7853e98835e1e195b51ae22e7aa8a0d0e680a",
+      "bytes": 11406
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-4-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "cd5ad8b92316414e67e1bc794a9e0345fe0fb7170e8119e08621e5c3a1a6c1f5",
+      "bytes": 27838
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-41-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "801f76a9bd992917f9d7dfee0a721d09617a34aa73f8af3b1ab94fd5d0c8214c",
+      "bytes": 55676
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-46-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "76f8217719d7c192e913cb6139d6a359138c4c7923be118794a8f177a9c089da",
+      "bytes": 46860
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-48-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "c1a63d6d370748a03a8b0eb72a29d1852019957c6dcc3716b19640442af0c66b",
+      "bytes": 17332
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-5-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "0a45c6410ae3abbee8e1c3d7089087f49efa65291629d5574b6874286f7a91e7",
+      "bytes": 43300
+    },
+    "assets/images/design-prof-1/114/design-prof-1-114-7-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "054ac558885cfcd40492ad8ac2284ff0ab7d4e9143882aa0b1c7a3d5ea7282b7",
+      "bytes": 31184
+    },
     "assets/images/english/111/english-111-31-fig1.webp": {
       "kind": "image",
       "subject": "english",
@@ -717,6 +1322,713 @@
       "year": 114,
       "sha256": "75c7931a77a64a9ad686ebb9b952063c246f6e7f8c9e0af7ac8d6e8e66804c42",
       "bytes": 10156
+    },
+    "assets/images/hosp-prof-1/111/hosp-prof-1-111-10-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "15a8d0464d097524b5c3ebfa022b5541a6058c1ec000cc5d7c74ce871dae27c8",
+      "bytes": 43784
+    },
+    "assets/images/hosp-prof-1/111/hosp-prof-1-111-35-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "1679c3a71172061d9ab7dba81ad5bda13df93ead941a0bbaeaf75fc13bd5ddf4",
+      "bytes": 58062
+    },
+    "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "1ce1ddb781508ef235870fa78ea194a76f42c9cd0763d0f4ed64323796640484",
+      "bytes": 13276
+    },
+    "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "75c63ad513b25a44639c3f831361643f896c2922fe7ef836953506852f86a39d",
+      "bytes": 15826
+    },
+    "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "58794d718c07a85382f7f0ff3f74c08ac98250854893bbf48bcec2a19a47c158",
+      "bytes": 16070
+    },
+    "assets/images/hosp-prof-1/111/hosp-prof-1-111-45-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "f62e6a882b061aa7646198a5abf776b3c0a9f0506811119560082901c38c1a5f",
+      "bytes": 5748
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-17-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "af0bfacda1256157f385d3ad74118ed1efaa52a9b0c4b393dd173d9cfffa67ee",
+      "bytes": 7344
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-17-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "8bd6e0e80b2818a5b8a220f8dc4728c4f290d469a0b47d3ac9df3d1815b94441",
+      "bytes": 6938
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-17-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "66555824f02d97ef3fe442427c24d0bea144a085742204e58b27bf0ae02dbbea",
+      "bytes": 10778
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-17-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "e78b6232dbacae2682c28b62475cf82f2ad1471c7095c80edf66ab22ff007ca2",
+      "bytes": 18080
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-23-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "45d178d8beca224513f1917c6bda3f40289d6be1d8888b6871e647f2cc4eb704",
+      "bytes": 6354
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-23-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "decce2e088603ba53f8497b7f30390809862e80b6df587248625834a831d81fc",
+      "bytes": 10100
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-23-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "c83ac817225f7675035aec364cd4ca676c9a924bcfde3b60eea0939e8e07d730",
+      "bytes": 7330
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-23-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "1c87cb6b4dd72c47947e2841e7f019f756891852ac77d6d7a6cecca3793d66cd",
+      "bytes": 14310
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-g46-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "fe4f3d954128d2b26c15b93b8f514528e91f2f766bfb8b4c7e21411b81f4681d",
+      "bytes": 93252
+    },
+    "assets/images/hosp-prof-1/112/hosp-prof-1-112-g49-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "83e63fed8cbb7b980b4d0cd504828566ee3f8960d15b17168412b6c07bb69e90",
+      "bytes": 63150
+    },
+    "assets/images/hosp-prof-1/113/hosp-prof-1-113-15-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "075958b5c04498f0a5cbeb35949266c24f1c77baf817d50c9c2a063a41b6ee05",
+      "bytes": 10358
+    },
+    "assets/images/hosp-prof-1/113/hosp-prof-1-113-15-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "67cd1101a9f0117124836759fc3557c33c77ffb27037886d71eda15d275f3338",
+      "bytes": 7974
+    },
+    "assets/images/hosp-prof-1/113/hosp-prof-1-113-15-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "c6dc3f5cbfc72ce9d3d61d0f4f6bd3e876370c778a460b3675d828748ab21c20",
+      "bytes": 7138
+    },
+    "assets/images/hosp-prof-1/113/hosp-prof-1-113-15-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "d150e5cf7b5ce4d62d820cc466b950d3eb57ab9b639c589314ae7285cebe2c1c",
+      "bytes": 12916
+    },
+    "assets/images/hosp-prof-1/113/hosp-prof-1-113-6-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "bb2b04c0e051363c85ec5618834fe961d4911cef0fb434faa2db5792bda1be45",
+      "bytes": 28448
+    },
+    "assets/images/hosp-prof-1/113/hosp-prof-1-113-g48-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "f96fc90ea51320ef1edb68a922a22f711b4689a161249dfeeb914023d0d8778a",
+      "bytes": 115954
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-2-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "a30ae76ae22c141a6d7dd3bd6870d0485d0b9035dda9ffb2d8f8d5e995f2ee77",
+      "bytes": 20552
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-2-fig2.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "6b04e4117ad293e3f096654e9869c21357fe4b74d1c46d56e88a54d57089a003",
+      "bytes": 11720
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-29-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "b8c169c3b26173a00bcee7ddbdd3b01ebb8405e757bcffb6ec597f86672ba883",
+      "bytes": 13132
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-29-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "20c9f698d28e76de143b95750173a1e0bd967af65086ae793bf16fe84b2e5a0b",
+      "bytes": 37986
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-29-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "487e326025f17ceeef3c67c9ecbafc177a0ecd9d7ae921a653ef969ca2c1fe46",
+      "bytes": 50288
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-29-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "ef5b62bac0fe314cdd38f838d15d4a2ad351e61fef7221dd031ddd6682b1cab7",
+      "bytes": 50592
+    },
+    "assets/images/hosp-prof-1/114/hosp-prof-1-114-g38-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "34b0cfb6b2cbfa2d3220166d8270513352f43a8bd0842198f91867146c4c04bd",
+      "bytes": 274170
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-1-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "98298be5cf2d025932f7b61f2c6c5e57fbde58cef98704221ee699f5ebc774c2",
+      "bytes": 6572
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-1-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "5b1e6cd3f05c7951a7dbcef308ad6d9952bf993b7fda382101a38ae7a576bab9",
+      "bytes": 6624
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-1-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "6b939adbc2ea60572ba00816a2806ca2dda88945ae232c1474e48137f1687053",
+      "bytes": 7926
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-1-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "f92350abd7925b32d8ffe2f15818398fec88f58289cf83b38e2ce0985be8c5f2",
+      "bytes": 6784
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-13-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "a81e90586bd1287d61168be57ee4cf6880569f78e9dba37b2dcb197938b0b4bc",
+      "bytes": 8764
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-13-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "41c49505eb0bb12b8cb5711e08369d77543589cc1b09cca24b42f08cd02a3a73",
+      "bytes": 8698
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-13-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "d50d0b3055f81eb7eea369f16136d2c143bf856907e3e0c1915ad0545b2760ca",
+      "bytes": 8746
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-13-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "50dcd683825a340d5ce4cf3cca5015fa04b2a83121fe3e34f6033577d3de878e",
+      "bytes": 8726
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-48-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "522088852cd36949c81a22356d2b469fe11da4aebc01b8fcf6e9e5d01c2dae26",
+      "bytes": 15812
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-48-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "2625287a4460a9555f7f113d21efa75f4402c36aa0089335624f33291ba2089d",
+      "bytes": 18456
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-48-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "421b91fbc64ef868420009cf95dbc3f3966998322adcbd031acf94bb3c1f8286",
+      "bytes": 16398
+    },
+    "assets/images/hosp-prof-2/111/hosp-prof-2-111-48-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "63899dab9ce2ace36ba2e78446e7ec7b3ebe4e1cee8a458a66af78ce4f8f796d",
+      "bytes": 16660
+    },
+    "assets/images/hosp-prof-2/112/hosp-prof-2-112-12-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "09336465aac3f0688947a7107ca8b3d4ef9059723370590ad0a411b9d0b66368",
+      "bytes": 19018
+    },
+    "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "40e3ae04d56001af6680e6cc0416df5613fe9b31a1751c6d2d9b6dc2f9b481e2",
+      "bytes": 3804
+    },
+    "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "97f22f2a36415f8af80c6a9b43d24ee54aeef1c1e62f7bc8641d1b91c596e184",
+      "bytes": 4574
+    },
+    "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "818773d2a6a8e52b19457887df8fda32fde2596b8ff8820259c3dd5d12886723",
+      "bytes": 4864
+    },
+    "assets/images/hosp-prof-2/112/hosp-prof-2-112-7-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "8aedb983d11cb550d1e624fb9475b33801dc0043a5809162a7e2467c5acc0d15",
+      "bytes": 3670
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-10-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "c37b71fcae0c0bfdd750d55dfc7904d4068ffdc38dcf7e138d872a940ced41bd",
+      "bytes": 42878
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-10-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "a30031e121252b7f40070a2c6a0bd135298c649d216cafd525b62a10c39ecacc",
+      "bytes": 45530
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-10-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "1eabc2d5cc30ac8aca31e5b431b7a071dd7dfaaad6bf92660b4a194799c4a6c3",
+      "bytes": 43406
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-10-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "569a80c69f71804dc8e86c9755ab72e212b99856164ad0e2887d6c87db17b822",
+      "bytes": 43646
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-13-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "74254797638c19d8ca5156b2d9bed444e150dfa0d26852a92d8882e24c71477e",
+      "bytes": 38654
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-13-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "35dac8bcd1112d228658e8ec7e6e4475e6d2a5e73da48930258b4e2b973a9246",
+      "bytes": 40482
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-13-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "503981eb27b7a7600d2170a8e69768cb2edf1c991a7fcc820c4eec8412c2ce15",
+      "bytes": 31046
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-13-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "85c599970eb152982a05e23fabbff7540fd1e033dbc1db9ff8170a77c12ee436",
+      "bytes": 22712
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-14-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "c4f41f7f7e9252badc326dd606aa8d40f238eaa4c35d97fe7dbe7b3dbdf1f174",
+      "bytes": 42052
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-3-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "22c48d7ff13f77dfc54d9049b96ead6639bee7de7616776a365d1e285eb1e256",
+      "bytes": 21492
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-50-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "c9c0e6828ca394dfaf5f08c19fff682924d564d1bc7695436269760850d98cf0",
+      "bytes": 17902
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-7-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "674596ec29b42cb57a99a41f4a3055b3ef0fe9710e8ae0cf07d8a11682acf19b",
+      "bytes": 21004
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-8-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "f8de17bbac274e6a5f044cfe51db9d5f5fa80c6f54dfeed059ef1da43a73ae37",
+      "bytes": 30514
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-8-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "8a2e47330599e93e5ab06703b3f291845efcfd154e33801c471bd3472ed05ce7",
+      "bytes": 33200
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-8-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "226163694993b2bd16993c8a312d3f522ecc941a3be99f952e9a61984f3ff9b1",
+      "bytes": 32048
+    },
+    "assets/images/hosp-prof-2/113/hosp-prof-2-113-8-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "b0b2ab181196169a6dcaa72a335b7e418c39006de4f29c2c5944cf4a1db8c96a",
+      "bytes": 33262
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-11-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "fe030e6759ddd27675ca54946f4433c420254140e045a6c3a165bb0e49cd4cee",
+      "bytes": 57496
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-11-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "a7fe2e670a31b93960de77ba6e401673b7e160468264e1022025790fcbf58dc7",
+      "bytes": 15788
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-11-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "017f3a4b5192bf83ee546902028a7891b51540cd378db987b716320dc945bf80",
+      "bytes": 47592
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-11-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "216af5684fe66d56b6fb799c52618c3584357e3d9fb09350f5ecfc3bea3b9f52",
+      "bytes": 33004
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-14-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "901c0e5307f1530ea778d769738864f93aa2d5a9e4a66aed906a02b283872238",
+      "bytes": 17886
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-14-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "58411231621f789a012c16ad67fa8d78657b45c8e7876f629f30e295219c35ed",
+      "bytes": 22600
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-14-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "a4c582e5e057f586c4b116345f67c4732dc1d63a8d8a9be05b940657e2b4993f",
+      "bytes": 21270
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-14-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "cd2bd3c0d5bff9d9d8df2252c0c5e22d473d7c6da6211a761e9ffc98b718cd37",
+      "bytes": 10036
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-16-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "848362cf598e24aba8d64c965d5c4ee70f23c2ece19aa39fb4a3a26b4a566e7b",
+      "bytes": 27020
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-2-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "4b71e3dfb868f1dfeae6233a08bba8fb46512ce58bab0380ae515f02d54a7b9b",
+      "bytes": 74030
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-21-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "68a32123080525ede80e14d9d17d2ec8fa505f74dd5cdf5ad12fc24ad126021b",
+      "bytes": 48520
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-21-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "16e309d75aa54590e0d1bbeec8a9c5c5843c18acef691f04ea832b118ed4df28",
+      "bytes": 48374
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-21-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "8dd7b9dc86f34b5c17a58bf3fa1efd784c2d327b3f2f8cad780301e03b7ba311",
+      "bytes": 49160
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-21-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "42186d0b25f5a3a2234a049f54b2a9f32b1399f7cce12b1eb4b6e3307d247f5a",
+      "bytes": 48184
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-22-opt-a.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "3e9728b6ffdb201970fd1e255c831db887a81026b38e663afba0771a19ddd0f2",
+      "bytes": 15674
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-22-opt-b.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "a5caadf2e6a617bd43a36187a0d1962e5f330a055c8d060cdd816a3d5899a3d9",
+      "bytes": 13588
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-22-opt-c.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "34500471282fd765aff7db1feb8673f33acf2e6660245419eaa516afe0997307",
+      "bytes": 16774
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-22-opt-d.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "fa2e8f3a9c4feee90b508b4d279a5931e0f21af7e80c0feba42bf2ecaae3167f",
+      "bytes": 16290
+    },
+    "assets/images/hosp-prof-2/114/hosp-prof-2-114-41-fig1.webp": {
+      "kind": "image",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "21fe304ca2a254585d0b4f1c0d96283cf9e57b5f30c95f849e9b5cda3e7feeb9",
+      "bytes": 60136
+    },
+    "assets/images/math-a/111/math-a-111-11-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "f7819bb63acc41a141ae28e0b789a1954bcab60e8fb7cfd918e9b90285b1981b",
+      "bytes": 22254
+    },
+    "assets/images/math-a/111/math-a-111-13-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "d82f7fa9578b97cbcf950eb951de2d5745fa2a39fd22db6a647af103c569152e",
+      "bytes": 12028
+    },
+    "assets/images/math-a/111/math-a-111-19-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "7ac46107029c814c9ff73a62dd0e45618fe63d3a6db6127832f9620fda7592c3",
+      "bytes": 28194
+    },
+    "assets/images/math-a/111/math-a-111-2-opt-a.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "b248a0976a2f2bc4cdfab1a3c41d28e396fbd8e7245e6059f43b92e821324056",
+      "bytes": 7452
+    },
+    "assets/images/math-a/111/math-a-111-2-opt-b.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "563fd6de0db590e32d000dcaa323e21c74d09ea194ee3661e1adfef1b06fc112",
+      "bytes": 11300
+    },
+    "assets/images/math-a/111/math-a-111-2-opt-c.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "a5a2fa64d4b7758c17c35c8dedcdaffc5cb87b97f066c27a2da71988e6c3593a",
+      "bytes": 9506
+    },
+    "assets/images/math-a/111/math-a-111-2-opt-d.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "a3d428a95412e876b30594324055b433e0935113c33d849b5033b4d3ddf8854d",
+      "bytes": 7444
+    },
+    "assets/images/math-a/111/math-a-111-20-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "529aab93dfd507f39c65ce2f6c67728e44979b868d65daf774e5f3e4818ad77d",
+      "bytes": 10054
+    },
+    "assets/images/math-a/111/math-a-111-22-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "8b0c10ee2c9126facafe4080b3fd1cd62b75528a24d5b3f4343adcac989af7b0",
+      "bytes": 7544
+    },
+    "assets/images/math-a/112/math-a-112-19-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 112,
+      "sha256": "05a25cf800cc6690b108c94e9033e9ce22ceab388adf83e2ede48cee860cfb5b",
+      "bytes": 9300
+    },
+    "assets/images/math-a/112/math-a-112-23-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 112,
+      "sha256": "1238183fc624775d8f8735bfc06f230d1465c28cf894bab5e7fe049cac27326a",
+      "bytes": 30742
+    },
+    "assets/images/math-a/112/math-a-112-8-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 112,
+      "sha256": "59bfe72bb8c8dfe4eae2b5f096e43aca9382fdff44f744aadf771cb40e8191ad",
+      "bytes": 13242
+    },
+    "assets/images/math-a/113/math-a-113-20-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 113,
+      "sha256": "da60f86ed8a18b54879e143726fc76c35abd782c840e1dc59916f558ede3786c",
+      "bytes": 9330
+    },
+    "assets/images/math-a/114/math-a-114-10-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "88fcc2f81dd8ea44f4168eab7715a6a8731418b261f6e9c4b3b0f16936fc8347",
+      "bytes": 7714
+    },
+    "assets/images/math-a/114/math-a-114-18-opt-a.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "fb0573968999bccff0d173fa0bb8d523f57e061ad464121a97877ec0676773a9",
+      "bytes": 8198
+    },
+    "assets/images/math-a/114/math-a-114-18-opt-b.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "4a1464f1a2ec89fd3057b8e2d3fcbf666d70fb91562560933b00e39a9dddfd16",
+      "bytes": 11488
+    },
+    "assets/images/math-a/114/math-a-114-18-opt-c.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "806159b1209a87aadf9f674bd9bc96d7687b841aebf28bc696d59d59bc364308",
+      "bytes": 6300
+    },
+    "assets/images/math-a/114/math-a-114-18-opt-d.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "39dee3912d2ac99df72472176d765567ec8bfc24de20044b1711831276ed7945",
+      "bytes": 8782
+    },
+    "assets/images/math-a/114/math-a-114-20-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "9d35b5a8d6c837722ae0d045432aa2b68cc98c6c04a71fa9af8e209b979bfe79",
+      "bytes": 10136
+    },
+    "assets/images/math-a/114/math-a-114-25-fig1.webp": {
+      "kind": "image",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "2e132051a05ec83a3a5d65c42364f0c46a94d07259b8829adbb4272074d934fb",
+      "bytes": 13448
     },
     "assets/images/math-b/110/math-b-110-1-opt-a.webp": {
       "kind": "image",
@@ -879,6 +2191,230 @@
       "sha256": "defb70ac2ff6073fb233df5d607ed00d28ab4568a810a1f996759f47f4228529",
       "bytes": 7538
     },
+    "assets/images/math-c/111/math-c-111-12-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 111,
+      "sha256": "c7974969be3c0d038975916985b5247fc93e18c91e3e655098cbd414e480fc64",
+      "bytes": 11856
+    },
+    "assets/images/math-c/111/math-c-111-14-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 111,
+      "sha256": "41f24bd7157c95c9710e14e144e2bca56c6d9bac87d010067beac40fbf71ce18",
+      "bytes": 10750
+    },
+    "assets/images/math-c/111/math-c-111-9-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 111,
+      "sha256": "1cbcef59a4c0ab3a85988cfee550c58a1e73f524195f46e7079d7c2d22dcffcb",
+      "bytes": 6882
+    },
+    "assets/images/math-c/112/math-c-112-18-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "d79308fecc8f14b4038c10e93aea9c7bcedd5fe1c59c8292d272063f41e6b07e",
+      "bytes": 7440
+    },
+    "assets/images/math-c/112/math-c-112-19-opt-a.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "6e43f0b54b22c04e2d89055f91f62abf59299a9219f768407176830f6ced9c7c",
+      "bytes": 2792
+    },
+    "assets/images/math-c/112/math-c-112-19-opt-b.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "51fbfaa352a1cbcb3685375a9794e58468b1bd3637e607f64385f22275862e36",
+      "bytes": 2778
+    },
+    "assets/images/math-c/112/math-c-112-19-opt-c.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "366cda2949a1f99c4ac333da977496a3e4a7a5384cda09033585673ec3007fa0",
+      "bytes": 2834
+    },
+    "assets/images/math-c/112/math-c-112-19-opt-d.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "3a4ec2ddf7dda4377a112a7ff401b33ec147626f8cb1901ae3902d7ee598c61d",
+      "bytes": 2646
+    },
+    "assets/images/math-c/112/math-c-112-21-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "897059bd28c9f020d1ad21a3637e5cd5b372b3c4368588d9b6cabf880055345d",
+      "bytes": 16684
+    },
+    "assets/images/math-c/112/math-c-112-22-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "dd97f7fb2c5ba4d043c568eb1d8a66383213089f16cd48576e7c843f586fde01",
+      "bytes": 13114
+    },
+    "assets/images/math-c/112/math-c-112-25-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "c4acd338dcfcf4b7b6e45f0d0659f14266d957b4b7f635ba27eb8d06259ba03a",
+      "bytes": 9344
+    },
+    "assets/images/math-c/112/math-c-112-3-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "b92557cf9187dd015d92e088659c63401fb1e91a27e548be2bcc809bc443cbbc",
+      "bytes": 4136
+    },
+    "assets/images/math-c/112/math-c-112-6-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "e8f66e68af1ce3494706ce700631dba59a551b52140defd84b2e4c570039383a",
+      "bytes": 6040
+    },
+    "assets/images/math-c/113/math-c-113-10-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "b7818b8d1d93c1e4b3e5f3d80db9634b60551c52a1efbfe5e93a75fc23434f73",
+      "bytes": 7262
+    },
+    "assets/images/math-c/113/math-c-113-17-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "6b9c470cca3b1d4130f04815afa966a76a2f5a678d316697798c3921a5b3ea9a",
+      "bytes": 13504
+    },
+    "assets/images/math-c/113/math-c-113-17-opt-a.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "2ad420eb52898f955ba94d19b142b636ea39b1173ab5417af82aafd23ee5e001",
+      "bytes": 6764
+    },
+    "assets/images/math-c/113/math-c-113-17-opt-b.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "d0da3ee49f287012423607caa2d7ba6089ec50bcd49449055ea3b20ee36fff43",
+      "bytes": 6740
+    },
+    "assets/images/math-c/113/math-c-113-17-opt-c.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "c9f1f03e30a582c857a0a26097d7b8c02d59bbbc6b408f45894d224e84827b29",
+      "bytes": 6332
+    },
+    "assets/images/math-c/113/math-c-113-17-opt-d.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "a37b94359221f33213ba767ae7a12e808eaa7533ffc2b2a09bd1019b1e839aeb",
+      "bytes": 6628
+    },
+    "assets/images/math-c/113/math-c-113-2-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "0a48e46271b210850b61b7a3194a8e6622a0402a00623a73b56f2fdf52004023",
+      "bytes": 4816
+    },
+    "assets/images/math-c/113/math-c-113-20-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "fce72fdbca5480ddb7355edd10847052f7087f95ebc10db4f636c77fb1b7b148",
+      "bytes": 8744
+    },
+    "assets/images/math-c/113/math-c-113-25-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "681d7df78f1eeddd8163bfa862e80a0888c04b8478b1336b486606bd81b10eaf",
+      "bytes": 5434
+    },
+    "assets/images/math-c/114/math-c-114-10-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "74f62f9924a741815b54c854c6aa691359e9b61bf4e0da9fd29a9297f3abc513",
+      "bytes": 9984
+    },
+    "assets/images/math-c/114/math-c-114-11-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "681983b416c6bbebd91e430150163588367ce75db01514c3dc02728a108fc2d2",
+      "bytes": 9800
+    },
+    "assets/images/math-c/114/math-c-114-17-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "fe6e057963176896cf007c88a0ece9ff81b9c2408f9ddabd6ea9652e2f099fc8",
+      "bytes": 5794
+    },
+    "assets/images/math-c/114/math-c-114-18-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "425bb5fd3bb8a31507fec74cb9c4f5812856f749bb8da7c790235ca5860605c1",
+      "bytes": 7286
+    },
+    "assets/images/math-c/114/math-c-114-20-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "8b2f4c6d89e6b7bcc225812812935ddbcb402ae4089112a54bfd21f8dbdf21bf",
+      "bytes": 19248
+    },
+    "assets/images/math-c/114/math-c-114-22-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "07030039de3f7292af89065174e2958e2550cdc26459cdd822da6a7a4e8e34a4",
+      "bytes": 12750
+    },
+    "assets/images/math-c/114/math-c-114-23-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "13ee1ee8048c75f33a2fb5e468baa319e5a1a6cb7450e2990b2b4ea8afffe5fb",
+      "bytes": 10346
+    },
+    "assets/images/math-c/114/math-c-114-24-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "7152958d5ca2f921f9ec4d1330f1c80e13a2e55d093f0e1c7eafb1ae07527f58",
+      "bytes": 2960
+    },
+    "assets/images/math-c/114/math-c-114-25-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "076eacb63074d7d7bc0015c7c7b054519f6472775d45f50e7de14badcd82b65e",
+      "bytes": 23276
+    },
+    "assets/images/math-c/114/math-c-114-6-fig1.webp": {
+      "kind": "image",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "d696ac73fdf2c1294942d85a2c61fca70142f54a2fbd8a45be9982580db8807d",
+      "bytes": 10298
+    },
     "data/blueprints/ba-prof-1/110.json": {
       "kind": "blueprint",
       "subject": "ba-prof-1",
@@ -984,6 +2520,34 @@
       "sha256": "1f3769ff94ae2b05ca6cae584af84d7c7f51804572693b248f24dd425037aa9b",
       "bytes": 11200
     },
+    "data/blueprints/design-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "a0edf0f9cab4cb9f9283ed7709f3c408f77fe0793e10d0d71c3e6a85f856e2a5",
+      "bytes": 11294
+    },
+    "data/blueprints/design-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "b02ef642c344c058101ba90e2ec015d324b5a59a95dd141cbaf8bd7b1f8669c0",
+      "bytes": 11294
+    },
+    "data/blueprints/design-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "75fc06f186f122d28664e5b296e3aa9468caf12fb361156fe3b6a09fdc0d6adf",
+      "bytes": 11294
+    },
+    "data/blueprints/design-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "139abd0abe5d734ff2b1cd81163455d7f21f09a04203feddfd2a9d1682cf5b33",
+      "bytes": 11294
+    },
     "data/blueprints/english/110.json": {
       "kind": "blueprint",
       "subject": "english",
@@ -1018,6 +2582,90 @@
       "year": 114,
       "sha256": "6524508844c5def95749d62c3b858592cdf8830564112b5112d071a725e68555",
       "bytes": 13399
+    },
+    "data/blueprints/hosp-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "00db1b55981f9613a4e980bb990040e784f4bd539c1f2234bfd7667df1bd54b1",
+      "bytes": 11554
+    },
+    "data/blueprints/hosp-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "fd4a0b8b993afb570a8a974a3413a1e58cee8ace6c96acebfe77f22cbff54c56",
+      "bytes": 11554
+    },
+    "data/blueprints/hosp-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "66115de3190724aeca2a1414212755721fe2f042226a1d522602e5bd606b1217",
+      "bytes": 11425
+    },
+    "data/blueprints/hosp-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "b98bb4c8c6e1194bd80bbe028fe3e67a2a5eab871718b6d545658c55962a439e",
+      "bytes": 11683
+    },
+    "data/blueprints/hosp-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "b7db419197607202400eb4d5c1f17658b8b2c0d14cbd375e3989acf2ebbba6b6",
+      "bytes": 11130
+    },
+    "data/blueprints/hosp-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "c57d1ee96e008297635ddc50878a563b5b789e874584b1ec877d65dcb37ad93d",
+      "bytes": 11136
+    },
+    "data/blueprints/hosp-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "ddfe27a0ed2ccd39980fa65d1c05407894a7a6d97b1d683aed66b0bcf9bf4295",
+      "bytes": 11157
+    },
+    "data/blueprints/hosp-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "4e090db4d590d19ea8d68be619077a28f45d48f0d2dc24e82f193e367ba0beb2",
+      "bytes": 11175
+    },
+    "data/blueprints/math-a/111.json": {
+      "kind": "blueprint",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "bebf51532d17d87336d789b9a973f02757c8898f359da47f42acf413f3780cdc",
+      "bytes": 6649
+    },
+    "data/blueprints/math-a/112.json": {
+      "kind": "blueprint",
+      "subject": "math-a",
+      "year": 112,
+      "sha256": "8edd133798281abb1f07ef2dcd4afa69816a1964b757efc54272b3e46a978fcc",
+      "bytes": 6649
+    },
+    "data/blueprints/math-a/113.json": {
+      "kind": "blueprint",
+      "subject": "math-a",
+      "year": 113,
+      "sha256": "e7469502f9dab7900ab0b7adfc9c19b341ca6d458b45362f83d2388477443f34",
+      "bytes": 6649
+    },
+    "data/blueprints/math-a/114.json": {
+      "kind": "blueprint",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "60ef4b548b4ed11bcc0abf5f16bb4dd06059d9617bafa487b7bac18d8cdfcd98",
+      "bytes": 6649
     },
     "data/blueprints/math-b/110.json": {
       "kind": "blueprint",
@@ -1054,6 +2702,34 @@
       "sha256": "0279686bbdbc6a5c4875dbc5860a4277302a4e50eb7a1cd2ca3e808bb82b6d71",
       "bytes": 6311
     },
+    "data/blueprints/math-c/111.json": {
+      "kind": "blueprint",
+      "subject": "math-c",
+      "year": 111,
+      "sha256": "1a1c61a0e32180e194b5d52076a0c5865e28fdfa5c06b89efdfe24c4bef62df6",
+      "bytes": 6649
+    },
+    "data/blueprints/math-c/112.json": {
+      "kind": "blueprint",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "1b7e4e5ed8aeab4791efaf4472b67ff1d48c443064e16900590ced5be2b5819a",
+      "bytes": 6649
+    },
+    "data/blueprints/math-c/113.json": {
+      "kind": "blueprint",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "41cf729b57cee65f038205d13826e181f8518eb7a5ce0e077df5a879eba679c3",
+      "bytes": 6649
+    },
+    "data/blueprints/math-c/114.json": {
+      "kind": "blueprint",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "e3dfd329f9c02093cd3be9765eaf28812bdcfbf7f1702b5fe88d75322f46e1d7",
+      "bytes": 6649
+    },
     "data/curriculum/ba-prof-1.json": {
       "kind": "curriculum",
       "subject": "ba-prof-1",
@@ -1072,17 +2748,52 @@
       "sha256": "4426e9e3c322a8c0cc5859b91d86729767437c9936128c5d5b66eb8bb7a3be67",
       "bytes": 62616
     },
+    "data/curriculum/design-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "design-prof-1",
+      "sha256": "cbd78a0f01696c15bd41b95f575709f437a14c138c33e52b5cd6c95d77e80274",
+      "bytes": 41650
+    },
     "data/curriculum/english.json": {
       "kind": "curriculum",
       "subject": "english",
       "sha256": "51a58482c067dfbe993ad9d2a0f7b67c91e2ef5f00ba2529a50dbc4426623fcb",
       "bytes": 52375
     },
+    "data/curriculum/hosp-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "hosp-prof-1",
+      "sha256": "54a85607206c85ea717052a5e5563dffcfe5b24ae11c09db145c2ba9edc7d62d",
+      "bytes": 28776
+    },
+    "data/curriculum/hosp-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "hosp-prof-2",
+      "sha256": "118c7f495bde668414af14a8c7fe3b7c270c8128cd806be1e7f8e7f872826beb",
+      "bytes": 51502
+    },
+    "data/curriculum/math-a.json": {
+      "kind": "curriculum",
+      "subject": "math-a",
+      "sha256": "7817b03e8f5ea5f722ddc3a2584e074454db4ea4d88fe191cd45d3dd9fe05ce9",
+      "bytes": 28555
+    },
     "data/curriculum/math-b.json": {
       "kind": "curriculum",
       "subject": "math-b",
       "sha256": "5e6a2c71be744abf625d7d7e626c4447aefc3ad99302e3e876e69219fc35c863",
       "bytes": 64855
+    },
+    "data/curriculum/math-c.json": {
+      "kind": "curriculum",
+      "subject": "math-c",
+      "sha256": "ee4a76bf39a136210413cbb6cb026a8ed8a0b3b785f14edbe632efd0445ac6a9",
+      "bytes": 37312
+    },
+    "data/groups.json": {
+      "kind": "groups",
+      "sha256": "24e53234ba2047c579cabee72f31b3fbdffda1ddb3cfa4e1bbe913c2d4efe908",
+      "bytes": 1724
     },
     "data/questions/ba-prof-1/110.json": {
       "kind": "questions",
@@ -1213,6 +2924,34 @@
       "sha256": "f7ce27e0b0cd54e93983b3d798edc5cc1a282a02b959a8c7c3ab69b6af262c99",
       "bytes": 4752
     },
+    "data/questions/design-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "design-prof-1",
+      "year": 111,
+      "sha256": "64eccfa4145b88d25ebf8fe4690f000ccde271bcca7216fb3ecc8ca00d69f620",
+      "bytes": 79947
+    },
+    "data/questions/design-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "design-prof-1",
+      "year": 112,
+      "sha256": "8cdd229c0c9be1916a7c8a76556152ec71fca1b24bf0265cace19412550fa085",
+      "bytes": 77955
+    },
+    "data/questions/design-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "design-prof-1",
+      "year": 113,
+      "sha256": "1e2d7c95a84373502ef9ae8fa32308141090c63adc96c9ed00bfaf9e1ce84ca4",
+      "bytes": 77198
+    },
+    "data/questions/design-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "design-prof-1",
+      "year": 114,
+      "sha256": "6986c970953bd3c7f37d0c838ec5af722e9a385624e22d7cc9ad893bc0935c83",
+      "bytes": 76306
+    },
     "data/questions/english/110.json": {
       "kind": "questions",
       "subject": "english",
@@ -1255,6 +2994,90 @@
       "year": 900,
       "sha256": "5ed99a51169a02ffa2ecb7a41435fc1fc4ea68606e27887fbe11ba990308096c",
       "bytes": 74456
+    },
+    "data/questions/hosp-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-1",
+      "year": 111,
+      "sha256": "33f5ab689c852bdf19469c4047dc758de81425a1c0451c0f141f69ec12ac9420",
+      "bytes": 71097
+    },
+    "data/questions/hosp-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-1",
+      "year": 112,
+      "sha256": "daf7ea569ee92b3d3c044fa11062b9a7fab469abd2c1f5c9f35f70af7397fa03",
+      "bytes": 73683
+    },
+    "data/questions/hosp-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-1",
+      "year": 113,
+      "sha256": "7b0976339e246bb952c6b71fd657fe5ff2fc5e64eb85d00c30d7cf607b919e31",
+      "bytes": 72385
+    },
+    "data/questions/hosp-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-1",
+      "year": 114,
+      "sha256": "fec6caad8b3b3783f44a96962a8af1ac5db6bfca40a24f5c35759272b30d98fb",
+      "bytes": 79378
+    },
+    "data/questions/hosp-prof-2/111.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-2",
+      "year": 111,
+      "sha256": "9fd1545eeb245e1f4124fdf733b8b725956ba0e572b855962f5460144687bb1b",
+      "bytes": 77784
+    },
+    "data/questions/hosp-prof-2/112.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-2",
+      "year": 112,
+      "sha256": "d66c134e4446fb60c286164a94fde9abb63eaa6f2eadeb2aeda16bd6e5eeb10c",
+      "bytes": 76378
+    },
+    "data/questions/hosp-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-2",
+      "year": 113,
+      "sha256": "57e20913a34c12fec45d247f709ba5eaea039a8556843bb0ee34afaac22dbcf4",
+      "bytes": 83110
+    },
+    "data/questions/hosp-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "hosp-prof-2",
+      "year": 114,
+      "sha256": "c27811dfa624c111f7138f97089b251af73e9cee263fe1dd172c66e2f796276d",
+      "bytes": 88954
+    },
+    "data/questions/math-a/111.json": {
+      "kind": "questions",
+      "subject": "math-a",
+      "year": 111,
+      "sha256": "114ab107a819b4ab4283592d8c1171e61b769845729c17afab30480a6ffd85cc",
+      "bytes": 46405
+    },
+    "data/questions/math-a/112.json": {
+      "kind": "questions",
+      "subject": "math-a",
+      "year": 112,
+      "sha256": "dba2baf563118b694c812047e37ee878e0ce24335dabe9da5c76d874f0e85565",
+      "bytes": 41212
+    },
+    "data/questions/math-a/113.json": {
+      "kind": "questions",
+      "subject": "math-a",
+      "year": 113,
+      "sha256": "85a50af9e326a9f8ccaa586b73b5f6589cff5c6ce165667fbd257403da81c9fb",
+      "bytes": 40597
+    },
+    "data/questions/math-a/114.json": {
+      "kind": "questions",
+      "subject": "math-a",
+      "year": 114,
+      "sha256": "9accc72d35c0b54547a25c98560470394952bb0bbb0f8532fbf27534d2cc22b8",
+      "bytes": 43338
     },
     "data/questions/math-b/110.json": {
       "kind": "questions",
@@ -1299,10 +3122,221 @@
       "sha256": "4b0fc6d3f2a79b302405ba5ddcb4054762637a4d6dd1d87fb6f699329d8f5464",
       "bytes": 54548
     },
+    "data/questions/math-c/111.json": {
+      "kind": "questions",
+      "subject": "math-c",
+      "year": 111,
+      "sha256": "57cafe2ca5523d41391ca8f150ebabd989c615c274848bbd49d6f2181312a27a",
+      "bytes": 44447
+    },
+    "data/questions/math-c/112.json": {
+      "kind": "questions",
+      "subject": "math-c",
+      "year": 112,
+      "sha256": "98bc9549c422d17b8b6ce1a7db7fc4abb5c8718b5b5d4c315b2f7f74a0266aca",
+      "bytes": 50078
+    },
+    "data/questions/math-c/113.json": {
+      "kind": "questions",
+      "subject": "math-c",
+      "year": 113,
+      "sha256": "c3580e763bd87bb771ca8a197011f30dcc27f1dcde78a2f30640216c0ea711e1",
+      "bytes": 48912
+    },
+    "data/questions/math-c/114.json": {
+      "kind": "questions",
+      "subject": "math-c",
+      "year": 114,
+      "sha256": "6b9702457033f973ce920ba8d132e2c524a09db07b478db9210c0eca789c59fe",
+      "bytes": 50910
+    },
+    "data/reference/design-prof-2/booklets/111.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "b4dd913d1252a4ce0c142bbf4ca32b4e5bd659a0d8719b4227737bb78c6c9aef",
+      "bytes": 5032
+    },
+    "data/reference/design-prof-2/booklets/112.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "199dc5a3d6350e563152b5ac7fc5e4d5690ced1f9225fd4df46b1e0d1fdef143",
+      "bytes": 5710
+    },
+    "data/reference/design-prof-2/booklets/113.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "efd4b3b43bda70f4fc3808ff9164c66ac39377b3e6ea03c2194389fb785d0599",
+      "bytes": 5161
+    },
+    "data/reference/design-prof-2/booklets/114.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "912ad9c40d2b10fed1ae298998dd2d2909a985193da2216c7f33a5ebb6374a0f",
+      "bytes": 4069
+    },
+    "data/reference/design-prof-2/galleries/111.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "d51b84932789bd43902754fb18e4ac7699c7307949bd67586b2eebbec49425a9",
+      "bytes": 441
+    },
+    "data/reference/design-prof-2/galleries/112.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "d0e73232d36bf4241adeed1e5bdece2ac7a1c94daf4e4eb2ca7b29ccb5f499eb",
+      "bytes": 441
+    },
+    "data/reference/design-prof-2/galleries/113.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "74b022e0dcb32546bcba693dadd31645384522785d71584bb1b0a8fc6db20133",
+      "bytes": 441
+    },
+    "data/reference/design-prof-2/galleries/114.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "6e4ecbd00ce3b63e0cc8b910988b1cdafb6702be2b8b6d87daee8dfc6b305ff0",
+      "bytes": 441
+    },
+    "data/reference/design-prof-2/images/111/design-prof-2-111-p2-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 111,
+      "sha256": "9c2366b10b8972fa193613df0250774bc3b8c1dac48b90d6186e07535037b8cd",
+      "bytes": 98932
+    },
+    "data/reference/design-prof-2/images/111/design-prof-2-111-p3-fig2.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 111,
+      "sha256": "b01ba12fc4b8955cce7382f8df47e75c7c5913b7143a69d834a99dee79bd437b",
+      "bytes": 470668
+    },
+    "data/reference/design-prof-2/images/111/design-prof-2-111-p5-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 111,
+      "sha256": "f104f7017b90794223e4445980af58fa0e758657917f90caaa39786a5eaf6830",
+      "bytes": 168908
+    },
+    "data/reference/design-prof-2/images/111/design-prof-2-111-p6-fig2.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 111,
+      "sha256": "b745ae9b2dbb7160e7f0a3e9dc4efa012c44e8b4c6279864b454f9ddb32ac455",
+      "bytes": 16824
+    },
+    "data/reference/design-prof-2/images/112/design-prof-2-112-p3-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 112,
+      "sha256": "d21a18e0221ceafa8f784d9d1de80ae25a017cf82071e2436f34c95939868c54",
+      "bytes": 40196
+    },
+    "data/reference/design-prof-2/images/112/design-prof-2-112-p4-fig2a.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 112,
+      "sha256": "1fb264638348c6bf264dd20fe3dbd740de933b13196cbf686c00afb7211d970e",
+      "bytes": 456258
+    },
+    "data/reference/design-prof-2/images/112/design-prof-2-112-p5-fig2b.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 112,
+      "sha256": "95b6c2a1b30a7a635a8ee55fbc2e2b74ef6065bd1ffc61c62fe386b8b3e6a207",
+      "bytes": 496218
+    },
+    "data/reference/design-prof-2/images/112/design-prof-2-112-p7-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 112,
+      "sha256": "90fffee1cdc03a16d0f1f1246d3b93f4e820e168d92ebc15c733749b6f2aa12a",
+      "bytes": 26880
+    },
+    "data/reference/design-prof-2/images/112/design-prof-2-112-p8-fig2.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 112,
+      "sha256": "6ee5b63adccee5a72026429b5b28767b77a9129c8932eb730d60dac0412e7095",
+      "bytes": 17782
+    },
+    "data/reference/design-prof-2/images/113/design-prof-2-113-p3-ref1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 113,
+      "sha256": "ab9544e54c008e5155b47fa38db4405fc96d6f44fe1207c6f76438342277c595",
+      "bytes": 149022
+    },
+    "data/reference/design-prof-2/images/113/design-prof-2-113-p4-ref2.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 113,
+      "sha256": "a5ebd9194a2d149224a927d621a20ef3f0f7960443245525e3a1708c2dd6b7ea",
+      "bytes": 164042
+    },
+    "data/reference/design-prof-2/images/113/design-prof-2-113-p5-ref3.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 113,
+      "sha256": "eeefeb545f0cb6cf5f45a17ecc54d7d31fba7f7547c8c59337cebf1077d2ae2f",
+      "bytes": 193252
+    },
+    "data/reference/design-prof-2/images/113/design-prof-2-113-p7-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 113,
+      "sha256": "703602c658fcb05fbf9e6c67344bc3b37ed7880de54df80426bae80451b898c9",
+      "bytes": 247238
+    },
+    "data/reference/design-prof-2/images/114/design-prof-2-114-p3-ref1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 114,
+      "sha256": "7e52a49467d5d3ffa757d7534172632e67235df0a924fd813e9fe3dae96fe72f",
+      "bytes": 504804
+    },
+    "data/reference/design-prof-2/images/114/design-prof-2-114-p5-fig1.webp": {
+      "kind": "image",
+      "subject": "design-prof-2",
+      "year": 114,
+      "sha256": "0761d3ce0507a3060ec81cd8f5a6916921e08f7f72ef1b6c14b315309f10f673",
+      "bytes": 25944
+    },
+    "data/reference/design-prof-2/index.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "35410f01f3b2730a28d7eee5bbe23fe768310dcff7c742b8b3ec30edec13e300",
+      "bytes": 1444
+    },
+    "data/reference/design-prof-2/rubrics/111.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "17ddd45cdc9487b1f5d1b9f939e9bdc752e05d2b6b53c522baeb753861c22140",
+      "bytes": 1830
+    },
+    "data/reference/design-prof-2/rubrics/112.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "20410c959672117d040cd58dd19535f940987130be2fe0c1746f04682970f0a5",
+      "bytes": 1783
+    },
+    "data/reference/design-prof-2/rubrics/113.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "ef9e8efdcf8b7877362cc01f7053e2b1ce7257e7e7ec8efd0cebf6bd0b079b35",
+      "bytes": 1528
+    },
+    "data/reference/design-prof-2/rubrics/114.json": {
+      "kind": "reference",
+      "subject": "design-prof-2",
+      "sha256": "e72df2e7f46ce61cf2d8e88f39ff9050b1efc84fd92472b4502b3e0132b41409",
+      "bytes": 1605
+    },
     "data/subjects.json": {
       "kind": "subjects",
-      "sha256": "a2793bbc94233ad134df0dd08b8be09666dda803fce3c73788bf25333b31df9b",
-      "bytes": 1547
+      "sha256": "4eb55b1e6c86f7639f42107967c9e44ab1dd96a69331342536724f5bd0b010ac",
+      "bytes": 3405
     },
     "data/writing/chinese.json": {
       "kind": "writing",
