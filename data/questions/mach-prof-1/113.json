@@ -1,0 +1,2196 @@
+{
+  "schemaVersion": 1,
+  "subject": "mach-prof-1",
+  "year": 113,
+  "tctePaperCode": "113-4y-01-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "mach-prof-1-113-g17",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "title": "閱讀下文，回答第 17-18 題",
+      "contextMd": "一款夏依(Shay)式蒸汽火車頭如圖(七)之(a)所示,自 20 世紀初運行於阿里山林業鐵路,雖在 1960 年代除役,但其中的 SL-21 號已在近年完成修復,重新作為觀光列車營運。此型火車頭的特色,包括蒸汽引擎在火車頭兩側各直立地配置三組汽缸與活塞,並藉由傘齒輪機構轉換傳動軸的轉向,將引擎的動力傳遞至車輪,提供了爬坡路段所需的馬力。曲柄軸及周邊組件的斜角視圖如圖(七)之(b)所示。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-g17-fig1",
+          "role": "context",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-g17-fig1.webp",
+          "sha256": "7826e5667c8eabaa793e2745f963113233948e2aad4e827c4baafe1f072876cb",
+          "width": 1440,
+          "height": 574,
+          "caption": "圖(七)之(a) 夏依式蒸汽火車頭側面構造圖",
+          "required": true
+        },
+        {
+          "id": "mach-prof-1-113-g17-fig2",
+          "role": "context",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-g17-fig2.webp",
+          "sha256": "fdda71aeb84c8915e74bdcaffa67409617a243fe23217d4ef7c0acf4d9c2e99f",
+          "width": 1054,
+          "height": 891,
+          "caption": "圖(七)之(b) 曲柄軸及周邊組件斜角視圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "mach-prof-1-113-17-s1",
+        "mach-prof-1-113-18-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "mach-prof-1-113-g19",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "title": "閱讀下文，回答第 19-20 題",
+      "contextMd": "一滾齒機由正齒輪、斜齒輪及蝸桿蝸輪組合而成,並使用平鍵將各個齒輪與軸固接在一起以傳遞動力,如圖(八)所示。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-g19-fig1",
+          "role": "context",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-g19-fig1.webp",
+          "sha256": "d6973c71ba24e3971390faebb9f19b7a11b986ff2522a25bdcf8b8f2fff59c2b",
+          "width": 931,
+          "height": 832,
+          "caption": "圖(八) 滾齒機傳動輪系示意圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "mach-prof-1-113-19-s1",
+        "mach-prof-1-113-20-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "mach-prof-1-113-g34",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "title": "閱讀下文，回答第 34-35 題",
+      "contextMd": "一輛汽車停於機械式停車位的載車平台如圖(十七)所示,汽車及載車平台的重量完全由 4 條直徑相同的鋼纜所支撐,\\(C_1\\) 及 \\(C_2\\) 分別為汽車及載車平台的重心。若汽車重量為 \\(20\\,\\text{kN}\\)、載車平台重量為 \\(2\\,\\text{kN}\\),並假設車頭方向的兩條鋼纜承受相同負荷、車尾方向的兩條鋼纜負荷也彼此相同,且忽略鋼纜本身重量,請依以下情境作答:",
+      "images": [
+        {
+          "id": "mach-prof-1-113-g34-fig1",
+          "role": "context",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-g34-fig1.webp",
+          "sha256": "91e9adc1fc97388f4bae59ffa9281875d4e615a388d87dc4a1987694282328e7",
+          "width": 1440,
+          "height": 640,
+          "caption": "圖(十七) 汽車停於機械式停車位載車平台示意圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "mach-prof-1-113-34-s1",
+        "mach-prof-1-113-35-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "mach-prof-1-113-1",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-1",
+      "topicTags": [
+        "mach-prof-1:mech-elements-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-A-d"
+      ],
+      "stemMd": "某機械工程師設計一拘束運動鏈機構,若連桿數目從 4 件開始設計,每增加 2 件連桿數,則其對偶數會增加多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 拘束運動鏈判定公式 \\(2J - 3N + 4 = 0\\)。\n\n1. 由公式得對偶數 \\(J = \\dfrac{3N - 4}{2}\\)。\n2. 當連桿數從 \\(N = 4\\) 增加至 \\(N = 6\\) 時:\\(J_4 = \\dfrac{12 - 4}{2} = 4\\),\\(J_6 = \\dfrac{18 - 4}{2} = 7\\)。\n3. 對偶數增加 \\(\\Delta J = \\dfrac{3 \\times 2}{2} = 3\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-2",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-2",
+      "topicTags": [
+        "mach-prof-1:mech-elements-2:kp-4",
+        "mach-prof-1:mech-elements-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-B-d",
+        "機械-專-機件-B-e"
+      ],
+      "stemMd": "一螺旋千斤頂由差動螺旋組成如圖(一)所示,包括一螺距 \\(L_1 = 5\\,\\text{mm}\\) 之右螺紋與螺距 \\(L_2 = 3\\,\\text{mm}\\) 之右螺紋。若不考慮摩擦損失,欲使用 \\(10\\,\\text{N}\\) 力舉起 \\(4000\\,\\text{N}\\) 物體,則千斤頂所使用手柄長度 \\(R\\) 最少需要多少 mm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(200/\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(400/\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(600/\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(800/\\pi\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 同旋向差動螺旋之等效導程 \\(L = L_1 - L_2\\)。\n\n1. 兩右螺紋構成差動螺旋,每轉一圈上升淨距:\\(L = L_1 - L_2 = 5 - 3 = 2\\,\\text{mm}\\)。\n2. 忽略摩擦,理想機械利益 \\(\\dfrac{W}{F} = \\dfrac{2\\pi R}{L}\\):\n   \\[\\frac{4000}{10} = \\frac{2\\pi R}{2} \\implies 400 = \\pi R \\implies R = \\frac{400}{\\pi}\\,\\text{mm}\\]\n3. 故選 (B)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-2-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-2-fig1.webp",
+          "sha256": "c89c98f7246b43120fbacac65900d2ee9fc1088782c283f274f874b24790275b",
+          "width": 449,
+          "height": 826,
+          "caption": "圖(一) 差動螺旋千斤頂示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-3",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-3",
+      "topicTags": [
+        "mach-prof-1:mech-elements-3:kp-2",
+        "mach-prof-1:mech-elements-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-C-b",
+        "機械-專-機件-C-c"
+      ],
+      "stemMd": "有關螺帽搭配墊圈使用方面,如螺帽下方加裝一螺旋彈簧墊圈,利用彈簧的彈力作用以防止螺帽鬆脫,此鎖緊裝置歸類為:",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "確閉鎖緊裝置",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "彈性鎖緊裝置",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "防震鎖緊裝置",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "摩擦鎖緊裝置",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 螺帽鎖緊裝置分類(確閉鎖緊 vs. 摩擦鎖緊)。\n\n1. 螺旋彈簧墊圈(彈簧華司)係利用彈力持續壓迫螺帽與螺紋配合面,增大螺紋間之**摩擦阻力**以達防鬆效果,並無卡銷等剛性阻擋件,故屬於**摩擦鎖緊裝置**。\n2. 確閉鎖緊裝置則如堡形螺帽配開口銷、上翻墊圈等。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-4",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-5",
+      "topicTags": [
+        "mach-prof-1:mech-elements-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-E-b"
+      ],
+      "stemMd": "關於彈簧的各項敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "彈簧支持負載時,能有效伸縮之圈數稱為負荷圈數",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "螺旋彈簧之彈簧指數愈小,則表示彈簧愈容易變形",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "錐形彈簧壓縮時,小圈部分變形較小並縮進大圈內",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "桿狀彈簧可使鑽床進刀把手在鑽完孔後能自動回彈",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 彈簧名詞與各種彈簧特性。\n\n- (A) 錯:有效伸縮之圈數稱為**有效圈數**(\\(N_a\\)),非負荷圈數。\n- (B) 錯:彈簧指數 \\(C = D/d\\) 愈小,彈簧線愈粗相對中徑愈小,剛性愈高,**愈不容易變形**。\n- (C) 正確:**錐形壓縮彈簧**在壓縮時,小圈直徑小、剛性較大故變形較小,且各圈可互相嵌套縮進大圈內,壓縮後總高極低。\n- (D) 錯:鑽床進刀把手自動回彈使用的是**渦捲彈簧(盤形彈簧)**,非桿狀彈簧。\n- 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-5",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-6",
+      "topicTags": [
+        "mach-prof-1:mech-elements-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-F-a"
+      ],
+      "stemMd": "關於選用機構上的軸承時,若需可承受較大負載與衝擊,磨損時可調整且安裝拆卸方便,則下列何者是最適當的選擇?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "流體式靜壓軸承",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "整體式滑動軸承",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "環止推滑動軸承",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "對合式滑動軸承",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 滑動軸承構造與適用場合。\n\n1. **對合式滑動軸承(剖分式軸承)**將軸承座與襯套沿水平中線分成上下兩半,具有安裝與拆卸方便、可藉由抽減墊片調整磨損間隙、且能承受較大負載與衝擊等優點。\n2. 整體式滑動軸承磨損後不易調整間隙且需由軸端裝卸。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-6",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-7",
+      "topicTags": [
+        "mach-prof-1:mech-elements-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-G-d"
+      ],
+      "stemMd": "一對三級相等塔輪,主動軸轉速為 \\(180\\,\\text{rpm}\\),若從動輪最高轉速是最低轉速的 4 倍,則從動輪最高轉速為多少 rpm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "270",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "360",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "450",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "720",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 相等塔輪之等比級數轉速關係 \\(N_{\\max} \\cdot N_{\\min} = N_1^2\\)。\n\n1. 已知主動軸轉速 \\(N_1 = 180\\,\\text{rpm}\\),且 \\(N_{\\max} = 4 N_{\\min}\\)。\n2. 代入關係式:\n   \\[N_{\\max} \\cdot \\frac{N_{\\max}}{4} = 180^2 \\implies N_{\\max}^2 = 4 \\times 180^2 \\implies N_{\\max} = 2 \\times 180 = 360\\,\\text{rpm}\\]\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-7",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-8",
+      "topicTags": [
+        "mach-prof-1:mech-elements-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-H-a"
+      ],
+      "stemMd": "一組鏈輪機構於傳動運轉中,若兩個鏈輪的轉速比為 \\(4:1\\),下列敘述何者錯誤?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩個鏈輪的節圓直徑相同",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鏈條上任意點的運動速度不為等速",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鏈條鬆邊和緊邊的運動線速度之大小相同",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "透過鏈輪機構的傳動,兩軸的扭力比例為 \\(1:4\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 鏈輪傳動速比與多邊形效應。\n\n- (A) 錯誤:轉速比為 \\(4:1\\),表示節圓直徑與齒數比為 \\(1:4\\),兩鏈輪節圓直徑**不相同**。\n- (B) 正確:因鏈輪具多邊形效應(弦線效應),鏈條線速度會產生週期性脈動,非嚴格等速。\n- (C) 正確:理想穩態下鏈條各段平均線速度大小相同。\n- (D) 正確:功率相同時 \\(T \\propto 1/N\\),轉速比 \\(4:1\\) 則扭力比為 \\(1:4\\)。\n- 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-8",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-9",
+      "topicTags": [
+        "mach-prof-1:mech-elements-9:kp-1",
+        "mach-prof-1:mech-elements-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-I-a",
+        "機械-專-機件-I-b"
+      ],
+      "stemMd": "一對圓錐形摩擦輪 A、B,二中心軸線之交角為 \\(75^\\circ\\),其中 A 輪的半頂角為 \\(45^\\circ\\)。若 A、B 二個摩擦輪轉向相反,則摩擦輪 B 對摩擦輪 A 的轉速比為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\sqrt{\\dfrac{3}{2}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\sqrt{3}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 外接圓錐形摩擦輪之半頂角與轉速比關係。\n\n1. 兩輪轉向相反表示**外接**,中心軸交角 \\(\\theta = \\alpha_A + \\alpha_B\\)。\n2. 已知 \\(\\theta = 75^\\circ\\)、\\(\\alpha_A = 45^\\circ\\),故 B 輪半頂角 \\(\\alpha_B = 75^\\circ - 45^\\circ = 30^\\circ\\)。\n3. 轉速比:\n   \\[\\frac{N_B}{N_A} = \\frac{\\sin\\alpha_A}{\\sin\\alpha_B} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{\\sqrt{2}/2}{1/2} = \\sqrt{2}\\]\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-9",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-9",
+      "topicTags": [
+        "mach-prof-1:mech-elements-9:kp-1",
+        "mach-prof-1:mech-elements-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-I-a",
+        "機械-專-機件-I-b"
+      ],
+      "stemMd": "一對摩擦輪組由兩個相同的圓錐形摩擦輪 A、B 及一個滾子組成如圖(二)所示,利用滾子的移動產生無段變速的效果。假設三者之間為純滾動接觸傳動,若圓錐輪 A 轉速為 \\(100\\,\\text{rpm}\\),則圓錐輪 B 可能的轉速為多少 rpm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "40",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "160",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "240",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "360",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 圓錐形無段變速摩擦輪之轉速範圍計算。\n\n1. 滾子在兩對置圓錐輪之間移動,接觸點切線速度相等 \\(N_A D_A = N_B D_B\\)。\n2. 圓錐輪大端直徑 \\(16\\,\\text{cm}\\)、小端直徑 \\(8\\,\\text{cm}\\):\n   - 最高轉速:\\(N_{B,\\max} = 100 \\times \\dfrac{16}{8} = 200\\,\\text{rpm}\\)\n   - 最低轉速:\\(N_{B,\\min} = 100 \\times \\dfrac{8}{16} = 50\\,\\text{rpm}\\)\n3. 轉速範圍為 \\(50 \\le N_B \\le 200\\,\\text{rpm}\\),選項中僅 \\(160\\,\\text{rpm}\\) 落在此範圍內。\n4. 故選 (B)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-9-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-9-fig1.webp",
+          "sha256": "32bf381c35fa23d4d6636c575155669405e10d793efd03eb1c4c386d8d8437e4",
+          "width": 1051,
+          "height": 717,
+          "caption": "圖(二) 圓錐形無段變速摩擦輪組示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-10",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-10",
+      "topicTags": [
+        "mach-prof-1:mech-elements-10:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-J-e"
+      ],
+      "stemMd": "一對相互嚙合的外接正齒輪,齒輪模數為 5,主動輪齒數為 20 齒,從動輪轉速為 \\(100\\,\\text{rpm}\\)。若兩齒輪轉軸中心距為 \\(200\\,\\text{mm}\\),則主動輪轉速為多少 rpm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "300",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "400",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "500",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "600",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 外接正齒輪中心距 \\(C = \\dfrac{m(T_1 + T_2)}{2}\\) 與轉速比 \\(\\dfrac{N_1}{N_2} = \\dfrac{T_2}{T_1}\\)。\n\n1. 求從動輪齒數 \\(T_2\\):\n   \\[200 = \\frac{5(20 + T_2)}{2} \\implies 20 + T_2 = 80 \\implies T_2 = 60\\,\\text{齒}\\]\n2. 求主動輪轉速 \\(N_1\\):\n   \\[N_1 = N_2 \\times \\frac{T_2}{T_1} = 100 \\times \\frac{60}{20} = 300\\,\\text{rpm}\\]\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-11",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-12",
+      "topicTags": [
+        "mach-prof-1:mech-elements-12:kp-2",
+        "mach-prof-1:mech-stat-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-L-b",
+        "機械-專-力學-B-d"
+      ],
+      "stemMd": "一塊狀制動機構如圖(三)所示,制動塊摩擦係數 \\(\\mu = 0.2\\),鼓輪轉速 \\(\\omega = 600\\,\\text{rpm}\\),旋轉方向為順時針旋轉,鼓輪半徑 \\(r = 100\\,\\text{mm}\\),施力 \\(F = 1000\\,\\text{N}\\),其制動功率為多少 kW?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.6\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1.8\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2.1\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2.5\\pi\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 塊狀制動器力矩平衡與制動功率 \\(P = T\\omega\\)。\n\n1. **摩擦力方向判斷**:鼓輪順時針旋轉,鼓輪頂端接觸點切線速度向右,故鼓輪施予制動塊之摩擦力 \\(f = \\mu N\\) 向右,正向力 \\(N\\) 向上。\n2. **對左端支點取力矩平衡**(支點到施力 \\(F\\) 力臂 \\(200 + 800 = 1000\\,\\text{mm} = 1.0\\,\\text{m}\\),到 \\(N\\) 水平力臂 \\(0.2\\,\\text{m}\\),到 \\(f\\) 垂直力臂 \\(0.25\\,\\text{m}\\)):\n   \\[0.2N + 0.25(\\mu N) = 1.0 \\times F\\]\n   \\[N(0.2 + 0.25 \\times 0.2) = 1000 \\implies 0.25N = 1000 \\implies N = 4000\\,\\text{N}\\]\n3. **摩擦力與制動扭矩**:\n   \\[f = 0.2 \\times 4000 = 800\\,\\text{N},\\quad T = f \\cdot r = 800 \\times 0.1 = 80\\,\\text{N}\\cdot\\text{m}\\]\n4. **制動功率**:\n   \\[\\omega = \\frac{2\\pi \\times 600}{60} = 20\\pi\\,\\text{rad/s},\\quad P = T\\omega = 80 \\times 20\\pi = 1600\\pi\\,\\text{W} = 1.6\\pi\\,\\text{kW}\\]\n5. **官方疑義確認(113-4y-01-1-confirm.pdf):** 經確認未超出課綱範圍,維持原公告答案 **(A)**。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-11-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-11-fig1.webp",
+          "sha256": "cc267a30d5988b668912c78254da0eea4e1ff29c9ae600acd865a4f9769ef38c",
+          "width": 1277,
+          "height": 757,
+          "caption": "圖(三) 塊狀制動機構示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-12",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-14",
+      "topicTags": [
+        "mach-prof-1:mech-elements-14:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-N-b"
+      ],
+      "stemMd": "關於連桿機構敘述,下列何種運動機構不屬於曲柄搖桿機構?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "人騎腳踏車",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "踏板縫紉機",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "油井開採機",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "風扇搖擺頭",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 四連桿機構(曲柄搖桿機構 vs. 雙搖桿機構)之常見應用。\n\n- (A) 人騎腳踏車(小腿搖擺驅動踏板旋轉)、(B) 踏板縫紉機、(C) 油井開採機(抽油機)皆屬於**曲柄搖桿機構**。\n- (D) 風扇搖擺頭在搖頭機構中,其轉動機構為齒輪蝸桿驅動小曲柄帶動連桿使風扇頭來回擺動,在官方分類上歸屬於**雙搖桿機構**(非曲柄搖桿機構)。\n- 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-13",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-14",
+      "topicTags": [
+        "mach-prof-1:mech-elements-14:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-N-b"
+      ],
+      "stemMd": "一蘇格蘭軛機構如圖(四)所示,當曲柄 A 以等角速度順時針旋轉,由 B 點轉到 C 點,滑塊 F 的運動敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "等速運動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "等加速運動",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "等減速運動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "簡諧運動",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 蘇格蘭軛機構(Scotch yoke)之運動特性。\n\n1. 當曲柄以等角速度 \\(\\omega\\) 旋轉時,滑塊 F 僅在水平滑槽內承受曲柄銷之水平投影位移:\\(x = r\\cos(\\omega t)\\)。\n2. 此位移隨時間呈餘弦/正弦規律變化,因此滑塊 F 作標準的**簡諧運動(SHM)**。\n3. 故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-13-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-13-fig1.webp",
+          "sha256": "072ea2fbc28a6c18c393f05ce13fbe7b321deeb21ce2cd18a2c3cc1e68a9f750",
+          "width": 1019,
+          "height": 548,
+          "caption": "圖(四) 蘇格蘭軛機構示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-14",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-13",
+      "topicTags": [
+        "mach-prof-1:mech-elements-13:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-M-a"
+      ],
+      "stemMd": "關於凸輪種類之敘述,下列何種屬於確動型凸輪?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "平板凸輪",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "偏心凸輪",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "等徑凸輪",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "斜盤凸輪",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 確動型凸輪(幾何鎖合)不需藉助彈簧或重力即可維持接觸。\n\n1. **等徑凸輪**(以及等寬凸輪、共軛凸輪、槽形凸輪)在兩平行從動面間具有固定距離,能正反兩方向確切驅動從動件,屬於**確動型凸輪**。\n2. 平板凸輪、偏心凸輪、斜盤凸輪通常需藉助彈簧彈力維持與從動件之接觸。\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-15",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-15",
+      "topicTags": [
+        "mach-prof-1:mech-elements-15:kp-1",
+        "mach-prof-1:mech-elements-15:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-O-a",
+        "機械-專-機件-O-b"
+      ],
+      "stemMd": "由 1 個雙槽動滑輪、2 個單槽定滑輪與 1 個單槽動滑輪組成之帆滑車如圖(五)所示,承載物重 \\(1200\\,\\text{N}\\),拖曳力 \\(F\\) 至少需多少 N?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "150",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "180",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "200",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "220",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 複合滑車組(帆滑車)之繩索張力逐段分析。\n\n1. 右側系統由上方單槽定滑輪與中間單槽動滑輪組成,自由端施力為 \\(F\\),故中間動滑輪下方掛鉤之張力為 \\(T = 2F\\)。\n2. 此掛鉤拉力 \\(T\\) 接至左側由 1 個雙槽定滑輪與 1 個雙槽動滑輪組成之復滑車,下方重物 \\(W\\) 由 4 條繩索分擔(左內固定端起繞雙槽動滑輪與定滑輪共 4 段支撐重物)。\n3. 平衡條件:\\(W = 4T = 4(2F) = 8F\\)。\n4. 代入 \\(W = 1200\\,\\text{N}\\):\\(F = \\dfrac{1200}{8} = 150\\,\\text{N}\\)。\n5. 故選 (A)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-15-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-15-fig1.webp",
+          "sha256": "336f8321b56a63c73e8d10cf5414784b8fca851a8c9ba536e7ad9872db1be282",
+          "width": 492,
+          "height": 835,
+          "caption": "圖(五) 帆滑車機構示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-16",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-16",
+      "topicTags": [
+        "mach-prof-1:mech-elements-16:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-P-b"
+      ],
+      "stemMd": "一對間歇正齒輪機構如圖(六)所示,兩輪節圓直徑相同,模數相同,B 輪有 18 齒,主動輪 A 轉一圈需 18 秒,從動輪 B 每一周間歇停止三次,每一次停止多少秒?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 間歇正齒輪之運動與停歇時間計算。\n\n1. 主動輪 A 旋轉一圈(\\(360^\\circ\\))需 18 秒,平均分為 3 個等角週期(各 \\(120^\\circ\\)),每個週期耗時 \\(\\dfrac{18}{3} = 6\\,\\text{秒}\\)。\n2. 兩輪節圓直徑與模數相同,B 輪共 18 齒(每一齒距角為 \\(360^\\circ/18 = 20^\\circ\\));由圖(六)可見主動輪 A 每 \\(120^\\circ\\) 區間中,齒部驅動弧與凹弧停歇弧各佔一半(\\(60^\\circ\\) 嚙合旋轉、\\(60^\\circ\\) 停歇)。\n3. 故每一次間歇停止時間為:\\(18 \\times \\dfrac{60^\\circ}{360^\\circ} = 3\\,\\text{秒}\\)。\n4. **官方疑義確認(113-4y-01-1-confirm.pdf):** 「每一周」指主動輪 A 旋轉一週期,維持原公告答案 **(B)**。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-16-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-16-fig1.webp",
+          "sha256": "b104428d93867ed23bd6772dbb111ef8db1b4cec7433c6658161ddb3eb7cd02f",
+          "width": 1197,
+          "height": 679,
+          "caption": "圖(六) 間歇正齒輪機構示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-17-s1",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 17,
+      "groupId": "mach-prof-1-113-g17",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-10",
+      "topicTags": [
+        "mach-prof-1:mech-elements-10:kp-1",
+        "mach-prof-1:mech-elements-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-J-a",
+        "機械-專-機件-K-a"
+      ],
+      "stemMd": "火車上山時的行車速度約為每分鐘 \\(200\\,\\text{m}\\),並且大傘齒輪鎖附於車輪一起轉動。若車輪直徑為 \\(1\\,\\text{m}\\),小傘齒輪與大傘齒輪的齒數比為 \\(1:3\\),求連接曲柄軸的小傘齒輪轉速為多少 rpm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(300/\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(450/\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(600/\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(750/\\pi\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 線速度與轉速換算 \\(v = \\pi D N\\) 及齒輪速比。\n\n1. 車輪直徑 \\(D = 1\\,\\text{m}\\),行車線速度 \\(v = 200\\,\\text{m/min}\\),故車輪(亦即大傘齒輪)轉速:\n   \\[N_{\\text{大}} = \\frac{v}{\\pi D} = \\frac{200}{\\pi \\times 1} = \\frac{200}{\\pi}\\,\\text{rpm}\\]\n2. 小、大傘齒輪齒數比為 \\(1:3\\),故小傘齒輪轉速:\n   \\[N_{\\text{小}} = N_{\\text{大}} \\times \\frac{3}{1} = \\frac{600}{\\pi}\\,\\text{rpm}\\]\n3. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-18-s2",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 18,
+      "groupId": "mach-prof-1-113-g17",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-14",
+      "topicTags": [
+        "mach-prof-1:mech-elements-14:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-N-b"
+      ],
+      "stemMd": "關於蒸汽火車的動力產生與傳遞,下列敘述何者不正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "火車頭的蒸汽引擎,可分析為往復式滑塊曲柄機構,其中滑塊為主動件",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "火車頭內的鍋爐將水加熱形成水蒸氣,注入蒸汽引擎的汽缸推動活塞產生動力",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若火車靠站停止時,某一個活塞正位於汽缸的死點位置,則會導致火車無法啟動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "汽缸與活塞產生的動力,由曲柄軸上的小傘齒輪傳動至車輪上的大傘齒輪,可增加傳動扭力",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 多缸蒸汽機消除死點與減速增扭原理。\n\n- (A) 正確:蒸汽引擎中活塞(滑塊)受高壓蒸氣推動為主動件。\n- (B) 正確:鍋爐產生水蒸氣推動活塞作功。\n- (C) 錯誤:夏依式火車頭配置**多組汽缸**(兩側各直立三組,曲柄相位錯開),即使其中某一個活塞正位於死點,其他汽缸仍可提供啟動扭力,不會導致火車無法啟動。\n- (D) 正確:小傘齒輪帶動大傘齒輪為減速傳動,可增加輸出扭力以利爬坡。\n- 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-19-s1",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 19,
+      "groupId": "mach-prof-1-113-g19",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-11",
+      "topicTags": [
+        "mach-prof-1:mech-elements-11:kp-1",
+        "mach-prof-1:mech-elements-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-K-a",
+        "機械-專-機件-K-b"
+      ],
+      "stemMd": "齒輪胚料(工件)和蝸輪(齒輪 G)安裝在同一軸上並一起旋轉,滾齒刀具和斜齒輪 A 安裝在同一軸上並一起旋轉,蝸桿 F 為單螺線。若齒輪胚料為順時針轉動、轉速為 \\(\\omega\\),求滾齒刀具的轉動速度為多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(15\\omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(18\\omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(20\\omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(23\\omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 複式輪系傳動比與惰輪特性。\n\n1. 由圖(八)判讀各齒輪齒數:\\(G = 60\\text{T}\\)、\\(F\\) 單螺線(1)、\\(E = 16\\text{T}\\)、\\(D = 12\\text{T}\\)(惰輪)、\\(C = 32\\text{T}\\)、\\(B = 20\\text{T}\\)、\\(A = 40\\text{T}\\)。\n2. 由工件(蝸輪 G)反推至蝸桿 F(同軸 E):\n   \\[\\omega_E = \\omega_F = \\omega_G \\times \\frac{T_G}{T_F} = \\omega \\times \\frac{60}{1} = 60\\omega\\]\n3. 經惰輪 D(齒數 12T 在傳動比中消去)傳動至齒輪 C(同軸 B):\n   \\[\\omega_B = \\omega_C = \\omega_E \\times \\frac{T_E}{T_D} \\times \\frac{T_D}{T_C} = 60\\omega \\times \\frac{16}{32} = 30\\omega\\]\n4. 齒輪 B 帶動滾齒刀具同軸齒輪 A:\n   \\[\\omega_A = \\omega_B \\times \\frac{T_B}{T_A} = 30\\omega \\times \\frac{20}{40} = 15\\omega\\]\n5. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-20-s2",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 20,
+      "groupId": "mach-prof-1-113-g19",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-elements-4",
+      "topicTags": [
+        "mach-prof-1:mech-elements-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-機件-D-b"
+      ],
+      "stemMd": "輸入軸齒輪 B 安裝之平鍵規格為 \\(12 \\times 6 \\times 12\\,\\text{mm}\\),並承受扭矩為 \\(T\\) 時,若軸與鍵均不會損壞,則鍵所承受的壓應力對剪應力之比值,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 平鍵壓應力與剪應力之比值公式 \\(\\dfrac{\\sigma_c}{\\tau_s} = \\dfrac{2W}{H}\\)。\n\n1. 平鍵規格 \\(W \\times H \\times L = 12 \\times 6 \\times 12\\,\\text{mm}\\)。\n2. 剪應力 \\(\\tau_s = \\dfrac{F}{WL}\\),壓應力 \\(\\sigma_c = \\dfrac{F}{(H/2)L} = \\dfrac{2F}{HL}\\)。\n3. 兩者比值:\n   \\[\\frac{\\sigma_c}{\\tau_s} = \\frac{2F/(HL)}{F/(WL)} = \\frac{2W}{H} = \\frac{2 \\times 12}{6} = 4\\]\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-21",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-1",
+      "topicTags": [
+        "mach-prof-1:mech-stat-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-A-c"
+      ],
+      "stemMd": "向量為同時具有大小與方向的物理量,而純量為只有大小而無方向的物理量,則下列有關向量或純量的敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "位移為向量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "加速度為純量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "距離為向量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "彎矩為純量",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 向量與純量的基本定義。\n\n- (A) 正確:**位移**同時具有大小與方向,為向量。\n- (B) 錯:**加速度**具有大小與方向,為向量。\n- (C) 錯:**距離**(路徑長)僅有大小而無方向,為純量。\n- (D) 錯:**彎矩(力矩)**具有大小與旋轉方向,為向量。\n- 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-22",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-2",
+      "topicTags": [
+        "mach-prof-1:mech-stat-2:kp-3",
+        "mach-prof-1:mech-stat-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-B-c",
+        "機械-專-力學-B-d"
+      ],
+      "stemMd": "如圖(九)所示,滾輪半徑 \\(r = 150\\,\\text{mm}\\),台階高 \\(h = 75\\,\\text{mm}\\),滾輪重 \\(W = 50\\,\\text{kN}\\);運用拖拉機構以水平方向的鋼索向左拉,假設所有接觸點摩擦係數 \\(\\mu = 1.0\\),且鋼索支撐的斷裂強度為 \\(45\\,\\text{kN}\\)。當拖拉機構上的鋼索拉力 \\(T\\) 由零逐漸增加時,則會將滾輪拉上台階時的最小拉力約為多少 kN?(\\(\\sin 60^\\circ = 0.866,\\ \\cos 60^\\circ = 0.5\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "25",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "15",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 剛體跨越台階之臨界力矩平衡。\n\n1. 當滾輪即將滾上台階時,僅與台階角點接觸,對角點取力矩平衡 \\(\\sum M_{\\text{角}} = 0\\)。\n2. 鋼索水平作用於滾輪頂端,對角點之垂直力臂為:\\(d_T = 2r - h = 300 - 75 = 225\\,\\text{mm}\\)。\n3. 重力 \\(W\\) 通過圓心,對角點之水平力臂為:\\(d_W = r\\sin 60^\\circ = 150 \\times 0.866 = 129.9\\,\\text{mm}\\)(驗證:\\(r - h = 75 = r\\cos 60^\\circ\\))。\n4. 平衡方程:\n   \\[T \\times 225 = 50 \\times 129.9 \\implies T = \\frac{6495}{225} \\approx 28.87\\,\\text{kN} \\approx 30\\,\\text{kN}\\]\n   (小於鋼索斷裂強度 \\(45\\,\\text{kN}\\),故不會斷裂。)\n5. 選項中最接近者為 (A) 30。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-22-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-22-fig1.webp",
+          "sha256": "823aac00963acf17035f362adb8adbc88c56fc4a2d93250904a93ac280233e74",
+          "width": 779,
+          "height": 628,
+          "caption": "圖(九) 水平鋼索拉動滾輪跨越台階示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-23",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-2",
+      "topicTags": [
+        "mach-prof-1:mech-stat-2:kp-1",
+        "mach-prof-1:mech-stat-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-B-a",
+        "機械-專-力學-B-d"
+      ],
+      "stemMd": "如圖(十)所示,若 \\(1.5\\,\\text{m}\\) 長的纜繩 AB 所承受的張力為 \\(4000\\,\\text{N}\\),且貨箱質量 \\(M\\) 為 \\(200\\,\\text{kg}\\),則水平纜繩 BC 上的張力 \\(F_{BC}\\) 和距離 \\(y\\) 分別為多少?(假設重力加速度 \\(g\\) 為 \\(10\\,\\text{m/s}^2\\),\\(\\sin 30^\\circ = 0.5,\\ \\cos 30^\\circ = 0.866,\\ \\sin 45^\\circ = \\cos 45^\\circ = 0.707\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(F_{BC} = 2000\\,\\text{N},\\ y = 1.06\\,\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(F_{BC} = 2464\\,\\text{N},\\ y = 0.5\\,\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(F_{BC} = 2828\\,\\text{N},\\ y = 0.75\\,\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(F_{BC} = 3464\\,\\text{N},\\ y = 0.75\\,\\text{m}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 共點力系靜平衡 \\(\\sum F_x = 0,\\ \\sum F_y = 0\\)。\n\n1. 貨箱重力 \\(W = Mg = 200 \\times 10 = 2000\\,\\text{N}\\)。\n2. 設纜繩 AB 與水平夾角為 \\(\\theta\\),垂直方向平衡:\n   \\[T_{AB}\\sin\\theta = W \\implies 4000\\sin\\theta = 2000 \\implies \\sin\\theta = 0.5 \\implies \\theta = 30^\\circ\\]\n3. 水平方向平衡:\n   \\[F_{BC} = T_{AB}\\cos 30^\\circ = 4000 \\times 0.866 = 3464\\,\\text{N}\\]\n4. 幾何關係求垂直高度 \\(y\\):\n   \\[y = L_{AB}\\sin 30^\\circ = 1.5 \\times 0.5 = 0.75\\,\\text{m}\\]\n5. 故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-23-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-23-fig1.webp",
+          "sha256": "0e13288c15b0997ae7aa068a687b2c4e69b7768c60653964c6094f9676555f1d",
+          "width": 886,
+          "height": 695,
+          "caption": "圖(十) 纜繩 AB、BC 懸吊貨箱示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-24",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-2",
+      "topicTags": [
+        "mach-prof-1:mech-stat-2:kp-2",
+        "mach-prof-1:mech-stat-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-B-b",
+        "機械-專-力學-B-d"
+      ],
+      "stemMd": "如圖(十一)所示,一根樑左端由銷支撐於 A 點,另由一條纏繞在定滑輪 D 上的纜繩來支撐樑於 B 點與 E 點,此外懸掛一個質量 \\(M\\) 為 \\(80\\,\\text{kg}\\) 的貨箱於樑右端的 C 點上。若只考慮貨箱質量而不計其他元件的質量與摩擦力,則下列何者正確?(假設 \\(g = 10\\,\\text{m/s}^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "纜繩 BDE 的張力約為 \\(884\\,\\text{N}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銷 A 的總支撐力約為 \\(846\\,\\text{N}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "銷 A 的支撐力水平分量約為 \\(608\\,\\text{N}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "銷 A 的支撐力垂直分量約為 \\(723\\,\\text{N}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 定滑輪兩側同一條纜繩張力相等與剛體平衡方程。\n\n1. 貨箱重力 \\(W = 80 \\times 10 = 800\\,\\text{N}\\)。\n2. 同一條無摩擦纜繩 BDE 張力皆為 \\(T\\):B 點處鉛直向上 \\(T\\);E 點處依 3-4-5 斜率,向上分力 \\(\\dfrac{4}{5}T\\)、向左分力 \\(\\dfrac{3}{5}T\\)。\n3. 對 A 點取力矩平衡 \\(\\sum M_A = 0\\)(取逆時針為正):\n   \\[T(2) + \\left(\\frac{4}{5}T\\right)(4) - 800(5.5) = 0 \\implies 5.2T = 4400 \\implies T \\approx 846.15\\,\\text{N}\\]\n4. 計算銷 A 之反作用力:\n   - 水平分量:\\(A_x = \\dfrac{3}{5}T = 0.6 \\times 846.15 \\approx 507.7\\,\\text{N}\\)(向右)\n   - 垂直分量:\\(A_y = 800 - T - \\dfrac{4}{5}T = 800 - 1.8(846.15) \\approx -723.1\\,\\text{N}\\)(大小約 **723 N**,向下)\n   - 總支撐力:\\(A = \\sqrt{507.7^2 + 723.1^2} \\approx 883.5\\,\\text{N}\\)\n5. 故 (D) 正確,選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-24-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-24-fig1.webp",
+          "sha256": "05176d822b29f0a92bc74fd356884a6d45ba56f45a422b244e11433eba6be6b4",
+          "width": 979,
+          "height": 786,
+          "caption": "圖(十一) 銷支撐樑與定滑輪纜繩系統",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-25",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-2",
+      "topicTags": [
+        "mach-prof-1:mech-stat-2:kp-3",
+        "mach-prof-1:mech-stat-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-B-c",
+        "機械-專-力學-B-d"
+      ],
+      "stemMd": "如圖(十二)所示,若不計各元件的質量與摩擦力,則簡支樑左端 A 點和右端 B 點的支撐力 \\(F_A\\) 和 \\(F_B\\) 的大小與方向何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(F_A = 52.5\\,\\text{N}\\ (\\downarrow),\\ F_B = 307.5\\,\\text{N}\\ (\\downarrow)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(F_A = 52.5\\,\\text{N}\\ (\\uparrow),\\ F_B = 307.5\\,\\text{N}\\ (\\uparrow)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(F_A = 307.5\\,\\text{N}\\ (\\downarrow),\\ F_B = 52.5\\,\\text{N}\\ (\\downarrow)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(F_A = 307.5\\,\\text{N}\\ (\\uparrow),\\ F_B = 52.5\\,\\text{N}\\ (\\uparrow)\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 簡支樑含外加力偶之支承反力計算。\n\n1. 由圖(十二)可見樑總長 \\(L = 4 + 2 + 2 = 8\\,\\text{m}\\),距 A 點 \\(4\\,\\text{m}\\) 處有向下集中力 \\(150\\,\\text{N}\\),距 A 點 \\(6\\,\\text{m}\\) 處有向下集中力 \\(210\\,\\text{N}\\),右端 B 點有**順時針**力偶 \\(600\\,\\text{N}\\cdot\\text{m}\\)。\n2. 對 A 點取力矩平衡 \\(\\sum M_A = 0\\)(逆時針為正):\n   \\[F_B(8) - 150(4) - 210(6) - 600 = 0 \\implies 8F_B = 2460 \\implies F_B = 307.5\\,\\text{N}\\ (\\uparrow)\\]\n3. 鉛直方向力平衡 \\(\\sum F_y = 0\\):\n   \\[F_A = 150 + 210 - 307.5 = 52.5\\,\\text{N}\\ (\\uparrow)\\]\n4. 故選 (B)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-25-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-25-fig1.webp",
+          "sha256": "615942e3ba41a966503e2f75194f7df464152242692b2677e89c6c39f54c0f47",
+          "width": 1264,
+          "height": 481,
+          "caption": "圖(十二) 簡支樑受力與力偶示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-26",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-3",
+      "topicTags": [
+        "mach-prof-1:mech-stat-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-C-b"
+      ],
+      "stemMd": "如圖(十三)所示的 L 形截面積,其截面尺寸參數為:\\(L_1\\)、\\(T_1\\)、\\(L_2\\)、\\(T_2\\),座標原點 O 如圖示,若此截面積的形心 C 位置座標為 \\((\\bar{x}, \\bar{y})\\),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\bar{x} = \\dfrac{(T_1 L_1)L_1 + (T_2 L_2)T_2}{(T_1 L_1) + (T_2 L_2)},\\ \\bar{y} = \\dfrac{(T_1 L_1)T_1 + (T_2 L_2)L_2}{(T_1 L_1) + (T_2 L_2)}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\bar{x} = \\dfrac{(T_1 L_1)T_1 + (T_2 L_2)L_2}{(T_1 L_1) + (T_2 L_2)},\\ \\bar{y} = \\dfrac{(T_1 L_1)L_1 + (T_2 L_2)T_2}{(T_1 L_1) + (T_2 L_2)}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\bar{x} = \\dfrac{(T_1 L_1)\\left(\\frac{L_1}{2}\\right) + (T_2 L_2)\\left(\\frac{T_2}{2}\\right)}{(T_1 L_1) + (T_2 L_2)},\\ \\bar{y} = \\dfrac{(T_1 L_1)\\left(\\frac{T_1}{2}\\right) + (T_2 L_2)\\left(\\frac{L_2}{2} + T_1\\right)}{(T_1 L_1) + (T_2 L_2)}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\bar{x} = \\dfrac{(T_1 L_1)\\left(\\frac{L_2}{2}\\right) + (T_2 L_2)\\left(\\frac{T_1}{2}\\right)}{(T_1 L_1) + (T_2 L_2)},\\ \\bar{y} = \\dfrac{(T_1 L_1)(T_1 + L_2) + (T_2 L_2)\\left(\\frac{L_1}{2}\\right)}{(T_1 L_1) + (T_2 L_2)}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 組合平面圖形之形心公式 \\(\\bar{x} = \\dfrac{\\sum A_i x_i}{\\sum A_i},\\ \\bar{y} = \\dfrac{\\sum A_i y_i}{\\sum A_i}\\)。\n\n1. 將 L 形截面拆為兩個矩形:\n   - 下方水平矩形:面積 \\(A_1 = T_1 L_1\\),形心座標 \\((x_1, y_1) = \\left(\\dfrac{L_1}{2},\\ \\dfrac{T_1}{2}\\right)\\)。\n   - 上方垂直矩形:面積 \\(A_2 = T_2 L_2\\),形心座標 \\((x_2, y_2) = \\left(\\dfrac{T_2}{2},\\ T_1 + \\dfrac{L_2}{2}\\right)\\)。\n2. 代入形心公式即可得到 (C)。\n3. 故選 (C)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-26-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-26-fig1.webp",
+          "sha256": "d58a80d88801c609ce8b94fa0f87d4fff416bd1a04c39d1335fd5777a5087c10",
+          "width": 978,
+          "height": 939,
+          "caption": "圖(十三) L 形截面積尺寸與形心座標圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-27",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-5",
+      "topicTags": [
+        "mach-prof-1:mech-stat-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-E-a"
+      ],
+      "stemMd": "有一平面上的曲柄滑塊機構,若曲柄軸由馬達驅動作等角速度轉動,則關於此機構運動的敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "曲柄作等速度曲線運動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "連接桿作變速度曲線運動",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "滑塊作等速度直線運動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "滑塊作等加速度直線運動",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 運動分類(平移、轉動與一般平面運動)。\n\n- (A) 錯:曲柄作等角速度**圓周運動**,但速度方向持續改變,故為**變速度**圓周運動。\n- (B) 正確:連接桿(連桿)同時產生平移與擺動,屬於**變速度曲線運動**(一般平面運動)。\n- (C)(D) 錯:滑塊作**變速度、變加速度**的往復直線運動。\n- 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-28",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-5",
+      "topicTags": [
+        "mach-prof-1:mech-stat-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-E-b"
+      ],
+      "stemMd": "兩部汽車在高速公路直線路段各以 \\(90\\,\\text{km/h}\\) 同方向等速行駛,後車較前車有 \\(10\\,\\text{m}\\) 的距離,若後車開始以 \\(5\\,\\text{m/s}^2\\) 的加速度加速,則後車需要多少秒可追到前車?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 相對等加速度直線運動 \\(\\Delta s = \\Delta v_0 t + \\dfrac{1}{2}at^2\\)。\n\n1. 兩車初始速度相同(\\(90\\,\\text{km/h} = 25\\,\\text{m/s}\\)),故相對初速 \\(\\Delta v_0 = 0\\)。\n2. 相對距離 \\(\\Delta s = 10\\,\\text{m}\\),相對加速度 \\(a = 5\\,\\text{m/s}^2\\):\n   \\[10 = \\frac{1}{2}(5)t^2 \\implies t^2 = 4 \\implies t = 2\\,\\text{s}\\]\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-29",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-6",
+      "topicTags": [
+        "mach-prof-1:mech-stat-6:kp-1",
+        "mach-prof-1:mech-stat-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-F-a",
+        "機械-專-力學-F-b"
+      ],
+      "stemMd": "有一訓練戰鬥機飛行員的水平迴轉離心機,用以模擬測試飛行員在飛機飛行過程所能耐受的加速度。若其轉動半徑為 \\(\\dfrac{15}{\\pi}\\,\\text{m}\\),當試驗機轉速固定為 \\(30\\,\\text{rpm}\\) 時,此飛行員所受的加速度為多少 \\(g\\)?(假設 \\(g = 10\\,\\text{m/s}^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.5\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2.0\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3.0\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(15.0\\pi\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 等速圓周運動之法線(向心)加速度 \\(a_n = r\\omega^2\\)。\n\n1. 轉換角速度:\\(\\omega = \\dfrac{2\\pi N}{60} = \\dfrac{2\\pi \\times 30}{60} = \\pi\\,\\text{rad/s}\\)。\n2. 計算法線加速度:\n   \\[a_n = r\\omega^2 = \\left(\\frac{15}{\\pi}\\right)\\pi^2 = 15\\pi\\,\\text{m/s}^2\\]\n3. 換算成 \\(g\\) 值:\\(\\dfrac{15\\pi}{10} = 1.5\\pi\\,g\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-30",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-7",
+      "topicTags": [
+        "mach-prof-1:mech-stat-7:kp-1",
+        "mach-prof-1:mech-stat-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-G-a",
+        "機械-專-力學-G-b"
+      ],
+      "stemMd": "如圖(十四)所示的電梯示意圖,若電梯車廂總質量 \\(M\\) 為 \\(750\\,\\text{kg}\\)、配重塊質量 \\(m\\) 為 \\(250\\,\\text{kg}\\)、鼓輪半徑為 \\(300\\,\\text{mm}\\),則當電梯以 \\(1\\,\\text{m/s}^2\\) 的加速度上升,馬達所需提供的扭矩為多少 \\(\\text{N}\\cdot\\text{m}\\)?(假設 \\(g = 10\\,\\text{m/s}^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "225",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "300",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1200",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1800",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 牛頓第二運動定律應用於電梯與配重系統。\n\n1. 車廂向上加速 \\(a = 1\\,\\text{m/s}^2\\),繩張力 \\(T_1\\):\n   \\[T_1 = M(g + a) = 750(10 + 1) = 8250\\,\\text{N}\\]\n2. 配重塊向下加速 \\(a = 1\\,\\text{m/s}^2\\),繩張力 \\(T_2\\):\n   \\[T_2 = m(g - a) = 250(10 - 1) = 2250\\,\\text{N}\\]\n3. 馬達所需提供之扭矩(鼓輪半徑 \\(r = 0.3\\,\\text{m}\\)):\n   \\[\\tau = (T_1 - T_2)r = (8250 - 2250) \\times 0.3 = 6000 \\times 0.3 = 1800\\,\\text{N}\\cdot\\text{m}\\]\n4. 故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-30-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-30-fig1.webp",
+          "sha256": "47aa978d37781a29837490d33728b5b03d6fa94cdbd7705c525a89dff62f0315",
+          "width": 525,
+          "height": 609,
+          "caption": "圖(十四) 電梯車廂與配重塊驅動示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-31",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-8",
+      "topicTags": [
+        "mach-prof-1:mech-stat-8:kp-2",
+        "mach-prof-1:mech-stat-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-H-b",
+        "機械-專-力學-H-c"
+      ],
+      "stemMd": "有一圓柱在斜面上從一固定高度靜止釋放,如圖(十五)所示,圓柱與斜面間接觸有二種情況:一為平滑無摩擦;另一為摩擦係數足夠大、接觸點不打滑,圓柱產生滾動前進。則下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩種情況下,因為機械能守恆,圓柱皆可以相同時間抵達地面",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "平滑無摩擦情況下,因滑動過程無能量損失且無轉動動能,圓柱抵達地面時間較短",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "滾動前進情況下,因滾動過程無能量損失且轉動較滑動有加速功能,圓柱抵達地面時間較短",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在平滑無摩擦情況下,若把此圓柱改為較輕材質,因降低運動慣性,可縮短圓柱到達地面的時間",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 純滑動與純滾動之能量分配比較。\n\n1. **平滑無摩擦(純滑動)**:重力位能完全轉換為平移移動動能 \\(mgh = \\frac{1}{2}mv^2\\)。\n2. **不打滑純滾動**:靜摩擦力不作功,機械能亦守恆,但位能須分配給**移動動能**與**轉動動能** \\(mgh = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2\\),故同高度處平移速度與加速度均較小,所需時間較長。\n3. 平滑斜面下滑加速度 \\(a = g\\sin\\theta\\) 與質量無關,(D) 錯。\n4. **官方疑義確認(113-4y-01-1-confirm.pdf):** 經確認符合課綱能量不滅與運動種類概念,維持原公告答案 **(B)**。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-31-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-31-fig1.webp",
+          "sha256": "90eae5e1a2cebc61f2590e73fe5755586d1b995b57add446a33c336e3adf481c",
+          "width": 634,
+          "height": 313,
+          "caption": "圖(十五) 圓柱於斜面靜止釋放示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-32",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-8",
+      "topicTags": [
+        "mach-prof-1:mech-stat-8:kp-2",
+        "mach-prof-1:mech-stat-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-H-b",
+        "機械-專-力學-H-d"
+      ],
+      "stemMd": "如圖(十六)所示,有一質量為 \\(m = 0.5\\,\\text{kg}\\) 的質量塊,置於光滑的水平面上,當質量塊以 \\(v_0 = 1.0\\,\\text{m/s}\\) 的速度撞擊彈簧常數 \\(k = 450\\,\\text{N/m}\\) 的彈簧端部,且撞擊瞬間過程有 \\(19\\%\\) 的能量損失(等同撞擊的機械效率為 \\(81\\%\\)),則撞擊後彈簧的最大壓縮變形量 \\(x\\) 為多少 mm?(假設 \\(g = 10\\,\\text{m/s}^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "30.0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "33.3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "45.0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "50.0",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 動能轉換彈性位能並考量機械效率 \\(\\frac{1}{2}kx^2 = \\eta \\cdot \\frac{1}{2}mv_0^2\\)。\n\n1. 代入已知條件 \\(m = 0.5\\,\\text{kg}\\)、\\(v_0 = 1.0\\,\\text{m/s}\\)、\\(k = 450\\,\\text{N/m}\\)、\\(\\eta = 0.81\\):\n   \\[\\frac{1}{2}(450)x^2 = 0.81 \\times \\frac{1}{2}(0.5)(1.0)^2\\]\n   \\[x^2 = \\frac{0.81 \\times 0.5}{450} = 0.0009 \\implies x = 0.03\\,\\text{m} = 30.0\\,\\text{mm}\\]\n2. 故選 (A)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-32-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-32-fig1.webp",
+          "sha256": "a40b1645368fcd4f3fc28106308ed204f8ab696ea2b4465d41a734b3ee2fb98c",
+          "width": 1088,
+          "height": 351,
+          "caption": "圖(十六) 質量塊撞擊水平彈簧示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-33",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-9",
+      "topicTags": [
+        "mach-prof-1:mech-stat-9:kp-1",
+        "mach-prof-1:mech-stat-9:kp-2",
+        "mach-prof-1:mech-stat-9:kp-4",
+        "mach-prof-1:mech-stat-9:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-I-a",
+        "機械-專-力學-I-b",
+        "機械-專-力學-I-d",
+        "機械-專-力學-I-e"
+      ],
+      "stemMd": "下列敘述何者不正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1\\,\\text{kN/mm}^2 = 1\\,\\text{GPa}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "就脆性材料而言,安全因數為極限應力與容許應力的比值",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "材料的體積彈性係數可能小於、等於或大於材料的彈性係數",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "進行拉伸實驗時,在彈性限度內橫向應變與縱向應變比值的絕對值,稱為蒲松氏比",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 應力單位、安全因數、體積彈性係數與蒲松氏比定義。\n\n- (A) 正確:\\(1\\,\\text{kN/mm}^2 = 10^3\\,\\text{N}/(10^{-6}\\,\\text{m}^2) = 10^9\\,\\text{Pa} = 1\\,\\text{GPa}\\)。\n- (B) 正確:脆性材料無明顯降伏點,安全因數以極限應力除以容許應力。\n- (C) 正確:\\(K = \\dfrac{E}{3(1 - 2\\nu)}\\),當 \\(\\nu < 1/3\\) 時 \\(K < E\\)、\\(\\nu = 1/3\\) 時 \\(K = E\\)、\\(\\nu > 1/3\\) 時 \\(K > E\\)。\n- (D) 不正確:蒲松氏比應定義於**比例限度**內(線性彈性範圍),且為均質等向性材料在單軸拉/壓下,橫向應變對縱向應變之負比值(\\(\\nu = -\\varepsilon_t / \\varepsilon_l\\)),非僅寫「彈性限度內」之比值絕對值。\n- 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-34-s1",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 34,
+      "groupId": "mach-prof-1-113-g34",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-9",
+      "topicTags": [
+        "mach-prof-1:mech-stat-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-I-a"
+      ],
+      "stemMd": "若車頭方向兩條鋼纜未承受負載前的原始長度均為 \\(2\\,\\text{m}\\),且每條鋼纜截面積為 \\(100\\,\\text{mm}^2\\)、彈性係數為 \\(200\\,\\text{GPa}\\),則車頭每條鋼纜負載後的伸長量為多少 mm?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1.2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2.0",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念:** 靜力平衡求鋼纜拉力與虎克定律伸長量 \\(\\delta = \\dfrac{PL}{AE}\\)。\n\n1. 由圖(十七)得平台全長 \\(2 + 0.5 + 2 = 4.5\\,\\text{m}\\):\\(C_2\\)(平台重 \\(2\\,\\text{kN}\\))距車頭鋼纜 \\(2\\,\\text{m}\\)、距車尾鋼纜 \\(2.5\\,\\text{m}\\);\\(C_1\\)(車重 \\(20\\,\\text{kN}\\))距車頭鋼纜 \\(2.5\\,\\text{m}\\)、距車尾鋼纜 \\(2\\,\\text{m}\\)。\n2. 對車尾鋼纜取力矩平衡,求車頭兩條鋼纜總拉力 \\(2P_{\\text{前}}\\):\n   \\[(2P_{\\text{前}}) \\times 4.5 = 2 \\times 2.5 + 20 \\times 2.0 = 45 \\implies 2P_{\\text{前}} = 10\\,\\text{kN} \\implies P_{\\text{前}} = 5\\,\\text{kN}\\]\n3. 計算單條鋼纜伸長量(\\(E = 200\\,\\text{GPa} = 200 \\times 10^3\\,\\text{MPa}\\)):\n   \\[\\delta = \\frac{P_{\\text{前}} L}{AE} = \\frac{5000 \\times 2000}{100 \\times 200 \\times 10^3} = 0.5\\,\\text{mm}\\]\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-35-s2",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 35,
+      "groupId": "mach-prof-1-113-g34",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-9",
+      "topicTags": [
+        "mach-prof-1:mech-stat-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-I-d"
+      ],
+      "stemMd": "已知鋼纜的降伏強度為 \\(360\\,\\text{MPa}\\),安全因數為 3,則一條鋼纜的截面積最少須為多少 \\(\\text{mm}^2\\)?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "36",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "42",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "50",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "72",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 以最大受力鋼纜與容許應力進行截面設計。\n\n1. 總重 \\(20 + 2 = 22\\,\\text{kN}\\),車頭兩條共承受 \\(10\\,\\text{kN}\\),故車尾兩條共承受 \\(22 - 10 = 12\\,\\text{kN}\\),單條車尾鋼纜承受最大拉力 \\(P_{\\max} = 6\\,\\text{kN} = 6000\\,\\text{N}\\)。\n2. 容許應力:\n   \\[\\sigma_a = \\frac{\\sigma_y}{FS} = \\frac{360}{3} = 120\\,\\text{MPa}\\]\n3. 最小截面積:\n   \\[A_{\\min} = \\frac{P_{\\max}}{\\sigma_a} = \\frac{6000}{120} = 50\\,\\text{mm}^2\\]\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-36",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-10",
+      "topicTags": [
+        "mach-prof-1:mech-stat-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-J-a"
+      ],
+      "stemMd": "如圖(十八)所示的幾何面積,具有角度(\\(60^\\circ\\))及尺寸(\\(50\\,\\text{mm}\\))均相同的 4 個銳角,且該面積分別對稱於圖中所示的水平軸及垂直軸。欲以沖床沖切該面積的板材,若板料厚度為 \\(3\\,\\text{mm}\\),且板料的抗剪強度為 \\(300\\,\\text{MPa}\\),則沖頭應至少施加多少 kN 的力才能完成沖切?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "180",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "360",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "540",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "720",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念:** 沖切力計算 \\(P = \\tau_s \\cdot (\\text{周長} \\times t)\\)。\n\n1. 圖(十八)為具 4 個對稱銳角之星形輪廓,共由 \\(4 \\times 2 = 8\\) 條等長邊組成,每邊長 \\(50\\,\\text{mm}\\),故總周長:\n   \\[C = 8 \\times 50 = 400\\,\\text{mm}\\]\n2. 剪切面積:\\(A_s = C \\cdot t = 400 \\times 3 = 1200\\,\\text{mm}^2\\)。\n3. 所需最小沖切力:\n   \\[P = \\tau_s A_s = 300 \\times 1200 = 360{,}000\\,\\text{N} = 360\\,\\text{kN}\\]\n4. 故選 (B)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-36-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-36-fig1.webp",
+          "sha256": "e1fbf6d7cc30510e0c9dc02d4f569c0abd6aca1b23f19e550a94f2ad884a852d",
+          "width": 634,
+          "height": 719,
+          "caption": "圖(十八) 對稱四銳角幾何沖切截面圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-37",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-11",
+      "topicTags": [
+        "mach-prof-1:mech-stat-11:kp-1",
+        "mach-prof-1:mech-stat-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-K-a",
+        "機械-專-力學-K-d"
+      ],
+      "stemMd": "A、B 兩截面尺寸如圖(十九)所示,若兩截面對各自形心軸 \\(x\\) 的慣性矩分別為 \\(I_{Ax}\\) 及 \\(I_{Bx}\\),則兩慣性矩的比(\\(I_{Ax} : I_{Bx}\\))為多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1:2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1:4\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1:8\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1:16\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 幾何相似截面之面積慣性矩比例關係 \\(I \\propto k^4\\)。\n\n1. 由圖(十九)逐一比對尺寸:\n   - A 截面:外寬 \\(40\\,\\text{mm}\\)、高 \\(30\\,\\text{mm}\\),上下凹口寬 \\(20\\,\\text{mm}\\)、高 \\(10\\,\\text{mm}\\)。\n   - B 截面:外寬 \\(80\\,\\text{mm}\\)、高 \\(60\\,\\text{mm}\\),上下凹口寬 \\(40\\,\\text{mm}\\)、高 \\(20\\,\\text{mm}\\)。\n2. B 截面各線性尺寸皆為 A 截面的 **2 倍**,而慣性矩因次為長度四次方,故:\n   \\[I_{Ax} : I_{Bx} = 1^4 : 2^4 = 1 : 16\\]\n   (驗算:\\(I_{Ax} = \\frac{40(30)^3 - 2(20)(10)^3}{12} = 86{,}667\\,\\text{mm}^4\\),\\(I_{Bx} = 1{,}386{,}667\\,\\text{mm}^4\\)。)\n3. 故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-37-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-37-fig1.webp",
+          "sha256": "cb02e749db1af71a3ba0f9e0fb0b2e8b9981c34b15f64704057cf413e867e959",
+          "width": 1440,
+          "height": 663,
+          "caption": "圖(十九) A、B 兩工字形截面尺寸比較圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-38",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-12",
+      "topicTags": [
+        "mach-prof-1:mech-stat-12:kp-3",
+        "mach-prof-1:mech-stat-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-L-c",
+        "機械-專-力學-C-b"
+      ],
+      "stemMd": "有一樑承受彎矩 \\(M\\) 作用如圖(二十)之(a)圖所示,樑的截面放大如圖(二十)之(b)圖所示,若樑所產生的最大彎曲張應力為 \\(\\sigma_t\\)、最大彎曲壓應力為 \\(\\sigma_c\\),則 \\(|\\sigma_t / \\sigma_c|\\) 的絕對值為多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 彎曲應力公式 \\(\\sigma = \\dfrac{My}{I}\\),最大張、壓應力比等於中立軸至上、下緣距離比。\n\n1. 將 T 形截面分為下方腹板(\\(2 \\times 10\\,\\text{cm}\\),面積 \\(20\\,\\text{cm}^2\\),形心高 \\(5\\,\\text{cm}\\))與上方翼板(\\(10 \\times 2\\,\\text{cm}\\),面積 \\(20\\,\\text{cm}^2\\),形心高 \\(11\\,\\text{cm}\\))。\n2. 由底邊起算形心(中立軸)高度:\n   \\[\\bar{y} = \\frac{20(5) + 20(11)}{20 + 20} = \\frac{320}{40} = 8\\,\\text{cm}\\]\n3. 中立軸至底邊距離 \\(c_{\\text{下}} = 8\\,\\text{cm}\\),至頂邊距離 \\(c_{\\text{上}} = 12 - 8 = 4\\,\\text{cm}\\)。\n4. 兩側最大彎曲應力之絕對值比:\n   \\[\\left|\\frac{\\sigma_t}{\\sigma_c}\\right| = \\frac{c_{\\text{下}}}{c_{\\text{上}}} = \\frac{8}{4} = 2\\]\n5. 故選 (C)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-38-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-38-fig1.webp",
+          "sha256": "00902a8661f5823b8410181ae384c4f8e6d9fa585238d801191a7132f79996a2",
+          "width": 1287,
+          "height": 778,
+          "caption": "圖(二十) 受彎矩樑與其 T 形截面尺寸圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-39",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-12",
+      "topicTags": [
+        "mach-prof-1:mech-stat-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-L-b"
+      ],
+      "stemMd": "一懸臂樑承受集中力與彎矩負載如圖(二十一)所示,若不計樑本身重量,則下列何者為正確的彎矩圖?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-1-113-39-opt-a",
+              "role": "option",
+              "path": "assets/images/mach-prof-1/113/mach-prof-1-113-39-opt-a.webp",
+              "sha256": "9dd937c1b987fe4c9292afaba4adc2b2485306545b68fc85ea9e07dce0b96be7",
+              "width": 803,
+              "height": 263,
+              "caption": "選項 (A) 彎矩圖:A 至 C 線性增加,C 至 B 水平負值",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-1-113-39-opt-b",
+              "role": "option",
+              "path": "assets/images/mach-prof-1/113/mach-prof-1-113-39-opt-b.webp",
+              "sha256": "f3fb3edb50fe8030ac96301e469cf250f4f253a20164b9bf0a0d9f98d42ef26b",
+              "width": 826,
+              "height": 239,
+              "caption": "選項 (B) 彎矩圖:A 至 C 水平負值,C 至 B 線性歸零",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-1-113-39-opt-c",
+              "role": "option",
+              "path": "assets/images/mach-prof-1/113/mach-prof-1-113-39-opt-c.webp",
+              "sha256": "3441d108e297ca79e2e736f5d97be8e52e90747017a6a816b263535ef4688476",
+              "width": 812,
+              "height": 348,
+              "caption": "選項 (C) 彎矩圖:A 點正值線性下降,過 C 點變負值至 B",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "mach-prof-1-113-39-opt-d",
+              "role": "option",
+              "path": "assets/images/mach-prof-1/113/mach-prof-1-113-39-opt-d.webp",
+              "sha256": "8cc16caf7808959b9d592e4bd2b6a80622b138fc22f5ac4196f62bcd79d9f7e8",
+              "width": 829,
+              "height": 322,
+              "caption": "選項 (D) 彎矩圖:A 至 C 水平正值,C 至 B 線性下降至負值",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念:** 懸臂樑自由端承受力偶矩與中點承受集中負荷之彎矩圖。\n\n1. 由圖(二十一)觀察左端 A 點外加力偶 \\(200\\,\\text{N}\\cdot\\text{m}\\) 箭頭為**順時針方向**,使樑頂部受壓、底部受拉,依符號慣例為正彎矩 \\(M_A = +200\\,\\text{N}\\cdot\\text{m}\\)。\n2. AC 段(\\(0 \\le x < 3\\,\\text{m}\\))無外力,剪力為 0,故彎矩維持水平常數 \\(+200\\,\\text{N}\\cdot\\text{m}\\)。\n3. CB 段(\\(3 < x \\le 6\\,\\text{m}\\))受到 C 點向下 \\(150\\,\\text{N}\\) 集中力影響,彎矩以斜率 \\(-150\\,\\text{N}\\) 線性遞減,至固定端 B 時為 \\(M_B = 200 - 150 \\times 3 = -250\\,\\text{N}\\cdot\\text{m}\\)。\n4. 符合此特徵者為 (D)。\n5. 故選 (D)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-39-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-39-fig1.webp",
+          "sha256": "3a95bcfa535b61a88ba1e6a2b6fd4b5e6fed08f813c7a579b5537d19f344b07b",
+          "width": 856,
+          "height": 379,
+          "caption": "圖(二十一) 懸臂樑承受集中力與力偶示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "mach-prof-1-113-40",
+      "subject": "mach-prof-1",
+      "year": 113,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "mach-prof-1:mech-stat-13",
+      "topicTags": [
+        "mach-prof-1:mech-stat-13:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "機械-專-力學-M-b"
+      ],
+      "stemMd": "長度 \\(L\\)、直徑 \\(D\\) 的實心圓軸,A 點為固定端、B 點承受一大小為 \\(T\\) 的扭矩作用如圖(二十二)之(a)圖所示,設該軸在 B 點所產生的扭轉角為 \\(\\phi\\)。若以相同材質所製成一半實心一半空心圓軸,承受相同大小扭矩 \\(T\\) 作用如圖(二十二)之(b)圖所示。其軸外徑為 \\(D\\)、空心軸部分的內徑為 \\(D/2\\),則此軸 B 點所產生的扭轉角為多少?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((15/16)\\phi\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\phi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\((31/30)\\phi\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.5\\phi\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念:** 圓軸扭轉角公式 \\(\\phi = \\dfrac{TL}{GJ}\\) 與空心圓軸極慣性矩 \\(J = \\dfrac{\\pi}{32}(D^4 - d^4)\\)。\n\n1. 原實心圓軸扭轉角:\\(\\phi = \\dfrac{TL}{GJ_s}\\),其中 \\(J_s = \\dfrac{\\pi D^4}{32}\\)。\n2. 空心段(內徑 \\(d = D/2\\))極慣性矩:\n   \\[J_h = \\frac{\\pi}{32}\\left[D^4 - \\left(\\frac{D}{2}\\right)^4\\right] = \\frac{15}{16} J_s\\]\n3. 半實心、半空心串聯圓軸之總扭轉角:\n   \\[\\phi' = \\frac{T(L/2)}{GJ_s} + \\frac{T(L/2)}{G(15J_s/16)} = \\left(\\frac{1}{2} + \\frac{8}{15}\\right)\\phi = \\frac{15 + 16}{30}\\phi = \\frac{31}{30}\\phi\\]\n4. 故選 (C)。",
+      "images": [
+        {
+          "id": "mach-prof-1-113-40-fig1",
+          "role": "stem",
+          "path": "assets/images/mach-prof-1/113/mach-prof-1-113-40-fig1.webp",
+          "sha256": "37202c09a2fbcc5a64d8ecb04fdd804dbf06a8b9c672ea304d17bf7225bad878",
+          "width": 1440,
+          "height": 377,
+          "caption": "圖(二十二) 實心軸與半實半空心軸扭轉比較圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
