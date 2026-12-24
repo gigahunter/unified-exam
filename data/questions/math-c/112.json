@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-c",
+  "year": 112,
+  "tctePaperCode": "112-4y-00-mc",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-c-112-1",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-3"
+      ],
+      "stemMd": "已知方程式 \\(4x^2-2x-5=0\\) 的兩根為 \\(\\alpha\\)、\\(\\beta\\)，則 \\(\\alpha\\beta=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{-5}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{-1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{5}{4}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 一元二次方程式的根與係數關係（韋達定理）。\n\n1. 對於 \\(ax^2+bx+c=0\\)，兩根之積 \\(\\alpha\\beta=\\dfrac{c}{a}\\)。\n2. 代入 \\(a=4\\)、\\(c=-5\\)，得 \\(\\alpha\\beta=\\dfrac{-5}{4}\\)。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-2",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-4"
+      ],
+      "stemMd": "下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "對任意實數 \\(x\\)，\\(\\sqrt[3]{x^3}=x\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "對任意實數 \\(x\\)，\\(\\sqrt{4+x^2}=2+x\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "對任意實數 \\(x\\)，\\(\\sqrt{x^2}=x\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "對任意實數 \\(x\\)，\\(\\sqrt[3]{8-x^3}=2-x\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 奇次與偶次方根的性質。\n\n1. (A) 奇次方根保留正負號，故對任意實數 \\(x\\) 皆有 \\(\\sqrt[3]{x^3}=x\\)，正確。\n2. (B) 取 \\(x=1\\)，\\(\\sqrt{5}\\neq 3\\)，錯誤。\n3. (C) \\(\\sqrt{x^2}=|x|\\)，當 \\(x<0\\) 時不等於 \\(x\\)，錯誤。\n4. (D) 取 \\(x=1\\)，\\(\\sqrt[3]{7}\\neq 1\\)，錯誤。\n5. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-3",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-2"
+      ],
+      "stemMd": "在 \\(\\triangle ABC\\) 中，\\(\\angle B=90^\\circ\\)，如圖(一)所示，且 \\(\\overline{AC}=3\\)、\\(\\overline{BC}=2\\)，則 \\(\\tan A=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{3}{\\sqrt{5}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{2}{\\sqrt{5}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{1}{\\sqrt{5}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{1}{3\\sqrt{5}}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 畢氏定理與銳角正切函數定義 \\(\\tan A=\\dfrac{\\text{對邊}}{\\text{鄰邊}}\\)。\n\n1. 由畢氏定理得 \\(\\overline{AB}=\\sqrt{\\overline{AC}^2-\\overline{BC}^2}=\\sqrt{3^2-2^2}=\\sqrt{5}\\)。\n2. 故 \\(\\tan A=\\dfrac{\\overline{BC}}{\\overline{AB}}=\\dfrac{2}{\\sqrt{5}}\\)。\n3. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-112-3-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/112/math-c-112-3-fig1.webp",
+          "sha256": "b92557cf9187dd015d92e088659c63401fb1e91a27e548be2bcc809bc443cbbc",
+          "width": 520,
+          "height": 416,
+          "caption": "圖(一)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-4",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:plane-vectors",
+      "topicTags": [
+        "math-c:plane-vectors:kp-1",
+        "math-c:plane-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-3-1",
+        "math-c-3-2"
+      ],
+      "stemMd": "在坐標平面上，已知 \\(\\triangle ABC\\) 的三個頂點坐標為 \\(A(x,y)\\)、\\(B(2,0)\\)、\\(C(0,0)\\)，線段 \\(\\overline{AB}\\) 的中點為 \\(D\\)，線段 \\(\\overline{BC}\\) 的中點為 \\(E\\)，線段 \\(\\overline{AC}\\) 的中點為 \\(F\\)。若內積 \\(\\overrightarrow{DE}\\cdot\\overrightarrow{DF}=0\\)，則下列何者為真？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\triangle ABC\\) 為銳角三角形",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\triangle ABC\\) 為鈍角三角形",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle BCA\\) 為直角",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle BAC\\) 為直角",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 三角形中位線向量與向量垂直內積為 \\(0\\)。\n\n1. \\(D,E\\) 分別為 \\(\\overline{AB},\\overline{BC}\\) 中點，故 \\(\\overrightarrow{DE}=\\dfrac{1}{2}\\overrightarrow{AC}\\)。\n2. \\(D,F\\) 分別為 \\(\\overline{AB},\\overline{AC}\\) 中點，故 \\(\\overrightarrow{DF}=\\dfrac{1}{2}\\overrightarrow{BC}\\)。\n3. 由 \\(\\overrightarrow{DE}\\cdot\\overrightarrow{DF}=\\dfrac{1}{4}\\overrightarrow{AC}\\cdot\\overrightarrow{BC}=0\\)，得 \\(\\overrightarrow{AC}\\perp\\overrightarrow{BC}\\)，即 \\(\\angle BCA=90^\\circ\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-5",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:inequalities-and-lp",
+      "topicTags": [
+        "math-c:inequalities-and-lp:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-12-1"
+      ],
+      "stemMd": "二元一次聯立不等式 \\(\\begin{cases}x+3y\\ge 6 \\\\ 2x+y\\le -4\\end{cases}\\) 的圖解區域屬於哪一象限？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第一象限",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "第二象限",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "第三象限",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "第四象限",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 利用不等式正負號判斷可行解所在的象限。\n\n1. 由第二式 \\(y\\le -4-2x\\) 代入第一式：\\(6\\le x+3y\\le x+3(-4-2x)=-12-5x\\)，解得 \\(5x\\le -18 \\implies x\\le -\\dfrac{18}{5}<0\\)。\n2. 將 \\(x<0\\) 代回第一式：\\(3y\\ge 6-x>6 \\implies y>2>0\\)。\n3. 恆滿足 \\(x<0\\) 且 \\(y>0\\)，故圖解區域完全位於第二象限。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-6",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-6"
+      ],
+      "stemMd": "已知 \\(\\triangle ABC\\) 三邊長分別為 \\(\\overline{AB}=7\\)，\\(\\overline{BC}=3\\)，\\(\\overline{CA}=5\\)，如圖(二)所示，試求 \\(\\overline{BC}\\) 邊上的高 \\(\\overline{AD}=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{5\\sqrt{3}}{4}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{4\\sqrt{3}}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{5\\sqrt{3}}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{5\\sqrt{3}}{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 海龍公式（或餘弦定理）求三角形面積與高。\n\n1. 半周長 \\(s=\\dfrac{7+3+5}{2}=\\dfrac{15}{2}\\)。\n2. 面積 \\(\\triangle=\\sqrt{\\dfrac{15}{2}\\cdot\\dfrac{1}{2}\\cdot\\dfrac{9}{2}\\cdot\\dfrac{5}{2}}=\\dfrac{15\\sqrt{3}}{4}\\)。\n3. 由 \\(\\triangle=\\dfrac{1}{2}\\overline{BC}\\cdot\\overline{AD}\\) 得 \\(\\overline{AD}=\\dfrac{2\\triangle}{\\overline{BC}}=\\dfrac{2\\cdot\\frac{15\\sqrt{3}}{4}}{3}=\\dfrac{5\\sqrt{3}}{2}\\)。\n4. 故選 (D)。",
+      "images": [
+        {
+          "id": "math-c-112-6-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/112/math-c-112-6-fig1.webp",
+          "sha256": "e8f66e68af1ce3494706ce700631dba59a551b52140defd84b2e4c570039383a",
+          "width": 466,
+          "height": 424,
+          "caption": "圖(二)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-7",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:linear-systems-and-matrices",
+      "topicTags": [
+        "math-c:linear-systems-and-matrices:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-11-2"
+      ],
+      "stemMd": "已知矩陣 \\(A=\\begin{bmatrix}-1 & 1 & 0 \\\\ 1 & 0 & 0\\end{bmatrix}\\)，矩陣 \\(B=\\begin{bmatrix}0 & 1 \\\\ 1 & 0 \\\\ 1 & 1\\end{bmatrix}\\)。若矩陣 \\(C=AB\\)，且 \\(C^2=\\begin{bmatrix}d_{11} & d_{12} \\\\ d_{21} & d_{22}\\end{bmatrix}\\)，則 \\(d_{12}=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-5\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 矩陣乘法運算。\n\n1. 先算 \\(C=AB=\\begin{bmatrix}-1 & 1 & 0 \\\\ 1 & 0 & 0\\end{bmatrix}\\begin{bmatrix}0 & 1 \\\\ 1 & 0 \\\\ 1 & 1\\end{bmatrix}=\\begin{bmatrix}1 & -1 \\\\ 0 & 1\\end{bmatrix}\\)。\n2. 再算 \\(C^2=\\begin{bmatrix}1 & -1 \\\\ 0 & 1\\end{bmatrix}\\begin{bmatrix}1 & -1 \\\\ 0 & 1\\end{bmatrix}=\\begin{bmatrix}1 & -2 \\\\ 0 & 1\\end{bmatrix}\\)。\n3. 因此第 \\(1\\) 列第 \\(2\\) 行元 \\(d_{12}=-2\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-8",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig-applications",
+      "topicTags": [
+        "math-c:trig-applications:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-8-3"
+      ],
+      "stemMd": "已知 \\(x=\\sqrt{2}\\left(\\cos\\dfrac{\\pi}{4}+i\\sin\\dfrac{\\pi}{4}\\right)\\)、\\(y=2\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)、\\(z=2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)，其中 \\(i=\\sqrt{-1}\\)，試求 \\(\\dfrac{x^2y^4}{z^3}=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2^2\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\left(\\cos\\dfrac{\\pi}{4}+i\\sin\\dfrac{\\pi}{4}\\right)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2^2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2\\left(\\cos\\dfrac{5\\pi}{6}+i\\sin\\dfrac{5\\pi}{6}\\right)\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 複數極式的乘除運算（長度相乘除、幅角相加減）。\n\n1. 長度：\\(\\dfrac{(\\sqrt{2})^2\\cdot 2^4}{2^3}=\\dfrac{2\\cdot 16}{8}=4=2^2\\)。\n2. 主幅角：\\(2\\left(\\dfrac{\\pi}{4}\\right)+4\\left(\\dfrac{\\pi}{6}\\right)-3\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac{\\pi}{2}+\\dfrac{2\\pi}{3}-\\pi=\\dfrac{\\pi}{6}\\)。\n3. 故 \\(\\dfrac{x^2y^4}{z^3}=2^2\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-9",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:space-vectors",
+      "topicTags": [
+        "math-c:space-vectors:kp-3",
+        "math-c:space-vectors:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-10-3",
+        "math-c-10-4"
+      ],
+      "stemMd": "若通過 \\(A(1,2,3)\\)、\\(B(2,4,6)\\)、\\(C(3,5,4)\\) 三點之平面 \\(E_1\\)，與另一平面 \\(E_2:x+ky-2z=1\\) 互相垂直，則 \\(k=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 外積求平面法向量，以及兩平面垂直等價於法向量內積為 \\(0\\)。\n\n1. \\(\\overrightarrow{AB}=(1,2,3)\\)、\\(\\overrightarrow{AC}=(2,3,1)\\)。\n2. 平面 \\(E_1\\) 的法向量 \\(\\vec{n}_1=\\overrightarrow{AB}\\times\\overrightarrow{AC}=(2\\cdot 1-3\\cdot 3,\\, 3\\cdot 2-1\\cdot 1,\\, 1\\cdot 3-2\\cdot 2)=(-7,5,-1)\\)。\n3. 平面 \\(E_2\\) 的法向量 \\(\\vec{n}_2=(1,k,-2)\\)。\n4. 因 \\(E_1\\perp E_2\\)，故 \\(\\vec{n}_1\\cdot\\vec{n}_2=-7+5k+2=0 \\implies 5k=5 \\implies k=1\\)。\n5. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-10",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:linear-systems-and-matrices",
+      "topicTags": [
+        "math-c:linear-systems-and-matrices:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-11-1"
+      ],
+      "stemMd": "已知 \\(a\\)、\\(b\\)、\\(c\\) 為實數。若方程組 \\(\\begin{cases}ax+by+cz=-2 \\\\ bx+cy+az=-4 \\\\ cx+ay+bz=6\\end{cases}\\) 的解為 \\(x=1\\)、\\(y=1\\)、\\(z=-1\\)，則下列何者為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(ab=6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(bc=3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(ac=2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(abc=6\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 將解代回方程組，再以兩式相加消去變數。\n\n1. 代入 \\(x=1,y=1,z=-1\\) 得：\n\\[\\begin{cases}a+b-c=-2 & (1)\\\\ b+c-a=-4 & (2)\\\\ c+a-b=6 & (3)\\end{cases}\\]\n2. 兩兩相加：\\((1)+(2)\\) 得 \\(2b=-6 \\implies b=-3\\)；\\((2)+(3)\\) 得 \\(2c=2 \\implies c=1\\)；\\((1)+(3)\\) 得 \\(2a=4 \\implies a=2\\)。\n3. 逐一檢查選項：\\(ab=-6\\)、\\(bc=-3\\)、\\(ac=2\\)、\\(abc=-6\\)，僅 (C) 正確。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-11",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:coordinates-and-functions",
+      "topicTags": [
+        "math-c:coordinates-and-functions:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-1-2"
+      ],
+      "stemMd": "已知 \\(A\\)、\\(B\\) 為實數，若不等式 \\(|Ax+6|\\ge B\\) 的解為 \\(x\\le -2\\) 或 \\(x\\ge 6\\)，則 \\(2A+B=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-12\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 絕對值不等式與區間中心／半徑的對應關係。\n\n1. 解集合 \\(x\\le -2\\) 或 \\(x\\ge 6\\) 的對稱中心為 \\(\\dfrac{-2+6}{2}=2\\)，到端點距離為 \\(6-2=4\\)，可改寫為 \\(|x-2|\\ge 4\\)。\n2. 同乘 \\(3\\) 使常數項為 \\(6\\)：\\(3|x-2|\\ge 12 \\iff |3x-6|\\ge 12 \\iff |-3x+6|\\ge 12\\)。\n3. 比較 \\(|Ax+6|\\ge B\\) 得 \\(A=-3\\)、\\(B=12\\)。\n4. 所求 \\(2A+B=2(-3)+12=6\\)。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-12",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-3"
+      ],
+      "stemMd": "已知 \\(i=\\sqrt{-1}\\) 且 \\(a\\)、\\(b\\) 為實數。若 \\(a\\)、\\(b+2i\\)、\\(-1+ai\\) 為實係數三次方程式 \\(f(x)=0\\) 之三根，則下列多項式何者可能為 \\(f(x)\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x^3-x-10\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x^3+x+10\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x^3-4x^2+9x-10\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x^3+4x^2+9x+10\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 實係數多項式方程式的虛根成共軛對。\n\n1. 因 \\(a\\) 為實數，另兩根 \\(b+2i\\) 與 \\(-1+ai\\) 必為共軛複數。\n2. 比較實部與虛部得 \\(b=-1\\)、\\(a=-2\\)。\n3. 三根為 \\(-2\\)、\\(-1+2i\\)、\\(-1-2i\\)，故\n\\[f(x)=(x+2)\\bigl[(x+1)^2+4\\bigr]=(x+2)(x^2+2x+5)=x^3+4x^2+9x+10.\\]\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-13",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:sequences-and-series",
+      "topicTags": [
+        "math-c:sequences-and-series:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-6-2"
+      ],
+      "stemMd": "晴晴在 \\(2018\\) 年初以一股 \\(50\\) 元買進某一檔股票，在 \\(2023\\) 年初時該股經配股、配息還原後，可以還原股價為一股 \\(60\\) 元。若此股價 \\(60\\) 元可視為以每年固定年利率 \\(r\\) 進行複利計算，則 \\(r\\) 可以從下列哪個算式計算求得？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(50\\times r^5=60\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(50\\times (1+r)^5=60\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(50\\times (r+r^2+r^3+r^4+r^5)=60\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(50\\times [(1+r)+(1+r)^2+(1+r)^3+(1+r)^4+(1+r)^5]=60\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 複利本利和公式 \\(A=P(1+r)^n\\)。\n\n1. 從 \\(2018\\) 年初到 \\(2023\\) 年初共經過 \\(2023-2018=5\\) 年。\n2. 以本金 \\(50\\) 元、年利率 \\(r\\) 複利計算 \\(5\\) 年後本利和為 \\(50(1+r)^5\\)。\n3. 故方程式為 \\(50\\times (1+r)^5=60\\)，選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-14",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:integration",
+      "topicTags": [
+        "math-c:integration:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-15-4"
+      ],
+      "stemMd": "兔子和烏龜在一條筆直的路上賽跑，起點到終點的距離為 \\(2000\\) 公尺，兔子和烏龜同時從起點出發，烏龜從頭到尾都是以 \\(250\\) 公尺/小時的速度前進。半小時過後，兔子已經到了離起點 \\(600\\) 公尺處，發現烏龜還在後面慢慢地爬，兔子認為比賽太輕鬆了，於是就地睡覺，結果兔子睡了 \\(6.5\\) 小時。當兔子醒來發現烏龜已經超過牠，兔子立刻以 \\(v(t)=27t^2+52t+1262\\)（公尺/小時）的速度去追趕，其中 \\(t\\ge 0\\)。若烏龜先到達終點，則此時兔子離終點還有多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(57\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(82\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(103\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(158\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 速度對時間的定積分即為行駛距離。\n\n1. 烏龜到達終點所需時間為 \\(\\dfrac{2000}{250}=8\\) 小時。\n2. 兔子跑了 \\(0.5\\) 小時又睡了 \\(6.5\\) 小時，醒來時已過 \\(7\\) 小時，距烏龜抵終點尚餘 \\(8-7=1\\) 小時。\n3. 兔子在追趕的 \\(1\\) 小時內跑了\n\\[\\int_0^1 (27t^2+52t+1262)\\,dt=\\left[9t^3+26t^2+1262t\\right]_0^1=9+26+1262=1297\\text{（公尺）}.\\]\n4. 烏龜抵終點時兔子總距離為 \\(600+1297=1897\\) 公尺，距離終點還有 \\(2000-1897=103\\) 公尺。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-15",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:integration",
+      "topicTags": [
+        "math-c:integration:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-15-1"
+      ],
+      "stemMd": "\\(\\displaystyle\\lim_{n\\to\\infty}\\left(\\sqrt{n^2+8n-3}-\\sqrt{n^2+2n+5}\\right)=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 無窮大減無窮大型數列極限需分子有理化。\n\n1. 乘以共軛根式並化簡：\n\\[\\lim_{n\\to\\infty}\\dfrac{(n^2+8n-3)-(n^2+2n+5)}{\\sqrt{n^2+8n-3}+\\sqrt{n^2+2n+5}}=\\lim_{n\\to\\infty}\\dfrac{6n-8}{\\sqrt{n^2+8n-3}+\\sqrt{n^2+2n+5}}.\\]\n2. 分子分母同除以 \\(n\\) 得 \\(\\dfrac{6-8/n}{\\sqrt{1+8/n-3/n^2}+\\sqrt{1+2/n+5/n^2}}\\to\\dfrac{6}{1+1}=3\\)。\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-16",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:lines-and-circles",
+      "topicTags": [
+        "math-c:lines-and-circles:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-5-2"
+      ],
+      "stemMd": "若坐標平面上四點 \\(A(1,2)\\)、\\(B(2,-3)\\)、\\(C(2,7)\\)、\\(D(a,-10)\\) 在同一圓上，則 \\(a=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(19\\) 或 \\(9\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(20\\) 或 \\(8\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(24\\) 或 \\(6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(27\\) 或 \\(3\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 利用垂直平分線求圓心，再代入第四點求未知數。\n\n1. 弦 \\(\\overline{BC}\\) 為鉛直線段，其中垂線為 \\(y=\\dfrac{-3+7}{2}=2\\)，故設圓心為 \\(O(h,2)\\)。\n2. 由 \\(\\overline{OA}^2=\\overline{OB}^2\\) 得 \\((h-1)^2=(h-2)^2+5^2 \\implies -2h+1=-4h+4+25 \\implies 2h=28 \\implies h=14\\)。\n3. 圓心為 \\((14,2)\\)，半徑 \\(r=\\overline{OA}=14-1=13\\)，圓方程式為 \\((x-14)^2+(y-2)^2=169\\)。\n4. 將 \\(D(a,-10)\\) 代入：\\((a-14)^2+(-12)^2=169 \\implies (a-14)^2=25 \\implies a-14=\\pm 5 \\implies a=19\\) 或 \\(9\\)。\n5. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-17",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:exponentials-and-logarithms",
+      "topicTags": [
+        "math-c:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-9-3"
+      ],
+      "stemMd": "小明與小亮大學畢業後隨即找到工作，第一年兩人的起薪都是月薪三萬元，之後每年年初調薪，月薪的上限皆為八萬元。小明的公司調薪方式是月薪比前一年月薪多 \\(3000\\) 元，小亮的公司調薪方式是月薪比前一年月薪多 \\(3\\%\\)。若小明和小亮的月薪到達八萬元的時間分別為 \\(x\\) 與 \\(y\\) 年，則 \\(x-y=?\\) （參考數值：\\(\\log 1.03\\approx 0.0128\\)，\\(\\log 2\\approx 0.3010\\)，\\(\\log 3\\approx 0.4771\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(17\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(13\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-13\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-17\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 等差數列與等比數列（搭配常用對數）求到達上限所需年數。\n\n1. 小明調薪 \\(x\\) 次達上限：\\(30000+3000x\\ge 80000 \\implies x\\ge \\dfrac{50}{3}\\approx 16.67\\)，故 \\(x=17\\)。\n2. 小亮調薪 \\(y\\) 次達上限：\\(30000\\times (1.03)^y\\ge 80000 \\implies (1.03)^y\\ge \\dfrac{8}{3}\\)。\n3. 取常用對數：\\(y\\log 1.03\\ge 3\\log 2-\\log 3\\approx 0.9030-0.4771=0.4259\\)，故 \\(y\\ge \\dfrac{0.4259}{0.0128}\\approx 33.27\\)，取 \\(y=34\\)。\n4. 所求 \\(x-y=17-34=-17\\)（若兩者皆計第 \\(n\\) 年，同加 \\(1\\) 後差值仍為 \\(-17\\)）。\n5. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-18",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:plane-vectors",
+      "topicTags": [
+        "math-c:plane-vectors:kp-1",
+        "math-c:plane-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-3-1",
+        "math-c-3-2"
+      ],
+      "stemMd": "一公路依水平地形迂迴而建，如圖(三)所示。從 \\(O\\) 地到 \\(A\\) 地、\\(A\\) 地到 \\(B\\) 地、\\(B\\) 地到 \\(C\\) 地的距離分別是 \\(2\\)、\\(6\\)、\\(4\\) 公里（\\(\\text{km}\\)），而 \\(\\overline{OA}\\) 與 \\(\\overline{AB}\\) 的夾角及 \\(\\overline{AB}\\) 與 \\(\\overline{BC}\\) 的夾角均為 \\(120^\\circ\\)，則 \\(C\\) 地到 \\(O\\) 地的直線距離為多少公里？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\sqrt{11}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\sqrt{21}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\sqrt{31}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2\\sqrt{41}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 坐標化向量加法計算總位移長度。\n\n1. 依圖(三)設 \\(O(0,0)\\)，\\(A(-2,0)\\)。\n2. \\(\\overrightarrow{AB}\\) 與正 \\(x\\) 軸夾 \\(120^\\circ\\)：\\(\\overrightarrow{AB}=6(\\cos 120^\\circ,\\sin 120^\\circ)=(-3,3\\sqrt{3})\\)。\n3. \\(\\overrightarrow{BC}\\) 與正 \\(x\\) 軸夾 \\(60^\\circ\\)（使 \\(\\angle ABC=120^\\circ\\)）：\\(\\overrightarrow{BC}=4(\\cos 60^\\circ,\\sin 60^\\circ)=(2,2\\sqrt{3})\\)。\n4. 總位移 \\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AB}+\\overrightarrow{BC}=(-2-3+2,\\, 3\\sqrt{3}+2\\sqrt{3})=(-3,5\\sqrt{3})\\)。\n5. 直線距離 \\(\\overline{OC}=\\sqrt{(-3)^2+(5\\sqrt{3})^2}=\\sqrt{9+75}=\\sqrt{84}=2\\sqrt{21}\\) 公里。\n6. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-112-18-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/112/math-c-112-18-fig1.webp",
+          "sha256": "d79308fecc8f14b4038c10e93aea9c7bcedd5fe1c59c8292d272063f41e6b07e",
+          "width": 393,
+          "height": 570,
+          "caption": "圖(三)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-19",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:exponentials-and-logarithms",
+      "topicTags": [
+        "math-c:exponentials-and-logarithms:kp-1",
+        "math-c:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-9-1",
+        "math-c-9-3"
+      ],
+      "stemMd": "目前國際上使用芮氏規模來表示地震的強度，設 \\(E\\)（單位：爾格）為地震芮氏規模 \\(M\\) 時所釋放出來的能量，其中 \\(M\\) 與 \\(E\\) 的關係如下：\\(\\log E=11.8+1.5M\\)，則芮氏規模 \\(M\\) 與所釋放出來的能量 \\(E\\) 的關係圖為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-c-112-19-opt-a",
+              "role": "option",
+              "optionKey": "A",
+              "path": "assets/images/math-c/112/math-c-112-19-opt-a.webp",
+              "sha256": "6e43f0b54b22c04e2d89055f91f62abf59299a9219f768407176830f6ced9c7c",
+              "width": 396,
+              "height": 375,
+              "caption": "選項(A)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-c-112-19-opt-b",
+              "role": "option",
+              "optionKey": "B",
+              "path": "assets/images/math-c/112/math-c-112-19-opt-b.webp",
+              "sha256": "51fbfaa352a1cbcb3685375a9794e58468b1bd3637e607f64385f22275862e36",
+              "width": 400,
+              "height": 375,
+              "caption": "選項(B)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-c-112-19-opt-c",
+              "role": "option",
+              "optionKey": "C",
+              "path": "assets/images/math-c/112/math-c-112-19-opt-c.webp",
+              "sha256": "366cda2949a1f99c4ac333da977496a3e4a7a5384cda09033585673ec3007fa0",
+              "width": 396,
+              "height": 383,
+              "caption": "選項(C)圖形",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "math-c-112-19-opt-d",
+              "role": "option",
+              "optionKey": "D",
+              "path": "assets/images/math-c/112/math-c-112-19-opt-d.webp",
+              "sha256": "3a4ec2ddf7dda4377a112a7ff401b33ec147626f8cb1901ae3902d7ee598c61d",
+              "width": 400,
+              "height": 383,
+              "caption": "選項(D)圖形",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 將對數關係式改寫為指數函數並辨識圖形。\n\n1. 由 \\(\\log E=11.8+1.5M\\) 改寫得 \\(E=10^{11.8+1.5M}=10^{11.8}\\cdot (10^{1.5})^M\\)。\n2. 由於底數 \\(10^{1.5}>1\\) 且係數 \\(10^{11.8}>0\\)，\\(E\\) 為 \\(M\\) 的嚴格遞增且凹口向上的指數函數，恆大於 \\(0\\)。\n3. 四個選項中僅圖 (A) 符合遞增指數曲線。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-20",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:combinatorics",
+      "topicTags": [
+        "math-c:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-7-1"
+      ],
+      "stemMd": "阿軒餐飲店推出均衡套餐，套餐有飯、主菜、湯與飲料 \\(4\\) 樣，其中飯有白飯、紫米飯、五穀飯、炒飯與稀飯 \\(5\\) 種，主菜有牛排、豬排、魚排與雞排 \\(4\\) 種，湯有洋蔥牛肉湯、豬肉貢丸湯、魚丸湯與人蔘雞湯 \\(4\\) 種，飲料有柳橙汁、西瓜汁、咖啡與紅茶 \\(4\\) 種。基於均衡原則，套餐的主菜與湯不能同為紅肉或同為白肉。（牛與豬為紅肉，魚與雞為白肉），若在符合均衡原則下，從飯、主菜、湯與飲料 \\(4\\) 樣中各任選 \\(1\\) 種，則均衡套餐共有幾種點餐的方式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(80\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(160\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(240\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(320\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 乘法原理與分類計數。\n\n1. 飯有 \\(5\\) 種選擇，飲料有 \\(4\\) 種選擇。\n2. 主菜與湯不可同為紅肉或同為白肉，故只能「紅肉主菜＋白肉湯」或「白肉主菜＋紅肉湯」。\n3. 兩種情形各有 \\(2\\times 2=4\\) 種搭配，合計 \\(4+4=8\\) 種。\n4. 總點餐方式為 \\(5\\times 8\\times 4=160\\) 種。\n5. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-21",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:conic-sections",
+      "topicTags": [
+        "math-c:conic-sections:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-13-2"
+      ],
+      "stemMd": "農夫將一隻牛的項圈串上一條長 \\(8\\) 公尺的繩子，並將繩子的兩端分別套在相距 \\(4\\) 公尺的兩根木樁上。假設牛在草地上移動的最大範圍為一橢圓形區域，如圖(四)所示，其中 \\(A\\)、\\(B\\) 為木樁位置，而 \\(P\\) 為牛的位置，且 \\(\\overline{PA}+\\overline{PB}\\le 8\\)（公尺），則牛離兩根木樁連線 \\(\\overleftrightarrow{AB}\\) 的最遠距離約為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 橢圓定義與半長軸 \\(a\\)、半短軸 \\(b\\)、半焦距 \\(c\\) 的關係 \\(a^2=b^2+c^2\\)。\n\n1. 繩長即長軸長 \\(2a=8 \\implies a=4\\)。\n2. 兩木樁即焦點，焦距 \\(2c=4 \\implies c=2\\)。\n3. 牛離直線 \\(\\overleftrightarrow{AB}\\) 的最遠距離即半短軸長 \\(b=\\sqrt{a^2-c^2}=\\sqrt{4^2-2^2}=\\sqrt{12}=2\\sqrt{3}\\) 公尺。\n4. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-112-21-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/112/math-c-112-21-fig1.webp",
+          "sha256": "897059bd28c9f020d1ad21a3637e5cd5b372b3c4368588d9b6cabf880055345d",
+          "width": 541,
+          "height": 491,
+          "caption": "圖(四)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-22",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:space-vectors",
+      "topicTags": [
+        "math-c:space-vectors:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-10-1"
+      ],
+      "stemMd": "有一露營活動，大家想要在地面上立一垂直桿子，並以繩索固定，如圖(五)所示，其中 \\(\\overline{AC}\\) 為垂直於地面的桿子、\\(\\overline{AD}\\) 為繩索。已知 \\(B\\)、\\(C\\) 兩點相距 \\(10\\) 公尺，而 \\(D\\) 點是位於以 \\(\\overline{BC}\\) 為直徑的圓上，且 \\(\\angle BCD=30^\\circ\\)。若從桿頂 \\(A\\) 到 \\(B\\) 點的距離為 \\(20\\) 公尺，則 \\(\\overline{AD}=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(14\\sqrt{2}\\) 公尺",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(8\\sqrt{6}\\) 公尺",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5\\sqrt{15}\\) 公尺",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(11\\sqrt{3}\\) 公尺",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 空間垂直線段與半圓上圓周角為直角的綜合應用。\n\n1. 因 \\(\\overline{AC}\\) 垂直地面，故 \\(\\triangle ABC\\) 與 \\(\\triangle ACD\\) 皆為直角三角形。\n2. 在 \\(\\triangle ABC\\) 中，\\(\\overline{AC}^2=\\overline{AB}^2-\\overline{BC}^2=20^2-10^2=300\\)。\n3. 在地面圓中，\\(\\overline{BC}=10\\) 為直徑，故 \\(\\angle BDC=90^\\circ\\)。又 \\(\\angle BCD=30^\\circ\\)，得 \\(\\overline{CD}=\\overline{BC}\\cos 30^\\circ=10\\cdot\\dfrac{\\sqrt{3}}{2}=5\\sqrt{3}\\)。\n4. 在 \\(\\triangle ACD\\) 中，\\(\\overline{AD}=\\sqrt{\\overline{AC}^2+\\overline{CD}^2}=\\sqrt{300+75}=\\sqrt{375}=5\\sqrt{15}\\) 公尺。\n5. 故選 (C)。",
+      "images": [
+        {
+          "id": "math-c-112-22-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/112/math-c-112-22-fig1.webp",
+          "sha256": "dd97f7fb2c5ba4d043c568eb1d8a66383213089f16cd48576e7c843f586fde01",
+          "width": 479,
+          "height": 504,
+          "caption": "圖(五)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-23",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:differentiation",
+      "topicTags": [
+        "math-c:differentiation:kp-3",
+        "math-c:differentiation:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-14-3",
+        "math-c-14-4"
+      ],
+      "stemMd": "已知 \\(a\\)、\\(b\\) 為實數，\\(f(x)=\\sqrt{x}-x\\)，\\(g(x)=ax^3+bx\\) 的圖形均通過點 \\((1,0)\\)。若 \\(f(x)\\) 以 \\((1,0)\\) 為切點的切線 \\(L_1\\)，與 \\(g(x)\\) 以 \\((1,0)\\) 為切點的切線 \\(L_2\\) 互相垂直，則下列何者為真？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a=-1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(b=1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(ab=1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(ab=-1\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 導數求切線斜率與兩垂直線斜率乘積為 \\(-1\\)。\n\n1. \\(g(x)\\) 通過 \\((1,0)\\)，故 \\(a+b=0 \\implies b=-a\\)。\n2. 計算 \\(f'(x)=\\dfrac{1}{2\\sqrt{x}}-1\\)，切線 \\(L_1\\) 斜率 \\(m_1=f'(1)=\\dfrac{1}{2}-1=-\\dfrac{1}{2}\\)。\n3. 計算 \\(g'(x)=3ax^2+b\\)，切線 \\(L_2\\) 斜率 \\(m_2=g'(1)=3a+b=3a-a=2a\\)。\n4. 因 \\(L_1\\perp L_2\\)，故 \\(m_1m_2=\\left(-\\dfrac{1}{2}\\right)(2a)=-1 \\implies a=1\\)，進而 \\(b=-1\\)。\n5. 因此 \\(ab=1\\times(-1)=-1\\)，故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-24",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:differentiation",
+      "topicTags": [
+        "math-c:differentiation:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-14-4"
+      ],
+      "stemMd": "若 \\(f(x)=x^3+3x^2-72x-74\\)，則下列何者為真？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(f(x)\\) 的相對極大值發生於 \\(x=6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(f(x)\\) 的相對極大值發生於 \\(x=4\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(f(x)\\) 的相對極大值發生於 \\(x=-1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(f(x)\\) 的相對極大值發生於 \\(x=-6\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 利用一階與二階導數判定三次函數的相對極大值位置。\n\n1. 求一階導函數：\\(f'(x)=3x^2+6x-72=3(x+6)(x-4)\\)，臨界點為 \\(x=-6\\) 與 \\(x=4\\)。\n2. 求二階導函數：\\(f''(x)=6x+6\\)。\n3. 代入臨界點：\\(f''(-6)=-30<0\\)（凹口向下，相對極大值）；\\(f''(4)=30>0\\)（凹口向上，相對極小值）。\n4. 故 \\(f(x)\\) 的相對極大值發生於 \\(x=-6\\)，選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-112-25",
+      "subject": "math-c",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-5"
+      ],
+      "stemMd": "假設風力發電的風車旋轉軸平行於地面，且有三葉片，\\(T\\) 點為某葉片的頂端，如圖(六)所示，我們想了解 \\(T\\) 點在風車旋轉過程中距離地面的高度變化。已知風車逆時針方向等速旋轉一圈需時 \\(4\\) 秒，且每個葉片長度皆為 \\(40\\) 公尺，其旋轉中心離地面 \\(70\\) 公尺。若風車開始運轉時，\\(T\\) 點恰在離地面最高的位置上，且 \\(x\\) 秒後可用 \\(f(x)=40\\sin\\left(ax+\\dfrac{\\pi}{2}\\right)+70\\)（其中常數 \\(a>0\\) 且 \\(0\\le x\\le 4\\)）來描述 \\(T\\) 點離地面的高度（單位：公尺），則 \\(a\\) 可為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{\\pi}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{\\pi}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{4\\pi}{3}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 正弦函數 \\(y=A\\sin(ax+\\phi)+d\\) 的週期為 \\(T=\\dfrac{2\\pi}{|a|}\\)。\n\n1. 旋轉一圈需時 \\(4\\) 秒，故高度函數的週期為 \\(T=4\\)。\n2. 由 \\(a>0\\) 及 \\(\\dfrac{2\\pi}{a}=4\\)，解得 \\(a=\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}\\)。\n3. 檢驗初始高度：\\(f(0)=40\\sin\\dfrac{\\pi}{2}+70=110\\) 公尺（最高點），符合題意。\n4. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-112-25-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/112/math-c-112-25-fig1.webp",
+          "sha256": "c4acd338dcfcf4b7b6e45f0d0659f14266d957b4b7f635ba27eb8d06259ba03a",
+          "width": 510,
+          "height": 562,
+          "caption": "圖(六)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

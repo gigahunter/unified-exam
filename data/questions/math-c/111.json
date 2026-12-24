@@ -1,0 +1,1181 @@
+{
+  "schemaVersion": 1,
+  "subject": "math-c",
+  "year": 111,
+  "tctePaperCode": "111-4y-00-mc",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-24"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "math-c-111-1",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:exponentials-and-logarithms",
+      "topicTags": [
+        "math-c:exponentials-and-logarithms:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-9-2"
+      ],
+      "stemMd": "若 \\(x=\\log_3 7\\)，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(7^x=3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3^x=7\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x^7=3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x^3=7\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 指數與對數的互換定義。\n\n1. 若 \\(a>0\\)、\\(a\\neq 1\\) 且 \\(b>0\\)，則 \\(x=\\log_a b \\iff a^x=b\\)。\n2. 由 \\(x=\\log_3 7\\) 直接改寫為指數形式，得 \\(3^x=7\\)。\n3. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-2",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:sequences-and-series",
+      "topicTags": [
+        "math-c:sequences-and-series:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-6-2"
+      ],
+      "stemMd": "已知等比數列 \\(\\langle a_k\\rangle\\) 的首項 \\(a_1=2\\)，公比 \\(r=3\\)。若前 \\(n\\) 項和大於 \\(2022\\)，則滿足條件的最小正整數 \\(n=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(9\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(11\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 等比級數前 \\(n\\) 項和公式 \\(S_n=\\dfrac{a_1(r^n-1)}{r-1}\\)。\n\n1. 代入 \\(a_1=2\\)、\\(r=3\\)，得 \\(S_n=\\dfrac{2(3^n-1)}{3-1}=3^n-1\\)。\n2. 依題意 \\(3^n-1>2022 \\implies 3^n>2023\\)。\n3. 計算次方：\\(3^6=729<2023\\)，\\(3^7=2187>2023\\)。\n4. 故最小正整數 \\(n=7\\)，選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-3",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:coordinates-and-functions",
+      "topicTags": [
+        "math-c:coordinates-and-functions:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-1-2"
+      ],
+      "stemMd": "公益文教基金會調查技術型高中三年級學生每天手機使用時間介於 \\(3.1\\) 小時至 \\(4.9\\) 小時之間（含）。若 \\(x\\)（單位：小時）為其中一位參與調查的技術型高中學生每天手機使用時間，且將上述使用時間範圍用 \\(|x-a|\\le b\\) 來表示，則 \\(ab=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3.2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3.6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3.8\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4.2\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 絕對值不等式 \\(|x-a|\\le b \\iff a-b\\le x\\le a+b\\)。\n\n1. 題意為 \\(3.1\\le x\\le 4.9\\)，故區間中心 \\(a=\\dfrac{3.1+4.9}{2}=4\\)。\n2. 半徑 \\(b=\\dfrac{4.9-3.1}{2}=0.9\\)。\n3. 所求 \\(ab=4\\times 0.9=3.6\\)。\n4. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-4",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-5"
+      ],
+      "stemMd": "下列何者**錯誤**？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(y=|\\sin 2x|\\) 之週期為 \\(\\dfrac{\\pi}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(y=3\\sin x\\) 之週期為 \\(2\\pi\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(y=\\cos 2x\\) 之週期為 \\(\\dfrac{\\pi}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(y=4\\cos x\\) 之週期為 \\(2\\pi\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 三角函數的週期公式。\n\n1. (A) \\(y=\\sin 2x\\) 的週期為 \\(\\dfrac{2\\pi}{2}=\\pi\\)，取絕對值後週期減半為 \\(\\dfrac{\\pi}{2}\\)，正確。\n2. (B) 振幅不影響週期，\\(y=3\\sin x\\) 週期為 \\(2\\pi\\)，正確。\n3. (C) \\(y=\\cos 2x\\) 的週期應為 \\(\\dfrac{2\\pi}{2}=\\pi\\)，而非 \\(\\dfrac{\\pi}{2}\\)，錯誤。\n4. (D) 振幅不影響週期，\\(y=4\\cos x\\) 週期為 \\(2\\pi\\)，正確。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-5",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-4"
+      ],
+      "stemMd": "若 \\(\\dfrac{x^2+2x+7}{(x-2)(x+2)(x+3)}=\\dfrac{A}{x-2}+\\dfrac{B}{x+2}+\\dfrac{C}{x+3}\\)，則 \\(A+B+C=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(15\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 部分分式通分後比較係數。\n\n1. 兩邊同乘 \\((x-2)(x+2)(x+3)\\)，得\n\\[x^2+2x+7=A(x+2)(x+3)+B(x-2)(x+3)+C(x-2)(x+2).\\]\n2. 比較兩側 \\(x^2\\) 項係數，直接得 \\(A+B+C=1\\)。\n3. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-6",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:inequalities-and-lp",
+      "topicTags": [
+        "math-c:inequalities-and-lp:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-12-1"
+      ],
+      "stemMd": "坐標平面上，若點 \\(A(a,-6)\\) 在直線 \\(L:2x-y+12=0\\) 之右半平面，則下列何者為 \\(a\\) 的可能值？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-15\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-12\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-10\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-7\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 二元一次不等式表示之半平面。\n\n1. 直線 \\(L:2x-y+12=0\\) 的 \\(x\\) 項係數 \\(2>0\\)，其右半平面滿足 \\(2x-y+12>0\\)。\n2. 將 \\(A(a,-6)\\) 代入：\\(2a-(-6)+12>0 \\implies 2a+18>0 \\implies a>-9\\)。\n3. 四個選項中僅 \\(-7>-9\\) 符合條件。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-7",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:lines-and-circles",
+      "topicTags": [
+        "math-c:lines-and-circles:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-5-1"
+      ],
+      "stemMd": "若 \\(A(1,4)\\)、\\(B(6,2)\\) 所連接的線段 \\(\\overline{AB}\\) 與直線 \\(L:x-y+1=0\\) 相交於 \\(P\\) 點，則 \\(\\dfrac{\\overline{AP}}{\\overline{BP}}=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{2}{5}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{3}{7}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{3}{5}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 線段與直線交點之分點比例等於兩端點到該直線的距離比。\n\n1. 設 \\(f(x,y)=x-y+1\\)。\n2. 計算 \\(f(A)=f(1,4)=1-4+1=-2\\)，\\(f(B)=f(6,2)=6-2+1=5\\)，異號表示 \\(P\\) 在線段 \\(\\overline{AB}\\) 上。\n3. 由相似三角形可知 \\(\\dfrac{\\overline{AP}}{\\overline{BP}}=\\dfrac{d(A,L)}{d(B,L)}=\\dfrac{|f(A)|}{|f(B)|}=\\dfrac{|-2|}{|5|}=\\dfrac{2}{5}\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-8",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-3"
+      ],
+      "stemMd": "不等式 \\(5x-4<x^2<x+2\\) 的解為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-1<x<1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-1<x<2\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-2<x<1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(0<x<4\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 拆解連不等式為兩道一元二次不等式並取交集。\n\n1. 由 \\(5x-4<x^2\\) 得 \\(x^2-5x+4>0 \\implies (x-1)(x-4)>0 \\implies x<1\\) 或 \\(x>4\\)。\n2. 由 \\(x^2<x+2\\) 得 \\(x^2-x-2<0 \\implies (x-2)(x+1)<0 \\implies -1<x<2\\)。\n3. 取兩者交集得 \\(-1<x<1\\)。\n4. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-9",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:lines-and-circles",
+      "topicTags": [
+        "math-c:lines-and-circles:kp-2",
+        "math-c:lines-and-circles:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-5-2",
+        "math-c-5-3"
+      ],
+      "stemMd": "已知圓 \\(x^2+y^2+2x+4y-3=0\\) 與相異兩直線 \\(L_1:x+y+1=0\\) 及 \\(L_2:ax+by+10=0\\) 分別交於兩點，且 \\(L_1\\parallel L_2\\)，如圖(一)所示。若此圓圓心到兩直線 \\(L_1\\)、\\(L_2\\) 的距離相等，則 \\(a+b=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 圓的一般式求圓心，以及點到平行直線的距離。\n\n1. 將圓配方：\\((x+1)^2+(y+2)^2=8\\)，圓心為 \\(O(-1,-2)\\)。\n2. 圓心到 \\(L_1\\) 的距離為 \\(d_1=\\dfrac{|-1-2+1|}{\\sqrt{1^2+1^2}}=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}\\)。\n3. 因 \\(L_1\\parallel L_2\\) 且 \\(L_1\\) 與 \\(L_2\\) 相異，設 \\(L_2\\) 之係數滿足 \\(a=b\\neq 0\\)，則圓心到 \\(L_2\\) 的距離為\n\\[d_2=\\dfrac{|-a-2a+10|}{\\sqrt{a^2+a^2}}=\\dfrac{|-3a+10|}{\\sqrt{2}|a|}.\\]\n4. 由 \\(d_2=d_1\\) 得 \\(|-3a+10|=2|a|\\)，平方展開得 \\(9a^2-60a+100=4a^2 \\implies 5a^2-60a+100=0 \\implies (a-2)(a-10)=0\\)，故 \\(a=2\\) 或 \\(a=10\\)。\n5. 若 \\(a=10\\)，則 \\(L_2:10x+10y+10=0 \\iff x+y+1=0\\)，與 \\(L_1\\) 重合，不合題意。故 \\(a=b=2\\)，\\(a+b=4\\)。\n6. 故選 (B)。",
+      "images": [
+        {
+          "id": "math-c-111-9-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/111/math-c-111-9-fig1.webp",
+          "sha256": "1cbcef59a4c0ab3a85988cfee550c58a1e73f524195f46e7079d7c2d22dcffcb",
+          "width": 499,
+          "height": 491,
+          "caption": "圖(一)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-10",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:polynomials",
+      "topicTags": [
+        "math-c:polynomials:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-4-2"
+      ],
+      "stemMd": "若四次多項式 \\(ax^4+bx^3+6x^2+5x+2\\) 除以 \\((x+1)^2\\) 所得的餘式為 \\(3x+4\\)，則 \\(a+b=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-12\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-6\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-2\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 餘式定理與泰勒／綜合除法（或導數法）處理重根除式。\n\n1. 設 \\(f(x)=ax^4+bx^3+6x^2+5x+2=(x+1)^2 Q(x)+3x+4\\)。\n2. 代入 \\(x=-1\\) 得 \\(f(-1)=a-b+6-5+2=3(-1)+4=1 \\implies a-b=-2\\)。\n3. 兩邊微分得 \\(f'(x)=4ax^3+3bx^2+12x+5=2(x+1)Q(x)+(x+1)^2Q'(x)+3\\)。\n4. 代入 \\(x=-1\\) 得 \\(f'(-1)=-4a+3b-12+5=3 \\implies -4a+3b=10\\)。\n5. 聯立解得 \\(a=-4\\)、\\(b=-2\\)，故 \\(a+b=-6\\)。\n6. 故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-11",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:linear-systems-and-matrices",
+      "topicTags": [
+        "math-c:linear-systems-and-matrices:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-11-1"
+      ],
+      "stemMd": "在一個園遊會的攤位遊戲中，遊戲規則如下：在一個桶子裡有三種球，抽中紅球可得 \\(x\\) 點，抽中黃球可得 \\(y\\) 點，但抽中黑球則必須扣掉 \\(z\\) 點。每個人抽 \\(10\\) 次，每次抽一個球，最後依照得到的點數來兌換獎品。已知小華抽中 \\(3\\) 個紅球、\\(3\\) 個黃球、\\(4\\) 個黑球，共得 \\(10\\) 點；小明抽中 \\(4\\) 個紅球、\\(3\\) 個黃球、\\(3\\) 個黑球，共得 \\(21\\) 點；小玲抽中 \\(2\\) 個紅球、\\(6\\) 個黃球、\\(2\\) 個黑球，共得 \\(26\\) 點。若小蘭抽中 \\(3\\) 個紅球、\\(5\\) 個黃球、\\(2\\) 個黑球，則小蘭得到的點數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(28\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(30\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(32\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(39\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 三元一次聯立方程組。\n\n1. 依題意列式（注意黑球為扣 \\(z\\) 點）：\n\\[\\begin{cases}3x+3y-4z=10 & (1)\\\\ 4x+3y-3z=21 & (2)\\\\ 2x+6y-2z=26 & (3)\\end{cases}\\]\n2. (2) 減 (1) 得 \\(x+z=11\\)；(3) 除以 \\(2\\) 得 \\(x+3y-z=13\\)。\n3. 由 \\((1)\\times 1\\) 與 \\(x=11-z\\)、\\(3y=13-x+z=2+2z\\) 代入 (1)：\n\\(3(11-z)+(2+2z)-4z=10 \\implies 35-5z=10 \\implies z=5\\)。\n4. 回代得 \\(x=6\\)、\\(y=4\\)。\n5. 小蘭所得點數為 \\(3x+5y-2z=3(6)+5(4)-2(5)=18+20-10=28\\)。\n6. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-12",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig-applications",
+      "topicTags": [
+        "math-c:trig-applications:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-8-4"
+      ],
+      "stemMd": "某人由 \\(A\\) 處測量高塔塔頂 \\(E\\) 的仰角為 \\(30^\\circ\\)，朝高塔方向前進 \\(a\\) 公尺至 \\(B\\) 處時測量塔頂 \\(E\\) 的仰角為 \\(45^\\circ\\)，繼續朝高塔方向前進 \\(b\\) 公尺至 \\(C\\) 處時測量塔頂 \\(E\\) 的仰角為 \\(60^\\circ\\)，如圖(二)所示，則 \\(\\dfrac{a}{b}=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{2\\sqrt{3}}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{\\sqrt{3}}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{\\sqrt{3}}{6}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 特殊角直角三角形邊長比例與三角測量。\n\n1. 設塔底為 \\(D\\)，塔高 \\(\\overline{ED}=h\\)。\n2. 由特殊角仰角得：\\(\\overline{AD}=h\\cot 30^\\circ=\\sqrt{3}h\\)，\\(\\overline{BD}=h\\cot 45^\\circ=h\\)，\\(\\overline{CD}=h\\cot 60^\\circ=\\dfrac{\\sqrt{3}}{3}h\\)。\n3. 因此 \\(a=\\overline{AB}=(\\sqrt{3}-1)h\\)，\\(b=\\overline{BC}=\\left(1-\\dfrac{1}{\\sqrt{3}}\\right)h=\\dfrac{\\sqrt{3}-1}{\\sqrt{3}}h\\)。\n4. 所求 \\(\\dfrac{a}{b}=\\dfrac{(\\sqrt{3}-1)h}{\\frac{\\sqrt{3}-1}{\\sqrt{3}}h}=\\sqrt{3}\\)。\n5. 故選 (A)。",
+      "images": [
+        {
+          "id": "math-c-111-12-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/111/math-c-111-12-fig1.webp",
+          "sha256": "c7974969be3c0d038975916985b5247fc93e18c91e3e655098cbd414e480fc64",
+          "width": 679,
+          "height": 566,
+          "caption": "圖(二)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-13",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:space-vectors",
+      "topicTags": [
+        "math-c:space-vectors:kp-1",
+        "math-c:space-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-10-1",
+        "math-c-10-2"
+      ],
+      "stemMd": "正四面體（四個面皆為正三角形）\\(ABCD\\) 的四個頂點坐標為 \\(A(0,0,0)\\)、\\(B(2,0,0)\\)、\\(C(1,\\sqrt{3},0)\\)、\\(D(x,y,z)\\)，其中 \\(z>0\\)，則 \\(z=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{2\\sqrt{3}}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{2\\sqrt{6}}{3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{\\sqrt{3}}{6}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 正四面體的高 \\(h=\\dfrac{\\sqrt{6}}{3}\\ell\\)（或空間距離公式）。\n\n1. 邊長 \\(\\ell=\\overline{AB}=2\\)。\n2. 底面正三角形 \\(ABC\\) 的重心（即外心）為 \\(G\\left(1,\\dfrac{\\sqrt{3}}{3},0\\right)\\)，其到頂點距離 \\(\\overline{AG}=\\dfrac{2}{\\sqrt{3}}\\)。\n3. 正四面體頂點 \\(D\\) 在 \\(xy\\) 平面的投影即為 \\(G\\)，由畢氏定理得\n\\[z=\\sqrt{\\overline{AD}^2-\\overline{AG}^2}=\\sqrt{2^2-\\left(\\dfrac{2}{\\sqrt{3}}\\right)^2}=\\sqrt{4-\\dfrac{4}{3}}=\\sqrt{\\dfrac{8}{3}}=\\dfrac{2\\sqrt{6}}{3}.\\]\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-14",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:space-vectors",
+      "topicTags": [
+        "math-c:space-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-10-2"
+      ],
+      "stemMd": "今有一飛機失事落海，救難直升機於失事地點附近偵測到黑盒子（飛行記錄器的俗稱），其所發出的訊號恰好位於直升機的正下方，但無法確定深度，直升機將位置訊息告知水上工作船，經船上人員推算，直升機位於工作船東方 \\(140\\) 公尺、北方 \\(80\\) 公尺的海平面上方 \\(100\\) 公尺處，並且偵測到該黑盒子與水上工作船的直線距離為 \\(180\\) 公尺，如圖(三)所示。根據上述訊息，若黑盒子在海平面下深度為 \\(x\\) 公尺，則 \\(x=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(60\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(70\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(80\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(90\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 空間兩點距離公式。\n\n1. 以水上工作船為原點 \\((0,0,0)\\)，東、北、上分別為 \\(x,y,z\\) 軸正向。\n2. 黑盒子位於直升機正下方、海平面下深度 \\(x\\) 公尺，坐標為 \\((140,80,-x)\\)。\n3. 由空間距離公式：\\(140^2+80^2+(-x)^2=180^2\\)。\n4. 計算得 \\(19600+6400+x^2=32400 \\implies x^2=6400 \\implies x=80\\)（取正值）。\n5. 故選 (C)。",
+      "images": [
+        {
+          "id": "math-c-111-14-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/math-c/111/math-c-111-14-fig1.webp",
+          "sha256": "41f24bd7157c95c9710e14e144e2bca56c6d9bac87d010067beac40fbf71ce18",
+          "width": 641,
+          "height": 529,
+          "caption": "圖(三)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-15",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:combinatorics",
+      "topicTags": [
+        "math-c:combinatorics:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-7-1"
+      ],
+      "stemMd": "某歌手打算在她的演唱會上表演一段由 \\(6\\) 首不同的歌曲串成的組曲，其中 \\(3\\) 首慢歌、\\(3\\) 首快歌。她的音樂總監建議在歌曲的安排上最多只能 \\(2\\) 首慢歌連在一起唱，因為這樣才會使得整個組曲的節奏比較流暢。若她認同並接受音樂總監的建議，請問這段組曲可以有多少種**不同**的安排方式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(576\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(648\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(696\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(720\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**關鍵觀念：** 排容／反向扣除法計算相鄰限制排列數。\n\n1. \\(6\\) 首歌曲任意排列共有 \\(6!=720\\) 種排法。\n2. 「最多 \\(2\\) 首慢歌連在一起」的反面是「\\(3\\) 首慢歌全部連在一起」。\n3. 將 \\(3\\) 首慢歌綁成一個整體，與 \\(3\\) 首快歌共 \\(4\\) 個物件排列，慢歌內部可再排列：\\(4!\\times 3!=24\\times 6=144\\) 種。\n4. 所求 \\(=720-144=576\\) 種。\n5. 故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-16",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:plane-vectors",
+      "topicTags": [
+        "math-c:plane-vectors:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-3-2"
+      ],
+      "stemMd": "已知平面上兩向量 \\(\\vec{a}=(2x+1,-3)\\)、\\(\\vec{b}=(3,x-2)\\)，滿足 \\(|\\vec{a}-\\vec{b}|^2=|\\vec{a}|^2+|\\vec{b}|^2\\)，則 \\(x=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-3\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 向量差的長度平方與內積垂直條件。\n\n1. 展開 \\(|\\vec{a}-\\vec{b}|^2=|\\vec{a}|^2-2(\\vec{a}\\cdot\\vec{b})+|\\vec{b}|^2\\)。\n2. 比較已知條件得 \\(\\vec{a}\\cdot\\vec{b}=0\\)。\n3. 代入坐標內積：\\(3(2x+1)+(-3)(x-2)=0 \\implies 6x+3-3x+6=0 \\implies 3x+9=0 \\implies x=-3\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-17",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:linear-systems-and-matrices",
+      "topicTags": [
+        "math-c:linear-systems-and-matrices:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-11-2"
+      ],
+      "stemMd": "若矩陣 \\(A=\\begin{bmatrix}a & -1 \\\\ 2 & 3\\end{bmatrix}\\)、\\(B=\\begin{bmatrix}2 & c \\\\ b & d\\end{bmatrix}\\)，且 \\(AB=A+B\\)，則 \\(c=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{-1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{1}{2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 矩陣乘法與反矩陣變形。\n\n1. 由 \\(AB=A+B\\) 移項配方得 \\(AB-A-B+I=I \\implies (A-I)(B-I)=I\\)，故 \\(B-I=(A-I)^{-1}\\)。\n2. 計算 \\(A-I=\\begin{bmatrix}a-1 & -1 \\\\ 2 & 2\\end{bmatrix}\\)，其行列式為 \\(\\det(A-I)=2(a-1)-(-2)=2a\\)。\n3. 由二階反矩陣公式得\n\\[B-I=\\begin{bmatrix}1 & c \\\\ b & d-1\\end{bmatrix}=\\dfrac{1}{2a}\\begin{bmatrix}2 & 1 \\\\ -2 & a-1\\end{bmatrix}.\\]\n4. 比較左上角元：\\(\\dfrac{2}{2a}=1 \\implies a=1\\)。\n5. 比較右上角元：\\(c=\\dfrac{1}{2a}=\\dfrac{1}{2}\\)。\n6. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-18",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:differentiation",
+      "topicTags": [
+        "math-c:differentiation:kp-3",
+        "math-c:differentiation:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-14-3",
+        "math-c-14-4"
+      ],
+      "stemMd": "已知函數 \\(f(x)=x^3+\\dfrac{12}{x}\\) 圖形在切點 \\((a,b)\\) 的切線斜率為 \\(9\\)。若 \\(a>0\\)，則 \\(a+b=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-8\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(11\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(14\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(16\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 導數的幾何意義為切線斜率。\n\n1. 將 \\(f(x)=x^3+12x^{-1}\\) 微分得 \\(f'(x)=3x^2-\\dfrac{12}{x^2}\\)。\n2. 由 \\(f'(a)=9\\) 得 \\(3a^2-\\dfrac{12}{a^2}=9 \\implies a^4-3a^2-4=0 \\implies (a^2-4)(a^2+1)=0\\)。\n3. 因為 \\(a\\) 為實數且 \\(a>0\\)，故 \\(a^2=4 \\implies a=2\\)。\n4. 代入原函數求 \\(b=f(2)=2^3+\\dfrac{12}{2}=8+6=14\\)。\n5. 所求 \\(a+b=2+14=16\\)。\n6. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-19",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:integration",
+      "topicTags": [
+        "math-c:integration:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-15-3"
+      ],
+      "stemMd": "不定積分 \\(\\displaystyle\\int \\dfrac{x+3}{2\\sqrt{x}}\\,dx=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{1}{2}x^{\\frac{1}{2}}+\\dfrac{3}{2}x^{\\frac{-1}{2}}+C\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{\\frac{x^3}{2}+3x}{x^{\\frac{3}{2}}}+C\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{\\frac{x^2}{2}+3x}{\\frac{4}{3}x^{\\frac{3}{2}}}+C\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{1}{3}x^{\\frac{3}{2}}+3x^{\\frac{1}{2}}+C\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 化為冪函數和再套用基本積分公式 \\(\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C\\)。\n\n1. 拆項化簡被積函數：\\(\\dfrac{x+3}{2\\sqrt{x}}=\\dfrac{1}{2}x^{\\frac{1}{2}}+\\dfrac{3}{2}x^{-\\frac{1}{2}}\\)。\n2. 逐項積分：\n\\[\\int\\left(\\dfrac{1}{2}x^{\\frac{1}{2}}+\\dfrac{3}{2}x^{-\\frac{1}{2}}\\right)dx=\\dfrac{1}{2}\\cdot\\dfrac{2}{3}x^{\\frac{3}{2}}+\\dfrac{3}{2}\\cdot 2x^{\\frac{1}{2}}+C=\\dfrac{1}{3}x^{\\frac{3}{2}}+3x^{\\frac{1}{2}}+C.\\]\n3. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-20",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:integration",
+      "topicTags": [
+        "math-c:integration:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "math-c-15-4"
+      ],
+      "stemMd": "小明計畫由基隆沿國道一號開車南下高雄渡假。早上 \\(8:00\\) 經過中興隧道 \\(0\\) 公里處的起點，經紀錄儀錶板上車速變化，在 \\(8:00\\) 開始後，時間 \\(t\\)（小時）的速度函數為 \\(v(t)=-1.5t^2+6t+90\\)（公里/小時）。若依此速度變化，則 \\(11:00\\) 時小明應該最接近哪一個服務區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "泰安服務區（\\(158\\) 公里處）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "西螺服務區（\\(229\\) 公里處）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "新營服務區（\\(284\\) 公里處）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "仁德服務區（\\(335\\) 公里處）",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 速度對時間的定積分即為位移（行駛距離）。\n\n1. 從早上 \\(8:00\\) 到 \\(11:00\\) 共經過 \\(t=3\\) 小時。\n2. 行駛總距離為\n\\[\\int_0^3 (-1.5t^2+6t+90)\\,dt=\\left[-0.5t^3+3t^2+90t\\right]_0^3=-13.5+27+270=283.5\\text{（公里）}.\\]\n3. 最接近 \\(284\\) 公里處的新營服務區。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-21",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:exponentials-and-logarithms",
+      "topicTags": [
+        "math-c:exponentials-and-logarithms:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "math-c-9-3"
+      ],
+      "stemMd": "為了響應節能減碳政策，某公司基於成本考量決定在六年後將公司該年二氧化碳排放量降為目前排放量的 \\(50\\%\\)。公司希望每年依固定的比率 \\(r\\)（當年和前一年排放量的比）逐年降低二氧化碳的排放量。若要達到這項目標，則下列敘述何者正確？（計算時可參考試卷之參考公式：\\(\\log 0.5\\approx -0.301\\)、\\(\\log 8.91\\approx 0.950\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.91<r<0.93\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.88<r<0.91\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0.85<r<0.88\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(0.82<r<0.85\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**關鍵觀念：** 利用常用對數求解指數成長／衰減比率。\n\n1. 依題意 \\(r^6=0.5\\)，兩邊取常用對數得 \\(6\\log r=\\log 0.5\\approx -0.301\\)。\n2. 因此 \\(\\log r\\approx \\dfrac{-0.301}{6}\\approx -0.0502=0.9498-1\\)。\n3. 由參考數值 \\(\\log 8.91\\approx 0.950\\)，可知 \\(\\log 0.891=\\log 8.91-1\\approx -0.050\\)，故 \\(r\\approx 0.891\\)。\n4. 落於 \\(0.88<r<0.91\\) 區間，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-22",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-6"
+      ],
+      "stemMd": "若 \\(\\triangle ABC\\) 三邊長為 \\(4\\)、\\(5\\)、\\(6\\)，則其外接圓直徑為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\dfrac{8}{\\sqrt{7}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\dfrac{12}{\\sqrt{7}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\dfrac{16}{\\sqrt{7}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\dfrac{20}{\\sqrt{7}}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 餘弦定理與正弦定理（或海龍公式搭配 \\(2R=\\dfrac{abc}{2\\triangle}\\)）。\n\n1. 由餘弦定理求長度 \\(6\\) 所對的角 \\(C\\)：\\(\\cos C=\\dfrac{4^2+5^2-6^2}{2\\times 4\\times 5}=\\dfrac{5}{40}=\\dfrac{1}{8}\\)。\n2. 因此 \\(\\sin C=\\sqrt{1-\\cos^2 C}=\\sqrt{1-\\dfrac{1}{64}}=\\dfrac{3\\sqrt{7}}{8}\\)。\n3. 由正弦定理，外接圓直徑 \\(2R=\\dfrac{6}{\\sin C}=\\dfrac{6}{\\frac{3\\sqrt{7}}{8}}=\\dfrac{16}{\\sqrt{7}}\\)。\n4. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-23",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:trig",
+      "topicTags": [
+        "math-c:trig:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "math-c-2-6"
+      ],
+      "stemMd": "已知 \\(\\triangle ABC\\) 的面積為 \\(\\dfrac{3\\sqrt{2}}{2}\\)，其中 \\(\\overline{AB}=3\\)、\\(\\overline{AC}=2\\)，且 \\(\\angle BAC\\) 為鈍角。若 \\(\\overline{BC}\\) 的長度為 \\(a\\)，則 \\(a^2=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(13-6\\sqrt{2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(13-2\\sqrt{6}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(13+2\\sqrt{6}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(13+6\\sqrt{2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 三角形面積公式與餘弦定理。\n\n1. 由面積公式 \\(\\dfrac{1}{2}\\overline{AB}\\cdot\\overline{AC}\\sin A=\\dfrac{3\\sqrt{2}}{2}\\)，得 \\(\\dfrac{1}{2}(3)(2)\\sin A=\\dfrac{3\\sqrt{2}}{2} \\implies \\sin A=\\dfrac{\\sqrt{2}}{2}\\)。\n2. 因為 \\(\\angle BAC\\) 為鈍角，故 \\(\\angle A=135^\\circ\\)，\\(\\cos A=-\\dfrac{\\sqrt{2}}{2}\\)。\n3. 由餘弦定理：\\(a^2=3^2+2^2-2(3)(2)\\cos 135^\\circ=9+4-12\\left(-\\dfrac{\\sqrt{2}}{2}\\right)=13+6\\sqrt{2}\\)。\n4. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-24",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:conic-sections",
+      "topicTags": [
+        "math-c:conic-sections:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "math-c-13-2"
+      ],
+      "stemMd": "若 \\(P(x,y)\\) 為橢圓 \\(4x^2+6y^2-12y-6=0\\) 上任意一點，則 \\(x+3y\\) 的最大值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3+7\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3+5\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3+3\\sqrt{5}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3+\\sqrt{21}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**關鍵觀念：** 橢圓標準式配方與參數式（或柯西不等式）求線性函數極值。\n\n1. 配方：\\(4x^2+6(y^2-2y+1)=6+6 \\implies 4x^2+6(y-1)^2=12 \\implies \\dfrac{x^2}{3}+\\dfrac{(y-1)^2}{2}=1\\)。\n2. 設參數式：\\(x=\\sqrt{3}\\cos\\theta\\)、\\(y=1+\\sqrt{2}\\sin\\theta\\)。\n3. 則 \\(x+3y=3+\\sqrt{3}\\cos\\theta+3\\sqrt{2}\\sin\\theta\\)。\n4. 由三角函數疊合（或柯西不等式），最大值為 \\(3+\\sqrt{(\\sqrt{3})^2+(3\\sqrt{2})^2}=3+\\sqrt{3+18}=3+\\sqrt{21}\\)。\n5. 故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "math-c-111-25",
+      "subject": "math-c",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math-c:differentiation",
+      "topicTags": [
+        "math-c:differentiation:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "math-c-14-1"
+      ],
+      "stemMd": "若函數 \\(f(x)=\\begin{cases}\\dfrac{2x+a}{x^2-2x-3}, & x>3 \\\\[8pt] \\dfrac{x-5}{x-b}, & x\\le 3\\end{cases}\\) 在 \\(x=3\\) 處連續，則 \\(a+b=?\\) ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-3\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**關鍵觀念：** 函數連續的條件 \\(\\lim_{x\\to 3^+}f(x)=\\lim_{x\\to 3^-}f(x)=f(3)\\)。\n\n1. 當 \\(x\\to 3^+\\) 時，分母 \\(x^2-2x-3=(x-3)(x+1)\\to 0\\)；欲使極限存在，分子必趨近 \\(0\\)，即 \\(2(3)+a=0 \\implies a=-6\\)。\n2. 代回求右極限：\\(\\lim_{x\\to 3^+}\\dfrac{2x-6}{(x-3)(x+1)}=\\lim_{x\\to 3^+}\\dfrac{2}{x+1}=\\dfrac{2}{4}=\\dfrac{1}{2}\\)。\n3. 由連續條件得 \\(f(3)=\\dfrac{3-5}{3-b}=\\dfrac{-2}{3-b}=\\dfrac{1}{2} \\implies 3-b=-4 \\implies b=7\\)。\n4. 所求 \\(a+b=-6+7=1\\)。\n5. 故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
