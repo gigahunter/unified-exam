@@ -1,0 +1,488 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/gigahunter/unified-exam/main/tools/schemas/reference.schema.json",
+  "title": "UnifiedExam Reference Subject Documents",
+  "description": "實作科參考資料域（D-24-19/21/24/26/27/36）：統一以 docType 判別 index / booklet / rubric / gallery；gallery.items 允許空陣列。",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/indexDoc"
+    },
+    {
+      "$ref": "#/definitions/bookletDoc"
+    },
+    {
+      "$ref": "#/definitions/rubricDoc"
+    },
+    {
+      "$ref": "#/definitions/galleryDoc"
+    }
+  ],
+  "definitions": {
+    "subjectSlug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "examYear": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 999
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "safeRelPath": {
+      "type": "string",
+      "pattern": "^data/reference/[a-z0-9\\-_/]+\\.(json|webp)$"
+    },
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "indexYearEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "year"
+      ],
+      "properties": {
+        "year": {
+          "$ref": "#/definitions/examYear"
+        },
+        "bookletPath": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/safeRelPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rubricPath": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/safeRelPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "galleryPath": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/safeRelPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "indexDoc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "docType",
+        "subject",
+        "noticeText",
+        "years",
+        "provenance"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "integer",
+          "const": 1
+        },
+        "docType": {
+          "type": "string",
+          "const": "index"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "noticeText": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "years": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/examYear"
+          }
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/indexYearEntry"
+          }
+        },
+        "provenance": {
+          "$ref": "#/definitions/provenance"
+        }
+      }
+    },
+    "imageRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "path",
+        "sha256",
+        "width",
+        "height",
+        "bytes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "path": {
+          "$ref": "#/definitions/safeRelPath"
+        },
+        "sha256": {
+          "$ref": "#/definitions/sha256"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 512000
+        },
+        "caption": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "bookletSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "contentMd"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "title": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "contentMd": {
+          "type": "string"
+        },
+        "points": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "specs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "imageIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/nonEmptyString"
+          }
+        }
+      }
+    },
+    "bookletDoc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "docType",
+        "subject",
+        "year",
+        "title",
+        "sections",
+        "images",
+        "provenance"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "integer",
+          "const": 1
+        },
+        "docType": {
+          "type": "string",
+          "const": "booklet"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "year": {
+          "$ref": "#/definitions/examYear"
+        },
+        "title": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "durationMinutes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "totalPoints": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/bookletSection"
+          }
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/imageRef"
+          }
+        },
+        "provenance": {
+          "$ref": "#/definitions/provenance"
+        }
+      }
+    },
+    "rubricCriterion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aspect",
+        "weight",
+        "description",
+        "sourceYear",
+        "sourceLabel"
+      ],
+      "properties": {
+        "aspect": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "weight": {
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "$ref": "#/definitions/nonEmptyString"
+            }
+          ]
+        },
+        "description": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "sourceYear": {
+          "$ref": "#/definitions/examYear"
+        },
+        "sourceLabel": {
+          "$ref": "#/definitions/nonEmptyString"
+        }
+      }
+    },
+    "rubricDoc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "docType",
+        "subject",
+        "year",
+        "criteria",
+        "sourceNote",
+        "provenance"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "integer",
+          "const": 1
+        },
+        "docType": {
+          "type": "string",
+          "const": "rubric"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "year": {
+          "$ref": "#/definitions/examYear"
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/rubricCriterion"
+          }
+        },
+        "sourceNote": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "provenance": {
+          "$ref": "#/definitions/provenance"
+        }
+      }
+    },
+    "galleryItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "path",
+        "sha256",
+        "width",
+        "height",
+        "bytes",
+        "year",
+        "sourceLabel",
+        "sourceUrl"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "path": {
+          "$ref": "#/definitions/safeRelPath"
+        },
+        "sha256": {
+          "$ref": "#/definitions/sha256"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 512000
+        },
+        "year": {
+          "$ref": "#/definitions/examYear"
+        },
+        "sourceLabel": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "sourceUrl": {
+          "$ref": "#/definitions/nonEmptyString"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "caption": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "galleryDoc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "docType",
+        "subject",
+        "year",
+        "items",
+        "provenance"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "integer",
+          "const": 1
+        },
+        "docType": {
+          "type": "string",
+          "const": "gallery"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "year": {
+          "$ref": "#/definitions/examYear"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/galleryItem"
+          }
+        },
+        "provenance": {
+          "$ref": "#/definitions/provenance"
+        }
+      }
+    }
+  }
+}

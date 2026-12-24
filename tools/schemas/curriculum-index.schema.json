@@ -26,6 +26,25 @@
       "minLength": 1,
       "pattern": "\\S"
     },
+    "generation": {
+      "description": "課綱世代標記（D-24-29/33）：optional，值域為 99 / 108 / 116。",
+      "type": "string",
+      "enum": [
+        "99",
+        "108",
+        "116"
+      ]
+    },
+    "appliesToYears": {
+      "description": "適用學年度清單（D-24-29/33）：optional。",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 100,
+        "maximum": 999
+      }
+    },
     "provenance": {
       "$ref": "#/definitions/provenance"
     },

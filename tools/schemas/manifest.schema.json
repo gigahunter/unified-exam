@@ -83,6 +83,13 @@
           "minLength": 1,
           "pattern": "\\S"
         },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "question_bank",
+            "reference"
+          ]
+        },
         "sortOrder": {
           "type": "integer",
           "minimum": 0
@@ -114,10 +121,12 @@
           "type": "string",
           "enum": [
             "subjects",
+            "groups",
             "curriculum",
             "questions",
             "writing",
             "blueprint",
+            "reference",
             "image"
           ]
         },

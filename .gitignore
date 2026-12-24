@@ -13,6 +13,12 @@ tools/.cache_writing/
 # 即便誤置於 data/papers/ 亦維持忽略（本地留存於 tools/.cache_pdfs/＋SHA-256 記建檔紀錄）：
 data/papers/**/*-standard.pdf
 
+# 設計群專二參考資料試題本 PDF 可入 repo（D-37 / D-24-19），標準答案 PDF 維持阻擋：
+!data/reference/
+!data/reference/**/
+!data/reference/**/*.pdf
+data/reference/**/*-standard.pdf
+
 # Python 快取與虛擬環境
 __pycache__/
 *.py[cod]
