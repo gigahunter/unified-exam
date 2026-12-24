@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "slug": "business-management",
+      "tcteCode": "09",
+      "nameZh": "商業與管理群",
+      "shortNameZh": "商管群",
+      "sortOrder": 9,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    }
+  ]
+}

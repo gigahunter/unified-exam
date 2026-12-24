@@ -19,11 +19,18 @@ SUBJECT_SLUG_RE = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$")
 EXPECTED_OPTION_ORDER = ["A", "B", "C", "D"]
 MAX_JSON_BYTES = 10 * 1024 * 1024
 MAX_IMAGE_BYTES = 5 * 1024 * 1024
+MAX_REFERENCE_IMAGE_BYTES = 512000
 
 # CI-only 資產目錄（D-07/D-11/D-37）：不進 App manifest，strict 磁碟全掃須排除（Pitfall 1）。
 # data/papers 收錄試題本 PDF 副本（著作權法 9(1)(5)，D-37）——manifest 檔案樣式僅 json|webp，
 # PDF 永不收錄，故 strict 全掃同樣排除（標準答案 PDF 另由 .gitignore 機械擋在 repo 外）。
 CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "data/ai-batches"}
+REFERENCE_PDF_RE = re.compile(r"^data/reference/[a-z0-9\-]+/pdfs/.+$")
+GROUP_TCTE_CODE_RE = re.compile(r"^\d{2}$")
+ALLOWED_SUBJECT_KINDS = {"question_bank", "reference"}
+ALLOWED_GROUP_STATUSES = {"active", "historical"}
+ALLOWED_CURRICULUM_GENERATIONS = {"99", "108", "116"}
+APP_V10_SCHEMA_VERSION = 10
 # 專業科目課綱五段式 learning-content code（如 商管-專-會計-A-b）。
 PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]$")
 
@@ -97,6 +104,9 @@ def validate_image_ref(
     repo_root: Path,
     context: str,
     errors: list[str],
+    *,
+    max_bytes: int | None = None,
+    require_webp_format: bool = False,
 ) -> None:
     rel_path = img.get("path", "")
     validate_safe_path(rel_path, errors, context)
@@ -114,6 +124,14 @@ def validate_image_ref(
         return
 
     raw = disk_path.read_bytes()
+    if max_bytes is not None and len(raw) > max_bytes:
+        errors.append(
+            f"[{context}] 圖片檔案超過上限 {max_bytes} bytes：{rel_path} ({len(raw)} bytes)"
+        )
+    if "bytes" in img and img.get("bytes") != len(raw):
+        errors.append(
+            f"[{context}] 圖片 bytes 不符：{rel_path} (declared={img.get('bytes')}, actual={len(raw)})"
+        )
     actual_sha = hashlib.sha256(raw).hexdigest()
     expected_sha = img.get("sha256", "")
     if not SHA256_RE.match(expected_sha) or actual_sha != expected_sha:
@@ -124,10 +142,15 @@ def validate_image_ref(
     try:
         with Image.open(disk_path) as im:
             actual_w, actual_h = im.size
+            actual_format = im.format
     except Exception as exc:
         errors.append(f"[{context}] 無法開啟圖片 {rel_path}：{exc}")
         return
 
+    if require_webp_format and actual_format != "WEBP":
+        errors.append(
+            f"[{context}] 圖片實際格式非 WEBP：{rel_path} (actual={actual_format})"
+        )
     if actual_w != img.get("width") or actual_h != img.get("height"):
         errors.append(
             f"[{context}] 圖片尺寸不符：{rel_path} "
@@ -213,6 +236,7 @@ def validate_manifest_and_files(
             )
 
     if strict:
+        min_app_ver = manifest.get("minAppSchemaVersion", 0)
         disk_files: set[str] = set()
         for folder in ("data", "assets"):
             base = repo_root / folder
@@ -220,8 +244,16 @@ def validate_manifest_and_files(
                 for p in base.rglob("*"):
                     if p.is_file():
                         rel = p.relative_to(repo_root).as_posix()
-                        if any(rel == d or rel.startswith(d + "/") for d in CI_ONLY_DIRS):
-                            # CI-only 資產（課綱 index／答案鍵檔）不收錄於 manifest（D-07）
+                        if (
+                            any(rel == d or rel.startswith(d + "/") for d in CI_ONLY_DIRS)
+                            or REFERENCE_PDF_RE.match(rel)
+                        ):
+                            continue
+                        if (
+                            isinstance(min_app_ver, int)
+                            and min_app_ver < APP_V10_SCHEMA_VERSION
+                            and (rel == "data/groups.json" or rel.startswith("data/reference/"))
+                        ):
                             continue
                         disk_files.add(rel)
         unlisted = sorted(disk_files - set(files_map.keys()))
@@ -261,7 +293,192 @@ def validate_subjects_file(
             val = subj.get(req_key, "")
             if not isinstance(val, str) or not val.strip():
                 errors.append(f"[data/subjects.json] {slug} 缺少非空欄位 {req_key}")
+        if "kind" in subj:
+            kind = subj.get("kind")
+            if not isinstance(kind, str) or kind not in ALLOWED_SUBJECT_KINDS:
+                errors.append(
+                    f"[data/subjects.json] {slug} 不合法的 kind：{kind!r}（須為 {'/'.join(sorted(ALLOWED_SUBJECT_KINDS))}）"
+                )
     return seen
+
+
+def load_subjects_by_slug(repo_root: Path) -> dict[str, dict[str, Any]]:
+    subjects_path = repo_root / "data" / "subjects.json"
+    if not subjects_path.exists():
+        return {}
+    doc = load_json(subjects_path)
+    result: dict[str, dict[str, Any]] = {}
+    for subj in doc.get("subjects", []):
+        slug = subj.get("slug")
+        if isinstance(slug, str) and slug:
+            result[slug] = subj
+    return result
+
+
+def validate_groups(
+    repo_root: Path,
+    subjects_by_slug: dict[str, dict[str, Any]],
+    errors: list[str],
+    *,
+    groups_schema: dict[str, Any] | None = None,
+) -> dict[str, Any] | None:
+    groups_path = repo_root / "data" / "groups.json"
+    if not groups_path.exists():
+        return None
+
+    doc = load_json(groups_path)
+    if groups_schema is None:
+        schema_path = Path(__file__).resolve().parent / "schemas" / "groups.schema.json"
+        groups_schema = load_json(schema_path)
+
+    validator = jsonschema.Draft7Validator(groups_schema)
+    for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+        errors.append(f"[data/groups.json] Schema 錯誤 ({'/'.join(map(str, err.path))}): {err.message}")
+
+    if not isinstance(doc, dict):
+        return None
+    if doc.get("schemaVersion") != 1:
+        errors.append(f"[data/groups.json] 不支援的 schemaVersion：{doc.get('schemaVersion')}")
+
+    groups = doc.get("groups")
+    if not isinstance(groups, list):
+        return doc
+
+    seen_slugs: set[str] = set()
+    seen_codes: set[str] = set()
+    for idx, grp in enumerate(groups):
+        if not isinstance(grp, dict):
+            continue
+        slug = grp.get("slug")
+        ctx = f"data/groups.json#groups[{idx}]({slug})"
+        if isinstance(slug, str) and slug:
+            if slug in seen_slugs:
+                errors.append(f"[{ctx}] 重複群類 slug：{slug}")
+            seen_slugs.add(slug)
+
+        tcte_code = grp.get("tcteCode")
+        if not isinstance(tcte_code, str) or not GROUP_TCTE_CODE_RE.match(tcte_code):
+            errors.append(f"[{ctx}] 非法 tcteCode 格式（須為兩位數字）：{tcte_code!r}")
+        elif tcte_code in seen_codes:
+            errors.append(f"[{ctx}] 重複 tcteCode：{tcte_code}")
+        else:
+            seen_codes.add(tcte_code)
+
+        status = grp.get("status")
+        if status not in ALLOWED_GROUP_STATUSES:
+            errors.append(f"[{ctx}] 不合法的 status：{status!r}")
+
+        gen = grp.get("curriculumGeneration")
+        if gen not in ALLOWED_CURRICULUM_GENERATIONS:
+            errors.append(f"[{ctx}] 不合法的 curriculumGeneration：{gen!r}")
+
+        subject_slugs = grp.get("subjectSlugs")
+        if isinstance(subject_slugs, list):
+            for s_slug in subject_slugs:
+                if s_slug not in subjects_by_slug:
+                    errors.append(f"[{ctx}] subjectSlugs 引用未註冊科目：{s_slug}")
+
+        if grp.get("isCrossCategory") is True:
+            note = grp.get("crossCategoryNote")
+            if not isinstance(note, str) or not note.strip():
+                errors.append(f"[{ctx}] 跨考群必須提供非空 crossCategoryNote")
+
+        if status == "historical":
+            h_note = grp.get("historicalNote")
+            if not isinstance(h_note, str) or not h_note.strip():
+                errors.append(f"[{ctx}] 歷史群類必須提供非空 historicalNote")
+
+    return doc
+
+
+def validate_reference(
+    repo_root: Path,
+    subjects_by_slug: dict[str, dict[str, Any]],
+    errors: list[str],
+    *,
+    reference_schema: dict[str, Any] | None = None,
+) -> None:
+    ref_root = repo_root / "data" / "reference"
+    if not ref_root.exists():
+        return
+
+    if reference_schema is None:
+        schema_path = Path(__file__).resolve().parent / "schemas" / "reference.schema.json"
+        reference_schema = load_json(schema_path)
+
+    validator = jsonschema.Draft7Validator(reference_schema)
+    for subj_dir in sorted(p for p in ref_root.iterdir() if p.is_dir()):
+        subject = subj_dir.name
+        subj_entry = subjects_by_slug.get(subject)
+        if subj_entry is None:
+            errors.append(f"[data/reference/{subject}] 科目 {subject} 未登錄於 data/subjects.json")
+        elif subj_entry.get("kind") != "reference":
+            errors.append(
+                f"[data/reference/{subject}] 科目 {subject} 在 data/subjects.json 之 kind 必須為 'reference'"
+            )
+
+        for path in sorted(subj_dir.rglob("*.json")):
+            rel = path.relative_to(repo_root).as_posix()
+            if REFERENCE_PDF_RE.match(rel):
+                continue
+            doc = load_json(path)
+            for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+                errors.append(f"[{rel}] Schema 錯誤 ({'/'.join(map(str, err.path))}): {err.message}")
+            if not isinstance(doc, dict):
+                continue
+            check_no_double_dollar(doc, rel, errors)
+            validate_provenance(doc, rel, errors, kinds=frozenset({"reference"}))
+
+            if doc.get("subject") != subject:
+                errors.append(
+                    f"[{rel}] 目錄科目 {subject} 與內容 subject ({doc.get('subject')}) 不符"
+                )
+
+            doc_type = doc.get("docType")
+            if doc_type == "index":
+                for idx, entry in enumerate(doc.get("entries", []) or []):
+                    if not isinstance(entry, dict):
+                        continue
+                    for key in ("bookletPath", "rubricPath", "galleryPath"):
+                        target = entry.get(key)
+                        if target is None:
+                            continue
+                        validate_safe_path(target, errors, f"{rel}#entries[{idx}].{key}")
+                        disk_target = (repo_root / target).resolve()
+                        if repo_root.resolve() not in disk_target.parents or not disk_target.is_file():
+                            errors.append(f"[{rel}#entries[{idx}].{key}] 參照檔案不存在：{target}")
+            elif doc_type == "booklet":
+                for idx, img in enumerate(doc.get("images", []) or []):
+                    if isinstance(img, dict):
+                        validate_image_ref(
+                            img,
+                            repo_root,
+                            f"{rel}#images[{idx}]",
+                            errors,
+                            max_bytes=MAX_REFERENCE_IMAGE_BYTES,
+                            require_webp_format=True,
+                        )
+            elif doc_type == "gallery":
+                items = doc.get("items", [])
+                if isinstance(items, list):
+                    for idx, item in enumerate(items):
+                        if not isinstance(item, dict):
+                            continue
+                        ctx = f"{rel}#items[{idx}]"
+                        for req_field in ("sourceLabel", "sourceUrl"):
+                            val = item.get(req_field)
+                            if not isinstance(val, str) or not val.strip():
+                                errors.append(f"[{ctx}] 圖錄項目缺少必填出處欄位 {req_field}")
+                        if not isinstance(item.get("year"), int) or isinstance(item.get("year"), bool):
+                            errors.append(f"[{ctx}] 圖錄項目缺少整數 year")
+                        validate_image_ref(
+                            item,
+                            repo_root,
+                            ctx,
+                            errors,
+                            max_bytes=MAX_REFERENCE_IMAGE_BYTES,
+                            require_webp_format=True,
+                        )
 
 
 def validate_subjects_vs_questions(repo_root: Path, errors: list[str]) -> None:
@@ -1314,40 +1531,61 @@ def build_coverage_report(
     questions_by_path: dict[str, dict[str, Any]],
     curriculum_docs: dict[str, dict[str, Any]],
     index_docs: dict[str, dict[str, Any]],
+    *,
+    subjects_by_slug: dict[str, dict[str, Any]] | None = None,
+    groups_doc: dict[str, Any] | None = None,
 ) -> str:
-    """Coverage report（D-03/D-06）：每 code 有無筆記（KP 引用）與題數，分課綱世代呈現。
-    純報告輸出，絕不進 errors、不擋 merge。"""
+    """Coverage report（D-03/D-06/D-24-33/43）：每 code 有無筆記（KP 引用）與題數，
+    分課綱世代呈現，並揭露 99 世代未映射缺口與已註冊群類。純報告輸出，絕不進 errors。"""
     entry_text: dict[tuple[str, str], str] = {}
     entry_path: dict[tuple[str, str], list[str]] = {}
     index_generation: dict[str, str] = {}
+    index_applies: dict[str, list[int]] = {}
     for subject, doc in index_docs.items():
-        index_generation[subject] = str(doc.get("curriculumGeneration") or "108")
+        index_generation[subject] = str(
+            doc.get("generation") or doc.get("curriculumGeneration") or "108"
+        )
+        applies = doc.get("appliesToYears")
+        if isinstance(applies, list):
+            index_applies[subject] = applies
         for entry in doc.get("entries", []):
             key = (subject, entry.get("code", ""))
             entry_text[key] = entry.get("officialText", "")
             entry_path[key] = entry.get("hierarchyPath", [])
 
-    # 有無筆記：curriculum KP 對 code 的引用數（一章多 KP 皆計）
     kp_refs: dict[tuple[str, str], int] = {}
+    curr_generation: dict[str, str] = {}
+    curr_applies: dict[str, list[int]] = {}
     for subject, doc in curriculum_docs.items():
+        if doc.get("generation"):
+            curr_generation[subject] = str(doc["generation"])
+        if isinstance(doc.get("appliesToYears"), list):
+            curr_applies[subject] = doc["appliesToYears"]
         for ch in doc.get("chapters", []):
             for kp in ch.get("knowledgePoints", []):
                 for code in kp.get("tcteCodes", []) or []:
                     key = (subject, code)
                     kp_refs[key] = kp_refs.get(key, 0) + 1
 
-    # 題數：依題目檔 curriculumGeneration 分世代（D-06，缺欄預設 108）
     q_counts: dict[tuple[str, str, str], int] = {}
+    unmapped_99_papers: dict[str, list[int]] = {}
     for rel in sorted(questions_by_path):
         doc = questions_by_path[rel]
         subject = doc.get("subject", "")
         generation = str(doc.get("curriculumGeneration") or "108")
+        yr = doc.get("year")
+        paper_has_code = False
         for q in doc.get("questions", []):
             if q.get("isDeprecated", False):
                 continue
-            for code in q.get("tcteLearningCodes", []) or []:
+            codes = q.get("tcteLearningCodes", []) or []
+            if codes:
+                paper_has_code = True
+            for code in codes:
                 key = (subject, generation, code)
                 q_counts[key] = q_counts.get(key, 0) + 1
+        if generation == "99" and not paper_has_code and isinstance(yr, int):
+            unmapped_99_papers.setdefault(subject, []).append(yr)
 
     generations_by_subject: dict[str, set[str]] = {}
     for (subject, generation, _code), _n in q_counts.items():
@@ -1356,22 +1594,58 @@ def build_coverage_report(
     lines: list[str] = [
         "# 題庫覆蓋率報告（Coverage Report）",
         "",
-        "> 本報告僅供人審檢視缺口，不做 merge 阻擋（D-03/D-06）。",
+        "> 本報告僅供人審檢視缺口，不做 merge 阻擋（D-03/D-06/D-24-33）。",
         "> 「世代」為題目檔 `curriculumGeneration` 欄位（缺欄預設 108）。",
         "",
     ]
-    subjects = sorted(set(codes_by_subject) | set(curriculum_docs))
+    if groups_doc and isinstance(groups_doc.get("groups"), list):
+        lines.append("## 已註冊群類")
+        lines.append("")
+        lines.append("| Slug | 代碼 | 名稱 | 狀態 | 世代 | 適用年度 | 科目 |")
+        lines.append("|---|---|---|---|---|---|---|")
+        for grp in groups_doc["groups"]:
+            applies_str = ", ".join(str(y) for y in grp.get("appliesToYears", []))
+            subj_str = ", ".join(grp.get("subjectSlugs", []))
+            lines.append(
+                f"| `{grp.get('slug')}` | {grp.get('tcteCode')} | {grp.get('shortNameZh')} "
+                f"| {grp.get('status')} | {grp.get('curriculumGeneration')} | {applies_str} | {subj_str} |"
+            )
+        lines.append("")
+
+    registered = subjects_by_slug or {}
+    subjects = sorted(set(codes_by_subject) | set(curriculum_docs) | set(registered))
     for subject in subjects:
+        subj_meta = registered.get(subject, {})
+        kind = subj_meta.get("kind", "question_bank")
         subject_codes = codes_by_subject.get(subject, set())
         lines.append(f"## {subject}")
         lines.append("")
+        if kind == "reference":
+            lines.append("- 科目類型：`reference`（實作科，不適用題庫／課綱覆蓋率）。")
+            lines.append("")
+            continue
+        meta_parts: list[str] = []
+        gen_label = curr_generation.get(subject) or index_generation.get(subject)
+        if gen_label:
+            meta_parts.append(f"課綱世代 `{gen_label}`")
+        applies_list = curr_applies.get(subject) or index_applies.get(subject)
+        if applies_list:
+            meta_parts.append(f"適用年度 {applies_list}")
+        if meta_parts:
+            lines.append(f"- {'；'.join(meta_parts)}。")
+            lines.append("")
+        if subject in unmapped_99_papers:
+            lines.append(
+                f"- 99 世代未映射試卷年度：{sorted(unmapped_99_papers[subject])}（缺口僅揭露不擋 merge）。"
+            )
+            lines.append("")
         if not subject_codes:
             lines.append(
                 f"- 課綱 index 檔 `data/curriculum-index/{subject}.json` 不存在，無覆蓋資料。"
             )
             lines.append("")
             continue
-        generations = generations_by_subject.get(subject) or {"108"}
+        generations = generations_by_subject.get(subject) or {gen_label or "108"}
         for generation in sorted(generations):
             lines.append(f"### 世代 {generation}")
             lines.append("")
@@ -1433,9 +1707,17 @@ def run_validation_with_context(
     index_schema = load_json(schemas / "curriculum-index.schema.json")
     answer_key_schema = load_json(schemas / "answer-key.schema.json")
     writing_schema = load_json(schemas / "writing.schema.json")
+    groups_schema_path = schemas / "groups.schema.json"
+    groups_schema = load_json(groups_schema_path) if groups_schema_path.exists() else None
+    reference_schema_path = schemas / "reference.schema.json"
+    reference_schema = load_json(reference_schema_path) if reference_schema_path.exists() else None
 
     errors: list[str] = []
     known_subjects = validate_subjects_file(root, strict=strict, errors=errors)
+    subjects_by_slug = load_subjects_by_slug(root)
+    groups_doc = validate_groups(
+        root, subjects_by_slug, errors, groups_schema=groups_schema
+    )
     validate_subjects_vs_questions(root, errors)
     validate_manifest_and_files(
         root, manifest_schema, known_subjects, strict=strict, errors=errors
@@ -1481,6 +1763,9 @@ def run_validation_with_context(
     # 寫作題庫（QBANK-10）：schema／provenance／kind／tcteCodes（Gate1 擴及
     # writing，D-34）／exemplars 版權聲明（T-10-12）——掛在 Gate3 之後。
     validate_writing_topics(root, writing_schema, codes_by_subject, errors)
+    validate_reference(
+        root, subjects_by_slug, errors, reference_schema=reference_schema
+    )
     validate_blueprints(root, known_subjects, questions_by_path, errors)
     validate_ai_batches(root, questions_by_path, errors)
     return {
@@ -1490,6 +1775,8 @@ def run_validation_with_context(
         "questions_by_path": questions_by_path,
         "curriculum_docs": curriculum_docs,
         "index_docs": index_docs_loaded,
+        "subjects_by_slug": subjects_by_slug,
+        "groups_doc": groups_doc,
     }
 
 
@@ -1583,6 +1870,8 @@ def main(argv: list[str] | None = None) -> int:
             context["questions_by_path"],
             context["curriculum_docs"],
             context["index_docs"],
+            subjects_by_slug=context.get("subjects_by_slug"),
+            groups_doc=context.get("groups_doc"),
         )
         print(report)
         summary_path = os.environ.get("GITHUB_STEP_SUMMARY")

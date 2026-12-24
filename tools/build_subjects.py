@@ -47,8 +47,12 @@ def build_subjects_doc(repo_root: Path) -> dict[str, Any]:
         # 複製模板（含鍵序與未來可能新增之欄位）後僅覆寫兩個衍生欄位——
         # 身份欄位 byte 紧不變（T-10-48：身份欄位只讀不改）。
         new_subj = dict(subj)
-        new_subj["availableYears"] = actual["availableYears"]
-        new_subj["questionCount"] = actual["questionCount"]
+        if new_subj.get("kind") == "reference":
+            new_subj["availableYears"] = []
+            new_subj["questionCount"] = 0
+        else:
+            new_subj["availableYears"] = actual["availableYears"]
+            new_subj["questionCount"] = actual["questionCount"]
         subjects.append(new_subj)
     return {"schemaVersion": doc.get("schemaVersion", 1), "subjects": subjects}
 
