@@ -26,6 +26,58 @@
       ],
       "crossCategoryNote": null,
       "historicalNote": null
+    },
+    {
+      "slug": "design",
+      "tcteCode": "07",
+      "nameZh": "設計群",
+      "shortNameZh": "設計群",
+      "sortOrder": 7,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "design-prof-1",
+        "design-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "hospitality",
+      "tcteCode": "17",
+      "nameZh": "餐旅群",
+      "shortNameZh": "餐旅群",
+      "sortOrder": 17,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "hosp-prof-1",
+        "hosp-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
     }
   ]
 }

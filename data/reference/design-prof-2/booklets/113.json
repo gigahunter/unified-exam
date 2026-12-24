@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "docType": "booklet",
+  "subject": "design-prof-2",
+  "year": 113,
+  "title": "113 學年度統測 設計群 專業科目(二)：基本設計實習、繪畫基礎實習、基礎圖學實習（術科考試）",
+  "durationMinutes": null,
+  "totalPoints": 100,
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第一題：基本設計實習、繪畫基礎實習 — 「GOOD 牙齒」兒童看牙的動物擬人化情境圖像",
+      "points": 60,
+      "contentMd": "### 1. 主題表現\n「GOOD 牙齒」以兒童在牙醫診所看診為主題，繪製一幅以動物擬人化看牙的彩色情境圖像。透過圖像宣導兒童定期看牙，提醒小朋友牙齒保健的重要性。\n\n### 2. 內容說明\n1. 兒童在牙醫診所看牙的畫面中，須有牙醫師、醫護人員和看診的小朋友三位成員。\n2. 自選三種不同動物，將牙醫師、醫護人員和兒童三種角色，以擬人化表現手法繪製。\n3. 看牙情境與三種動物，可自由繪製或參考附圖。\n4. 診所的情境氛圍、角色的情感與表情，表現手法不拘。\n5. 畫面中須有「GOOD 牙齒」的字體設計。",
+      "specs": [
+        "須於第一題答案欄內，自行繪製半徑 12 cm 的正圓形範圍內作答。",
+        "「GOOD 牙齒」字體設計之位置與大小，可自行配置。",
+        "須使用符合本考科規定之媒材繪製，畫面必須以彩色技法表現。",
+        "畫面中除「GOOD 牙齒」字體設計外，不須出現其它文字訊息。",
+        "依主題需求可自由繪製其他裝飾紋樣、圖形，表現技法與風格不拘。"
+      ],
+      "imageIds": [
+        "design-prof-2-113-p3-ref1",
+        "design-prof-2-113-p4-ref2",
+        "design-prof-2-113-p5-ref3"
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第二題：基礎圖學實習 — 無線滑鼠外觀模型俯視圖與前視圖",
+      "points": 40,
+      "contentMd": "新創電腦公司正在開發一款新的無線滑鼠產品，圖（一）為滑鼠初步設計外觀模型的等角圖，請依正投影原理的第三角法，繪製該無線滑鼠模型的俯視圖與前視圖。\n\n### 1. 主題說明\n1. 圖底的參考格線為每格 10 mm，產品外觀的最大尺寸為 160 mm × 100 mm × 40 mm。\n2. \\(O_1\\)、\\(O_2\\) 為滑鼠底部兩圓弧的圓心，其半徑分別為 50 mm 與 30 mm，且 \\(T_1T_3\\) 與 \\(T_2T_4\\) 分別與兩圓弧相切，\\(T_1, T_2, T_3, T_4\\) 四點為切點。\n3. 無線滑鼠上的凸起圓柱半徑為 10 mm，斜邊兩線段 \\(t_1t_3\\) 與 \\(t_2t_4\\) 是兩圓弧切點的連線。\n4. 請依圖（一）箭頭指示前視方向，繪製俯視圖與前視圖，不須畫右側視圖。",
+      "specs": [
+        "須於第二題答案欄內作答；俯視圖與前視圖須配置在相對應位置。",
+        "須符合 CNS 製圖標準，繪圖比例為 1:1；須以正確製圖方式定出切點與繪製切線。",
+        "須用製圖工具繪製，不得徒手繪製。",
+        "用黑色鉛筆繪製，隱藏線與中心線必須繪製，不須標註尺寸，不須繪製參考格線，不須上墨；可保留繪製過程之作圖線。"
+      ],
+      "imageIds": [
+        "design-prof-2-113-p7-fig1"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "design-prof-2-113-p3-ref1",
+      "path": "data/reference/design-prof-2/images/113/design-prof-2-113-p3-ref1.webp",
+      "sha256": "ab9544e54c008e5155b47fa38db4405fc96d6f44fe1207c6f76438342277c595",
+      "width": 1200,
+      "height": 1698,
+      "bytes": 149022,
+      "caption": "參考附圖（一）",
+      "alt": "113 設計群專二第 3 頁參考附圖"
+    },
+    {
+      "id": "design-prof-2-113-p4-ref2",
+      "path": "data/reference/design-prof-2/images/113/design-prof-2-113-p4-ref2.webp",
+      "sha256": "a5ebd9194a2d149224a927d621a20ef3f0f7960443245525e3a1708c2dd6b7ea",
+      "width": 1200,
+      "height": 1698,
+      "bytes": 164042,
+      "caption": "參考附圖（二）",
+      "alt": "113 設計群專二第 4 頁參考附圖"
+    },
+    {
+      "id": "design-prof-2-113-p5-ref3",
+      "path": "data/reference/design-prof-2/images/113/design-prof-2-113-p5-ref3.webp",
+      "sha256": "eeefeb545f0cb6cf5f45a17ecc54d7d31fba7f7547c8c59337cebf1077d2ae2f",
+      "width": 1200,
+      "height": 1698,
+      "bytes": 193252,
+      "caption": "參考附圖（三）",
+      "alt": "113 設計群專二第 5 頁參考附圖"
+    },
+    {
+      "id": "design-prof-2-113-p7-fig1",
+      "path": "data/reference/design-prof-2/images/113/design-prof-2-113-p7-fig1.webp",
+      "sha256": "703602c658fcb05fbf9e6c67344bc3b37ed7880de54df80426bae80451b898c9",
+      "width": 1200,
+      "height": 1698,
+      "bytes": 247238,
+      "caption": "圖（一）：無線滑鼠外觀模型等角圖",
+      "alt": "113 設計群專二第 7 頁圖一"
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+    "retrievedAt": "2026-12-24",
+    "note": "官方試題本 113-4y-07-2.pdf"
+  }
+}
