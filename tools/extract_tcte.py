@@ -21,9 +21,14 @@ DEFAULT_PAPER_CODES = {
     "chinese": "{year}-4y-00-c",
     # 英文試題檔名為 00-e（TCTE 下載頁實名；00-en 回 HTTP 404）
     "english": "{year}-4y-00-e",
+    "math-a": "{year}-4y-00-ma",
     "math-b": "{year}-4y-00-mb",
+    "math-c": "{year}-4y-00-mc",
     "ba-prof-1": "{year}-4y-09-1",
     "ba-prof-2": "{year}-4y-09-2",
+    "hosp-prof-1": "{year}-4y-17-1",
+    "hosp-prof-2": "{year}-4y-17-2",
+    "design-prof-1": "{year}-4y-07-1",
 }
 
 SAFE_FILENAME_RE = re.compile(r"^[A-Za-z0-9._-]+\.pdf$")
@@ -106,9 +111,9 @@ def parse_standard_answers(pdf_path: Path) -> dict[int, list[str]]:
     fullwidth_map = {0xFF21 + i: chr(ord("A") + i) for i in range(6)}  # Ａ-Ｆ → A-F
     full_text = full_text.translate(fullwidth_map)
 
-    # 官方公告答案可能為單一字母（7 A）、多可接受答案（7 B 或 C）或連寫形式（7 BC）。
-    # 連寫形式之兩字母間無分隔符，故允許 [A-D] 出現 1-2 次（D-11）。
-    pair_re = re.compile(r"\b([1-9]\d?)\s+([A-D](?:[A-D])?(?:\s*[,、或/]\s*[A-D])*)\b")
+    # 官方公告答案可能為單一字母（7 A）、多可接受答案（7 B 或 C）或連寫形式（7 BC、25 ACD）。
+    # 連寫形式之字母間無分隔符，故允許 [A-D] 出現 1-4 次（D-11）。
+    pair_re = re.compile(r"\b([1-9]\d?)\s+([A-D]{1,4}(?:\s*[,、或/]\s*[A-D])*)\b")
     for match in pair_re.finditer(full_text):
         q_num = int(match.group(1))
         if not 1 <= q_num <= 60:
@@ -216,8 +221,18 @@ def extract_exam(
                 cache_root,
                 optional=(kind in ("guide", "confirm")),
             )
+            if kind == "guide" and paths[kind] is None:
+                legacy_guide = f"{resolved_code}-LearnGuide.pdf"
+                paths[kind] = download_tcte_pdf(
+                    year, legacy_guide, cache_root, optional=True
+                )
         else:
             candidate = resolve_cache_path(cache_root, year, fname)
+            if not candidate.exists() and kind == "guide":
+                legacy = resolve_cache_path(
+                    cache_root, year, f"{resolved_code}-LearnGuide.pdf"
+                )
+                candidate = legacy if legacy.exists() else candidate
             paths[kind] = candidate if candidate.exists() else None
 
     if paths["standard"] is None:
