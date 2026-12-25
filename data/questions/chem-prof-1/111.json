@@ -1,0 +1,2285 @@
+{
+  "schemaVersion": 1,
+  "subject": "chem-prof-1",
+  "year": 111,
+  "tctePaperCode": "111-4y-05-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "chem-prof-1-111-1",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-1",
+      "topicTags": [
+        "chem-prof-1:bc-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-A-a"
+      ],
+      "stemMd": "恆穩狀態 (steady state) 是指系統內的所有變數不會隨何者發生變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "溫度",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "時間",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "體積",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "濃度",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "恆穩狀態（steady state，穩態）的定義為系統內任意位置的溫度、壓力、濃度等性質皆不隨時間改變，即 \\(\\frac{\\partial X}{\\partial t}=0\\)。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-2",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-2",
+      "topicTags": [
+        "chem-prof-1:bc-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-B-c"
+      ],
+      "stemMd": "已知有一液體的正常沸點為 \\(56\\,^\\circ\\text{C}\\) 且遵守沸點定則，則此液體的臨界溫度約為多少 \\(^\\circ\\text{C}\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "494",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "221",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "84",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "37",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依古爾德伯格（Guldberg）沸點定則，\\(T_b / T_c \\approx 2/3\\)（溫度單位須用絕對溫度 \\(\\text{K}\\)）。\\(T_b = 56 + 273.15 = 329.15\\,\\text{K}\\)，故 \\(T_c \\approx 1.5 \\times 329.15 = 493.73\\,\\text{K} \\approx 221\\,^\\circ\\text{C}\\)。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-3",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-3",
+      "topicTags": [
+        "chem-prof-1:bc-3:kp-2",
+        "chem-prof-1:uo-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-C-b",
+        "化工-專-裝置-A-d"
+      ],
+      "stemMd": "下列關於液體黏度的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "理論上，液體的黏度會隨溫度降低而升高",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "一般黏度的單位採用泊 (poise)，即為 \\(\\text{cm}^2/\\text{s}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "液體分子間的吸引力越強，則黏度越低",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "液體的黏度只受到溫度因素所影響",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "(A) 正確，溫度降低時液體分子動能減少、分子間阻力增大，黏度升高；(B) 錯誤，泊（\\(\\text{poise}\\)）為動力黏度單位 \\(\\text{g}/(\\text{cm}\\cdot\\text{s})\\)，\\(\\text{cm}^2/\\text{s}\\) 為斯托克（\\(\\text{stokes}\\)）；(C) 錯誤，吸引力越強黏度越高；(D) 錯誤，壓力及成分亦會影響黏度。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-4",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-7",
+      "topicTags": [
+        "chem-prof-1:bc-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-G-a"
+      ],
+      "stemMd": "阿瑞尼斯研究稀薄酸、鹼水溶液的導電性，並提出「游離說」，關於電解質的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電解質在水溶液中以離子狀態存在",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電解質水溶液中，陽離子的總帶電量等於陰離子的總帶電量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電解質水溶液中，陽離子的數目必等於陰離子的數目",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電解質水溶液可導電",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "電解質水溶液必呈電中性，因此陽離子總帶電量等於陰離子總帶電量，但離子數目不一定相等（例如 \\(\\text{CaCl}_2 \\rightarrow \\text{Ca}^{2+} + 2\\text{Cl}^-\\)，陽、陰離子數目比為 \\(1:2\\)）。(C) 錯誤。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-5",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-7",
+      "topicTags": [
+        "chem-prof-1:bc-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-G-d"
+      ],
+      "stemMd": "下列何者不影響電解質溶液的電導度？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "溶液中的離子數",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "溶液的蒸氣壓",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "溶液的溫度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "溶液中離子的移動速度",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "電解質溶液電導度取決於離子濃度（離子數）、離子帶電價數、離子遷移速度及溶液溫度（溫度升高黏度降低，離子遷移速率加快）。溶液蒸氣壓不影響電導度。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-6",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-10",
+      "topicTags": [
+        "chem-prof-1:bc-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-J-a"
+      ],
+      "stemMd": "工業測量儀器的構造，包含下列哪些元件？\n① 感測元件 (sensing element)\n② 回應元件 (response element)\n③ 指示元件 (indicating element)\n④ 控制元件 (control element)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ② ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① ② ③",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "一般測量儀器的基本構造包含感測元件（偵測物理量）、回應元件（將感測訊號傳遞或轉換）及指示元件（顯示或記錄數值）；控制元件屬於控制系統而非單純測量儀器構造。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-7",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-10",
+      "topicTags": [
+        "chem-prof-1:bc-10:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-J-b"
+      ],
+      "stemMd": "席貝克效應可應用於下列何種溫度測量儀器？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "熱電偶溫度計",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "雙金屬溫度計",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電阻溫度計",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "壓力溫度計",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "席貝克效應（Seebeck effect）指兩種不同金屬形成閉合迴路且兩接點有溫差時會產生熱電動勢，此為熱電偶溫度計的工作原理。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-8",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-12",
+      "topicTags": [
+        "chem-prof-1:bc-12:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-L-c"
+      ],
+      "stemMd": "台電公司的發電廠產生電力後，經輸電線路將電力供應至用戶端，不包含下列何種供電方式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "單相三線式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "三相三線式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "單相四線式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "三相四線式",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "台電低壓與高壓配電系統常見供電方式為單相二線式、單相三線式、三相三線式及三相四線式，並無「單相四線式」。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-9",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-1",
+      "topicTags": [
+        "chem-prof-1:bc-1:kp-1",
+        "chem-prof-1:bc-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-A-a",
+        "化工-專-基化-A-b"
+      ],
+      "stemMd": "由質量百分率為 \\(80\\%\\) 的甲烷 (\\(\\text{CH}_4\\)) 與 \\(20\\%\\) 的非可燃燒氣體所組成的混合氣體燃料，若有 \\(2.0\\) 公斤的混合氣體燃料在燃燒室中完全燃燒，則理論空氣量約為多少莫耳？\n(原子量：\\(\\text{H}=1\\)、\\(\\text{C}=12\\)、\\(\\text{O}=16\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1190",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "952",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "595",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "200",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "甲烷質量為 \\(2000 \\times 0.80 = 1600\\,\\text{g}\\)，莫耳數為 \\(1600/16 = 100\\,\\text{mol}\\)。由 \\(\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}\\)，理論需氧量為 \\(200\\,\\text{mol}\\)。空氣中氧約佔 \\(21\\,\\text{mol}\\%\\)，故理論空氣量為 \\(200/0.21 \\approx 952\\,\\text{mol}\\)。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-10",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-4",
+      "topicTags": [
+        "chem-prof-1:bc-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-D-c"
+      ],
+      "stemMd": "米勒指數 (Miller indices) 是描述晶體中晶面與三個晶軸 (\\(a\\)、\\(b\\)、\\(c\\)) 的關係，有一晶面與三晶軸的交點分別為 \\(a\\)、\\(\\frac{1}{2}b\\)、\\(\\frac{3}{4}c\\)，則此晶面的米勒指數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(4 2 3)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "(3 6 4)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "(6 3 4)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "(3 2 4)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "截距比為 \\((1,\\ \\frac{1}{2},\\ \\frac{3}{4})\\)，取倒數得 \\((1,\\ 2,\\ \\frac{4}{3})\\)，同乘最小公倍數 \\(3\\) 化為最小整數比得 \\((3\\ 6\\ 4)\\)。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-11",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-5",
+      "topicTags": [
+        "chem-prof-1:bc-5:kp-1",
+        "chem-prof-1:bc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-E-a",
+        "化工-專-基化-E-b"
+      ],
+      "stemMd": "關於界面化學之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "表面能趨勢呈現汞 > 水 > 乙醇",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩液體的相互溶解性愈好，其界面張力愈大",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "界面活性劑之親水基為非極性原子團，親油基為極性原子團",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "具正界面活性的物質加入水中，水溶液之表面張力會隨溶質濃度增加而緩慢增加",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "(A) 正確，表面張力（表面能）汞約 \\(480\\)、水約 \\(72.8\\)、乙醇約 \\(22.6\\,\\text{dyne/cm}\\)；(B) 錯誤，互溶性愈好界面張力愈小；(C) 錯誤，親水基為極性基團、親油基為非極性基團；(D) 錯誤，正界面活性劑會降低水的表面張力。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-12",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-6",
+      "topicTags": [
+        "chem-prof-1:bc-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-F-c"
+      ],
+      "stemMd": "在 \\(30\\,^\\circ\\text{C}\\) 下，A-B 混合溶液符合拉午耳定律，純 A 液及純 B 液之飽和蒸汽壓分別為 \\(90\\,\\text{mmHg}\\) 及 \\(30\\,\\text{mmHg}\\)，若 A-B 混合液中之 A 的莫耳分率為 \\(0.40\\) 時，則蒸氣相中 A 的莫耳分率為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.33",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.43",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.57",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0.67",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "依拉午耳定律，\\(P_A = 0.40 \\times 90 = 36\\,\\text{mmHg}\\)，\\(P_B = 0.60 \\times 30 = 18\\,\\text{mmHg}\\)，總壓 \\(P = 36 + 18 = 54\\,\\text{mmHg}\\)。由道耳吞分壓定律，\\(y_A = 36/54 \\approx 0.67\\)。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-13",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-8",
+      "topicTags": [
+        "chem-prof-1:bc-8:kp-1",
+        "chem-prof-1:bc-8:kp-2",
+        "chem-prof-1:bc-8:kp-4",
+        "chem-prof-1:bc-8:kp-5",
+        "chem-prof-1:bc-8:kp-6",
+        "chem-prof-1:bc-8:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-H-a",
+        "化工-專-基化-H-b",
+        "化工-專-基化-H-d",
+        "化工-專-基化-H-e",
+        "化工-專-基化-H-f",
+        "化工-專-基化-H-h"
+      ],
+      "stemMd": "針對熱力學之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "理想氣體可逆恆溫膨脹過程所作的功，小於可逆絕熱膨脹過程所作的功",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "恆壓過程比恆容過程須要提供更多的熱量，方能使系統升高相同溫度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "熱量傳遞的驅動力為溫度差",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "所有自發過程均為不可逆過程",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "理想氣體可逆恆溫膨脹時不斷吸熱維持溫度，壓力下降較慢，在 \\(P\\text{-}V\\) 圖下面積（所作的功）大於可逆絕熱膨脹所作的功，因此 (A) 錯誤。(B) 氣體 \\(C_p > C_v\\)、(C) 溫差驅動熱傳、(D) 自發過程均不可逆皆正確。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-14",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-9",
+      "topicTags": [
+        "chem-prof-1:bc-9:kp-1",
+        "chem-prof-1:bc-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-I-a",
+        "化工-專-基化-I-d"
+      ],
+      "stemMd": "某反應物 A 之初始濃度為 \\(0.4\\,\\text{M}\\)，其反應速率常數為 \\(15\\,\\text{M}^{-1}\\cdot\\text{min}^{-1}\\)，則反應完成 \\(90\\%\\) 所需之時間為多少分鐘？(\\(\\ln 10 = 2.30\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.07",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.15",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.5",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由速率常數單位 \\(\\text{M}^{-1}\\cdot\\text{min}^{-1}\\) 可知為二級不可逆反應，積分式為 \\(\\frac{1}{C_A} - \\frac{1}{C_{A0}} = kt\\)。完成 \\(90\\%\\) 時 \\(C_A = 0.1 \\times 0.4 = 0.04\\,\\text{M}\\)，故 \\(t = \\frac{1/0.04 - 1/0.4}{15} = \\frac{25 - 2.5}{15} = 1.5\\,\\text{min}\\)。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-15",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-11",
+      "topicTags": [
+        "chem-prof-1:bc-11:kp-2",
+        "chem-prof-1:bc-11:kp-3",
+        "chem-prof-1:bc-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-K-b",
+        "化工-專-基化-K-c",
+        "化工-專-基化-K-d"
+      ],
+      "stemMd": "將騎自行車視為程序，控制的目的是讓自行車行進在正確的方向。若將自行車騎士的身體視為一個控制系統，以下哪些是正確的對應關係？\n① 測量器：視神經　② 測量器：眼　③ 傳送器：手\n④ 傳送器：視神經　⑤ 控制器：手　⑥ 控制器：腦",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "② ③ ⑥",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ④ ⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ③ ⑥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "眼睛負責觀測方向屬於測量器（感測元件，②），視神經傳遞視覺訊號屬於傳送器（④），大腦判斷偏差並下達指令屬於控制器（⑥），手轉動龍頭屬於最終控制元件（執行器）。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-16",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-11",
+      "topicTags": [
+        "chem-prof-1:bc-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-K-d"
+      ],
+      "stemMd": "程序控制中，程序變數的值與設定值若產生穩態誤差 (又稱為偏置值)，透過連續控制模式想要快速修正並消除偏置值，可採用下列何種控制模式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "開關式控制",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "比例控制",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "比例積分微分控制",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "比例微分控制",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "開關式控制非連續控制；比例（P）與比例微分（PD）控制皆會殘留穩態誤差（偏置值，offset）；積分（I）作用能消除偏置值，微分（D）作用能提前反應加速修正，故採用比例積分微分（PID）控制。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-17",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-11",
+      "topicTags": [
+        "chem-prof-1:bc-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-K-d"
+      ],
+      "stemMd": "冷流體在燃燒爐中加熱時，為確保人員及設備安全，需使用氣動式控制閥，則下列使用狀況，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "氣閉式控制閥用於冷流體入口",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氣開式控制閥用於冷流體出口",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "氣開式控制閥用於冷流體入口",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "氣閉式控制閥用於冷流體出口",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "氣動失氣時須確保設備安全：加熱爐冷流體入口應使用氣閉式（Air-to-Close, Fail-Open）控制閥，當儀表空氣中斷時閥門自動全開，確保冷流體持續進入避免爐管過熱燒毀。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-18",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-11",
+      "topicTags": [
+        "chem-prof-1:bc-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-K-a"
+      ],
+      "stemMd": "化工流程圖中，根據美國儀表協會 (ISA) 所提出的儀表字母代碼，則 TIC 代表下列何種儀表？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "傳送電流控制器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "傳送指示控制器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "溫度電流控制器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "溫度指示控制器",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "ISA 代碼首位字母 T 代表溫度（Temperature），後續功能字母 I 代表指示（Indicating）、C 代表控制（Controller），故 TIC 為溫度指示控制器。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-19",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-1",
+      "topicTags": [
+        "chem-prof-1:bc-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-A-b"
+      ],
+      "stemMd": "有一化學反應為 \\(\\text{A} + 2\\text{B} \\rightarrow \\text{C}\\)，進入反應器的反應物含有 \\(1.0\\) 莫耳 A 及 \\(0.2\\) 莫耳 B，所得到的產物含有 \\(0.08\\) 莫耳 C，則產率為多少 \\(\\%\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "80",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "60",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "40",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由計量係數比 \\(\\text{A}:\\text{B} = 1:2\\)，B 為限量試劑（\\(0.2/2 = 0.1 < 1.0/1\\)），理論最大產量 C 為 \\(0.1\\,\\text{mol}\\)。實際產量 \\(0.08\\,\\text{mol}\\)，故產率為 \\(\\frac{0.08}{0.1} \\times 100\\% = 80\\%\\)。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-20",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-2",
+      "topicTags": [
+        "chem-prof-1:bc-2:kp-1",
+        "chem-prof-1:bc-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-B-a",
+        "化工-專-基化-B-c"
+      ],
+      "stemMd": "下列關於氣體性質之敘述，何者正確？\n① 真實氣體狀態方程式，是針對氣體分子本身所佔體積與分子間作用力的影響加以修正\n② 若壓縮因子 (compressibility factor) 小於 1，表示理想氣體較真實氣體容易壓縮\n③ 理想氣體經由降溫加壓下，即可液化成液體\n④ 對於非極性氣體分子而言，分子間作用力越弱，臨界溫度越低",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "① 正確（凡得瓦方程式修正體積 \\(b\\) 與引力 \\(a\\)）；② 錯誤，\\(Z < 1\\) 表示真實氣體較易壓縮；③ 錯誤，理想氣體無分子間引力且體積為零，無法液化；④ 正確，分子間作用力越弱越難液化、臨界溫度越低。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-21",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-2",
+      "topicTags": [
+        "chem-prof-1:bc-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-B-c"
+      ],
+      "stemMd": "下列四種氣體皆遵守真實氣體狀態方程式，則此四種氣體的臨界溫度由低至高排序為何？\n① \\(\\text{CH}_4\\)　② \\(\\text{H}_2\\text{O}\\)　③ \\(\\text{He}\\)　④ \\(\\text{H}_2\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "④ < ③ < ② < ①",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② < ① < ④ < ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ < ④ < ① < ②",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① < ② < ③ < ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "分子間作用力越強、臨界溫度越高：\\(\\text{He}\\)（單原子惰性氣體，\\(T_c \\approx 5.2\\,\\text{K}\\)）< \\(\\text{H}_2\\)（\\(33\\,\\text{K}\\)）< \\(\\text{CH}_4\\)（\\(191\\,\\text{K}\\)）< \\(\\text{H}_2\\text{O}\\)（強氫鍵，\\(647\\,\\text{K}\\)）。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-22",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-1",
+      "topicTags": [
+        "chem-prof-1:bc-1:kp-1",
+        "chem-prof-1:bc-1:kp-2",
+        "chem-prof-1:bc-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-A-a",
+        "化工-專-基化-A-b",
+        "化工-專-基化-F-d"
+      ],
+      "stemMd": "由 A 劑與水之混合物形成兩液層，在 \\(25\\,^\\circ\\text{C}\\) 下，其一相含 \\(75\\%\\) A 劑 (A 劑成分高者稱為 A 相)，另一相含有 \\(25\\%\\) A 劑 (A 劑成分低者稱為水相)。若於 \\(25\\,^\\circ\\text{C}\\) 下，將 \\(60\\) 克的水與 \\(40\\) 克的 A 劑混合，則形成之水相中 A 劑含量為多少克？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "70",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "17.5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "7.5",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "混合總質量 \\(100\\,\\text{g}\\)，總體含 A 分率為 \\(0.40\\)。由槓桿定律，水相質量為 \\(100 \\times \\frac{0.75 - 0.40}{0.75 - 0.25} = 70\\,\\text{g}\\)。水相中含 A 劑 \\(70 \\times 25\\% = 17.5\\,\\text{g}\\)。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-23",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-8",
+      "topicTags": [
+        "chem-prof-1:bc-8:kp-3",
+        "chem-prof-1:bc-8:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-H-c",
+        "化工-專-基化-H-f"
+      ],
+      "stemMd": "1 莫耳單原子理想氣體自初狀態 \\(V_1 = 10\\) 升，\\(T_1 = 127\\,^\\circ\\text{C}\\)，可逆絕熱膨脹至末狀態 \\(V_2 = 20\\) 升，則此過程作功多少卡？(已知 \\((\\frac{1}{2})^{\\frac{5}{3}} = 0.315\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "-3076",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "-1846",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "-882",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "-441",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "單原子理想氣體 \\(C_v = \\frac{3}{2}R\\)、\\(\\gamma = \\frac{5}{3}\\)，\\(T_1 = 400\\,\\text{K}\\)。可逆絕熱過程 \\(T_2 = T_1 (V_1/V_2)^{\\gamma - 1} = 400 \\times (1/2)^{2/3} = 400 \\times [2 \\times (1/2)^{5/3}] = 400 \\times 0.630 = 252\\,\\text{K}\\)。絕熱下 \\(W = \\Delta U = C_v(T_2 - T_1) = 1.5 \\times 1.987 \\times (252 - 400) \\approx -441\\,\\text{cal}\\)。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-24",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-8",
+      "topicTags": [
+        "chem-prof-1:bc-8:kp-2",
+        "chem-prof-1:bc-8:kp-3",
+        "chem-prof-1:bc-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-H-b",
+        "化工-專-基化-H-c",
+        "化工-專-基化-H-d"
+      ],
+      "stemMd": "在 \\(1\\,\\text{atm}\\) 下，某定量單原子理想氣體，從 \\(5\\) 升可逆等壓膨脹至 \\(10\\) 升時，系統的內能變化量為 \\(10.1\\) 卡，則此過程氣體吸收熱量多少卡？(\\(1\\,\\text{atm}\\cdot\\text{L} = 24.22\\) 卡)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "111",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "121",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "131",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "141",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "等壓膨脹系統對外作功 \\(W = -P\\Delta V = -1 \\times (10 - 5) \\times 24.22 = -121.1\\,\\text{cal}\\)。由熱力學第一定律 \\(\\Delta U = Q + W\\)，得 \\(Q = \\Delta U - W = 10.1 - (-121.1) = 131.2\\,\\text{cal} \\approx 131\\,\\text{cal}\\)。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-25",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:bc-9",
+      "topicTags": [
+        "chem-prof-1:bc-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-基化-I-c"
+      ],
+      "stemMd": "某一級反應 \\(\\text{A} \\rightarrow \\text{B}\\)，在 \\(25\\,^\\circ\\text{C}\\) 下，反應物初始濃度為 \\(2\\,\\text{M}\\)，經 \\(12\\) 分鐘反應後變成 \\(0.5\\,\\text{M}\\)，當溫度提高到 \\(45\\,^\\circ\\text{C}\\) 時，此時之反應速率會變為 \\(25\\,^\\circ\\text{C}\\) 下之 \\(6\\) 倍。於 \\(45\\,^\\circ\\text{C}\\) 下，若原反應物初始濃度為 \\(8\\,\\text{M}\\)，經多少分鐘後，反應物之濃度可降至 \\(0.5\\,\\text{M}\\)？(\\(\\ln 2 = 0.693\\)，\\(\\ln 3 = 1.099\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "一級反應半衰期與初濃度無關。在 \\(25\\,^\\circ\\text{C}\\) 下 \\(2\\,\\text{M} \\rightarrow 0.5\\,\\text{M}\\) 經歷 \\(2\\) 個半衰期耗時 \\(12\\,\\text{min}\\)，故 \\(t_{1/2} = 6\\,\\text{min}\\)。在 \\(45\\,^\\circ\\text{C}\\) 下速率為 \\(6\\) 倍，故 \\(t'_{1/2} = 6/6 = 1\\,\\text{min}\\)。\\(8\\,\\text{M} \\rightarrow 0.5\\,\\text{M}\\) 經歷 \\(4\\) 個半衰期，耗時 \\(4 \\times 1 = 4\\,\\text{min}\\)。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-26",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-1",
+      "topicTags": [
+        "chem-prof-1:uo-1:kp-4",
+        "chem-prof-1:uo-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-A-d",
+        "化工-專-裝置-E-c"
+      ],
+      "stemMd": "已知比熱單位為 \\(\\text{cal}/(\\text{g}\\cdot\\,^\\circ\\text{C})\\)，速度單位為 \\(\\text{m/s}\\)，密度單位為 \\(\\text{kg/m}^3\\)，熱對流中的熱傳送係數 (convective heat transfer coefficient) 單位為 \\(\\text{W}/(\\text{m}^2\\cdot\\text{K})\\)，則下列選項中哪兩者括弧中的因次相同？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(熱傳送係數 \\(\\times\\) 比熱)，(速度 \\(\\times\\) 密度)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "(熱傳送係數 \\(\\times\\) 速度)，(比熱 \\(\\times\\) 密度)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "(熱傳送係數 \\(\\times\\) 密度)，(比熱 \\(\\times\\) 速度)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "(熱傳送係數)，(速度 \\(\\times\\) 比熱 \\(\\times\\) 密度)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "能量因次 \\([\\text{E}] = \\text{ML}^2\\text{T}^{-2}\\)。對流熱傳係數 \\(h\\) 因次為 \\([\\text{E}]/(\\text{L}^2\\text{T}\\theta) = \\text{MT}^{-3}\\theta^{-1}\\)。而（速度 \\(\\times\\) 比熱 \\(\\times\\) 密度）為 \\((\\text{LT}^{-1})(\\text{L}^2\\text{T}^{-2}\\theta^{-1})(\\text{ML}^{-3}) = \\text{MT}^{-3}\\theta^{-1}\\)，兩者因次相同。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-27",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-1",
+      "topicTags": [
+        "chem-prof-1:uo-1:kp-4",
+        "chem-prof-1:uo-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-A-d",
+        "化工-專-裝置-B-c"
+      ],
+      "stemMd": "已知一密度與黏度恆定的流體，在穩定狀態下以層流方式於圓管中流動，雷諾數為 \\(1800\\)，後續流入管徑為原來兩倍的圓管中，體積流率保持不變，待穩定後，流體的狀態為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "層流",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "過渡區",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "亂流",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "數據不足無法確定",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "圓管雷諾數 \\(\\text{Re} = \\frac{4\\rho Q}{\\pi \\mu D}\\)，在體積流率 \\(Q\\)、密度 \\(\\rho\\)、黏度 \\(\\mu\\) 固定時與管徑 \\(D\\) 成反比。管徑增為 \\(2\\) 倍，\\(\\text{Re}' = 1800/2 = 900 < 2100\\)，仍為層流。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-28",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-1",
+      "topicTags": [
+        "chem-prof-1:uo-1:kp-4",
+        "chem-prof-1:uo-2:kp-3",
+        "chem-prof-1:uo-2:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-A-d",
+        "化工-專-裝置-B-c",
+        "化工-專-裝置-B-f"
+      ],
+      "stemMd": "在定溫下，流體在一平滑圓管中流動，已知流體的密度為 \\(1\\,\\text{g/cm}^3\\)，黏度為 \\(0.001\\,\\text{kg}/(\\text{m}\\cdot\\text{s})\\)，流量為每分鐘 \\(1800\\) 公升，圓管直徑為 \\(20\\,\\text{cm}\\)，管長為 \\(1\\,\\text{km}\\)，利用圖(一)得到范寧摩擦係數，估算流體的摩擦損失位於下列哪一個範圍內？(單位：\\(\\text{J/kg}\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "45 ~ 55",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "30 ~ 40",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "15 ~ 25",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0 ~ 10",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "體積流率 \\(Q = 1.8/60 = 0.03\\,\\text{m}^3/\\text{s}\\)，管截面積 \\(A = \\pi(0.1)^2 = 0.0314\\,\\text{m}^2\\)，流速 \\(u = Q/A \\approx 0.955\\,\\text{m/s}\\)。\\(\\text{Re} = \\frac{1000 \\times 0.955 \\times 0.2}{0.001} \\approx 1.91 \\times 10^5\\)。由圖(一)平滑管曲線查得范寧摩擦係數 \\(f \\approx 0.0038\\sim 0.004\\)。摩擦損失 \\(h_f = 2f\\frac{L}{D}u^2 \\approx 2 \\times 0.0038 \\times \\frac{1000}{0.2} \\times 0.955^2 \\approx 34.6\\,\\text{J/kg}\\)，落於 \\(30 \\sim 40\\) 範圍。故選 (B)。",
+      "images": [
+        {
+          "id": "chem-prof-1-111-28-fig1",
+          "role": "stem",
+          "path": "assets/images/chem-prof-1/111/chem-prof-1-111-28-fig1.webp",
+          "sha256": "1164bc9a27686a310e2530adff08267465acad6c422bf4c30d394b604835218b",
+          "width": 987,
+          "height": 778,
+          "required": true,
+          "caption": "圖(一) 范寧摩擦係數與雷諾數關係圖"
+        }
+      ],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-29",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-1",
+      "topicTags": [
+        "chem-prof-1:uo-1:kp-4",
+        "chem-prof-1:uo-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-A-d",
+        "化工-專-裝置-B-c"
+      ],
+      "stemMd": "密度為 \\(1.0\\,\\text{g/cm}^3\\)、黏度為 \\(0.02\\,\\text{kg}/(\\text{m}\\cdot\\text{s})\\) 的流體，在穩定狀態下流經一直徑為 \\(2\\,\\text{mm}\\)、長度為 \\(10\\,\\text{cm}\\) 的水平毛細管，當毛細管兩端壓力差為 \\(6.4\\,\\text{kPa}\\)，液體以層流狀態流經毛細管的速度為多少 \\(\\text{m/s}\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0.2",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由哈根-普瓦塞伊方程式 \\(\\Delta P = \\frac{32\\mu L u}{D^2}\\)，得平均流速 \\(u = \\frac{\\Delta P D^2}{32\\mu L} = \\frac{6400 \\times (0.002)^2}{32 \\times 0.02 \\times 0.1} = 0.4\\,\\text{m/s}\\)。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-30",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-3",
+      "topicTags": [
+        "chem-prof-1:uo-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-C-b"
+      ],
+      "stemMd": "選購離心泵時，須留意有關的離心泵特性，下列有關離心泵特性的描述，何者正確？\n① 揚程隨輸送流量增加而遞減\n② 制動功率隨輸送流量增加而遞減\n③ 泵效率隨輸送流量增加而遞減，達到最小值後漸漸往上升\n④ 制動功率與流體功率有關",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "離心泵特性曲線中：① 揚程隨流量增加而遞減（正確）；② 制動功率隨流量增加而遞增（錯誤）；③ 泵效率隨流量先升後降，具最高效率點（錯誤）；④ 制動功率 \\(= \\text{流體功率}/\\text{泵效率}\\)（正確）。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-31",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-2",
+      "topicTags": [
+        "chem-prof-1:uo-2:kp-5",
+        "chem-prof-1:uo-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-B-e",
+        "化工-專-裝置-D-b"
+      ],
+      "stemMd": "利用浮子流量計量測流體的流量，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "體積流率與浮子前後壓力差的平方成正比",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "不同流體密度會改變浮子漂浮位置和讀值",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "浮子漂浮位置與裝置內的浮子重量無關",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "體積流率與裝置內的環狀流體通道截面積無關",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "浮子流量計屬定壓差、變面積式流量計，其流率與浮子前後環狀截面積及浮力有關，因此 (B) 正確，流體密度改變會影響浮力進而改變浮子位置與讀值；(A)(C)(D) 皆錯誤。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-32",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-4",
+      "topicTags": [
+        "chem-prof-1:uo-4:kp-1",
+        "chem-prof-1:uo-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-D-a",
+        "化工-專-裝置-D-b"
+      ],
+      "stemMd": "有關孔口流量計、文氏流量計、皮托管這三種常見的壓差型流量計的敘述，何者正確？\n① 流速的計算皆依據白努力定理推導、衍生而得\n② 流速皆與壓力差的平方根成正比\n③ 皆無法量測層流\n④ 所測得的皆是平均流速",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "三者皆由白努力方程式推導得流速與 \\(\\sqrt{\\Delta P}\\) 成正比（①② 正確）。③ 錯誤，仍可量測層流（流量係數修正）；④ 錯誤，皮托管量測的是管內局部點流速而非平均流速。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-33",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-5",
+      "topicTags": [
+        "chem-prof-1:uo-5:kp-1",
+        "chem-prof-1:uo-5:kp-2",
+        "chem-prof-1:uo-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-E-a",
+        "化工-專-裝置-E-b",
+        "化工-專-裝置-E-c"
+      ],
+      "stemMd": "下列有關絕熱 (隔熱) 材料之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可用於包覆反應器、蒸氣管線等裝置，減少熱損失",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "不僅可以作為保溫，也能另作為保冷功用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "通常是低熱傳導係數材料",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "通常是緻密無孔材料，以避免孔洞中空氣造成熱量快速傳導",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "絕熱材料通常是多孔質材料，利用孔隙中靜止空氣的低熱傳導係數來阻隔熱量傳導，而非緻密無孔材料，故 (D) 錯誤。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-34",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-5",
+      "topicTags": [
+        "chem-prof-1:uo-5:kp-1",
+        "chem-prof-1:uo-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-E-a",
+        "化工-專-裝置-E-c"
+      ],
+      "stemMd": "下列有關熱對流之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "流體的流動狀況不會影響熱傳送係數",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "對流熱流率與溫度差成正比",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "熱傳送係數與密度、熱容量有關，但與黏度無關",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "強制對流是因為溫度差引起密度不同所產生的流動",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依牛頓冷卻定律 \\(q = h A \\Delta T\\)，對流熱流率與溫差成正比，(B) 正確。(A) 流速與層/亂流顯著影響 \\(h\\)；(C) \\(h\\) 與黏度有關；(D) 由密度差引起的流動為自然對流。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-35",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-6",
+      "topicTags": [
+        "chem-prof-1:uo-6:kp-1",
+        "chem-prof-1:uo-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-F-a",
+        "化工-專-裝置-F-b"
+      ],
+      "stemMd": "一比熱為 \\(2.50\\,\\text{kJ}/(\\text{kg}\\cdot\\text{K})\\) 的重油，以 \\(1600\\,\\text{kg/h}\\) 的流率流入逆流式雙套管熱交換器的內管，其溫度從 \\(380\\,\\text{K}\\) 被冷卻到 \\(340\\,\\text{K}\\)，冷卻水則以 \\(280\\,\\text{K}\\) 的溫度流入環部，若水的出口溫度為 \\(330\\,\\text{K}\\) 時，則此熱交換器的對數平均溫差為多少 \\(\\text{K}\\)？\n(\\(\\ln 1.2 = 0.18\\)、\\(\\ln 1.5 = 0.41\\)、\\(\\ln 2 = 0.69\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "62.5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "55.6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "48.8",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "45.5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "逆流式熱交換器兩端溫差：\\(\\Delta T_1 = 380 - 330 = 50\\,\\text{K}\\)，\\(\\Delta T_2 = 340 - 280 = 60\\,\\text{K}\\)。對數平均溫差 \\(\\Delta T_{\\text{LMTD}} = \\frac{60 - 50}{\\ln(60/50)} = \\frac{10}{\\ln 1.2} = \\frac{10}{0.18} \\approx 55.6\\,\\text{K}\\)。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-36",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-6",
+      "topicTags": [
+        "chem-prof-1:uo-6:kp-1",
+        "chem-prof-1:uo-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-F-a",
+        "化工-專-裝置-F-e"
+      ],
+      "stemMd": "下列有關板式熱交換器之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "板式熱交換器以適當板數疊合而成，不會有流體洩漏疑慮，所以板間無需安裝墊圈或密合墊",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "板面透過壓花處理而有凹凸花紋，可增加表面積，亦可促使流體在板面產生亂流 (紊流)，以增加熱傳效率",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "常用於食品工業之高溫瞬間殺菌",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "通常板式熱交換器的體積較殼管式小",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "一般墊片式板式熱交換器的金屬板片間必須安裝墊圈（密合墊）以導引兩種流體並防止洩漏與混流，因此 (A) 錯誤。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-37",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-7",
+      "topicTags": [
+        "chem-prof-1:uo-7:kp-1",
+        "chem-prof-1:uo-7:kp-2",
+        "chem-prof-1:uo-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-G-a",
+        "化工-專-裝置-G-b",
+        "化工-專-裝置-G-c"
+      ],
+      "stemMd": "下列有關多效蒸發裝置之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "多效蒸發裝置由數個蒸發器串聯組成，每一效皆須使用來自鍋爐的外來蒸氣加熱",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "順流時第二效的壓力比第一效的壓力小",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "相較於單效蒸發器，其優點可節省加熱蒸氣所需要的能源，亦能減少冷卻水用水量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "進料方式有順流進料、逆流進料、混流進料、並流進料等",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "多效蒸發器僅第一效使用來自鍋爐的外來新鮮蒸氣，第二效起皆利用前一效蒸發出的二次蒸氣作為加熱源以節省能源，故 (A) 錯誤。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-38",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-8",
+      "topicTags": [
+        "chem-prof-1:uo-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-H-a"
+      ],
+      "stemMd": "下列有關結晶之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "依據赫夷定律，在無外在因素干擾的情況下，同一溶質結晶時析出晶體的幾何形狀相似",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "晶核析出發生在溶液濃度處於不穩定區",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "利用溶液濃度與溫度關係可繪出溶解度曲線與過飽和曲線，中間區域為晶體成長區",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "對於同一晶系的晶體，結晶環境與條件不會影響所產生的晶體形狀",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "結晶環境（如溫度、過飽和度、雜質、攪拌速率與溶劑）會顯著影響晶體的成長速率與結晶習性（外觀形狀），故 (D) 錯誤。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-39",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-9",
+      "topicTags": [
+        "chem-prof-1:uo-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-I-a"
+      ],
+      "stemMd": "A-B 混合溶液為理想溶液，A 的沸點較 B 的沸點低，氣液平衡遵守拉午耳定律和道耳吞定律，在溫度為 \\(T\\) 時，A 在液相和氣相的莫耳分率分別為 \\(x_1\\) 和 \\(y_1\\)，若在溫度保持不變，但總壓變大的條件下，氣液平衡時，A 在液相和氣相的莫耳分率分別為 \\(x_2\\) 和 \\(y_2\\)，則下列關係，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x_1 > x_2\\)，\\(y_1 > y_2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x_1 < x_2\\)，\\(y_1 < y_2\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x_1 > x_2\\)，\\(y_1 < y_2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x_1 < x_2\\)，\\(y_1 > y_2\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "A 為低沸點（高揮發性）成分，在定溫下壓力增大時，必須提高易揮發成分 A 的比例才能維持沸騰平衡，因此液相與氣相中 A 的莫耳分率均增加，即 \\(x_1 < x_2\\) 且 \\(y_1 < y_2\\)。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-40",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-9",
+      "topicTags": [
+        "chem-prof-1:uo-9:kp-3",
+        "chem-prof-1:uo-9:kp-5",
+        "chem-prof-1:uo-9:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-I-c",
+        "化工-專-裝置-I-e",
+        "化工-專-裝置-I-f"
+      ],
+      "stemMd": "下列有關蒸餾程序之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "回流比提高會增加冷凝水的用量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "相較於泡罩板，篩板構造簡單、造價便宜",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "蒸氣蒸餾適合用來純化沸點高且難溶於水之物質",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "正偏差非理想溶液有最高沸點共沸混合物",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "對拉午耳定律呈正偏差的非理想溶液，蒸氣壓高於理想值，形成的是最低沸點共沸混合物；負偏差溶液才形成最高沸點共沸混合物，故 (D) 錯誤。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-41",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-9",
+      "topicTags": [
+        "chem-prof-1:uo-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-I-a"
+      ],
+      "stemMd": "在總壓 \\(101.3\\,\\text{kPa}\\) 下，苯-甲苯溶液之溫度-莫耳分率組成圖如圖(二)所示。有一苯-甲苯混合氣體 (苯的莫耳分率為 \\(0.9\\)，甲苯的莫耳分率為 \\(0.1\\)) 自 \\(100\\,^\\circ\\text{C}\\) 開始被冷卻，假設總壓不變下，開始出現冷凝液時，冷凝液中含有苯的莫耳分率為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.26",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.46",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.78",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0.90",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "在 \\(y = 0.9\\) 處垂直往下交露點線於約 \\(85\\,^\\circ\\text{C}\\)（開始冷凝），由此溫度水平向左交泡點線可得平衡冷凝液組成，苯的莫耳分率約為 \\(0.78\\)。故選 (C)。",
+      "images": [
+        {
+          "id": "chem-prof-1-111-41-fig1",
+          "role": "stem",
+          "path": "assets/images/chem-prof-1/111/chem-prof-1-111-41-fig1.webp",
+          "sha256": "1cdc4ebda33f9f723ec01ee51b4fad8143b6a4a2a99163b6dd9e71850a9feb36",
+          "width": 1062,
+          "height": 804,
+          "required": true,
+          "caption": "圖(二) 苯-甲苯溶液溫度-莫耳分率組成圖"
+        }
+      ],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-42",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-9",
+      "topicTags": [
+        "chem-prof-1:uo-9:kp-3",
+        "chem-prof-1:uo-10:kp-1",
+        "chem-prof-1:uo-11:kp-4",
+        "chem-prof-1:uo-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-I-c",
+        "化工-專-裝置-J-a",
+        "化工-專-裝置-K-d",
+        "化工-專-裝置-L-b"
+      ],
+      "stemMd": "近年來，大量溫室氣體排放至大氣中，造成全球暖化和極端氣候，對人類生活環境影響甚鉅，如何將空氣中的二氧化碳捕捉和封存是當前相當重要的環境議題。某公司欲使用氫氧化鈣水溶液，藉由 \\(\\text{Ca(OH)}_{2\\text{(aq)}} + \\text{CO}_{2\\text{(g)}} \\rightarrow \\text{CaCO}_{3\\text{(s)}} + \\text{H}_2\\text{O}_{\\text{(l)}}\\) 以捕捉乾燥氣體中的二氧化碳，假設溫度變化可以忽略，則下列敘述何者正確？\n① 二氧化碳捕捉為一吸收程序\n② 排出氣體濕度增加\n③ 填充塔適合使用於此程序，以利碳酸鈣固體回收利用\n④ 碳酸鈣和水適合以精餾方式來分離\n⑤ 操作溫度提高時，會降低二氧化碳在水中的溶解度",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ ⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ② ⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ③ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "① 正確（氣體溶入液體並伴隨化學反應屬吸收）；② 正確（乾燥氣體接觸水溶液後會挾帶水氣）；③ 錯誤（生成不溶性 \\(\\text{CaCO}_3\\) 沉澱會堵塞填充塔）；④ 錯誤（固液分離宜用過濾或沉降，非精餾）；⑤ 正確（氣體溶解度隨升溫下降）。故選 (B)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-43",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-9",
+      "topicTags": [
+        "chem-prof-1:uo-9:kp-5",
+        "chem-prof-1:uo-10:kp-2",
+        "chem-prof-1:uo-11:kp-5",
+        "chem-prof-1:uo-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-I-e",
+        "化工-專-裝置-J-b",
+        "化工-專-裝置-K-e",
+        "化工-專-裝置-L-b"
+      ],
+      "stemMd": "填料 (填充塔) 通常不使用於下列何種操作程序？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "液體蒸餾",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氣體吸收",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "固體乾燥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "液體冷卻",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "填充塔廣泛應用於蒸餾、氣體吸收、萃取與冷卻塔（液體冷卻）等氣液接觸操作，不適用於固體乾燥。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-44",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-11",
+      "topicTags": [
+        "chem-prof-1:uo-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-K-a"
+      ],
+      "stemMd": "有一 \\(87\\,\\text{mL}\\) 水溶液含有 \\(0.2\\,\\text{g}\\) 的碘，若以 \\(9\\,\\text{mL}\\) 的四氯化碳萃取後，再以 \\(1\\,\\text{mL}\\) 的四氯化碳萃取，碘對於四氯化碳和水的分配係數為 \\(87\\)，假設溶液體積變化可忽略，則萃取後水溶液中含有碘多少 \\(\\text{g}\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.0017",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.0056",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.010",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0.018",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "每次萃取水相殘留比例為 \\(\\frac{V_w}{V_w + K_D V_o}\\)。第一次後殘留 \\(0.2 \\times \\frac{87}{87 + 87 \\times 9} = 0.2 \\times \\frac{1}{10} = 0.02\\,\\text{g}\\)；第二次後殘留 \\(0.02 \\times \\frac{87}{87 + 87 \\times 1} = 0.02 \\times \\frac{1}{2} = 0.010\\,\\text{g}\\)。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-45",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-12",
+      "topicTags": [
+        "chem-prof-1:uo-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-L-b"
+      ],
+      "stemMd": "在濕度圖上，從氣體的絕對濕度座標繪製水平線與 \\(100\\%\\) 的百分濕度線相交，所對應到橫座標的溫度為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "露點",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乾球溫度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "濕球溫度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "泡點",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "未飽和濕空氣在定濕度（等絕對濕度水平線）下冷卻至飽和（百分濕度 \\(100\\%\\) 線）時開始凝結露水，所對應的橫座標溫度稱為露點溫度。故選 (A)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-46",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-13",
+      "topicTags": [
+        "chem-prof-1:uo-13:kp-1",
+        "chem-prof-1:uo-13:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-M-a",
+        "化工-專-裝置-M-b"
+      ],
+      "stemMd": "下列乾燥裝置的敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "隧道乾燥器和流體化床乾燥器屬於直接乾燥器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "微波乾燥器可從物料內部加熱，適用於厚度大、傳熱差的物料",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "奶粉適合用噴霧乾燥器製作",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "冷凍乾燥器透過增壓使得冰昇華成水蒸氣而移除",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "冷凍乾燥是在極低溫與低壓（低於水的三相點壓力）下進行操作，使固態冰直接昇華為水蒸氣，而非增壓，故 (D) 錯誤。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-47",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-14",
+      "topicTags": [
+        "chem-prof-1:uo-14:kp-1",
+        "chem-prof-1:uo-15:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-N-a",
+        "化工-專-裝置-O-b"
+      ],
+      "stemMd": "有人常常用牙齒咬物體來測試硬度，事實上硬度可以用莫氏硬標來表示，下列有關硬度之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "物體的莫氏硬標越小，越難進行物理性減積",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "莫氏硬標將硬度分為 8 級",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "對於一未知固體硬度的測定，可將未知固體與標準礦石互刮，觀察是否造成刮痕來判定",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "礦石中金剛石最硬，訂定為 1 級",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "莫氏硬度分 \\(10\\) 級（滑石為 \\(1\\) 最軟、金剛石為 \\(10\\) 最硬），級數越小越軟、越容易減積；測定方式是將未知固體與標準礦物互刮比較是否留有刮痕。故選 (C)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-48",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-3",
+      "topicTags": [
+        "chem-prof-1:uo-3:kp-4",
+        "chem-prof-1:uo-16:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-C-d",
+        "化工-專-裝置-P-d"
+      ],
+      "stemMd": "工業上旋風分離器常用於氣體與固體的分離，市面上有出售典型的旋風分離器如圖(三)所示，可以加裝於需要集塵袋的一般家用吸塵器吸入口前，以增加除塵效果，有關此裝置上所對應的接口，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① 固體出口、② 含塵氣體、③ 接至吸塵器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① 固體出口、② 接至吸塵器、③ 含塵氣體",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① 接至吸塵器、② 含塵氣體、③ 固體出口",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① 含塵氣體、② 接至吸塵器、③ 固體出口",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "含塵氣體由上方切線方向入口（②）進入產生旋渦，粉塵因離心力甩向壁面並沿錐體滑落至底部固體出口（③），淨化後的氣體由頂部中心管（①）接至吸塵器排出。故選 (C)。",
+      "images": [
+        {
+          "id": "chem-prof-1-111-48-fig1",
+          "role": "stem",
+          "path": "assets/images/chem-prof-1/111/chem-prof-1-111-48-fig1.webp",
+          "sha256": "c3da2dde9cce5ed662f2ff30b9018ff228c87cefc3562c9edc6784912b74261f",
+          "width": 424,
+          "height": 754,
+          "required": true,
+          "caption": "圖(三) 旋風分離器"
+        }
+      ],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-49",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-17",
+      "topicTags": [
+        "chem-prof-1:uo-17:kp-1",
+        "chem-prof-1:uo-17:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-Q-a",
+        "化工-專-裝置-Q-b"
+      ],
+      "stemMd": "下列有關混合之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "攪拌混合時，若產生規則性圓周運動之渦漩現象，其效果最佳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "混合物質間的比重差異越小，所需要的動能越大",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "混合順序不會影響混合操作效率",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "固體與液體間的潤濕性大則混合較容易",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "(A) 錯誤，渦漩現象會降低混合效率；(B) 錯誤，比重差異越小越易混合、所需動能越小；(C) 錯誤，混合順序會影響效率；(D) 正確，固液潤濕性佳時液體容易浸潤分散固體顆粒。故選 (D)。",
+      "images": [],
+      "revision": 1
+    },
+    {
+      "id": "chem-prof-1-111-50",
+      "subject": "chem-prof-1",
+      "year": 111,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-1:uo-18",
+      "topicTags": [
+        "chem-prof-1:uo-18:kp-1",
+        "chem-prof-1:uo-18:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-裝置-R-a",
+        "化工-專-裝置-R-c"
+      ],
+      "stemMd": "下列有關化學反應和反應裝置之敘述，何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "天然氣燃燒因具有不同種類的氣體組成，因此可稱為非均相反應",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氨的合成涉及氣體與固體觸媒的反應，屬於非均相反應",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "薄層觸媒式反應器，適用於反應迅速的化學反應",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "生物反應器可在常溫常壓下進行操作，可免除高溫高壓設備",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "均相與非均相反應係依「相數」區分而非物質種類；天然氣與空氣皆為氣相，其燃燒反應僅具單一氣相，屬於均相反應，故 (A) 錯誤。故選 (A)。",
+      "images": [],
+      "revision": 1
+    }
+  ]
+}

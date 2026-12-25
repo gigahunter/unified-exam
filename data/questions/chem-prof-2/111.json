@@ -1,0 +1,2292 @@
+{
+  "schemaVersion": 1,
+  "subject": "chem-prof-2",
+  "year": 111,
+  "tctePaperCode": "111-4y-05-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "chem-prof-2-111-1",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-8",
+      "topicTags": [
+        "chem-prof-2:gc-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-H-c"
+      ],
+      "stemMd": "關於原子軌域，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "軌域越靠近原子核其能量越高",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電子由基態軌域 \\(n = 1\\) 轉移至激發態軌域 \\(n = 4\\)，會釋出能量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電子若由基態激發至較高能階，即處於不穩定狀態，當其返回基態時，會將多餘的能量釋出，以達到穩定狀態",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電子由 \\(n = 1\\) 激發至 \\(n = 4\\) 所需之能量，是 \\(n = 1\\) 激發至 \\(n = 2\\) 的 4 倍",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 軌域越靠近原子核能量越低；電子由低能階躍遷至高能階需吸收能量，返回基態時才釋出能量，故 (C) 正確。氫原子能階差 \\(\\Delta E \\propto \\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)\\)，由 \\(n=1\\to 4\\) 為 \\(\\frac{15}{16}\\)，\\(n=1\\to 2\\) 為 \\(\\frac{3}{4}=\\frac{12}{16}\\)，比值為 \\(\\frac{5}{4}\\) 倍而非 4 倍。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-2",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-13",
+      "topicTags": [
+        "chem-prof-2:gc-13:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-M-a"
+      ],
+      "stemMd": "酸溶於水中之酸性強弱依序為：\\(\\mathrm{HI > HNO_2 > CH_3COOH > HClO > HCN}\\)。由布忍斯特－洛瑞（Brønsted–Lowry）定義，下列何者鹼性最弱？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\mathrm{I^-}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\mathrm{NO_2^-}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mathrm{CH_3COO^-}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\mathrm{CN^-}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 依布忍斯特－洛瑞酸鹼學說，酸越強其共軛鹼越弱。題列五酸中以 \\(\\mathrm{HI}\\) 酸性最強，故其共軛鹼 \\(\\mathrm{I^-}\\) 鹼性最弱。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-3",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-3",
+      "topicTags": [
+        "chem-prof-2:gc-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-C-f"
+      ],
+      "stemMd": "現代使用汽油的汽、機車須要裝觸媒轉化器，其目的是：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "減少 \\(\\mathrm{CO_2}\\) 的汙染排放",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "增加引擎馬力",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "增進汽缸中汽油的燃燒效率",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "減少碳氫化合物、一氧化碳及氮氧化物的排放汙染",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 觸媒轉化器（含 Pt、Pd、Rh 等觸媒）可將廢氣中的未燃碳氫化合物（HC）、\\(\\mathrm{CO}\\) 及 \\(\\mathrm{NO}_x\\) 轉化為較無害的 \\(\\mathrm{CO_2}\\)、\\(\\mathrm{H_2O}\\) 與 \\(\\mathrm{N_2}\\)，故 (D) 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-4",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-4",
+      "topicTags": [
+        "chem-prof-2:gc-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-D-c"
+      ],
+      "stemMd": "下列有關水性質的敘述，何者正確？\n① 暫時硬水含鈣、鎂硫酸鹽，可用煮沸加以軟化\n② 暫時硬水含鈣、鎂碳酸氫鹽，可用煮沸加以軟化\n③ 永久硬水含鈣、鎂碳酸氫鹽，無法用煮沸加以軟化\n④ 永久硬水含鈣、鎂硫酸鹽，可用離子交換法加以軟化",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 暫時硬水含 \\(\\mathrm{Ca(HCO_3)_2}\\)、\\(\\mathrm{Mg(HCO_3)_2}\\)，可煮沸生成碳酸鹽沉澱而軟化（② 正確、① 錯誤）；永久硬水含鈣、鎂硫酸鹽或氯化物，無法煮沸軟化，可用離子交換法或加碳酸鈉法軟化（④ 正確、③ 錯誤）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-5",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-6",
+      "topicTags": [
+        "chem-prof-2:gc-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-F-e"
+      ],
+      "stemMd": "有關物質凝相性質的敘述，下列何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "共價網狀晶體具有極高的熔點及沸點，且都不導電",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "離子晶體不導電，但液化時可導電",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "晶體在熔融過程中溫度不上升",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "溫度越高，液體的表面張力愈小",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 石墨屬於共價網狀晶體，但因層狀結構中具有可自由移動的 \\(\\pi\\) 電子而可導電，故 (A)「都不導電」錯誤。(B)、(C)、(D) 均正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-6",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-3",
+      "topicTags": [
+        "chem-prof-2:gc-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-C-c"
+      ],
+      "stemMd": "下列有關氣體的性質與製備實驗之敘述，何者正確？\n① 氧氣有助燃性質，可用排水集氣法收集\n② 氧氣能氧化金屬形成金屬氧化物，金屬氧化物若能溶於水，能使石蕊試紙變藍色\n③ 二氧化碳氣體，可用向下集氣法收集\n④ 二氧化碳氣體，遇澄清石灰水反應產生白色混濁",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ③ ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① ② ③",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 氧氣微溶於水且具助燃性，可用排水集氣法收集（① 正確）；金屬氧化物溶於水呈鹼性，使石蕊試紙變藍（② 正確）；\\(\\mathrm{CO_2}\\) 比空氣重，應採向上排空氣法收集而非向下排空氣法（③ 錯誤）；\\(\\mathrm{CO_2}\\) 通入 \\(\\mathrm{Ca(OH)_2}\\) 溶液產生 \\(\\mathrm{CaCO_3}\\) 白色沉澱（④ 正確）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-7",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-14",
+      "topicTags": [
+        "chem-prof-2:gc-14:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-N-c"
+      ],
+      "stemMd": "化學反應式：\\(a\\,\\mathrm{Cu_{(s)}} + b\\,\\mathrm{HNO_{3(aq)}} \\rightarrow c\\,\\mathrm{Cu(NO_3)_{2(aq)}} + d\\,\\mathrm{H_2O_{(l)}} + e\\,\\mathrm{NO_{2(g)}}\\)，式中 \\(a、b、c、d\\) 及 \\(e\\) 為平衡方程式的係數且為最小整數比，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a + b = 5\\)，\\(\\mathrm{Cu}\\) 為氧化劑",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(b + c = 6\\)，\\(\\mathrm{Cu}\\) 為還原劑",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(c + d = 3\\)，\\(\\mathrm{HNO_3}\\) 被氧化成 \\(\\mathrm{Cu(NO_3)_2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(d + e = 4\\)，\\(\\mathrm{HNO_3}\\) 被還原成 \\(\\mathrm{NO_2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 平衡後為 \\(\\mathrm{Cu + 4HNO_3 \\rightarrow Cu(NO_3)_2 + 2H_2O + 2NO_2}\\)，故 \\(a=1, b=4, c=1, d=2, e=2\\)。\\(\\mathrm{Cu}\\) 氧化數由 \\(0\\to +2\\) 為還原劑，\\(\\mathrm{HNO_3}\\) 中 \\(\\mathrm{N}\\) 由 \\(+5\\to +4\\) 被還原成 \\(\\mathrm{NO_2}\\)，且 \\(d+e=2+2=4\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-8",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-19",
+      "topicTags": [
+        "chem-prof-2:gc-19:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-S-b"
+      ],
+      "stemMd": "有關醣類的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "雙醣分子量為單醣分子量的兩倍",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "肝醣為多醣類，由多個葡萄糖脫水形成",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "兩個葡萄糖結合脫水形成蔗糖",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在常見的單醣與雙醣中，最甜的是蔗糖",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 雙醣由兩分子單醣脫去一分子水形成，故分子量小於單醣的兩倍（(A) 錯）；蔗糖由葡萄糖與果糖脫水形成（(C) 錯）；常見糖類中最甜的是果糖而非蔗糖（(D) 錯）；肝醣為由多個葡萄糖脫水聚合而成的動物性多醣（(B) 正確）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-9",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-8",
+      "topicTags": [
+        "chem-prof-2:gc-8:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-H-g"
+      ],
+      "stemMd": "關於碳的同位素，下列何者正確？\n① 碳－12 和碳－13 有相同的質量數\n② 碳－14 因具有放射性，可用來對含有機物質的物品進行年代分析\n③ 碳－12 和碳－14 具有相同的電子組態\n④ 碳－13 和碳－14 具有相同的化學與物理性質",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③ ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ③",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 碳－12 與碳－13 質量數不同（① 錯）；碳－14 具放射性，可用於碳十四定年法（② 正確）；同位素質子數與電子數相同，電子組態與化學性質相同，但物理性質（如質量、密度）不同（③ 正確、④ 錯）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-10",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-9",
+      "topicTags": [
+        "chem-prof-2:gc-9:kp-5",
+        "chem-prof-2:gc-9:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-I-e",
+        "化工-專-普化-I-g"
+      ],
+      "stemMd": "關於分子特性之敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\mathrm{HF}\\) 較 \\(\\mathrm{HCl}\\) 的沸點低是因為分子間具不同的凡得瓦力影響",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙二醇較乙醇黏滯性高，是因為乙二醇分子較大，具較少的氫鍵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mathrm{CF_4}\\) 分子的接觸表面積較 \\(\\mathrm{CCl_4}\\) 大，使分子間分散力較大而有較高的沸點",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "核酸形成雙螺旋結構是因分子內產生氫鍵",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** \\(\\mathrm{HF}\\) 分子間具氫鍵，沸點高於 \\(\\mathrm{HCl}\\)（(A) 錯）；乙二醇具兩個 \\(\\mathrm{-OH}\\)，氫鍵較乙醇多，黏滯性較高（(B) 錯）；\\(\\mathrm{CCl_4}\\) 電子數與表面積較 \\(\\mathrm{CF_4}\\) 大，分散力較強、沸點較高（(C) 錯）；核酸（DNA）雙螺旋結構係由鹼基對間形成氫鍵所穩定（(D) 正確）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-11",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-12",
+      "topicTags": [
+        "chem-prof-2:gc-12:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-L-d"
+      ],
+      "stemMd": "定溫下有一平衡溶液之化學反應式為 \\(\\mathrm{Co(H_2O)_6^{2+}_{(aq)} + 4Cl^-_{(aq)} \\rightleftharpoons CoCl_4^{2-}_{(aq)} + 6H_2O_{(l)}}\\)，其中 \\(\\mathrm{Co(H_2O)_6^{2+}}\\) 水溶液為粉紅色，而 \\(\\mathrm{CoCl_4^{2-}}\\) 水溶液為藍色，若加入硝酸銀溶液於此反應中，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "溶液顏色變得更藍",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "溶液顏色變得更粉紅",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "溶液各離子濃度下降",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "銀離子將與 \\(\\mathrm{CoCl_4^{2-}}\\) 產生白色沉澱物",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 加入 \\(\\mathrm{AgNO_3}\\) 後，\\(\\mathrm{Ag^+}\\) 與 \\(\\mathrm{Cl^-}\\) 形成白色 \\(\\mathrm{AgCl}\\) 沉澱，使 \\([\\mathrm{Cl^-}]\\) 降低；依勒沙特列原理，平衡向左移動，粉紅色的 \\(\\mathrm{Co(H_2O)_6^{2+}}\\) 濃度增加，溶液變得更粉紅。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-12",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-1",
+      "topicTags": [
+        "chem-prof-2:gc-1:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-A-g"
+      ],
+      "stemMd": "將下列運算結果，以適當的有效數字表示，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.2 \\times 4.55 - 3.45 = 2.01\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4.50 \\div 1.50 + 3.40 = 6.40\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3.4 \\times 1.20 - 1.20 \\times 2.50 = 1.08\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3.4 \\div 1.70 + 1.2 \\times 4.50 = 7.40\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 乘除看最少有效位數，加減看最少小數位數。(A) \\(1.2\\times 4.55 = 5.46\\)（取 2 位為 \\(5.5\\)），\\(5.5 - 3.45 = 2.05 \\to 2.0\\)（取小數 1 位）；(B) \\(4.50\\div 1.50 = 3.00\\)（3 位），\\(3.00 + 3.40 = 6.40\\)（小數 2 位），正確；(C) \\(4.08\\to 4.1\\) 減 \\(3.00\\) 應取小數 1 位為 \\(1.1\\)；(D) \\(2.0 + 5.4 = 7.4\\)（小數 1 位）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-13",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-2",
+      "topicTags": [
+        "chem-prof-2:gc-2:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-B-f"
+      ],
+      "stemMd": "平衡下列化學方程式：\\(a\\,\\mathrm{Na_2O_{2(s)}} + b\\,\\mathrm{H_2O_{(l)}} \\rightarrow c\\,\\mathrm{NaOH_{(aq)}} + d\\,\\mathrm{O_{2(g)}}\\)。上述反應式中，\\(a、b、c\\) 及 \\(d\\) 為平衡方程式的係數且為最小整數比，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a + b + c = 9\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a + b + d = 8\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(a + c + d = 7\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(b + c + d = 6\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 平衡式為 \\(\\mathrm{2Na_2O_2 + 2H_2O \\rightarrow 4NaOH + O_2}\\)，故 \\(a=2, b=2, c=4, d=1\\)。計算得 \\(a+b+c=8\\)、\\(a+b+d=5\\)、\\(a+c+d=7\\)、\\(b+c+d=7\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-14",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-7",
+      "topicTags": [
+        "chem-prof-2:gc-7:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-G-f"
+      ],
+      "stemMd": "將相同重量莫耳濃度的硝酸鈉（\\(\\mathrm{NaNO_3}\\)）、硝酸鎂（\\(\\mathrm{Mg(NO_3)_2}\\)）、硝酸鋁（\\(\\mathrm{Al(NO_3)_3}\\)）三種稀薄水溶液，在相同條件下，測其凝固點下降的溫度（\\(\\Delta T\\)）分別為 \\(x、y、z\\)，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x = y = z\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x = 2y\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x = 3y\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2x = z\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 凝固點下降 \\(\\Delta T_f = i K_f m\\)。三者凡特荷夫因子 \\(i\\) 分別為 \\(\\mathrm{NaNO_3}: 2\\)、\\(\\mathrm{Mg(NO_3)_2}: 3\\)、\\(\\mathrm{Al(NO_3)_3}: 4\\)，故 \\(x:y:z = 2:3:4\\)，因此 \\(z = 2x\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-15",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-15",
+      "topicTags": [
+        "chem-prof-2:gc-15:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-O-f"
+      ],
+      "stemMd": "有關第 15 族元素（氮族），下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "磷的同素異形體常見的有白磷和紅磷，白磷在隔絕空氣下加熱至 \\(250\\,^\\circ\\mathrm{C}\\) 會變成紅磷",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "加熱亞硝酸銨（\\(\\mathrm{NH_4NO_2}\\)）分解，可產生氨氣（\\(\\mathrm{NH_3}\\)）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "硝酸（\\(\\mathrm{HNO_3}\\)）容易被氧化，實驗室常用濃硝酸的濃度約為 \\(16\\,\\mathrm{M}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "加熱熟石灰（\\(\\mathrm{Ca(OH)_2}\\)）與氯化銨（\\(\\mathrm{NH_4Cl}\\)）的混合物，可製備氮氣（\\(\\mathrm{N_2}\\)）",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 白磷在隔絕空氣下加熱至約 \\(250\\,^\\circ\\mathrm{C}\\) 可轉變為較穩定的紅磷，(A) 正確。加熱 \\(\\mathrm{NH_4NO_2}\\) 產生 \\(\\mathrm{N_2}\\)；\\(\\mathrm{HNO_3}\\) 為強氧化劑而非易被氧化；加熱 \\(\\mathrm{Ca(OH)_2}\\) 與 \\(\\mathrm{NH_4Cl}\\) 產生 \\(\\mathrm{NH_3}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-16",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-16",
+      "topicTags": [
+        "chem-prof-2:gc-16:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-P-c"
+      ],
+      "stemMd": "有關 \\(0.5\\) 莫耳錯合物 \\([\\mathrm{Cr(NH_3)_4Cl_2}]\\mathrm{Cl}\\) 溶於水中，形成水溶液，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鉻（\\(\\mathrm{Cr}\\)）的氧化數為 \\(+2\\) 價",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "加入足量 \\(\\mathrm{AgNO_{3(aq)}}\\) 可生成 \\(1.5\\) 莫耳 \\(\\mathrm{AgCl_{(s)}}\\) 沉澱",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鉻（\\(\\mathrm{Cr}\\)）離子的配位數為 \\(6\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "主要解離產生 \\(0.5\\) 莫耳 \\(\\mathrm{Cr(NH_3)_4^{3+}}\\) 錯離子",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 該錯合物解離為 \\([\\mathrm{Cr(NH_3)_4Cl_2}]^+\\) 與 \\(\\mathrm{Cl^-}\\)。\\(\\mathrm{Cr}\\) 氧化數為 \\(+3\\)；內界含 4 個 \\(\\mathrm{NH_3}\\) 與 2 個 \\(\\mathrm{Cl^-}\\)，配位數為 \\(6\\)（(C) 正確）；外界僅有 0.5 mol 游離 \\(\\mathrm{Cl^-}\\)，加足量 \\(\\mathrm{AgNO_3}\\) 僅生成 0.5 mol \\(\\mathrm{AgCl}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-17",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-17",
+      "topicTags": [
+        "chem-prof-2:gc-17:kp-2",
+        "chem-prof-2:gc-17:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-Q-b",
+        "化工-專-普化-Q-c"
+      ],
+      "stemMd": "台灣南部海岸沙灘中的獨居石，北投溫泉所產出的北投石，皆含有放射性元素 \\({}^{232}_{90}\\mathrm{Th}\\)，經過多次的 \\(\\alpha\\) 衰變和 \\(\\beta\\) 衰變，最後變成穩定核種 \\({}^{208}_{82}\\mathrm{Pb}\\)，這過程共經歷幾次的 \\(\\alpha\\) 衰變和幾次的 \\(\\beta\\) 衰變？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\,\\alpha，4\\,\\beta\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\,\\alpha，6\\,\\beta\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\,\\alpha，6\\,\\beta\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6\\,\\alpha，2\\,\\beta\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 質量數減少 \\(232 - 208 = 24\\)，每次 \\(\\alpha\\) 衰變減少 4，故 \\(\\alpha\\) 次數為 \\(24/4 = 6\\) 次。\\(6\\) 次 \\(\\alpha\\) 使原子序減少 12（\\(90 - 12 = 78\\)），最後為 82，故需經歷 \\(82 - 78 = 4\\) 次 \\(\\beta\\) 衰變。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-18",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-18",
+      "topicTags": [
+        "chem-prof-2:gc-18:kp-2",
+        "chem-prof-2:gc-18:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-R-b",
+        "化工-專-普化-R-d"
+      ],
+      "stemMd": "許多有機化合物常含有相同的組成元素，卻構成不同的官能基，而形成不同類別的有機化合物，\\(\\mathrm{C_4H_8O}\\) 可能是下列何種有機化合物？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "丁酮",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "正丁醇",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丁烯",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "丁酸",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** \\(\\mathrm{C_4H_8O}\\) 符合醛或酮之通式 \\(\\mathrm{C_nH_{2n}O}\\)，故可能為丁酮（或丁醛）。正丁醇為 \\(\\mathrm{C_4H_{10}O}\\)、丁烯為 \\(\\mathrm{C_4H_8}\\)、丁酸為 \\(\\mathrm{C_4H_8O_2}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-19",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-10",
+      "topicTags": [
+        "chem-prof-2:gc-10:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-J-c"
+      ],
+      "stemMd": "假設輻射、空氣對流、卡計、溫度計與攪拌棒等造成之熱量偏差皆甚微而可忽略不計，且水與水溶液之比重皆視為 1，比熱為 \\(1\\,\\mathrm{cal/g\\cdot^\\circ C}\\)。在 \\(25.00\\,^\\circ\\mathrm{C}\\) 和 \\(1.00\\) 大氣壓實驗室環境下，使用卡計進行兩個熱化學反應實驗，將 \\(1.00\\,\\mathrm{M}\\) \\(50.0\\) 毫升氨水置入洗淨拭乾的卡計，待溫度穩定至室溫後，將同為穩定在室溫的 \\(1.00\\,\\mathrm{M}\\) \\(50.0\\) 毫升鹽酸倒入卡計並迅速蓋好杯蓋插上溫度計與攪拌棒，持續攪拌至溫度不再上升，記錄最後溫度為 \\(31.00\\,^\\circ\\mathrm{C}\\)。由實驗推算氨水加鹽酸的莫耳中和反應熱（\\(\\Delta H_{\\text{中和}}\\)，\\(\\mathrm{Kcal/mol}\\)）為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(12.0\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-12.0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(24.00\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-24.00\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 溶液總質量 \\(m = 50.0 + 50.0 = 100.0\\,\\mathrm{g}\\)，溫升 \\(\\Delta T = 31.00 - 25.00 = 6.00\\,^\\circ\\mathrm{C}\\)，吸收熱量 \\(q = 100.0 \\times 1 \\times 6.00 = 600\\,\\mathrm{cal} = 0.600\\,\\mathrm{kcal}\\)。中和莫耳數 \\(n = 1.00 \\times 0.0500 = 0.0500\\,\\mathrm{mol}\\)，因屬放熱反應，\\(\\Delta H_{\\text{中和}} = -\\frac{0.600}{0.0500} = -12.0\\,\\mathrm{kcal/mol}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-20",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-11",
+      "topicTags": [
+        "chem-prof-2:gc-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-K-a"
+      ],
+      "stemMd": "有一反應經過下列 4 次實驗，其起始反應物之濃度與實驗測得之初始反應速率整理如表(一)，下列反應速率定律式何者正確？（\\(k\\) 為速率常數）\n\n表(一)\n\n| 實驗次 | \\([\\mathrm{MnO_4^-}]_0\\) (M) | \\([\\mathrm{H_2C_2O_4}]_0\\) (M) | \\([\\mathrm{H^+}]_0\\) (M) | 初始生成速率 (M/s) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | \\(1\\times 10^{-3}\\) | \\(1\\times 10^{-3}\\) | 1.0 | \\(2\\times 10^{-4}\\) |\n| 2 | \\(2\\times 10^{-3}\\) | \\(1\\times 10^{-3}\\) | 1.0 | \\(8\\times 10^{-4}\\) |\n| 3 | \\(2\\times 10^{-3}\\) | \\(2\\times 10^{-3}\\) | 1.0 | \\(1.6\\times 10^{-3}\\) |\n| 4 | \\(2\\times 10^{-3}\\) | \\(2\\times 10^{-3}\\) | 2.0 | \\(1.6\\times 10^{-3}\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(k[\\mathrm{MnO_4^-}]^2[\\mathrm{H_2C_2O_4}]^5[\\mathrm{H^+}]^6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(k[\\mathrm{MnO_4^-}][\\mathrm{H_2C_2O_4}][\\mathrm{H^+}]\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(k[\\mathrm{MnO_4^-}]^2[\\mathrm{H_2C_2O_4}][\\mathrm{H^+}]\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(k[\\mathrm{MnO_4^-}]^2[\\mathrm{H_2C_2O_4}]\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 比較實驗 1、2：\\([\\mathrm{MnO_4^-}]\\) 加倍，速率變為 4 倍，故對 \\(\\mathrm{MnO_4^-}\\) 為 2 級；比較實驗 2、3：\\([\\mathrm{H_2C_2O_4}]\\) 加倍，速率變為 2 倍，故對 \\(\\mathrm{H_2C_2O_4}\\) 為 1 級；比較實驗 3、4：\\([\\mathrm{H^+}]\\) 加倍，速率不變，故對 \\(\\mathrm{H^+}\\) 為 0 級。速率定律式為 \\(k[\\mathrm{MnO_4^-}]^2[\\mathrm{H_2C_2O_4}]\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-21",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-13",
+      "topicTags": [
+        "chem-prof-2:gc-13:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-M-f"
+      ],
+      "stemMd": "有酸 A、B、C，鹼 M、N、R，和指示劑 I、II、III，而其酸鹼的解離常數如表(二)所示，若以鹼 M 滴定酸 B，下列何者為最適合當指示劑？\n\n表(二)\n\n| 酸 | 鹼 | 指示劑 |\n| :---: | :---: | :---: |\n| A, \\(K_a = \\infty\\) | M, \\(K_b = \\infty\\) | I, \\(\\mathrm{p}K_b = 9.0\\) |\n| B, \\(\\mathrm{p}K_a = 4.40\\) | N, \\(\\mathrm{p}K_b = 8.80\\) | II, \\(\\mathrm{p}K_a = 5.0\\) |\n| C, \\(\\mathrm{p}K_a = 9.10\\) | R, \\(\\mathrm{p}K_b = 4.10\\) | III, \\(\\mathrm{p}K_b = 5.0\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "II",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "III",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "I 和 II 皆可",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 鹼 M 為強鹼，酸 B 為弱酸（\\(\\mathrm{p}K_a = 4.40\\)），強鹼滴定弱酸的當量點呈弱鹼性（\\(\\mathrm{pH > 7}\\)，約 8–9）。指示劑變色範圍約在 \\(\\mathrm{p}K_a \\pm 1\\)：I 之 \\(\\mathrm{p}K_a = 14 - 9.0 = 5.0\\)；II 之 \\(\\mathrm{p}K_a = 5.0\\)；III 之 \\(\\mathrm{p}K_a = 14 - 5.0 = 9.0\\)，最適合。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-22",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-2",
+      "topicTags": [
+        "chem-prof-2:gc-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-B-d"
+      ],
+      "stemMd": "一化合物的莫耳質量介於 165～170 之間，其質量百分比組成：碳 \\(42.90\\%\\)、氫 \\(3.57\\%\\)、氧 \\(28.56\\%\\)，氮 \\(24.97\\%\\)。若該化合物的分子式為 \\(\\mathrm{C}_a\\mathrm{H}_b\\mathrm{N}_c\\mathrm{O}_d\\)，下列何者正確？（原子量 \\(\\mathrm{H}=1，\\mathrm{C}=12，\\mathrm{N}=14，\\mathrm{O}=16\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a + b + c = 16\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a + b + d = 14\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(b + c + d = 12\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(a + c + d = 10\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 莫耳比 \\(\\mathrm{C:H:N:O} = \\frac{42.90}{12}:\\frac{3.57}{1}:\\frac{24.97}{14}:\\frac{28.56}{16} \\approx 3.575:3.57:1.784:1.785 = 2:2:1:1\\)，實驗式為 \\(\\mathrm{C_2H_2NO}\\)（式量 56）。因莫耳質量介於 165～170，\\(168/56 = 3\\)，分子式為 \\(\\mathrm{C_6H_6N_3O_3}\\)，即 \\(a=6, b=6, c=3, d=3\\)。驗證 \\(b+c+d = 6+3+3 = 12\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-23",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-5",
+      "topicTags": [
+        "chem-prof-2:gc-5:kp-3",
+        "chem-prof-2:gc-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-E-c",
+        "化工-專-普化-E-d"
+      ],
+      "stemMd": "在實驗室氫氣的來源常常由下列化學反應的發生而產生：\\(\\mathrm{Zn_{(s)} + 2HCl_{(aq)} \\rightarrow ZnCl_{2(aq)} + H_{2(g)}}\\)。要在 \\(27\\,^\\circ\\mathrm{C}\\)，\\(483\\,\\mathrm{mmHg}\\) 狀態下收集 \\(410\\,\\mathrm{mL}\\) 的氫氣需要多少公克的 \\(\\mathrm{Zn}\\) 參與反應？（假設 \\(27\\,^\\circ\\mathrm{C}\\) 下，水的蒸氣壓為 \\(27\\,\\mathrm{mmHg}\\)；原子量 \\(\\mathrm{H}=1，\\mathrm{Cl}=35.5，\\mathrm{Zn}=65.4\\)；氣體常數 \\(R = 0.082\\,\\mathrm{atm\\cdot L\\cdot mol^{-1}\\cdot K^{-1}}\\)；\\(1\\,\\mathrm{atm} = 760\\,\\mathrm{mmHg}\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.693\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.654\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6.54\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6.93\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 氫氣分壓 \\(P_{\\mathrm{H_2}} = 483 - 27 = 456\\,\\mathrm{mmHg} = \\frac{456}{760}\\,\\mathrm{atm} = 0.600\\,\\mathrm{atm}\\)。由 \\(PV = nRT\\) 得 \\(n_{\\mathrm{H_2}} = \\frac{0.600 \\times 0.410}{0.082 \\times 300} = 0.0100\\,\\mathrm{mol}\\)。需 \\(\\mathrm{Zn}\\) 質量 \\(= 0.0100 \\times 65.4 = 0.654\\,\\mathrm{g}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-24",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-14",
+      "topicTags": [
+        "chem-prof-2:gc-14:kp-4",
+        "chem-prof-2:gc-14:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-N-d",
+        "化工-專-普化-N-f"
+      ],
+      "stemMd": "鋁的標準還原電位 \\(E^\\circ = -1.66\\,\\mathrm{V}\\)，鎂的標準還原電位 \\(E^\\circ = -2.37\\,\\mathrm{V}\\)，鎂鋁電池總反應為：\\(\\mathrm{3Mg_{(s)} + 2Al^{3+}_{(aq)} \\rightarrow 3Mg^{2+}_{(aq)} + 2Al_{(s)}}\\)，此電池以 \\(0.4\\) 安培的電流放電 \\(10\\) 小時，下列何者正確？（1 莫耳電子的電量 \\(= 96500\\) 庫倫）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此電池放電期間，鎂消耗 \\(0.05\\) 莫耳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "此電池放電期間，需要 \\(0.15\\) 莫耳電子的電量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "此電池放電期間，析出鋁 \\(0.075\\) 莫耳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "此電池的總電壓應為 \\(4.03\\,\\mathrm{V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 通過電量 \\(Q = 0.4 \\times 10 \\times 3600 = 14400\\,\\mathrm{C}\\)，電子莫耳數 \\(n_{e^-} = \\frac{14400}{96500} \\approx 0.149 \\approx 0.15\\,\\mathrm{mol}\\)（(B) 正確）。鎂消耗 \\(\\frac{0.15}{2} = 0.075\\,\\mathrm{mol}\\)，鋁析出 \\(\\frac{0.15}{3} = 0.05\\,\\mathrm{mol}\\)，電池總電壓 \\(E^\\circ = -1.66 - (-2.37) = 0.71\\,\\mathrm{V}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-25",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:gc-16",
+      "topicTags": [
+        "chem-prof-2:gc-16:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-普化-P-b"
+      ],
+      "stemMd": "有關第四週期過渡金屬元素的性質，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鉻最穩定的電子組態為 \\([\\mathrm{Ar}]4\\mathrm{s}^1 3\\mathrm{d}^5\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銅在潮濕空氣中表面生成銅綠，它是鹼式硫酸銅",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "不鏽鋼 304 是在鋼中加入少量鉻、錳、鎳，添加最多的為鎳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "常溫常壓下錳最穩定的氧化數是 \\(+4\\) 價",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 鉻（\\(\\mathrm{Cr}, Z=24\\)）因半滿 \\(3d^5\\) 較穩定，基態電子組態為 \\([\\mathrm{Ar}]4\\mathrm{s}^1 3\\mathrm{d}^5\\)（或 \\([\\mathrm{Ar}]3\\mathrm{d}^5 4\\mathrm{s}^1\\)），(A) 正確。銅綠為鹼式碳酸銅；304 不鏽鋼添加最多者為鉻（約 18% Cr、8% Ni）；錳最穩定氧化數為 \\(+2\\) 價。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-26",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-8",
+      "topicTags": [
+        "chem-prof-2:ac-8:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-H-e"
+      ],
+      "stemMd": "下列有關層析儀的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "高效能液相層析儀，常利用重力來移動流動相溶劑，驅使移動相沖提試樣，使試樣中各成分於不同時間被沖提分離出來",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "高效能液相層析儀，可使用往復式泵（幫）浦，驅使流動相溶劑移動，使移動相沖提試樣，讓不同試樣成分可於不同時間被沖提分離出來",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "高效能液相層析儀常使用紫外線及可見光吸收偵檢器，當試樣中的成分流經偵檢器時，其放射光的強度會與濃度成正比，因此可偵測試樣中各成分的含量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "折射率偵檢器（RID）是專為氣相層析儀而設計的偵檢器，不適用於高效能液相層析儀",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 高效能液相層析儀（HPLC）使用高壓往復式幫浦輸送流動相，(B) 正確。UV/Vis 偵檢器測量吸光度而非放射光；RID 為 HPLC 常用的通用型偵檢器。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-27",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-5",
+      "topicTags": [
+        "chem-prof-2:ac-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-E-a"
+      ],
+      "stemMd": "沉澱法是重量分析常用的方法之一，係利用沉澱方式使試樣中待測成分於化學反應中形成難溶的沉澱物，並將此沉澱物過濾、洗淨、烘乾或灼燒成為一定組成的化合物，若此烘乾或灼燒後一定組成的化合物的恆重為 \\(W_1\\)、此試樣中待測成分的重量為 \\(W_2\\)（若待測物成分完全反應，且全部生成此一定組成的化合物），則 \\(W_2 = W_1 \\times F\\)，\\(F\\) 稱為重量（分析）因數（gravimetric factor）。若 \\(\\mathrm{AlCl_3}\\)（待測成分 1）對 \\(\\mathrm{AgCl}\\)（定組成的化合物 1）的重量因數為 \\(F_1\\)、\\(\\mathrm{Fe}\\)（待測成分 2）對 \\(\\mathrm{Fe_2O_3}\\)（定組成的化合物 2）的重量因數為 \\(F_2\\)、\\(\\mathrm{F}\\)（待測成分 3）對 \\(\\mathrm{CaF_2}\\)（定組成的化合物 3）的重量因數為 \\(F_3\\)，則下列有關 \\(F_1、F_2、F_3\\) 的大小順序何者正確？（原子量：\\(\\mathrm{Al}=27，\\mathrm{Cl}=35，\\mathrm{Ag}=108，\\mathrm{Fe}=56，\\mathrm{O}=16，\\mathrm{F}=19，\\mathrm{Ca}=40\\)）（計算至小數第二位）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(F_2 > F_3 > F_1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(F_2 > F_1 > F_3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(F_1 > F_2 > F_3\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(F_3 > F_2 > F_1\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 計算各重量因數：\\(F_1 = \\frac{\\mathrm{AlCl_3}}{3\\,\\mathrm{AgCl}} = \\frac{132}{3 \\times 143} \\approx 0.31\\)；\\(F_2 = \\frac{2\\,\\mathrm{Fe}}{\\mathrm{Fe_2O_3}} = \\frac{112}{160} = 0.70\\)；\\(F_3 = \\frac{2\\,\\mathrm{F}}{\\mathrm{CaF_2}} = \\frac{38}{78} \\approx 0.49\\)。大小順序為 \\(F_2 > F_3 > F_1\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-28",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-2",
+      "topicTags": [
+        "chem-prof-2:ac-2:kp-2",
+        "chem-prof-2:ac-6:kp-1",
+        "chem-prof-2:ac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-B-b",
+        "化工-專-分析-F-a",
+        "化工-專-分析-F-b"
+      ],
+      "stemMd": "精稱 \\(2.04\\) 公克的鄰苯二甲酸氫鉀（KHP），加純水配製成 \\(200.0\\) 毫升的水溶液並混合均勻後，取出 \\(50.00\\) 毫升，加入 2 滴酚酞指示劑，以某氫氧化鈉水溶液（甲水溶液）滴定，滴入 \\(25.00\\) 毫升時恰到達滴定終點。另取 \\(3.00\\) 公克的市售食醋置於一乾淨錐形瓶中並加入 \\(50.00\\) 毫升純水，再滴入 2 滴酚酞指示劑並混合均勻，以氫氧化鈉水溶液（甲水溶液）進行滴定，滴入 \\(20.00\\) 毫升時，恰到達滴定終點（若食醋樣品中僅有醋酸會與氫氧化鈉發生反應，其他成分不干擾滴定），則該食醋樣品中醋酸的重量百分率（%）為多少？（分子量：\\(\\mathrm{KHP}=204，\\mathrm{CH_3COOH}=60\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** KHP 總莫耳數 \\(= \\frac{2.04}{204} = 0.0100\\,\\mathrm{mol}\\)，取 \\(50.00\\,\\mathrm{mL}\\) 含 \\(0.00250\\,\\mathrm{mol}\\)，故 \\([\\mathrm{NaOH}] = \\frac{0.00250}{0.02500} = 0.100\\,\\mathrm{M}\\)。食醋消耗 \\(\\mathrm{NaOH}\\) \\(0.100 \\times 0.0200 = 0.00200\\,\\mathrm{mol}\\)，含醋酸 \\(0.00200 \\times 60 = 0.120\\,\\mathrm{g}\\)，重量百分率 \\(= \\frac{0.120}{3.00} \\times 100\\% = 4\\%\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-29",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-7",
+      "topicTags": [
+        "chem-prof-2:ac-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-G-c"
+      ],
+      "stemMd": "使用傅立葉轉換紅外線光譜分析儀（FTIR）進行樣品的分析，透過官能基之特徵吸收峰進行定性鑑定化合物，某有機化合物在 \\(1720\\,\\mathrm{cm^{-1}}\\) 附近有一明顯的 IR 吸收峰，在 \\(3350\\,\\mathrm{cm^{-1}}\\sim 2450\\,\\mathrm{cm^{-1}}\\) 間也有一較寬且明顯的 IR 吸收峰，但在 \\(1600\\,\\mathrm{cm^{-1}}\\sim 1680\\,\\mathrm{cm^{-1}}\\) 間或 \\(2750\\,\\mathrm{cm^{-1}}\\) 附近都沒有明顯的 IR 吸收峰，則此化合物最可能為下列何種化合物？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "羧酸類",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "醚類",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "烷類",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "烯類",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** \\(1720\\,\\mathrm{cm^{-1}}\\) 為 \\(\\mathrm{C=O}\\) 伸縮吸收峰，\\(3350\\sim 2450\\,\\mathrm{cm^{-1}}\\) 寬吸收峰為羧酸之 \\(\\mathrm{O-H}\\) 特徵吸收，且無 \\(\\mathrm{C=C}\\)（\\(1600\\sim 1680\\,\\mathrm{cm^{-1}}\\)）與醛基 \\(\\mathrm{C-H}\\)（\\(2750\\,\\mathrm{cm^{-1}}\\)）吸收，故最可能為羧酸類。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-30",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-7",
+      "topicTags": [
+        "chem-prof-2:ac-7:kp-4",
+        "chem-prof-2:ac-7:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-G-d",
+        "化工-專-分析-G-e"
+      ],
+      "stemMd": "下列有關原子吸收光譜法及原子發射光譜法的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "原子發射光譜法是利用氣態原子或離子，由基態躍遷（升）到激發態過程同時所發射的特徵光譜，來測定待測物質中元素組成和含量的方法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "ICP-AES 光譜法是以 ICP 發射電磁波供待測原子吸收的原子吸收光譜分析法，此光譜法所使用的激發源主要為雷射（laser）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "ICP-AES 光譜法主要用於無機元素的定性及定量分析，可同時測定多種元素",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "原子發射光譜法是依據被測元素對特定波長的單色光之吸收程度進行定量分析的一種原子光譜技術，光譜儀結構中需加一可發射特定波長單色光的激發光源",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ICP-AES（感應耦合電漿原子發射光譜法）可同時進行多種無機元素的定性與定量分析，(C) 正確。發射光譜係電子由激發態返回基態時釋放光子（(A) 錯）；ICP-AES 為發射光譜法且以電漿為激發源（(B)、(D) 錯）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-31",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-7",
+      "topicTags": [
+        "chem-prof-2:ac-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-G-d"
+      ],
+      "stemMd": "下列有關原子吸收光譜儀（AAS）的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "原子吸收光譜儀構造中含有光源、原子化器（原子化系統）、分光裝置、偵檢器等",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "原子吸收光譜儀激發光源常用鎢絲燈光源，光源的陰極由鎢絲構成，利用其基態到激發態吸收與放射特定波長的電磁波能量，來產生所需窄譜線的光線",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "火焰式原子吸收光譜法是將試樣直接送入火焰中，使試樣中的原子成為激發態分子，並加以偵測",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "熱電偶（thermocouple）被廣泛應用於原子吸收光譜儀的偵檢器中，測定特定波長的電磁波能量的吸收度",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** AAS 基本構造包含光源（中空陰極管 HCL）、原子化器、分光裝置與偵檢器（光電倍增管 PMT），故 (A) 正確。鎢絲燈用於可見光光譜儀，熱電偶用於紅外線光譜儀，火焰使試樣變成基態自由原子而非激發態分子。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-32",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-8",
+      "topicTags": [
+        "chem-prof-2:ac-8:kp-3",
+        "chem-prof-2:ac-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-H-c",
+        "化工-專-分析-H-d"
+      ],
+      "stemMd": "層析法中，管柱理論板高可用范第姆特（Van Deemter）方程式 \\(H = A + (B/u) + (C \\cdot u)\\) 描述，則下列何者正確？（范第姆特方程式中，\\(H\\)：理論板高（單位 \\(\\mathrm{cm}\\)），\\(u\\)：移動相線性流速（單位 \\(\\mathrm{cm/s}\\)），\\(A\\) 單位 \\(\\mathrm{cm}\\)，\\(B\\) 單位 \\(\\mathrm{cm^2/s}\\)，\\(C\\) 單位 \\(\\mathrm{s}\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "最小理論板高 \\(H = A + B + C\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(A\\) 為渦流擴散因子，\\(B\\) 為縱向擴散因子，\\(C\\) 為非平衡之質量轉移因子",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "移動相線性流速越小，則理論板高 \\(H\\) 越小，層析管柱的效率越好",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "最佳流速時層析管柱有最小理論板高，此時 \\(u = B + C\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** Van Deemter 方程式中，\\(A\\) 為渦流擴散項、\\(B\\) 為縱向擴散項、\\(C\\) 為質量轉移阻力（非平衡質量轉移）項，(B) 正確。最佳流速為 \\(u_{\\text{opt}} = \\sqrt{B/C}\\)，此時最小板高 \\(H_{\\min} = A + 2\\sqrt{BC}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-33",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-8",
+      "topicTags": [
+        "chem-prof-2:ac-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-H-d"
+      ],
+      "stemMd": "下列有關氣相層析儀（GC）的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用熱導度偵檢器（thermal conductivity detector，TCD）當氣相層析儀的偵檢器時，操作上常設定及控制分離管柱的溫度高於偵檢器及注射系統的溫度",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "熱導度偵檢器（TCD）為破壞性偵檢器，使用熱導度偵檢器當氣相層析儀的偵檢器時，當試樣中的有機分子流經偵檢器時，大部分有機分子，在此高溫的環境下會被熱分解",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "氣相層析儀可使用氦氣或氮氣當載體氣體，用以分析有機物，一般而言，氦氣與有機物的導熱係數落差較大，而氮氣與有機物的導熱係數落差較小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以熱導度偵檢器（TCD）當氣相層析儀的偵檢器時，只適用於含鹵素有機分子試樣含量的分析",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** GC 中 TCD 為非破壞性通用偵檢器，載體氣體常選導熱係數大、與有機物差異大的氦氣（He）或氫氣，氮氣導熱係數較小、靈敏度較低，故 (C) 正確。注射器與偵檢器溫度一般設高於管柱溫度以防冷凝。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-34",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-2",
+      "topicTags": [
+        "chem-prof-2:ac-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-B-b"
+      ],
+      "stemMd": "在 \\(25\\,^\\circ\\mathrm{C}\\) 下，在兩個燒杯（燒杯甲與燒杯乙）中分別置入 \\(0.01\\) 莫耳 \\(\\mathrm{Fe(OH)_3}\\) 沉澱物，再分別加入 \\(10\\) 毫升純水於兩個燒杯中並混合均勻，分別得到甲水溶液（燒杯甲）與乙水溶液（燒杯乙），（若甲水溶液與乙水溶液中 \\(\\mathrm{Fe(OH)_3}\\) 沉澱物僅會溶解產生 \\(\\mathrm{Fe^{3+}}\\) 陽離子），則下列敘述何者正確？（在 \\(25\\,^\\circ\\mathrm{C}\\)，\\(\\mathrm{Fe(OH)_3}\\) 之 \\(K_{\\mathrm{sp}} = 3 \\times 10^{-39}\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在 \\(25\\,^\\circ\\mathrm{C}\\) 下，以 \\(1\\,\\mathrm{M}\\) 鹽酸調整甲水溶液並混合均勻，使水溶液 \\(\\mathrm{pH} = 2\\)，另以 \\(1\\,\\mathrm{M}\\) 鹽酸調整乙水溶液並混合均勻，使水溶液 \\(\\mathrm{pH} = 4\\)，則甲水溶液中有較多 \\(\\mathrm{Fe(OH)_3}\\) 沉澱物被溶解",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在兩個燒杯中，\\(\\mathrm{Fe(OH)_3}\\) 為綠色沉澱物",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "在 \\(25\\,^\\circ\\mathrm{C}\\) 下，以 \\(1\\,\\mathrm{M}\\) 鹽酸調整甲水溶液並混合均勻，使水溶液 \\(\\mathrm{pH} = 4\\)，另以 \\(1\\,\\mathrm{M}\\) 鹽酸調整乙水溶液並混合均勻，使水溶液 \\(\\mathrm{pH} = 5\\)，則甲水溶液中有較多 \\(\\mathrm{Fe(OH)_3}\\) 沉澱物被溶解，甲水溶液中被溶解量為乙水溶液的 \\(10\\) 倍",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在 \\(25\\,^\\circ\\mathrm{C}\\) 下，以 \\(1\\,\\mathrm{M}\\) 鹽酸調整甲水溶液並混合均勻，使水溶液 \\(\\mathrm{pH} = 3\\)，則 \\(\\mathrm{Fe(OH)_3}\\) 沉澱物會完全溶解",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 由 \\(K_{\\mathrm{sp}} = [\\mathrm{Fe^{3+}}][\\mathrm{OH^-}]^3\\) 知 \\([\\mathrm{Fe^{3+}}] = \\frac{K_{\\mathrm{sp}}}{[\\mathrm{OH^-}]^3}\\)，pH 越低（越酸），\\([\\mathrm{OH^-}]\\) 越小，溶解度越大，故 \\(\\mathrm{pH}=2\\) 比 \\(\\mathrm{pH}=4\\) 溶解更多 \\(\\mathrm{Fe(OH)_3}\\)（(A) 正確）。\\(\\mathrm{Fe(OH)_3}\\) 為紅棕色沉澱；pH 每差 1，溶解濃度差 \\(10^3\\) 倍而非 10 倍。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-35",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-6",
+      "topicTags": [
+        "chem-prof-2:ac-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-F-c"
+      ],
+      "stemMd": "下列有關鉻酸鉀及二鉻酸鉀的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鉻酸鉀溶於水中可解離出鉻酸根離子（\\(\\mathrm{CrO_4^{2-}}\\)），鉻酸根離子可與二鉻酸根離子（\\(\\mathrm{Cr_2O_7^{2-}}\\)）形成平衡，加酸會使此反應平衡由鉻酸根離子轉變為二鉻酸根離子的方向移動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "二鉻酸鉀具有氧化性，在水溶液中可以被硫酸亞鐵還原為鉻酸鉀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "二鉻酸鉀在水溶液中與酒精反應時可當氧化劑，酒精可被氧化，二鉻酸鉀完全反應後水溶液顏色由橘紅色變為紫色",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鉻酸鉀在水溶液中提供鉻酸根離子，可以與 \\(\\mathrm{Ba^{2+}}\\) 形成藍色沉澱",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 平衡式為 \\(\\mathrm{2CrO_4^{2-} + 2H^+ \\rightleftharpoons Cr_2O_7^{2-} + H_2O}\\)，加酸向右移動，由黃色鉻酸根轉變為橘紅色二鉻酸根，(A) 正確。\\(\\mathrm{Cr_2O_7^{2-}}\\) 被還原生成綠色 \\(\\mathrm{Cr^{3+}}\\)；\\(\\mathrm{BaCrO_4}\\) 為黃色沉澱。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-36",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-3",
+      "topicTags": [
+        "chem-prof-2:ac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-C-c"
+      ],
+      "stemMd": "有關第二屬陽離子的定性分析，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\%\\,\\mathrm{NH_4Cl}\\) 溶於 \\(3\\,\\mathrm{M\\,HCl}\\) 酸性水溶液中可生成 \\(\\mathrm{NH_4^+}\\) 離子，可做為第二屬陽離子之沉澱劑",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5\\%\\) 硫代乙醯胺（\\(\\mathrm{CH_3CSNH_2}\\)，TAA），在 \\(3\\,\\mathrm{M\\,NaOH}\\) 水溶液中可生成 \\(\\mathrm{(NH_4)_2S}\\)，可做為第二屬陽離子之沉澱劑",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5\\%\\) 硫代乙醯胺（\\(\\mathrm{CH_3CSNH_2}\\)，TAA），在 \\(0.3\\,\\mathrm{M\\,HCl}\\) 酸性水溶液中可生成 \\(\\mathrm{H_2S}\\)，提供硫離子，可做為第二屬陽離子之沉澱劑",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\%\\) 碳酸銨（\\(\\mathrm{(NH_4)_2CO_3}\\)）在鹼性水溶液中可生成 \\(\\mathrm{CO_3^{2-}}\\)，可做為第二屬陽離子之沉澱劑",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 第二屬陽離子在 \\(0.3\\,\\mathrm{M\\,HCl}\\) 酸性溶液中，利用硫代乙醯胺（TAA）水解產生微量 \\(\\mathrm{H_2S}\\) 與之形成極難溶的硫化物沉澱（如 \\(\\mathrm{HgS、PbS、CuS}\\) 等）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-37",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-3",
+      "topicTags": [
+        "chem-prof-2:ac-3:kp-2",
+        "chem-prof-2:ac-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-C-b",
+        "化工-專-分析-C-d"
+      ],
+      "stemMd": "僅含有某種陰離子 \\(1\\,\\mathrm{M}\\) 的水溶液，各取 \\(5\\) 毫升分別置入甲試管及乙試管中，再進行定性分析實驗，步驟如下 (1)(2)(3)：\n(1) 甲試管中再滴入 \\(1\\,\\mathrm{M}\\) 硝酸鋇水溶液 \\(1\\) 毫升並混合均勻，會產生白色沉澱\n(2) 乙試管中再滴入 \\(1\\,\\mathrm{M}\\) 氯化鈣水溶液 \\(1\\) 毫升並混合均勻，也產生白色沉澱\n(3) 由步驟 (1)、(2) 所得沉澱的水溶液，經離心分離後，所得沉澱物再分別滴入 \\(6\\,\\mathrm{M}\\) 鹽酸 \\(1\\) 毫升，均明顯產生無色、無味的氣泡。\n則此陰離子，最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\mathrm{PO_4^{3-}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\mathrm{CO_3^{2-}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mathrm{SO_4^{2-}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\mathrm{NO_3^-}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** \\(\\mathrm{CO_3^{2-}}\\) 與 \\(\\mathrm{Ba^{2+}}\\)、\\(\\mathrm{Ca^{2+}}\\) 皆生成白色碳酸鹽沉澱，遇強酸 \\(\\mathrm{HCl}\\) 分解並產生無色無味的 \\(\\mathrm{CO_2}\\) 氣泡。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-38",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-3",
+      "topicTags": [
+        "chem-prof-2:ac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-C-c"
+      ],
+      "stemMd": "在室溫下，四支試管分別裝有 \\(\\mathrm{Cr(NO_3)_3}\\)、\\(\\mathrm{Na_2CO_3}\\)、\\(\\mathrm{Al_2(SO_4)_3}\\)、\\(\\mathrm{FeCl_3}\\) 的水溶液，此四種水溶液濃度均為 \\(0.1\\,\\mathrm{M}\\)，分別在四支試管中逐滴滴入 \\(1\\,\\mathrm{M}\\) 的 \\(\\mathrm{NaOH}\\) 水溶液並混合均勻。其中有一支試管滴入 \\(1\\,\\mathrm{M}\\) 的 \\(\\mathrm{NaOH}\\) 水溶液會先產生白色沉澱，且再逐滴滴入更多的 \\(\\mathrm{NaOH}\\) 溶液後，沉澱會消失，則此試管最可能裝有下列何種水溶液？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\mathrm{Cr(NO_3)_3}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\mathrm{Na_2CO_3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mathrm{Al_2(SO_4)_3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\mathrm{FeCl_3}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** \\(\\mathrm{Al^{3+}}\\) 與 \\(\\mathrm{NaOH}\\) 先生成白色 \\(\\mathrm{Al(OH)_3}\\) 沉澱，因 \\(\\mathrm{Al(OH)_3}\\) 具兩性，加過量 \\(\\mathrm{NaOH}\\) 後會溶解形成 \\(\\mathrm{Al(OH)_4^-}\\) 錯離子，故 (C) 正確。\\(\\mathrm{Cr(OH)_3}\\) 為灰綠色、\\(\\mathrm{Fe(OH)_3}\\) 為紅棕色且不溶於過量鹼。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-39",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-3",
+      "topicTags": [
+        "chem-prof-2:ac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-C-c"
+      ],
+      "stemMd": "在室溫下，若濃度 \\(0.10\\,\\mathrm{M}\\) 的某化合物水溶液（甲水溶液），取其體積 \\(3\\) 毫升，與 \\(0.10\\,\\mathrm{M}\\) 的 \\(\\mathrm{HCl}\\) 水溶液 \\(3\\) 毫升混合均勻且完全反應後，會產生白色沉澱，另取甲水溶液體積 \\(3\\) 毫升，與 \\(0.10\\,\\mathrm{M}\\) 的 \\(\\mathrm{Na_2SO_4}\\) 水溶液 \\(3\\) 毫升混合均勻且完全反應後，也會產生白色沉澱，則甲水溶液最可能含有下列何種化合物？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\mathrm{Zn(NO_3)_2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\mathrm{Ba(NO_3)_2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mathrm{Fe(NO_3)_3}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\mathrm{Pb(NO_3)_2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** \\(\\mathrm{Pb^{2+}}\\) 遇 \\(\\mathrm{Cl^-}\\) 形成白色 \\(\\mathrm{PbCl_2}\\) 沉澱，遇 \\(\\mathrm{SO_4^{2-}}\\) 形成白色 \\(\\mathrm{PbSO_4}\\) 沉澱。\\(\\mathrm{Ba^{2+}}\\) 遇 \\(\\mathrm{Cl^-}\\) 不沉澱；\\(\\mathrm{Zn^{2+}}\\)、\\(\\mathrm{Fe^{3+}}\\) 與兩者皆不沉澱。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-40",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-3",
+      "topicTags": [
+        "chem-prof-2:ac-3:kp-2",
+        "chem-prof-2:ac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-C-b",
+        "化工-專-分析-C-c"
+      ],
+      "stemMd": "有關銅離子及其化合物的定性分析，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "銅離子的氧化物其熔球試驗在氧化焰中呈現綠色，含有 \\(0.1\\,\\mathrm{M}\\) 銅離子的水溶液 \\(5\\) 毫升，加入醋酸使水溶液酸化後，再滴入 \\(0.1\\,\\mathrm{M}\\) 黃血鹽（\\(\\mathrm{K_4Fe(CN)_6}\\)）水溶液 \\(5\\) 滴並混合均勻，會產生紅棕色沉澱",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銅離子的氧化物其熔球試驗在氧化焰中呈現黃色，含有 \\(0.1\\,\\mathrm{M}\\) 銅離子的水溶液 \\(5\\) 毫升，加入醋酸使水溶液酸化後，再滴入 \\(0.1\\,\\mathrm{M}\\) 黃血鹽（\\(\\mathrm{K_4Fe(CN)_6}\\)）水溶液 \\(5\\) 滴並混合均勻，會產生黃色沉澱",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "銅離子的氧化物其熔球試驗在氧化焰中呈現藍色，含有 \\(0.1\\,\\mathrm{M}\\) 銅離子的水溶液 \\(5\\) 毫升，滴入 \\(0.1\\,\\mathrm{M}\\) 硫化鈉（\\(\\mathrm{Na_2S}\\)）水溶液 \\(5\\) 滴並混合均勻，會產生黃色沉澱",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "銅離子的氧化物其熔球試驗在氧化焰中呈現藍色，含有 \\(0.1\\,\\mathrm{M}\\) 銅離子的水溶液 \\(5\\) 毫升，滴入 \\(0.1\\,\\mathrm{M}\\) 氫氧化鈉水溶液 \\(5\\) 滴並混合均勻，會產生紅色沉澱",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** \\(\\mathrm{CuO}\\) 在硼砂珠氧化焰中呈藍綠色，且酸性溶液中 \\(\\mathrm{Cu^{2+}}\\) 與黃血鹽 \\(\\mathrm{K_4Fe(CN)_6}\\) 反應生成特徵紅棕色 \\(\\mathrm{Cu_2Fe(CN)_6}\\) 沉澱，故 (A) 正確。\\(\\mathrm{CuS}\\) 為黑色、\\(\\mathrm{Cu(OH)_2}\\) 為藍色。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-41",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-4",
+      "topicTags": [
+        "chem-prof-2:ac-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-D-b"
+      ],
+      "stemMd": "甲、乙、丙及丁四人進行某水試樣中的銅含量分析實驗，四人各自進行 3 次重複分析（濃度單位均為 \\(\\mathrm{ppm}\\)（百萬分率）），若甲得到的三個測定值為 \\(10.00、10.20\\) 及 \\(9.80\\)，乙得到的三個測定值為 \\(10.05、10.35\\) 及 \\(10.20\\)，丙得到的三個測定值為 \\(10.10、10.20\\) 及 \\(10.30\\)，丁得到的三個測定值為 \\(9.95、10.05\\) 及 \\(10.00\\)，若甲、乙、丙及丁四人各自三個測定值的標準偏差（濃度均為 \\(\\mathrm{ppm}\\)）分別為 \\(S_{\\text{甲}}、S_{\\text{乙}}、S_{\\text{丙}}\\) 及 \\(S_{\\text{丁}}\\)，則下列有關 \\(S_{\\text{甲}}、S_{\\text{乙}}、S_{\\text{丙}}\\) 及 \\(S_{\\text{丁}}\\) 的大小順序，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(S_{\\text{甲}} > S_{\\text{丙}} > S_{\\text{乙}} > S_{\\text{丁}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(S_{\\text{乙}} > S_{\\text{甲}} > S_{\\text{丙}} > S_{\\text{丁}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(S_{\\text{丁}} > S_{\\text{丙}} > S_{\\text{乙}} > S_{\\text{甲}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(S_{\\text{甲}} > S_{\\text{乙}} > S_{\\text{丙}} > S_{\\text{丁}}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 三筆等距數據的樣本標準偏差 \\(S\\) 與相鄰間距成正比：甲（間距 0.20，\\(S=0.20\\)）、乙（間距 0.15，\\(S=0.15\\)）、丙（間距 0.10，\\(S=0.10\\)）、丁（間距 0.05，\\(S=0.05\\)）。故 \\(S_{\\text{甲}} > S_{\\text{乙}} > S_{\\text{丙}} > S_{\\text{丁}}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-42",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-5",
+      "topicTags": [
+        "chem-prof-2:ac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-E-b"
+      ],
+      "stemMd": "使用熱重分析法分析某僅含有 \\(\\mathrm{MgO}\\)、\\(\\mathrm{MgCO_3}\\) 及 \\(\\mathrm{CaCO_3}\\) 混合物（其他成分只有水）的濕沉澱物樣品，在進行實驗時，溫度由 \\(20\\,^\\circ\\mathrm{C}\\) 升至 \\(950\\,^\\circ\\mathrm{C}\\) 的升溫過程中，該樣品分別在 \\(25\\,^\\circ\\mathrm{C}\\sim 210\\,^\\circ\\mathrm{C}\\)（脫水過程）、\\(330\\,^\\circ\\mathrm{C}\\sim 480\\,^\\circ\\mathrm{C}\\)（\\(\\mathrm{MgCO_3}\\) 分解為 \\(\\mathrm{MgO}\\) 及 \\(\\mathrm{CO_2}\\)）及 \\(600\\,^\\circ\\mathrm{C}\\sim 850\\,^\\circ\\mathrm{C}\\)（\\(\\mathrm{CaCO_3}\\) 分解為 \\(\\mathrm{CaO}\\) 及 \\(\\mathrm{CO_2}\\)）會經歷 3 次重量減少，當此濕沉澱物樣品溫度由 \\(20\\,^\\circ\\mathrm{C}\\) 升至 \\(950\\,^\\circ\\mathrm{C}\\) 的升溫過程中，其在第 1 次失重（\\(25\\,^\\circ\\mathrm{C}\\sim 210\\,^\\circ\\mathrm{C}\\)）後的重量為 \\(150\\,\\mathrm{mg}\\)，第 2 次失重（\\(330\\,^\\circ\\mathrm{C}\\sim 480\\,^\\circ\\mathrm{C}\\)）後的重量為 \\(139\\,\\mathrm{mg}\\)，第 3 次失重（\\(600\\,^\\circ\\mathrm{C}\\sim 850\\,^\\circ\\mathrm{C}\\)）後的重量為 \\(117\\,\\mathrm{mg}\\)，則該樣品經過 \\(25\\,^\\circ\\mathrm{C}\\sim 210\\,^\\circ\\mathrm{C}\\) 脫水過程後，此時樣品中所含 \\(\\mathrm{MgO}\\) 的重量（\\(\\mathrm{mg}\\)）為何？（原子量：\\(\\mathrm{Mg}=24，\\mathrm{Ca}=40，\\mathrm{C}=12，\\mathrm{O}=16\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "21",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "50",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "79",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 第 2 次失重 \\(\\Delta W_2 = 150 - 139 = 11\\,\\mathrm{mg}\\)（\\(\\mathrm{CO_2}\\)，\\(0.25\\,\\mathrm{mmol}\\)），故原有 \\(\\mathrm{MgCO_3} = 0.25 \\times 84 = 21\\,\\mathrm{mg}\\)；第 3 次失重 \\(\\Delta W_3 = 139 - 117 = 22\\,\\mathrm{mg}\\)（\\(\\mathrm{CO_2}\\)，\\(0.50\\,\\mathrm{mmol}\\)），故原有 \\(\\mathrm{CaCO_3} = 0.50 \\times 100 = 50\\,\\mathrm{mg}\\)。脫水後 \\(\\mathrm{MgO} = 150 - 21 - 50 = 79\\,\\mathrm{mg}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-43",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-6",
+      "topicTags": [
+        "chem-prof-2:ac-6:kp-1",
+        "chem-prof-2:ac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-F-a",
+        "化工-專-分析-F-b"
+      ],
+      "stemMd": "精稱 \\(0.106\\) 公克的無水碳酸鈉，將其置於錐形瓶中並加入 \\(50.00\\) 毫升純水完全溶解後，再加入 2 滴甲基橙指示劑搖勻，以尚未標定濃度的鹽酸水溶液（甲水溶液）滴定，當滴入鹽酸水溶液（甲水溶液）\\(20.00\\) 毫升時，恰到達滴定終點。取乙水溶液（僅可能含有 \\(\\mathrm{NaOH}\\)、\\(\\mathrm{Na_2CO_3}\\) 及 \\(\\mathrm{NaHCO_3}\\)）的樣品 \\(50.00\\) 毫升，以甲水溶液滴定之，當滴定恰到達酚酞滴定終點時需滴入鹽酸水溶液（甲水溶液）\\(15.00\\) 毫升，而繼續滴定到達甲基橙滴定終點時需另再滴入該鹽酸水溶液（甲水溶液）\\(25.00\\) 毫升（鹽酸水溶液（甲水溶液）總共滴定體積為 \\(40.00\\) 毫升），則有關此樣品（乙水溶液的樣品體積 \\(50.00\\) 毫升）的敘述，下列何者正確？（式量：碳酸鈉 \\(= 106\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此樣品中 \\(\\mathrm{NaHCO_3}\\) 及 \\(\\mathrm{Na_2CO_3}\\) 的含量總和為 \\(1.50\\) 毫莫耳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "此樣品中 \\(\\mathrm{Na_2CO_3}\\) 的含量為 \\(1.50\\) 毫莫耳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "此樣品中 \\(\\mathrm{NaHCO_3}\\) 的含量為 \\(2.00\\) 毫莫耳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "此樣品中 \\(\\mathrm{NaOH}\\) 及 \\(\\mathrm{Na_2CO_3}\\) 的含量總和為 \\(2.50\\) 毫莫耳",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 標定：\\([\\mathrm{HCl}] = \\frac{2 \\times (0.106/106)}{0.02000} = 0.100\\,\\mathrm{M}\\)。因 \\(V_1 = 15.00 < V_2 = 25.00\\,\\mathrm{mL}\\)，樣品含 \\(\\mathrm{Na_2CO_3}\\) 與 \\(\\mathrm{NaHCO_3}\\)：\\(\\mathrm{Na_2CO_3} = 0.100 \\times 15.00 = 1.50\\,\\mathrm{mmol}\\)（(B) 正確），\\(\\mathrm{NaHCO_3} = 0.100 \\times (25.00 - 15.00) = 1.00\\,\\mathrm{mmol}\\)，兩者總和為 \\(2.50\\,\\mathrm{mmol}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-44",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-2",
+      "topicTags": [
+        "chem-prof-2:ac-2:kp-2",
+        "chem-prof-2:ac-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-B-b",
+        "化工-專-分析-F-c"
+      ],
+      "stemMd": "精稱 \\(0.214\\) 公克的碘酸鉀（\\(\\mathrm{KIO_3}\\)）置於一錐形瓶中，加入 \\(3.21\\) 公克的碘化鉀（\\(\\mathrm{KI}\\)），並加入 \\(100.0\\) 毫升純水將此兩固體完全溶解，再加入 2 毫升濃鹽酸後，將此水溶液置於 \\(250\\) 毫升量瓶中，加入純水至此量瓶刻度標線並混合均勻後，配成碘標準溶液（甲水溶液）。取 \\(0.352\\) 公克某市售維他命 C（\\(\\mathrm{C_6H_8O_6}\\)）試樣，以純水溶解，稀釋至 \\(100.0\\) 毫升並混合均勻後得到乙水溶液。取乙水溶液 \\(20.0\\) 毫升置於另一錐形瓶中，加入 \\(30.0\\) 毫升純水，再加入 2 毫升 \\(3\\%\\) 偏磷酸水溶液及 2 毫升 \\(5\\%\\) 澱粉指示劑，接著以碘標準溶液（甲水溶液）加以滴定（若此維他命 C 試樣及其水溶液試樣中不含干擾本滴定反應之物質），當滴入 \\(20.00\\) 毫升時，恰到達滴定終點（\\(\\mathrm{I_2}\\) 與維他命 C 的反應式：\\(\\mathrm{C_6H_8O_{6(aq)} + I_{2(s)} \\rightarrow C_6H_6O_{6(aq)} + 2I^-_{(aq)} + 2H^+_{(aq)}}\\)），則該市售維他命 C 試樣中維他命 C（\\(\\mathrm{C_6H_8O_6}\\)）的重量百分率（%）為多少？（式量：\\(\\mathrm{KIO_3}=214\\)，維他命 C \\(= 176\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "40",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "60",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "80",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** \\(\\mathrm{IO_3^- + 5I^- + 6H^+ \\rightarrow 3I_2 + 3H_2O}\\)，故 \\(n(\\mathrm{KIO_3}) = \\frac{0.214}{214} = 1.00\\,\\mathrm{mmol}\\) 產生 \\(3.00\\,\\mathrm{mmol}\\,\\mathrm{I_2}\\)，\\([\\mathrm{I_2}] = \\frac{3.00}{250} = 0.0120\\,\\mathrm{M}\\)。取 \\(20.0\\,\\mathrm{mL}\\) 乙水溶液耗 \\(\\mathrm{I_2}\\) \\(0.0120 \\times 20.00 = 0.240\\,\\mathrm{mmol}\\)，原 \\(100.0\\,\\mathrm{mL}\\) 含維他命 C \\(1.20\\,\\mathrm{mmol} = 0.2112\\,\\mathrm{g}\\)，重量百分率 \\(= \\frac{0.2112}{0.352} \\times 100\\% = 60\\%\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-45",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-7",
+      "topicTags": [
+        "chem-prof-2:ac-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-G-c"
+      ],
+      "stemMd": "有關紅外光及紅外光吸收光譜法的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "近紅外光、中紅外光及遠紅外光三者中，波長最長者為近紅外光",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "紅外光吸收光譜屬於分子光譜，是由於價電子吸收紅外光由基態躍遷至激發態而產生的電子能階光譜",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "分子振動躍遷所需能量通常大於分子中鍵結電子躍遷所需能量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若分子吸收紅外光的能量與分子振動躍遷所需能量相同，且使分子偶極矩發生改變，則可能在紅外光譜中被觀察到吸收峰",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 紅外光吸收須滿足能量符合振動能階差且振動過程伴隨分子偶極矩變化，(D) 正確。三者中波長最長為遠紅外光；紅外光譜屬振動－轉動光譜，能量小於電子躍遷。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-46",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-7",
+      "topicTags": [
+        "chem-prof-2:ac-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-G-b"
+      ],
+      "stemMd": "有關有機化合物的可見光與紫外線吸收光譜法的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "助色團與發色團相連時，通常會降低分子中發色團的吸收強度，使發色團的莫耳吸光係數變小",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "當助色團（例如羥基（\\(\\mathrm{-OH}\\)））與發色團（例如苯）直接相連時，會使分子中發色團的吸收峰波長改變",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "助色團通常是含有雙鍵或參鍵的原子團",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "含共軛雙鍵的某有機化合物，其可見光與紫外線吸收光譜在 \\(250\\,\\mathrm{nm}\\) 有最大吸收（最大吸收波長 \\(250\\,\\mathrm{nm}\\)），主要是由分子內電子能階間的電子轉移以 \\(\\sigma \\to \\sigma^*\\) 的躍遷所產生",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 助色團（如 \\(\\mathrm{-OH、-NH_2}\\)）含孤對電子，與發色團直接相連時會產生紅移（波長變長）並增強吸收強度，(B) 正確。發色團才含不飽和鍵；共軛雙鍵的吸收屬 \\(\\pi \\to \\pi^*\\) 躍遷。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-47",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-2",
+      "topicTags": [
+        "chem-prof-2:ac-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-B-b"
+      ],
+      "stemMd": "在 \\(25\\,^\\circ\\mathrm{C}\\) 下，\\(90.0\\) 毫升的緩衝溶液中含有 \\(0.10\\,\\mathrm{M\\,CH_3COOH}\\) 及 \\(0.10\\,\\mathrm{M\\,CH_3COONa}\\)，當加入 \\(0.10\\,\\mathrm{M\\,NaOH}\\) \\(10.0\\) 毫升混合均勻且完全反應後，若水溶液總體積為 \\(100.0\\) 毫升，則此水溶液最終的 \\([\\mathrm{H^+}]\\) 為多少（\\(\\mathrm{M}\\)）？（\\(\\mathrm{CH_3COOH}\\) 之 \\(K_a = 1.8 \\times 10^{-5}\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(8.1 \\times 10^{-2}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2.3 \\times 10^{-5}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1.8 \\times 10^{-5}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.4 \\times 10^{-5}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 原含 \\(\\mathrm{CH_3COOH}\\) \\(9.0\\,\\mathrm{mmol}\\)、\\(\\mathrm{CH_3COO^-}\\) \\(9.0\\,\\mathrm{mmol}\\)，加入 \\(\\mathrm{OH^-}\\) \\(1.0\\,\\mathrm{mmol}\\) 後，剩餘 \\(\\mathrm{CH_3COOH} = 8.0\\,\\mathrm{mmol}\\)、\\(\\mathrm{CH_3COO^-} = 10.0\\,\\mathrm{mmol}\\)。故 \\([\\mathrm{H^+}] = K_a \\frac{n_{\\text{酸}}}{n_{\\text{鹼}}} = 1.8 \\times 10^{-5} \\times \\frac{8.0}{10.0} = 1.44 \\times 10^{-5}\\,\\mathrm{M}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-48",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-2",
+      "topicTags": [
+        "chem-prof-2:ac-2:kp-2",
+        "chem-prof-2:ac-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-B-b",
+        "化工-專-分析-F-c"
+      ],
+      "stemMd": "對某 \\(\\mathrm{KMnO_4}\\) 標準溶液的濃度進行標定時，先將 \\(0.2010\\) 公克的草酸鈉（\\(\\mathrm{Na_2C_2O_4}\\)）置於錐形瓶中、加入 \\(50.00\\) 毫升 \\(1\\,\\mathrm{M}\\) 硫酸水溶液酸化並搖晃使草酸鈉完全溶解後，再將此水溶液加熱至 \\(60\\,^\\circ\\mathrm{C}\\)，趁熱以此 \\(\\mathrm{KMnO_4}\\) 標準溶液滴定，當滴入 \\(25.00\\) 毫升時，恰到達滴定終點。接著另以此 \\(\\mathrm{KMnO_4}\\) 標準溶液滴定某含有亞鐵離子（\\(\\mathrm{Fe^{2+}}\\)）且已酸化處理的水溶液試樣 \\(50\\) 毫升（甲水溶液），當滴入 \\(20.00\\) 毫升時，恰到達滴定終點（若此水溶液試樣中不含干擾本滴定反應之物質），則此亞鐵離子的水溶液試樣 \\(50\\) 毫升（甲水溶液）中所含 \\(\\mathrm{Fe^{2+}}\\) 的質量（\\(\\mathrm{mg}\\)）為多少？（式量：\\(\\mathrm{Na_2C_2O_4}=134\\)，原子量：\\(\\mathrm{Fe}=56\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(33.60\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(67.20\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(134.4\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(168.0\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** \\(n(\\mathrm{Na_2C_2O_4}) = \\frac{0.2010}{134} = 1.50\\,\\mathrm{mmol}\\)，依 \\(2\\mathrm{MnO_4^-}:5\\mathrm{C_2O_4^{2-}}\\) 得 \\(n(\\mathrm{KMnO_4}) = 0.600\\,\\mathrm{mmol}\\)，\\([\\mathrm{KMnO_4}] = \\frac{0.600}{25.00} = 0.0240\\,\\mathrm{M}\\)。滴定 \\(\\mathrm{Fe^{2+}}\\) 用去 \\(0.0240 \\times 20.00 = 0.480\\,\\mathrm{mmol}\\)，依 \\(1\\mathrm{MnO_4^-}:5\\mathrm{Fe^{2+}}\\) 得 \\(n(\\mathrm{Fe^{2+}}) = 2.40\\,\\mathrm{mmol}\\)，質量 \\(= 2.40 \\times 56 = 134.4\\,\\mathrm{mg}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-49",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-6",
+      "topicTags": [
+        "chem-prof-2:ac-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-F-d"
+      ],
+      "stemMd": "取 \\(1.36\\) 公克的硝酸銀（\\(\\mathrm{AgNO_3}\\)），以純水將其完全溶解並稀釋至 \\(100.0\\) 毫升並混合均勻，配製得硝酸銀水溶液（甲水溶液）。取硝酸銀水溶液（甲水溶液）\\(50.0\\) 毫升並置於錐形瓶中，加入 5 毫升鐵明礬指示劑及 10 毫升 \\(6\\,\\mathrm{M}\\) 硝酸並混合均勻，以濃度待標定的 \\(\\mathrm{KSCN}\\) 水溶液（乙水溶液）滴定，當滴入 \\(\\mathrm{KSCN}\\) 水溶液（乙水溶液）\\(20.00\\) 毫升時，恰到達滴定終點。精稱某含氯化鋇（\\(\\mathrm{BaCl_2}\\)）試樣 \\(0.208\\) 公克，置於錐形瓶中，加入硝酸銀水溶液（甲水溶液）剩餘的 \\(50.0\\) 毫升，使反應完全後再濾除生成的氯化銀沉澱（若試樣中僅有氯離子會與硝酸銀水溶液產生氯化銀沉澱，其它成分不參與反應），接著以 \\(\\mathrm{KSCN}\\) 水溶液（乙水溶液）滴定過量的銀離子，當滴入 \\(18.00\\) 毫升時，恰到達滴定終點，則該試樣氯化鋇（\\(\\mathrm{BaCl_2}\\)）的重量百分率（%）為多少？（式量：\\(\\mathrm{AgNO_3}=170，\\mathrm{BaCl_2}=208\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(80.0\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(40.0\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(20.0\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10.0\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 甲液 \\(50.0\\,\\mathrm{mL}\\) 含 \\(\\mathrm{Ag^+} = \\frac{1.36}{170} \\times \\frac{50}{100} = 4.00\\,\\mathrm{mmol}\\)，故 \\([\\mathrm{KSCN}] = \\frac{4.00}{20.00} = 0.200\\,\\mathrm{M}\\)。反滴定耗 \\(\\mathrm{KSCN}\\) \\(0.200 \\times 18.00 = 3.60\\,\\mathrm{mmol}\\)，與 \\(\\mathrm{Cl^-}\\) 反應之 \\(\\mathrm{Ag^+} = 4.00 - 3.60 = 0.40\\,\\mathrm{mmol}\\)，故 \\(n(\\mathrm{BaCl_2}) = 0.20\\,\\mathrm{mmol} = 0.0416\\,\\mathrm{g}\\)，重量百分率 \\(= \\frac{0.0416}{0.208} \\times 100\\% = 20.0\\%\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "chem-prof-2-111-50",
+      "subject": "chem-prof-2",
+      "year": 111,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chem-prof-2:ac-6",
+      "topicTags": [
+        "chem-prof-2:ac-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "化工-專-分析-F-e"
+      ],
+      "stemMd": "精稱 \\(0.2500\\) 公克的無水碳酸鈣（\\(\\mathrm{CaCO_3}\\)）置於 \\(250\\) 毫升燒杯中，緩緩滴入 \\(0.5\\,\\mathrm{M}\\) 鹽酸將其完全溶解後，加入 \\(100.0\\) 毫升純水稀釋，所得水溶液再加熱以去除所產生的二氧化碳後並冷卻，加入甲基橙指示劑，以氨水或鹽酸調整水溶液顏色至橙色，將其移入 \\(250.0\\) 毫升量瓶中，再加入純水至量瓶刻度標線並混合均勻，配製得到鈣標準溶液。取此鈣標準溶液 \\(20.00\\) 毫升，置於錐形瓶中，加入 1 毫升緩衝溶液及 2 滴染毛色媒黑 T（EBT）指示劑並混合均勻，以某乙二胺四乙酸（EDTA）水溶液（甲水溶液）滴定，當滴入甲水溶液 \\(10.00\\) 毫升後，恰到達滴定終點。將某僅含有鈣離子及鎂離子的 \\(100.0\\) 毫升水溶液試樣（乙水溶液），分成體積相等的丙及丁兩杯水溶液試樣，再於兩杯水溶液試樣中分別加入適當及適量的緩衝溶液，調控使丙水溶液試樣 \\(\\mathrm{pH}\\) 為 10 及丁水溶液試樣 \\(\\mathrm{pH}\\) 為 12、且分別再於丙水溶液試樣加入 EBT 當指示劑及丁水溶液試樣加入羥萘酚藍（NN）當指示劑。以乙二胺四乙酸（EDTA）水溶液（甲水溶液）滴定丙及丁兩水溶液試樣，分別滴入 \\(20.00\\) 毫升至丙水溶液試樣及 \\(10.00\\) 毫升至丁水溶液試樣，恰分別到達兩者各別的滴定終點，則原 \\(100.0\\) 毫升水溶液試樣（乙水溶液）的鎂硬度（以 \\(\\mathrm{ppm\\,CaCO_3}\\) 表示）為多少？（式量：\\(\\mathrm{CaCO_3}=100\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "200",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "250",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "400",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 鈣標準液濃度 \\(= \\frac{0.2500/100}{0.2500} = 0.0100\\,\\mathrm{M}\\)，取 \\(20.00\\,\\mathrm{mL}\\) 含 \\(0.200\\,\\mathrm{mmol}\\)，故 \\([\\mathrm{EDTA}] = \\frac{0.200}{10.00} = 0.0200\\,\\mathrm{M}\\)。丙液（50.0 mL）測總硬度用 \\(20.00\\,\\mathrm{mL}\\)，丁液（50.0 mL）測鈣硬度用 \\(10.00\\,\\mathrm{mL}\\)，故鎂離子耗 \\(10.00\\,\\mathrm{mL}\\)，即 \\(n(\\mathrm{Mg^{2+}}) = 0.200\\,\\mathrm{mmol}\\)（相當 \\(20.0\\,\\mathrm{mg\\,CaCO_3}\\)），鎂硬度 \\(= \\frac{20.0\\,\\mathrm{mg}}{0.0500\\,\\mathrm{L}} = 400\\,\\mathrm{ppm\\,CaCO_3}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
