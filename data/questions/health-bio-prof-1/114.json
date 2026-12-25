@@ -1,0 +1,2413 @@
+{
+  "schemaVersion": 1,
+  "subject": "health-bio-prof-1",
+  "year": 114,
+  "tctePaperCode": "114-4y-10-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "health-bio-prof-1-114-g43",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 43-44 題",
+      "contextMd": "動物從水域環境演化至陸域環境中，需克服水分喪失、氣體交換、運動方式與繁殖策略等挑戰，兩生類、爬蟲類、鳥類與哺乳類的適應機制顯示出各自發展不同生理特徵，使其更適應陸域環境，以下將探討動物如何適應陸域環境，並比較不同類群演化趨勢。",
+      "images": [],
+      "questionIds": [
+        "health-bio-prof-1-114-43-s1",
+        "health-bio-prof-1-114-44-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "health-bio-prof-1-114-g45",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 45-46 題",
+      "contextMd": "健康女性生殖系統位於骨盆腔中，重要器官與構造包括卵巢、輸卵管、子宮、子宮頸與陰道如圖（四），女性在青春期前後及懷孕的過程中，這些器官與構造分別扮演重要角色，彼此間會相互影響。",
+      "images": [
+        {
+          "id": "health-bio-prof-1-114-g45-fig1",
+          "role": "context",
+          "path": "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-g45-fig1.webp",
+          "sha256": "21329e71273fc92faefadfc325b626037c71be982dd01cbb4f2b3c182f8043b7",
+          "width": 967,
+          "height": 758,
+          "caption": "圖(四) 健康女性生殖系統示意圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "health-bio-prof-1-114-45-s1",
+        "health-bio-prof-1-114-46-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "health-bio-prof-1-114-g47",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 47-48 題",
+      "contextMd": "曼赤肯貓有短腿標準型及長腿非標準型，短腿特徵為軟骨發育不全之症狀，起因於體染色體突變，突變短腿基因（\\(Mk\\)）為顯性，正常長腿基因（\\(mk\\)）為隱性，若出現短腿同基因型（\\(MkMk\\)），胚胎無法正常發育。貓的毛色由多個基因參與調控，其中 Orange 基因（等位基因 \\(O\\) 與 \\(o\\)）位於 X 染色體，\\(O\\) 及其同基因型（\\(OO\\)）表現橘色，\\(o\\) 及其同基因型（\\(oo\\)）表現黑色，異基因型（\\(Oo\\)）同時表現橘色與黑色（玳瑁色）。",
+      "images": [],
+      "questionIds": [
+        "health-bio-prof-1-114-47-s1",
+        "health-bio-prof-1-114-48-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "health-bio-prof-1-114-g49",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 49-50 題",
+      "contextMd": "生物多樣性之父威爾森（E. O. Wilson）在《生物圈的未來》一書中，將生物多樣性所面臨的威脅歸納為河馬效應（The HIPPO dilemma），HIPPO 分別為五個英文單字縮寫：H 指棲地喪失、I 指外來種引進、P 是污染、另一 P 是人口成長、O 是資源過度利用與耗損，這些因素是全球生物保育所共同面臨的問題。",
+      "images": [],
+      "questionIds": [
+        "health-bio-prof-1-114-49-s1",
+        "health-bio-prof-1-114-50-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "health-bio-prof-1-114-1",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-1",
+      "topicTags": [
+        "health-bio-prof-1:bio-1:kp-1",
+        "health-bio-prof-1:bio-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-A-a",
+        "衛護-專-生物-B-a"
+      ],
+      "stemMd": "細胞需要新陳代謝維持生命現象，有關新陳代謝的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "細胞內進行能量的傳遞轉換方式，主要是利用單磷酸腺苷分子",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "植物細胞光合作用的碳反應又稱卡爾文循環，為一種異化作用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "小分子胺基酸可經同化作用建構成主要由 C、H、O、P 元素組成的大分子蛋白質",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "無氧呼吸或有氧呼吸的糖解作用，皆能分解葡萄糖產生三碳醣的丙酮酸",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 主要利用「三磷酸腺苷（ATP）」。(B) 卡爾文循環將二氧化碳固定合成醣類，屬於「同化作用」。(C) 蛋白質主要元素為 C、H、O、N（部分含 S），非 P。(D) 正確，糖解作用於細胞質進行，將 6 碳葡萄糖分解為兩分子 3 碳丙酮酸。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-2",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-d"
+      ],
+      "stemMd": "植物根的功能和構造在不同環境條件下，展現出不同的特殊適應性差異，根的某些部分除負責吸收水分和無機鹽外，還能進一步演化為適應特殊環境需求的各種變態根，有關根的構造、功能和其因適應環境形成的特化形式之敘述，下列何者正確？\n① 呼吸根內部含有通氣組織，適合生長在富氧環境中，可促進水分蒸散作用的進行\n② 軸根系深入土壤，在乾旱環境中有效率吸取深層土壤水分，同時具有支撐植株的功能\n③ 板根的主要功能是加強對土壤抓附能力，可為熱帶雨林中高大樹木提供穩定的支撐\n④ 鬚根系多分布地表淺層土壤，較適合在養分豐富但乾旱的土壤中進行有效的水分吸收\n⑤ 氣生根是特化的不定根，可吸收空氣中的水分和營養物質，常見於附生植物如蘭花",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ① 呼吸根適應「缺氧」泥濘水域環境（如紅樹林），目的在協助氣體交換。② 正確。③ 板根主要形成主因為熱帶雨林淺層土壤氧氣與養分集中、擴大吸收面積並防沖刷（官方確認說明指出 ③ 描述不完整有誤）。④ 鬚根系適合吸收表層雨水，不利乾旱深層取水。⑤ 正確，蘭花氣生根具根被可吸收空氣中水氣。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-3",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-4",
+        "health-bio-prof-1:bio-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-d",
+        "衛護-專-生物-B-e"
+      ],
+      "stemMd": "植物葉片是進行光合作用的主要場所，葉片內部結構與組織具高度分化，有關陸生植物葉片結構的敘述，下列何者正確？\n① 表皮的角質層能有效防止水分蒸散\n② 柵狀組織是光合作用的主要部位，因其富含葉綠體\n③ 海綿組織細胞間隙用於支持葉片結構的穩定性\n④ 氣孔的開關由上表皮的保衛細胞控制",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** ① 正確。② 正確。③ 海綿組織細胞間隙主要用於「氣體交換與擴散」。④ 一般陸生雙子葉植物氣孔多分布於「下表皮」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-4",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-e"
+      ],
+      "stemMd": "植物葉片氣孔開閉與保衛細胞膨脹收縮間具密切關係，有關氣孔開閉與保衛細胞生理調控的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "氣孔開閉受光照、溫度和水分等多因素調控，具有生態適應性",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氣孔開啟可提高二氧化碳吸收，從而促進葉肉細胞的蒸散作用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "氣孔開啟主要依賴植物的蒸散速率，與光合作用效率無直接關係",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當鈉離子從表皮細胞移入保衛細胞，使保衛細胞膨脹而導致氣孔打開",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 正確。(B) 蒸散作用為水分經氣孔散失，並非由二氧化碳吸收所促進。(C) 氣孔開啟供應光合作用所需 \\(\\text{CO}_2\\)，兩者密切相關。(D) 移入保衛細胞調控滲透壓者主要為「鉀離子（\\(\\text{K}^+\\)）」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-5",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-e"
+      ],
+      "stemMd": "維管束植物水分縱向運輸過程中，木質部中水柱完整性是維持穩定運輸關鍵，若因氣泡導致空穴現象而中斷水柱，可能造成水分運輸喪失，有關維管束植物水分運輸動力的敘述，下列何者正確？\n① 根壓是木質部中水柱移動主要動力，特別在大型植物中具重要性\n② 導管結構如壁孔構造，能促進水分在相鄰導管間流動來減少空穴影響範圍\n③ 蒸散作用產生的拉力能維持木質部內水柱張力，同時防止空穴形成\n④ 管胞運輸效率低，但其結構緊密，能有效防止空穴現象擴散",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 依本題官方確認說明與命題意涵：① 高大樹木水分上升主要動力為「蒸散作用拉力」而非根壓（① 錯）。② 正確，壁孔可讓水分繞過受氣泡阻塞的導管橫向流動。③ 正確（註：此處為試題選項敘述，蒸散拉力維持木質部水分連續運輸）。④ 依官方答題關鍵選 ② ③。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-6",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-f"
+      ],
+      "stemMd": "有關健康人體消化系統的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "唾液中含蛋白酶，可初步將蛋白質分解成多肽類",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "胃屬於消化管而不屬於消化腺，可將食物磨成食糜",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "可分泌進入小腸中的消化液包含膽汁、胰液及腸液",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "賁門括約肌通常呈收縮狀態，可防止胃酸流入十二指腸",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 唾液含「唾液澱粉酶」。(B) 胃壁內含胃腺分泌胃液，同時具有消化管與消化腺功能。(C) 正確，肝臟膽汁、胰臟胰液與小腸腸液皆進入小腸參與消化。(D) 防止胃酸進入十二指腸者為「幽門括約肌」（賁門防止逆流回食道）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-7",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-g"
+      ],
+      "stemMd": "健康人體心臟血管系統包含下列構造，有關血液在體循環與肺循環的流動順序，下列何者正確？\n① 左心房\n② 左心室\n③ 右心房\n④ 右心室\n⑤ 上下腔靜脈\n⑥ 肺靜脈\n⑦ 肺動脈\n⑧ 主動脈",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① → ⑦ → ⑥ → ③ → ④ → ⑧ → ⑤ → ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② → ⑧ → ⑤ → ③ → ④ → ⑦ → ⑥ → ①",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ → ⑤ → ⑧ → ② → ① → ⑥ → ⑦ → ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ → ⑤ → ⑧ → ② → ① → ⑦ → ⑥ → ③",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 完整血液循環路徑：左心室（②）→ 主動脈（⑧）→ 全身微血管 → 上下腔靜脈（⑤）→ 右心房（③）→ 右心室（④）→ 肺動脈（⑦）→ 肺泡微血管 → 肺靜脈（⑥）→ 左心房（①）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-8",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-g"
+      ],
+      "stemMd": "有關健康人體血液的敘述，下列何者正確？\n① 血液約占體重的十分之一\n② 血液由 55% 血球與 45% 血漿組成\n③ 血漿中約有 18% 血漿蛋白，其餘主要成分為水\n④ 紅血球每立方毫米數量為 350～500 萬個，壽命約 120 天\n⑤ 血小板每立方毫米數量為 25～40 萬個，壽命約 5～9 天",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** ① 血液約占體重 7%～8%（約十三分之一）。② 應為 55% 血漿與 45% 血球。③ 血漿蛋白約占血漿 7%～8%。④ 正確。⑤ 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-9",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-h"
+      ],
+      "stemMd": "有關健康人體肺臟吸氣時的呼吸運動，肌肉、骨骼及肺臟之變化，下列何者正確？\n① 外肋間肌收縮\n② 外肋間肌舒張\n③ 肋骨下降\n④ 肋骨上升\n⑤ 胸骨下降\n⑥ 胸骨外擴上舉\n⑦ 肺內壓小於外界\n⑧ 肺內壓大於外界",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ ⑤ ⑧",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④ ⑥ ⑦",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ⑤ ⑦",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④ ⑥ ⑧",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 吸氣時外肋間肌收縮（①），使肋骨上升（④）、胸骨外擴上舉（⑥），且橫膈下降，胸腔容積擴大導致肺內壓小於外界大氣壓（⑦），空氣流入肺中。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-10",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-h"
+      ],
+      "stemMd": "有關健康人體泌尿系統及腎臟解剖構造的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "腎元由鮑氏囊、絲球體及輸尿管共同組成",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "將藥物及色素以主動運輸方式運至腎小管，此為尿液形成的分泌作用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "腎臟外觀似蠶豆，解剖構造由外至內依序為髓質、皮質及腎盂",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "過多的氫離子以主動運輸方式回到周圍微血管中，此為尿液形成的再吸收作用",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A) 腎元由絲球體、鮑氏囊與腎小管組成（不含輸尿管）。(B) 正確。(C) 由外至內依序為皮質、髓質、腎盂。(D) 過多的氫離子是由微血管「分泌」進入腎小管排除。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-11",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-j"
+      ],
+      "stemMd": "健康人體神經元包含下列結構，根據圖（一）選出神經元結構的正確配對？\n① 細胞本體\n② 細胞核\n③ 樹突\n④ 軸突\n⑤ 髓鞘\n⑥ 蘭氏結\n⑦ 軸突末端",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲：④；乙：③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙：①；丙：⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丙：②；丁：⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "丁：⑥；戊：⑦",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖中甲為樹突（③）、乙為軸突（④）、丙為髓鞘（⑤）、丁為蘭氏結（⑥）、戊為軸突末端（⑦）。故選 (D)。",
+      "images": [
+        {
+          "id": "health-bio-prof-1-114-11-fig1",
+          "role": "stem",
+          "path": "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-11-fig1.webp",
+          "sha256": "3fe0125cc4d51e779953f2c7eac3365060e5f3dde3dcf48c3a60e712ca06247d",
+          "width": 1383,
+          "height": 820,
+          "caption": "圖(一) 神經元結構示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-12",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-k"
+      ],
+      "stemMd": "有關健康人體內分泌器官與其分泌激素的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "褪黑激素由腦垂腺前葉製造與分泌",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "促甲狀腺素釋素由下視丘製造與分泌",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "腎上腺素及正腎上腺素由腎上腺皮質製造與分泌",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "催產素及抗利尿激素由下視丘製造，並儲存在腦垂腺前葉",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A) 褪黑激素由松果腺分泌。(B) 正確，下視丘分泌 TRH 刺激腦垂腺前葉分泌 TSH。(C) 腎上腺素與正腎上腺素由腎上腺「髓質」分泌。(D) 催產素與 ADH 儲存並釋放於腦垂腺「後葉」。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-13",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-1",
+        "health-bio-prof-1:bio-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-a",
+        "衛護-專-生物-B-d"
+      ],
+      "stemMd": "下列何種細胞的構造同時存在於動物與植物細胞？\n① 核孔\n② 微管\n③ 細胞板\n④ 類囊體\n⑤ 高基氏體\n⑥ 原生質絲",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ ⑤ ⑥",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 核孔（①）、微管（②）與高基氏體（⑤）皆同時存在於動植物細胞。細胞板（③）、類囊體（④，位於葉綠體內）與原生質絲（⑥）為植物細胞特有。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-14",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-k"
+      ],
+      "stemMd": "有關健康人體胰臟與胰島腺的敘述，下列何者正確？\n① 胰臟同時具外分泌腺與內分泌腺功能\n② 胰島 \\(\\alpha\\) 細胞分泌胰島素，\\(\\beta\\) 細胞分泌升糖素\n③ 升糖素會促使葡萄糖合成為肝醣供人體利用\n④ 胰島素分泌不足或胰島素受體異常可能會導致糖尿病\n⑤ 血糖正常濃度約 \\(90 \\sim 100\\,\\text{mg/100 ml}\\)，飯後血糖濃度高於此數值則胰島素分泌增加",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④ ⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ① 正確。② \\(\\alpha\\) 細胞分泌升糖素，\\(\\beta\\) 細胞分泌胰島素（敘述顛倒）。③ 升糖素促使「肝醣分解為葡萄糖」。④ 正確。⑤ 正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-15",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-a"
+      ],
+      "stemMd": "真核細胞內膜系統將細胞質分隔出能進行獨立反應的空間形成胞器，有關內膜系統特性與功能的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "內膜系統是由磷脂質分子雙層排列構成的雙層生物膜",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "內膜系統包含核膜、核糖體、高基氏體、內質網與細胞膜",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "高基氏體修飾來自於內質網的脂質與蛋白質，可形成溶體與分泌小泡",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "平滑內質網主要功能包含脂質合成、醣類代謝、吞噬作用與毒物解毒作用",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 磷脂質雙層構成的是「單層生物膜」（單位膜），非雙層膜。(B) 核糖體為無膜構造，不屬內膜系統。(C) 正確。(D) 吞噬作用主要涉及細胞膜與溶體，非平滑內質網功能。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-16",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-1",
+        "health-bio-prof-1:bio-2:kp-4",
+        "health-bio-prof-1:bio-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-a",
+        "衛護-專-生物-B-d",
+        "衛護-專-生物-C-d"
+      ],
+      "stemMd": "粒線體與葉綠體為細胞內半自主性胞器，有關兩者特性與功能的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "粒線體是人體細胞唯一含細胞核外 DNA 的胞器，其 DNA 來自精子",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩者為單層膜胞器，推測均由原核細胞共生於真核細胞內後演化的結果",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "粒線體擁有核糖體且具獨立編碼，合成所有粒線體蛋白質，滿足粒線體的結構與功能",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "葉綠體是植物進行光合作用場所，其類囊體的光合色素能吸收紅光與藍光進行光合作用",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 人類粒線體 DNA 主要遺傳自「卵子（母系遺傳）」。(B) 兩者皆為「雙層膜」胞器。(C) 大部分粒線體蛋白質仍由細胞核基因編碼並於細胞質合成後輸入。(D) 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-17",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-2",
+        "health-bio-prof-1:bio-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-b",
+        "衛護-專-生物-C-d"
+      ],
+      "stemMd": "減數分裂是生物進行有性生殖，產生生殖細胞的過程，有關減數分裂的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第一次減數分裂後，女性生殖細胞在初級卵母細胞生成階段帶有單套染色體",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在減數分裂時若發生同源染色體配對產生染色體互換，此遺傳變異可提高對環境的適應力",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "第一減數分裂期時，經紡錘體作用使姊妹染色體從中節分離，各自向細胞兩端移動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若其中兩個子細胞的染色體套數正常，而另兩個子細胞的染色體套數異常，是因第一次減數分裂發生染色體未分離",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A) 第一次減數分裂後形成的是「次級卵母細胞」與第一極體（單套）。(B) 正確，聯會互換增加遺傳變異與適應潛力。(C) 第一減數分裂分離的是「同源染色體」。(D) 若 2 個正常、2 個異常，係「第二次」減數分裂姊妹染色體未分離所致。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-18",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-c"
+      ],
+      "stemMd": "以顯微鏡低倍率觀察細胞時，玻片可看到標本清晰影像，但調至高倍率時卻找不到標本，在顯微鏡正常情況下，下列何者為可能原因？\n① 玻片製作品質不佳\n② 染色時間不足\n③ 光線未適當調整\n④ 未調整視野範圍",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 低倍轉高倍時，視野範圍縮小且亮度變暗。若切換前未將目標移至低倍視野正中央（④ 未調整視野範圍），或未適度加大光圈提高亮度（③ 光線未適當調整），便會找不到標本。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-19",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "有關原生動物特性的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "營養方式以有機碳作為碳源",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "多數為多細胞生物，不具細胞壁",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "草履蟲以鞭毛擺動進行運動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "瘧原蟲主要經由食物或飲水傳播",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 正確，原生動物屬於異營生物，以有機物為碳源。(B) 多數為「單細胞」生物。(C) 草履蟲以「纖毛」運動。(D) 瘧原蟲經由瘧蚊叮咬傳播。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-20",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-i"
+      ],
+      "stemMd": "健康人體對抗外來物質演化出防禦系統，有關人體免疫作用的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "參與後天性免疫作用的細胞均來自骨髓造血幹細胞，於胸腺發育活化成熟",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "組織受損傷時，受創組織分泌發炎因子產生發炎反應，屬後天性免疫作用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "胎兒經胎盤獲得母體抵抗力，降低出生後病原體的感染，屬先天性免疫作用",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "暴露病原體後立刻施打對應免疫球蛋白，降低抗原活性與移動能力，屬後天性免疫作用",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) B 細胞於骨髓成熟，僅 T 細胞於胸腺成熟。(B) 發炎反應屬於先天性（非專一性）免疫。(C) 經胎盤獲得母體抗體屬於「被動免疫」（後天性免疫）。(D) 正確，施打免疫球蛋白屬後天性人工被動免疫。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-21",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-a"
+      ],
+      "stemMd": "雙重受精是被子植物特有生殖過程，涉及精細胞與胚囊內結構的交互關係，有關雙重受精過程的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "胚囊內兩個極核分裂後，形成胚乳的三倍體細胞核",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "精核與胚囊內所有細胞均發生核融合，形成多核合子",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "精細胞需通過減數分裂分化為管核與營養核，後者發育為胚",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "第一個精核與卵結合形成胚，第二個精核與兩個極核結合形成胚乳核",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 被子植物雙重受精中，花粉管內的兩個精細胞分別與「卵細胞」結合形成雙套合子（發育為胚），另一精細胞與「兩個極核」結合形成三套胚乳核（發育為胚乳）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-22",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-8",
+        "health-bio-prof-1:bio-3:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-h",
+        "衛護-專-生物-C-j"
+      ],
+      "stemMd": "生物多樣性受到多種環境因子的影響，例如溫度、濕度、光照、棲地結構與人為干擾，不同環境條件可能導致某些物種適應或偏好特定區域，例如苔蘚植物多出現在陰暗潮濕處，而陽光充足的區域則適合草本與開花植物生長。小嘉設計下列 5 種不同調查方法來評估校園內環境因子對生物多樣性的影響，有關調查方法的敘述，下列何者正確？\n① 不同環境如草地及樹蔭，記錄物種數量與種類，分析環境因子的影響\n② 經由顏色標記不同區域的生物，以確保不重複計算到相同的個體\n③ 測量不同區域的光照強度與植物種類分布，來探討光照對生物多樣性的影響\n④ 一週內每天記錄同區域生物，確保數據穩定性與代表性，且分析與環境條件相關性\n⑤ 記錄校園內單一時間如早晨或午後氣溫，評估溫度對生物分布的影響",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④ ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ①、③、④ 皆能系統化比較不同環境因子與長期數據，合理評估生物多樣性。② 不宜以顏色隨意標記區域內所有生物（尤其植物與多數動物可能干擾或傷及生物）。⑤ 僅記錄單一時段氣溫代表性不足，無法推論溫度對分布的影響。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-23",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "有關生物分類系統之演變與現代分類方式的敘述，下列何者正確？\n① 五界系統與三域系統的分類方式相同，僅命名的方式不同\n② 懷塔克的五界系統包括原核生物界、原生生物界、真菌界、植物界與動物界\n③ 渥易斯的三域系統將生物分為細菌域、古菌域與真核生物域\n④ 林奈的二名法由屬名與種小名組成，屬名首字母需大寫，種小名則小寫，並以斜體表示\n⑤ 古菌與細菌在細胞壁結構、細胞膜成分與遺傳特性上完全相同，故早期分為同一類群",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④ ⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ① 三域系統將原核生物區分為細菌域與古菌域，分類基準（rRNA 序列親緣）亦不同。⑤ 古菌與細菌在細胞壁、細胞膜成分與遺傳表現上皆有明顯差異。②、③、④ 敘述皆正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-24",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-g"
+      ],
+      "stemMd": "西元 1831 年達爾文搭乘小獵犬號展開為期五年的航海旅程，這期間的見聞對達爾文後來發展演化論產生深遠影響，有關達爾文及演化論的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "天擇力量會促使族群中個體產生新遺傳變異",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "拉馬克與達爾文的學說都認為所有生物均來自共同祖先",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "西元 1837 年達爾文畫下一幅生命樹，說明物種演化過程多是線性漸變",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "認為物種會過度繁殖，僅少數可存活，是受到馬爾薩斯「人口學原理」的影響",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 天擇僅「篩選」既有變異，不直接促使產生新變異。(B) 拉馬克不認為所有生物皆來自單一共同祖先。(C) 達爾文生命樹強調「樹枝狀分歧」演化，非單一線性。(D) 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-25",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-d"
+      ],
+      "stemMd": "核苷酸是構成 DNA 與 RNA 的基本單元，有關核苷酸及核酸的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "核苷酸包含磷酸、含氮鹼基與六碳醣等三部分",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "核苷酸中醣類分子以第三個碳原子與磷酸產生鍵結",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "含氮鹼基中嘌呤類結構為雙環，嘧啶類結構為單環",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "DNA 含氮鹼基可相互配對，其中腺嘌呤與胸腺嘧啶可藉三個氫鍵產生連結",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 含「五碳醣」而非六碳醣。(B) 核苷酸本身磷酸基接在五碳醣的第「五」個碳原子。(C) 正確，嘌呤（A、G）為雙環，嘧啶（C、T、U）為單環。(D) A 與 T 間以「兩個」氫鍵配對（G 與 C 間為三個）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-26",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-d"
+      ],
+      "stemMd": "圖（二）為遺傳訊息的傳遞與表現，有關圖中各階段的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "丙利用核糖體進行異化作用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙藉由 DNA 聚合酶進行催化",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲發生於細胞週期的細胞分裂期",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "就真核生物而言，甲與乙發生於細胞核",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖中甲為 DNA 複製、乙為轉錄、丙為轉譯。(A) 合成蛋白質屬「同化作用」。(B) 轉錄由「RNA 聚合酶」催化。(C) DNA 複製發生於「間期」（S 期）。(D) 正確，真核生物的 DNA 複製與轉錄皆發生於細胞核內。故選 (D)。",
+      "images": [
+        {
+          "id": "health-bio-prof-1-114-26-fig1",
+          "role": "stem",
+          "path": "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-26-fig1.webp",
+          "sha256": "f7fdf310747445ea7e3f08db4445d65501100b164a11ebb6a9b133b3ad4fcd2c",
+          "width": 987,
+          "height": 712,
+          "caption": "圖(二) 遺傳訊息傳遞與表現示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-27",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-f"
+      ],
+      "stemMd": "秤取等量材料進行 DNA 粗萃取時，下列何者可獲得較多 DNA？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "肌肉組織",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "雞蛋蛋白",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "植物木質部",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "剪下的頭髮",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 肌肉細胞為活細胞且具有多個細胞核，DNA 含量豐富。雞蛋蛋白主要為蛋白質與水；成熟植物木質部多為死細胞壁；剪下的頭髮為不含細胞核的角質蛋白。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-28",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-5",
+        "health-bio-prof-1:bio-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-e",
+        "衛護-專-生物-E-a"
+      ],
+      "stemMd": "染色體異常會引發遺傳疾病，以唐氏症最為人熟知，該病肇因於染色體數目異常；有些遺傳疾病則出現染色體構造變化，如威廉氏症候群起因於第七對染色體缺失。若同時對數百種已知染色體缺失與數目異常，進行胎兒遺傳診斷，下列何者最適合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "基因編輯",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "基因重組",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "DNA 微陣列",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "染色體核型分析",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** DNA 微陣列（染色體微陣列晶片，aCGH／SNP array）可同時高通量偵測數百種已知的微小片段缺失、重複與數目異常；傳統核型分析解析度較低，難以檢出微小缺失。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-29",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "病毒與細菌可能引發人類傳染性疾病，有關病毒與細菌特性的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "病毒具蛋白質外殼，其主要功能為保護病毒核酸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "細菌與病毒遺傳物質同時具 DNA 和 RNA 核酸成分",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "細菌具內孢子，其主要功能有助細菌黏附物體表面",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "細菌可用革蘭氏染色法分類，只在宿主細胞中表現生命現象",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 正確。(B) 單一病毒僅含 DNA 或 RNA 其中一種核酸。(C) 內孢子用於度過惡劣環境，非黏附功能（黏附多為線毛或莢膜）。(D) 細菌為獨立細胞生物，非僅於宿主細胞中才表現生命現象。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-30",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-2",
+      "topicTags": [
+        "health-bio-prof-1:bio-2:kp-8",
+        "health-bio-prof-1:bio-2:kp-9",
+        "health-bio-prof-1:bio-2:kp-10",
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-B-h",
+        "衛護-專-生物-B-i",
+        "衛護-專-生物-B-j",
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "小文一年前施打流行性感冒病毒疫苗與新型冠狀病毒疫苗，近日因發燒、持續性咳嗽、胸痛，引發呼吸急促與呼吸困難而送入急診，初步檢傷判斷可能為肺部急性感染，經痰液檢體與胸部 X 光檢查後，發現胸部有白血球浸潤，痰液檢查尚未確認，有關此事件的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "推測此次感染不是流行性感冒病毒與新型冠狀病毒造成",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "胸痛、呼吸困難可能因發炎反應引發腹腔積水，壓迫肋間神經，影響病人呼吸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "導致肺炎的病原體有金黃色葡萄球菌、肺炎鏈球菌、黴漿菌、腺病毒等，需再進行鑑別診斷",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "白血球聚集產生滲出液影響肺泡微血管氣體交換的內呼吸作用，誘發腦幹呼吸調節中樞作用，造成呼吸急促",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 施打疫苗已一年，抗體效價下降且病毒變異，仍可能感染流感或新冠。(B) 肺炎常引起的是「胸腔（肋膜腔）」積水而非腹腔積水。(C) 正確，在痰液檢驗確認前，須考量多種可能之細菌與病毒病原進行鑑別診斷。(D) 肺泡與微血管間氣體交換稱為「外呼吸」。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-31",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "動物演化歷程中早期生物多呈現輻射對稱，兩側對稱動物出現後，身體結構發展與運動方式皆發生改變，此種對稱性與生存策略有相關，影響動物界演化與多樣性，有關兩側對稱動物的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩側對稱動物僅限於陸生環境，在水生環境中極為罕見",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩側對稱的演化使動物普遍發展出水管系統，以提高運動效率",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "兩側對稱動物的消化系統與輻射對稱動物相同，通常具有單一開口",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "兩側對稱動物的出現使得神經與感覺器官集中於前端，促成頭部形成",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 兩側對稱動物廣泛分布於水陸環境。(B) 水管系統為棘皮動物特有。(C) 兩側對稱動物多演化出完整消化道（具口與肛門）。(D) 正確，兩側對稱伴隨「頭化作用」（cephalization），利於定向移動與感覺整合。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-32",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-4",
+      "topicTags": [
+        "health-bio-prof-1:bio-4:kp-2",
+        "health-bio-prof-1:bio-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-D-b",
+        "衛護-專-生物-D-c"
+      ],
+      "stemMd": "生態系中各種化學元素或物質透過特定途徑在環境與生物體間流動，從環境進入生物體再回到環境，並再次被生物體吸收和利用，此完整過程稱物質循環，有關物質循環的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "魚菜共生系統主要是建構碳、氮、氧、水循環來維持生態系穩定",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氮元素釋放回自然環境中主要由脫氮作用，將硝酸鹽轉化成氮氣分子",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "碳與氮循環過程中，微生物分解生物殘骸使元素回歸大自然屬於分解者",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "氮循環中固氮細菌可與植物片利共生進行固氮作用，藉以提供植物氮源",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 根瘤菌等固氮細菌與豆科植物之間為雙方皆受惠的「互利共生」，而非片利共生。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-33",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-4",
+      "topicTags": [
+        "health-bio-prof-1:bio-4:kp-1",
+        "health-bio-prof-1:bio-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-D-a",
+        "衛護-專-生物-D-c"
+      ],
+      "stemMd": "小郁於公園內調查某生物族群數量後，繪製族群成長曲線如圖（三），有關此族群成長曲線的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "屬於 J 型成長曲線",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "另一生物在閉鎖環境下生存，可繪製相似族群成長曲線",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丙時期為減速期，該生物遇到的環境壓力較甲與乙時期低",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "該生物達到丁時期後，環境壓力增加會使當地族群負荷量下降",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 此為典型 S 型（邏輯斯）成長曲線。(B) 閉鎖環境下養分耗盡且廢物累積，後期族群量會衰退而非長期維持穩定。(C) 丙為減速期，環境阻力／壓力高於甲、乙期。(D) 正確，達到環境負載力（負荷量，丁期）後，環境惡化或壓力增加將使負荷量下降。故選 (D)。",
+      "images": [
+        {
+          "id": "health-bio-prof-1-114-33-fig1",
+          "role": "stem",
+          "path": "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-33-fig1.webp",
+          "sha256": "560b218bd8302f05026e1d363075c60e280c9b75eb6260405580826fe1f0e937",
+          "width": 1078,
+          "height": 737,
+          "caption": "圖(三) 族群成長曲線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-34",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-4",
+      "topicTags": [
+        "health-bio-prof-1:bio-4:kp-1",
+        "health-bio-prof-1:bio-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-D-a",
+        "衛護-專-生物-D-c"
+      ],
+      "stemMd": "生物圈指包含地球上所有生物及其生活環境，不同環境會形成不同生態系，有關生態系的組成層次，其範圍由小至大依序排列，下列何者正確？\n① 一隻黑面琵鷺\n② 四草紅樹林生態系\n③ 曾文溪中所有魚類\n④ 四草濕地所有兇狠圓軸蟹",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ ④ ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④ ② ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ④ ③ ②",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ ① ③ ②",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 由小至大依序為：個體（① 一隻黑面琵鷺）→ 族群（④ 同種之所有兇狠圓軸蟹）→ 群集（③ 多種魚類構成）→ 生態系（② 四草紅樹林生態系）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-35",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-4",
+      "topicTags": [
+        "health-bio-prof-1:bio-4:kp-1",
+        "health-bio-prof-1:bio-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-D-a",
+        "衛護-專-生物-D-c"
+      ],
+      "stemMd": "食物鏈是在生態系中不同營養階層的生物，因吃與被吃關係所建立的網絡，可連繫群落中不同物種，食物鏈甲與乙分別代表臺灣南北不同農場中的食物鏈，有關食物鏈的敘述，下列何者正確？\n\n食物鏈甲：玉米 → 蚱蜢 → 麻雀\n食物鏈乙：玉米 → 蟋蟀 → 青蛙 → 蛇\n\n① 蚱蜢與蟋蟀間存在競爭關係\n② 食物鏈中階層越高的物種其所含總能量越低\n③ 能量流動過程中熱能散失比例為食物鏈乙 ＞ 食物鏈甲\n④ 遭受等量汙染，因生物擴散作用使蛇體內累積較高汙染物",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ① 兩條食物鏈分處南北不同農場，不直接競爭。② 正確，能量金字塔呈遞減。③ 正確，食物鏈乙階層較多（3 次轉移 vs 2 次），總熱能散失比例高於甲。④ 應為「生物放大（累積）作用」，而非生物擴散作用。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-36",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-4",
+      "topicTags": [
+        "health-bio-prof-1:bio-4:kp-1",
+        "health-bio-prof-1:bio-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-D-a",
+        "衛護-專-生物-D-c"
+      ],
+      "stemMd": "消長又稱演替，指某地區生物群落隨著時間推移轉變，有關群集或消長的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "巔峰群集中其食物網複雜，生物多樣性低",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "先驅群集通常生物種類較多，多以植物為主",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "巔峰群集為群集消長至最終階段，組成不再發生大改變",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "次級消長指原族群因某原因如火災而破壞，重新產生演替過程",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 巔峰群集食物網複雜且生物多樣性「高」。(B) 先驅群集生物種類較「少」。(C) 正確。(D) 應為「原群集」（非單一族群）遭受破壞後重新消長。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-37",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-8",
+        "health-bio-prof-1:bio-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-h",
+        "衛護-專-生物-D-c"
+      ],
+      "stemMd": "保育是指通過一系列措施和策略來保護生物多樣性，確保它們生存和繁衍，維持生態系平衡與功能，有關物種保育措施或行動的敘述，下列何者正確？\n① 森林管理委員會（Forest Stewardship Council, FSC）認證有助打擊全球森林濫墾與濫伐，以維護生物多樣性\n② 世界自然保育聯盟（International Union for Conservation of Nature, IUCN）制定物種瀕危等級外，將保護區按其管理目標分為六大類\n③ 其他有效地區保育措施（Other Effective area-based Conservation Measures, OECMs）是指在保護區外透過特定管理措施，達成生物多樣性保護目標的空間或地區\n④ 永續發展目標（Sustainable Development Goals, SDGs）是聯合國於西元 2015 年提出的 19 項全球性目標",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ② ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ③ ④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** ①、②、③ 敘述皆正確。④ 聯合國 2015 年提出的 SDGs 共包含「17 項」全球性目標，非 19 項。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-38",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-8",
+        "health-bio-prof-1:bio-3:kp-10",
+        "health-bio-prof-1:bio-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-h",
+        "衛護-專-生物-C-j",
+        "衛護-專-生物-D-a"
+      ],
+      "stemMd": "小星為進行研究於四個地區調查其生物多樣性，結果如表（一），有關此調查結果的敘述，下列何者正確？\n\n表（一）\n\n| 地區 \\ 物種(隻) | A | B | C | D | E | F |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 甲 | 95 | 50 | 10 | 0 | 5 | 0 |\n| 乙 | 50 | 49 | 49 | 52 | 48 | 51 |\n| 丙 | 0 | 0 | 100 | 110 | 80 | 0 |\n| 丁 | 10 | 10 | 50 | 0 | 0 | 0 |\n\n① 乙地的均勻度大於甲地\n② 丁地的遺傳多樣性最低\n③ 物種豐富度為乙 ＞ 甲 ＞ 丙 ＞ 丁\n④ 甲、乙、丙、丁四個地區亦可代表四個不同群集",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ③ ④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ① 正確，乙地 6 種個體數幾乎均等（48～52），均勻度大於甲地。② 表格僅統計物種與個體數，無法直接判斷遺傳多樣性。③ 物種豐富度：乙＝6、甲＝4、丙＝3、丁＝3，丙與丁並列，非丙＞丁。④ 正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-39",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9",
+        "health-bio-prof-1:bio-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i",
+        "衛護-專-生物-E-c"
+      ],
+      "stemMd": "下列何者在有性生殖過程中，可觀察到符合孟德爾分離律與獨立分配律的性狀？\n① 鯨\n② 蘇鐵\n③ 鏈球菌\n④ 猴痘病毒",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 孟德爾遺傳定律適用於進行「有性生殖且具成對染色體之真核生物」，如 ① 鯨（哺乳動物）與 ② 蘇鐵（裸子植物）。③ 鏈球菌為原核生物、④ 猴痘病毒無細胞構造，皆不適用。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-40",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-5",
+      "topicTags": [
+        "health-bio-prof-1:bio-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-E-b"
+      ],
+      "stemMd": "藉由遺傳工程可將外來基因導入宿主進行表現，有關遺傳工程相關技術與材料的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "遺傳工程使用的載體，除質體外尚有病毒",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "肺炎鏈球菌轉形現象由洒吞於西元 1928 年發現",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Cas 9 是一種限制酶，可針對特定 DNA 序列進行切割",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "螢光酶基因為選擇標記基因，可用於轉形細胞的篩選",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 正確，常見載體包括質體、噬菌體與病毒。(B) 肺炎鏈球菌轉形由「格里夫茲（Griffith）」於 1928 年發現。(C) Cas9 為 CRISPR 系統中受 gRNA 導引的核酸內切酶，並非傳統識別迴文序列的限制酶。(D) 螢光酶／螢光蛋白基因屬於「報導基因」，主要用於追蹤表現位置與強度；常見選擇標記基因為抗生素抗性基因。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-41",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-5",
+      "topicTags": [
+        "health-bio-prof-1:bio-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-E-b"
+      ],
+      "stemMd": "自然界中僅少數細菌能如肺炎鏈球菌一般，直接由外界攝取 DNA 發生轉形，針對無法自行發生轉形的細菌，可由下列何種人為操作，促使其進行轉形？\n① 電擊\n② 農桿菌\n③ 熱休克\n④ 顯微注射",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 促使細菌細胞膜短暫形成孔洞以攝取質體 DNA 的常用人工方法為 ① 電穿孔（電擊法）與 ③ 氯化鈣處理配合熱休克法。農桿菌主要用於植物，顯微注射多用於動物受精卵／較大細胞。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-42",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-5",
+      "topicTags": [
+        "health-bio-prof-1:bio-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-E-a"
+      ],
+      "stemMd": "現代生物技術是利用基因、蛋白質或細胞操作，來生產對人類有益的生物或物質，有關現代生物技術的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "製造單株抗體的細胞是由幹細胞與 B 細胞融合而成",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "已分化之動物細胞可由 miRNA 誘發轉變為 iPS 細胞",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "使用重組病毒進行基因治療時，不須擔心發生感染或出現併發症",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "第一個獲得美國食品藥物管理局核准之基因工程藥物為人類第九凝血因子",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A) 單株抗體融合瘤細胞是由「骨髓瘤細胞（癌細胞）」與 B 細胞融合而成。(B) 正確（研究證實除轉錄因子外，特定 miRNA 亦可誘導體細胞重編程為 iPS 細胞）。(C) 病毒載體仍可能引發免疫反應或插入突變風險。(D) 第一個獲美國 FDA 核准的基因工程藥物為「人類胰島素（Humulin）」。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-43-s1",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 43,
+      "groupId": "health-bio-prof-1-114-g43",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "有關兩生類適應陸域環境的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "體表具角質鱗片，可減少水分散失",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "具完全內部受精系統，無需水域交配",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "幼體以鰓呼吸，成體主要使用肺進行氣體交換",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "屬於輻射對稱，但在胚胎發育中可見兩側對稱的幼蟲階段",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 兩生類皮膚裸露潮濕，無角質鱗片。(B) 多數兩生類採體外受精，需依賴水域繁殖。(C) 正確，幼體（如蝌蚪）用鰓呼吸，成體變態後以肺呼吸（輔以皮膚氣體交換）。(D) 兩生類終生為兩側對稱。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-44-s2",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 44,
+      "groupId": "health-bio-prof-1-114-g43",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-i"
+      ],
+      "stemMd": "有關哺乳類與鳥類恆溫適應的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鳥類和哺乳類皆具哺乳和育幼行為",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鳥類主要屬於卵生、哺乳類主要屬於胎生",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鳥類皆具飛行能力、哺乳類皆無飛行能力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鳥類的羽毛僅飛行功能、哺乳類的毛髮僅保溫功能",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A) 鳥類無乳腺，不行哺乳。(B) 正確。(C) 企鵝、鴕鳥不會飛；蝙蝠可飛行。(D) 鳥類羽毛兼具保溫、防水與求偶等功能；哺乳類毛髮亦具偽裝與感覺等功能。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-45-s1",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 45,
+      "groupId": "health-bio-prof-1-114-g45",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-2",
+        "health-bio-prof-1:bio-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-b",
+        "衛護-專-生物-C-c"
+      ],
+      "stemMd": "有關健康女性生殖系統的敘述，下列何者正確？\n① 卵子進行第二次減數分裂的位置在甲處\n② 次級卵母細胞發育成熟後由乙排出進入甲\n③ 精子與卵子在戊相遇受精後在此著床發育為胚胎\n④ 丁處細胞表面具纖毛，纖毛擺動可協助精子前進\n⑤ 丁處具乳酸菌，可營造弱酸環境避免外來細菌入侵\n⑥ 有些口服避孕藥作用是使丙處黏液不會變薄，進而阻擋精子進入",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ③ ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ② ⑤ ⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ④ ⑤ ⑥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ③ ④ ⑥",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 圖中甲為輸卵管、乙為卵巢、丙為子宮頸、丁為陰道、戊為子宮。① 正確，受精並完成第二次減數分裂皆在輸卵管（甲）。② 正確。③ 受精位置在輸卵管（甲）而非子宮（戊）。④ 具纖毛者為輸卵管（甲），非陰道（丁）。⑤ 正確。⑥ 正確，黃體素成分可使子宮頸黏液保持濃稠阻擋精子。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-46-s2",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 46,
+      "groupId": "health-bio-prof-1-114-g45",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-2",
+        "health-bio-prof-1:bio-3:kp-3",
+        "health-bio-prof-1:bio-2:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-b",
+        "衛護-專-生物-C-c",
+        "衛護-專-生物-B-k"
+      ],
+      "stemMd": "有關健康女性懷孕過程的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "黃體素由乙處分泌，可促進丙處增厚及促進乳腺發育",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "懷孕第 8 週時，最適合在戊處進行羊膜穿刺做遺傳性疾病篩檢",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若夫妻想要避孕，女性結紮需開刀將丙處截斷，阻止精子與卵子相遇",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "排卵後若未懷孕，黃體素與動情素濃度降低，戊的內膜崩解流出體外稱為經血",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 黃體素促增厚者為子宮（戊）內膜，而非子宮頸（丙）。(B) 羊膜穿刺一般於懷孕第 16～20 週進行。(C) 女性結紮係將輸卵管（甲）截斷或綁紮。(D) 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-47-s1",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 47,
+      "groupId": "health-bio-prof-1-114-g47",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-5",
+        "health-bio-prof-1:bio-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-e",
+        "衛護-專-生物-E-c"
+      ],
+      "stemMd": "一對短腿曼赤肯貓配對繁殖所產下子代中，短腿與長腿的比例，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1：1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2：1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3：1",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1：3",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 短腿成貓必為異基因型 \\(Mk\\,mk\\)（因 \\(MkMk\\) 胚胎致死）。兩隻短腿貓交配：\\(Mk\\,mk \\times Mk\\,mk \\to 1\\,MkMk\\)（致死）、\\(2\\,Mk\\,mk\\)（短腿）、\\(1\\,mk\\,mk\\)（長腿）。因此存活子代短腿與長腿比例為 \\(2:1\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-48-s2",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 48,
+      "groupId": "health-bio-prof-1-114-g47",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-3",
+      "topicTags": [
+        "health-bio-prof-1:bio-3:kp-5",
+        "health-bio-prof-1:bio-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-C-e",
+        "衛護-專-生物-E-c"
+      ],
+      "stemMd": "有關橘色長腿曼赤肯公貓與玳瑁色短腿曼赤肯母貓所生子代的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "黑貓皆為公貓",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "橘貓大多數為公貓",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "短腿曼赤肯貓毛色大部分為玳瑁色",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "僅就毛色與腿長而言，子代表現型最多出現 4 種",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 親代基因型：橘色長腿公貓 \\(mk\\,mk\\,X^OY\\) × 玳瑁色短腿母貓 \\(Mk\\,mk\\,X^OX^o\\)。\n毛色遺傳結果：母貓為 \\(X^OX^O\\)（橘）與 \\(X^OX^o\\)（玳瑁）；公貓為 \\(X^OY\\)（橘）與 \\(X^oY\\)（黑）。因此黑貓皆為公貓（(A) 正確）。橘貓公母機率各半；腿長與毛色獨立遺傳，表現型有 3 種毛色 × 2 種腿長 = 6 種。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-49-s1",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 49,
+      "groupId": "health-bio-prof-1-114-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-4",
+      "topicTags": [
+        "health-bio-prof-1:bio-4:kp-3",
+        "health-bio-prof-1:bio-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-D-c",
+        "衛護-專-生物-F-a"
+      ],
+      "stemMd": "有關生物保育及環境保護的敘述，下列何者正確？\n① 藍孔雀為外來種，於澎湖當地造成嚴重生態危機\n② 可回收、低污染、省資源為我國環保標章理念\n③ 國家自然公園依據文化資產保存法劃分，屬最嚴格保護區\n④ 生態廊道可降低棲地破碎化對當地生物的衝擊，促使破碎化棲地連接\n⑤ 水足跡是計算直接與間接水資源使用量，了解生產和消費過程中耗用水量，分為藍水、綠水及灰水足跡",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ② ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③ ⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** ① 藍孔雀主要在「金門」造成生態危機，非澎湖。② 正確。③ 依文化資產保存法劃設之最嚴格保護區為「自然保留區」，國家自然公園依《國家公園法》設立。④ 正確。⑤ 正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "health-bio-prof-1-114-50-s2",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "questionNumber": 50,
+      "groupId": "health-bio-prof-1-114-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "health-bio-prof-1:bio-6",
+      "topicTags": [
+        "health-bio-prof-1:bio-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "衛護-專-生物-F-a"
+      ],
+      "stemMd": "有關自然資源的敘述，下列何者正確？\n① 地熱發電為臺灣發電方式之一\n② 柴油是石油分餾後的純物質\n③ 海流能、潮汐能、波浪能、海洋溫差能皆屬海洋能\n④ 可燃冰是目前研究開發的新能源\n⑤ 能源效率分級標示代表產品能源使用效率比國家認證標準高 10～50%",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③ ⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④ ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** ① 正確（如清水地熱電廠等）。② 柴油是由多種碳氫化合物組成的「混合物」。③ 正確。④ 正確（甲烷水合物）。⑤ 能源效率比國家認證標準高 10%～50% 者為「節能標章」，而非能源效率分級標示。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
