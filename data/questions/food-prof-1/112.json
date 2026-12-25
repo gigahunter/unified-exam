@@ -1,0 +1,2308 @@
+{
+  "schemaVersion": 1,
+  "subject": "food-prof-1",
+  "year": 112,
+  "tctePaperCode": "112-4y-11-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "food-prof-1-112-1",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-1",
+        "food-prof-1:fp-6:kp-2",
+        "food-prof-1:fp-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-a",
+        "食品-專-加工-F-b",
+        "食品-專-加工-F-d"
+      ],
+      "stemMd": "有關市售發酵食品與其使用微生物的配對，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "威士忌 (Whisky)-酵母菌 (Saccharomyces)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "味精-枯草菌 (Bacillus)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "豆瓣醬-青黴菌 (Penicillium)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "椰果 (nata)-乳酸菌 (Lactobacillus)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (B)味精使用**麩胺酸發酵菌**（非枯草菌，枯草菌用於納豆）；(C)豆瓣醬使用**米麴菌**（非青黴菌）；(D)椰果使用**醋酸菌（木醋桿菌）**，非乳酸菌；(A)威士忌以酵母菌進行酒精發酵，正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-2",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-11",
+      "topicTags": [
+        "food-prof-1:fp-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-K-b"
+      ],
+      "stemMd": "有關茶葉呈捲曲狀或半球形的加工步驟，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "揉捻 (團揉)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "萎凋",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "殺菁",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "發酵",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** **揉捻（團揉）**可破壞茶葉細胞壁使茶汁附著於葉表，並使茶葉捲曲整形為條索狀或半球形（如烏龍茶）。萎凋用於散失水分、殺菁用於去酵素活性。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-3",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-8",
+      "topicTags": [
+        "food-prof-1:fp-8:kp-3",
+        "food-prof-1:fp-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-H-c",
+        "食品-專-加工-H-d"
+      ],
+      "stemMd": "有關乾酪 (cheese) 製作及加工原理的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "天然乾酪是原料乳經乳酸發酵或添加凝乳酶加工製成之產品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "傳統製程使用之凝乳酶是取自犢牛第 2 個胃中的分泌物，可促使原料乳凝結",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "製程中，凝乳塊經截切攪拌後，可排除乳清，並使組織緊密",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "軟質乾酪，例如卡達乾酪 (Cottage cheese)，是一般水份含量較多的乾酪",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 傳統凝乳酶（Rennin/Chymosin）係取自哺乳期犢牛的**第四個胃（皺胃）**分泌物，而非第二個胃（蜂巢胃）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-4",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-7",
+      "topicTags": [
+        "food-prof-1:fp-7:kp-4",
+        "food-prof-1:fp-8:kp-4",
+        "food-prof-1:fp-8:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-G-d",
+        "食品-專-加工-H-d",
+        "食品-專-加工-H-g"
+      ],
+      "stemMd": "有關市售畜產品特性與加工之敘述，下列何者正確？\n① 中式香腸的熱風乾燥條件以 100°C、5～6 小時為佳\n② 即溶奶粉係將奶粉經 2000 atm 高壓處理後獲得，沖泡時可以快速溶解\n③ 奶油 (Butter) 係指由乳品衍生之油脂製品，經殺菌、攪動、練壓等製成 W/O 乳化型態，且乳脂含量達 80% 以上的產品\n④ 皮蛋經醃漬後，蛋白受鹼變性作用產生凝固及凝膠；蛋黃則呈青綠色黏稠狀固體，俗稱溏心",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** ①中式香腸烘乾溫度多為 **50～60°C**（若達 100°C 會使油脂熔出與腸衣破裂）；②即溶奶粉係利用**造粒（附聚）法**增大粒徑與孔隙，非 2000 atm 高壓處理；③、④正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-5",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-2",
+      "topicTags": [
+        "food-prof-1:fp-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-B-a"
+      ],
+      "stemMd": "下列何者屬於水溶性維生素？\n① 維生素 A　② 維生素 B　③ 維生素 C　④ 維生素 D",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 維生素 B 群與維生素 C 為**水溶性維生素**；維生素 A、D、E、K 為脂溶性維生素。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-6",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-3",
+      "topicTags": [
+        "food-prof-1:fp-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-C-c"
+      ],
+      "stemMd": "張同學在特定溫度下，量測某微生物的加熱時間及微生物殘存量之對數值 (即 log 值) 的變化，如表(一)所示，依此計算其 D (Decimal reduction time) 值，下列數據何者最為接近？\n\n表(一) 加熱時間及微生物殘存量之變化\n\n| 加熱時間 (min) | 1.8 | 3.0 | 4.2 | 5.4 | 6.6 | 7.8 | 9.0 |\n|---|---|---|---|---|---|---|---|\n| 微生物殘存量 (log 值) | 9 | 8 | 7 | 6 | 5 | 4 | 3 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.8 min",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.2 min",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1.6 min",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2.0 min",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** D 值定義為在特定溫度下將微生物殘存數減少 90%（即減少 1 個對數週期）所需時間。由表可知 log 值每減少 1，時間增加 \\(3.0 - 1.8 = 1.2\\,\\text{min}\\)，故 \\(D = 1.2\\,\\text{min}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-7",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-e"
+      ],
+      "stemMd": "以 10 公斤大白菜為原料製作酸白菜，原料水分為 90%，醃漬時加入 15 公斤水及 X 公斤食鹽，製成含 5% 食鹽之成品，則 X 最接近下列何者？(食鹽純度 100%)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1.26",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.48",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1.52",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.67",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 依題意以總水分計算食鹽濃度：總水分為 \\(10 \\times 0.9 + 15 = 24\\,\\text{kg}\\)，列式 \\(\\frac{X}{24 + X} = 0.05\\)，解得 \\(0.95X = 1.2\\)，\\(X \\approx 1.26\\,\\text{kg}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-8",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-4",
+      "topicTags": [
+        "food-prof-1:fp-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-D-d"
+      ],
+      "stemMd": "有關防止麵包老化常用的乳化劑，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "脂肪酸蔗糖酯",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "硫酸鈣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "抗壞血酸",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "偶氮二醯胺",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 脂肪酸蔗糖酯（Sucrose fatty acid ester）屬乳化劑，可與直鏈澱粉結合減緩老化；硫酸鈣為麵糰調節劑/酵母營養劑，抗壞血酸與偶氮二醯胺為氧化劑（麵粉改良劑）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-9",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-3",
+      "topicTags": [
+        "food-prof-1:fp-prac-3:kp-4",
+        "food-prof-1:fp-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-C-d",
+        "食品-專-加工-D-e"
+      ],
+      "stemMd": "有關傳統豆花製作的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可使用綠豆、紅豆或花生為主原料",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "黃豆泡水後，加 15 倍水量製成豆漿原料",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "添加甘藷澱粉作為增稠劑",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "使用葡萄糖酸 \\(\\delta\\) 內酯作為凝固劑",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A)傳統豆花以**黃豆**為主原料；(B)黃豆與水量比約 1:6～1:8（加 15 倍水過稀）；(D)傳統豆花凝固劑多為**食用石膏（硫酸鈣）**（葡萄糖酸內酯多用於現代盒裝絹豆腐）；(C)添加少許甘藷澱粉使質地綿密細緻，正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-10",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-3",
+      "topicTags": [
+        "food-prof-1:fp-prac-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-C-a"
+      ],
+      "stemMd": "有關冰皮月餅製作流程須要的步驟，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "蒸熟",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "烤熟",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鬆弛",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "水煮",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 冰皮月餅以熟粉（如熟糯米粉/糕仔粉）為外皮原料，製作時將外皮材料拌勻成糰後需靜置**鬆弛**，不須再經烘烤、蒸熟或水煮即可包餡成型冷藏。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-11",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-4",
+      "topicTags": [
+        "food-prof-1:fp-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-D-d"
+      ],
+      "stemMd": "當蛋白打發至無法看出其氣泡組織，且呈尖峰堅硬，倒置也不會彎曲，為蛋糕打發的何種階段？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "起泡期",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "濕性發泡",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "乾性發泡",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "棉花階段",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** **乾性發泡**時蛋白細緻潔白、無明顯粗氣泡，拉起呈直立堅硬尖峰且倒置不彎曲；濕性發泡尖端會下垂彎鉤；棉花階段則過度打發而呈絮狀出水。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-12",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-4",
+      "topicTags": [
+        "food-prof-1:fp-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-D-d"
+      ],
+      "stemMd": "有關防止麵包老化的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "將澱粉維持 \\(\\alpha\\) 化",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "添加丙酸鈣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "降低麵筋含量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "放置 0～4°C 儲存",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 麵包老化主因為糊化澱粉（\\(\\alpha\\) 化）回凝成 \\(\\beta\\) 澱粉，維持 \\(\\alpha\\) 化狀態可延緩老化；丙酸鈣為防腐劑（防黴），0～4°C 為澱粉老化**最快**溫度區間。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-13",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-4",
+      "topicTags": [
+        "food-prof-1:fp-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-D-d"
+      ],
+      "stemMd": "以低筋麵粉 300 克、奶油 480 克、糖 300 克、蛋 480 克製作蛋捲，其低筋麵粉實際百分比最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "17",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "19",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "21",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "23",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 總配方重量為 \\(300 + 480 + 300 + 480 = 1560\\,\\text{g}\\)，低筋麵粉實際百分比為 \\(\\frac{300}{1560} \\times 100\\% \\approx 19.23\\%\\)，最接近 19%。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-14",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-2",
+        "food-prof-1:fp-prac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-b",
+        "食品-實-加工實-E-b"
+      ],
+      "stemMd": "有關市售醬油加工的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "冬天時，氣溫較低，製麴室溫度應控制在 40～50°C 之間，以促進麴菌的生長",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "醬油醪通氣攪拌的目的為促進麴菌生長，有利於胺基酸產生及鮮、甜味形成",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "為防止醬油開封後之發霉或腐敗，於其調製過程中，可添加對羥苯甲酸丁酯",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "純天然釀造醬油製作時，若發生『燒麴』現象，易產生單氯丙二醇的致癌物",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A)製麴最適溫度約 **25～30°C**（40～50°C 會燒麴）；(B)攪拌目的為散熱均質及促進**耐鹽乳酸菌、酵母菌**繁殖（非麴菌）；(D)單氯丙二醇產生於**酸水解醬油**製程，非燒麴；(C)對羥苯甲酸丁酯為醬油法定可用防腐劑，正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-15",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-b"
+      ],
+      "stemMd": "有關市售醬類製作的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以黃豆製作味噌時，常利用『洗麴』將原料豆表面的菌絲洗去，以去除霉味",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "納豆含有納豆激酶 (Nattokinase)，係使用嫌氣性的納豆菌 (Bacillus natto) 製作而成",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "豆瓣醬以豌豆、麵粉、食鹽、種麴為主要原料，添加胡椒、茴香等製成產品",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "豆腐乳係以黃豆為原料製成豆腐，再添加豆麴、副原料浸漬熟成後獲得之產品",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A)味噌多用**米麴**（洗麴用於去除表面過多菌絲或用於其他製程，非普遍黃豆洗麴）；(B)納豆菌為**好氣性**細菌；(C)豆瓣醬以**蠶豆**或黃豆為主原料（非豌豆）；(D)豆腐乳為豆腐添加米豆麴與副原料熟成，官方答案確認說明維持 (D)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-16",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-3",
+        "food-prof-1:fp-prac-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-c",
+        "食品-實-加工實-E-c"
+      ],
+      "stemMd": "有關產品製程中的糖化作用與酒精發酵，分開獨立進行之酒類，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紹興酒",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "啤酒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "白蘭地 (Brandy)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "高粱酒",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** **啤酒**採「單行複式發酵」，先完成麥芽糖化過濾取麥汁，再接種酵母進行酒精發酵；紹興酒與高粱酒屬「並行複式發酵」；白蘭地為葡萄單式發酵再蒸餾。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-17",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-3",
+        "food-prof-1:fp-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-c",
+        "食品-專-加工-F-d"
+      ],
+      "stemMd": "有關市售酒類與食醋加工及釀製原理的敘述，下列何者正確？\n① 製作白葡萄酒時，葡萄先發酵後再榨汁，紅葡萄酒則原料先榨汁後發酵\n② 高粱酒為蒸餾酒，使用來自原料及空氣中的黴菌、酵母菌與細菌進行發酵\n③ 釀造用醋酸菌應具備乙醇耐性、快速生成醋酸能力、生成有機酸與芳香酯類等條件\n④ 酒精醋釀製過程中，使用 1 公斤的 20% 酒精，理論上可產生 0.26 公斤之 5% 醋酸",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ①白葡萄酒係**先榨汁去皮再發酵**，紅葡萄酒為連皮發酵後再榨汁，說法相反；④1 公斤 20% 酒精含純酒精 0.2 kg，理論生成純醋酸 \\(0.2 \\times (60/46) \\approx 0.26\\,\\text{kg}\\)，折合 5% 醋酸應為 **5.2 公斤**（非 0.26 公斤）；②、③正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-18",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-3",
+        "food-prof-1:fp-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-c",
+        "食品-專-加工-F-b"
+      ],
+      "stemMd": "有關市售發酵食品的加工及釀製原理之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "釀製米味噌用的米麴係以白米為原料，接種糖化力強的米麴菌 (Aspergillus oryzae) 製得",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "釀製大豆醬油的製麴過程，原料接種麴菌，於培養至黃豆表面長滿黃綠色的孢子時，即可出麴",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "納豆的製程為黃豆洗淨、加水浸漬、蒸煮、冷卻後，接種納豆菌經充填、發酵熟成後製得",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "原住民的傳統小米酒屬於蒸餾酒，係將小米蒸熟、冷卻、拌入酒麴，發酵數天後製得",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 傳統小米酒未經蒸餾步驟，屬於**釀造酒（再製/發酵酒）**，而非蒸餾酒。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-19",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-9",
+      "topicTags": [
+        "food-prof-1:fp-9:kp-1",
+        "food-prof-1:fp-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-I-a",
+        "食品-專-加工-I-b"
+      ],
+      "stemMd": "有關水產原料特性的敘述，下列何者正確？\n① 魚體肌肉組織較軟弱、自家消化酵素作用強故易腐敗\n② 鯖魚肉中的氧化三甲胺 (trimethylamine oxide) 含量越高，表示鮮度越差\n③ 同樣的保存條件下，鰮魚死後僵直至解僵時間較鱸魚長\n④ 魚肉的蛋白質、肝醣等成分被酵素分解成小分子的現象稱為自家消化 (autolysis)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ②氧化三甲胺（TMAO）在魚體腐敗過程中會被還原為三甲胺（TMA），故 TMAO 含量越高表示**鮮度越好**；③鰮魚屬活動量大的洄游魚，死後僵直至解僵時間較底棲/近海的鱸魚**短**；①、④正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-20",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-9",
+      "topicTags": [
+        "food-prof-1:fp-9:kp-3",
+        "food-prof-1:fp-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-I-c",
+        "食品-專-加工-I-b"
+      ],
+      "stemMd": "有關水產原料的特性及其市售加工品之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "揮發性鹽基態氮 (Volatile basic nitrogen) 含量 100 ppm 的吳郭魚為初期腐敗之魚類",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "餐飲店販售之鮪魚生魚片，對鮮度的要求很嚴格，原料魚之 K 值須達 95% 以上",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "魚子醬 (caviar) 係以魚卵為原料，利用撒鹽法或鹽水漬處理得到的鹽製品",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "魷魚絲係以魷魚胴肉為原料，經調味乾燥後，再撕成細絲狀的素乾品",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A)魚類 VBN 達 **30 mg%（300 ppm）**左右為初期腐敗；(B)生魚片之 K 值須**低於 20%**（越低越新鮮）；(D)魷魚絲有經調味，屬**調味乾製品**而非素乾品；(C)正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-21",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-9",
+      "topicTags": [
+        "food-prof-1:fp-9:kp-3",
+        "food-prof-1:fp-9:kp-4",
+        "food-prof-1:fp-prac-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-I-c",
+        "食品-專-加工-I-d",
+        "食品-實-加工實-G-c"
+      ],
+      "stemMd": "有關市售水產煉製品的製作流程及其加工品之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "將採肉獲得之魚肉，置於 5°C、0.3% 食鹽水中，攪拌後靜置，其目的為去除腥味、增強膠強度及改善製品色澤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "擂潰過程中，加入 10% 食鹽擂潰 30～40 分鐘，才能充分溶出肌漿蛋白 (Sarcoplasmic protein)，形成黏稠魚漿",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "魚漿製作完成時，須先於 60°C 放置 30～60 分鐘以形成網狀結構，防止發生解膠現象 (Softening)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "竹輪 (Chikuwa) 係利用原料魚經採肉、加鹽擂潰成魚漿，再經蒸煮定型、油炸後製成",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (B)加鹽量為 **2～3%**，溶出者為**鹽溶性肌原纖維蛋白**；(C)60°C 正是易發生**解膠（火戻）**的溫度（形膠溫度多為 30～40°C 或低溫冷藏）；(D)竹輪為裹於竹棒上**焙烤**製成（非油炸）；(A)正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-22",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-9",
+      "topicTags": [
+        "food-prof-1:fp-9:kp-4",
+        "food-prof-1:fp-prac-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-I-d",
+        "食品-實-加工實-G-c"
+      ],
+      "stemMd": "有關市售水產加工品的主要製作流程，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鹽鯖：原料魚 → 洗淨、去鱗 → 背開 → 去鰓、除內臟 → 撒鹽 (假漬) → 水洗魚體、瀝乾 → 撒鹽或鹽水漬 (本漬) → 成品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甜不辣：魚 → 採肉 → 加鹽擂潰 → 加入太白粉、調味料及配料攪拌 → 成型 → 表面裹麵粉漿及酥炸粉 → 油炸 → 成品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "冷凍白燒鰻：鰻魚 → 蓄養 → 冰鎮 → 剖殺 → 去頭、放血 → 切片 → 打串 → 燒烤 → 急速凍結 → 成品",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "魚粉 (Fishmeal)：魚頭、魚骨、內臟 → 切碎 → 蒸煮 → 以壓榨機進行壓榨 → 乾燥 → 粉碎 → 成品",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 甜不辣（炸魚漿板）成型後係**直接油炸**，並不須在表面裹麵粉漿及酥炸粉。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-23",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-1",
+      "topicTags": [
+        "food-prof-1:fp-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-A-d"
+      ],
+      "stemMd": "有關食品相關標章或法規的說明之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "CAS (Certified Agricultural Standards) 為台灣優良農產品標章",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "GHP (food Good Hygienic Practices) 為食品良好衛生規範準則",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "TAF (Taiwan Accreditation Foundation) 為台灣優良食品標章",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "TAP (Traceable Agriculture Product) 為產銷履歷農產品標章",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 台灣優良食品標章英文簡稱為 **TQF**（Taiwan Quality Food）；TAF 為財團法人全國認證基金會（Taiwan Accreditation Foundation）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-24",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-8",
+      "topicTags": [
+        "food-prof-1:fp-8:kp-4",
+        "food-prof-1:fp-prac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-H-d",
+        "食品-實-加工實-F-b"
+      ],
+      "stemMd": "製造 110 公升的冰淇淋，容積膨脹率為 120%，其原料使用量最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "30 公升",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "40 公升",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "45 公升",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "50 公升",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 容積膨脹率公式：\\(\\text{膨脹率} = \\frac{V_{\\text{成品}} - V_{\\text{原料}}}{V_{\\text{原料}}} \\times 100\\%\\)，即 \\(1.2 = \\frac{110 - V}{V}\\)，解得 \\(2.2V = 110\\)，\\(V = 50\\) 公升。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-25",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-11",
+      "topicTags": [
+        "food-prof-1:fp-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-K-b"
+      ],
+      "stemMd": "下列何種茶葉的兒茶素含量最低？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "包種茶",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "烏龍茶",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "紅茶",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "龍井茶",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 茶葉發酵程度越高，兒茶素經多酚氧化酶氧化聚合成茶黃質與茶紅質的比例越高，故全發酵的**紅茶**兒茶素含量最低；不發酵的龍井茶最高。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-26",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-8",
+      "topicTags": [
+        "food-prof-1:fp-8:kp-4",
+        "food-prof-1:fp-prac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-H-d",
+        "食品-實-加工實-F-b"
+      ],
+      "stemMd": "發酵乳製造的流程包含 ① 發酵　② 均質　③ 接種　④ 殺菌，下列何者為正確的順序？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① → ② → ③ → ④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① → ② → ④ → ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② → ③ → ④ → ①",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② → ④ → ③ → ①",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 發酵乳標準流程為調配預熱 → ②均質 → ④殺菌（殺滅雜菌）→ 冷卻 → ③接種乳酸菌 → ①發酵 → 冷藏後熟。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-27",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-4",
+      "topicTags": [
+        "food-prof-1:fp-4:kp-6",
+        "food-prof-1:fp-8:kp-6",
+        "food-prof-1:fp-8:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-D-f",
+        "食品-專-加工-H-f",
+        "食品-專-加工-H-g"
+      ],
+      "stemMd": "下列何種食品的 pH 值偏鹼性？\n① 牛乳　② 蒟蒻　③ 皮蛋　④ 果醬",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ②蒟蒻製程需添加氫氧化鈣等鹼性凝固劑，成品偏鹼性；③皮蛋係以強鹼浸漬熟成，pH 約 9.5～10.5 以上；①牛乳微酸（pH 6.6）、④果醬酸性（pH 3.0～3.5）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-28",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-f"
+      ],
+      "stemMd": "有關柿餅的製作及其產品特性之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "燻硫處理可抑制柿子上蟲卵的孵化",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "製程中以 40～50°C 乾燥 30～40 分鐘可得產品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "柿乾的澀味係因澀味胺基酸溶出之故",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "產品表面的白粉主要成分為酪胺酸",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (B)柿餅乾燥需數天至一週以上（非 30～40 分鐘）；(C)澀味來自**可溶性單寧**；(D)表面白色柿霜主成分為**葡萄糖與甘露醇**（酪胺酸為皮蛋松花成分）；(A)燻硫可防褐變、殺菌及抑制蟲卵孵化，正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-29",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-3",
+      "topicTags": [
+        "food-prof-1:fp-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-C-c"
+      ],
+      "stemMd": "張同學到超級市場購買豆乾，在包裝上的食品標示成分中含有己二烯酸，其主要功能為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "抗氧化劑",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "防腐劑",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甜味劑",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "殺菌劑",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 己二烯酸（山梨酸，Sorbic acid）及己二烯酸鉀為我國常見合法食品**防腐劑**，可有效抑制黴菌、酵母菌及部分細菌生長。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-30",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-1",
+      "topicTags": [
+        "food-prof-1:fp-prac-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-A-a"
+      ],
+      "stemMd": "依引起火災物質不同的分類，由熱風乾燥機過熱所引起的火災，係屬於下列何種類別？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 類火災",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "B 類火災",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "C 類火災",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "D 類火災",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 通電中之電器設備（如熱風乾燥機）過熱引起的火災屬於 **C 類火災**（電器火災）；A 類為普通固體、B 類為油類、D 類為金屬火災。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-31",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-3",
+      "topicTags": [
+        "food-prof-1:fp-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-C-b"
+      ],
+      "stemMd": "有關凍傷所引起的食品品質變化，係屬於何種變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "物理性",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "化學性",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "生物性",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "酵素性",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 冷凍時冰晶形成穿刺細胞組織造成滴液流失與質地改變（凍傷/冷害），係屬於**物理性**變化。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-32",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-8",
+      "topicTags": [
+        "food-prof-1:fp-8:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-H-e"
+      ],
+      "stemMd": "有關雞蛋的組成中，一般蛋白與蛋黃的重量比值，最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "蛋白：蛋黃＝1：2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "蛋白：蛋黃＝1：3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "蛋白：蛋黃＝2：1",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "蛋白：蛋黃＝3：1",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 一般雞蛋組成比例約為蛋殼 10%～11%、蛋白 57%～60%、蛋黃 30%～32%，故蛋白與蛋黃重量比約為 **2：1**。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-33",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-10",
+      "topicTags": [
+        "food-prof-1:fp-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-J-a"
+      ],
+      "stemMd": "有關造成臭氧層破壞的冷媒之主要成分，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "溴",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氯",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "碘",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "硫",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 氟氯碳化物（CFCs）等冷媒所含的**氯（Cl）**原子在高空受紫外線游離後會催化分解臭氧，導致臭氧層破洞。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-34",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-e"
+      ],
+      "stemMd": "有關防止蔬果在醃漬過程軟化的方法，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "利用提高醃漬鹽度",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "增加空氣的混入",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "醃漬桶持續使用無須清洗",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "提高果膠分解酵素的活性",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** **提高醃漬鹽度**可抑制腐敗菌與產膜酵母菌，避免其分泌果膠分解酶造成組織軟化；混入空氣、容器未清洗與提高果膠分解酵素活性皆會加速軟化。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-35",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-f"
+      ],
+      "stemMd": "趙同學由辣椒萃取精油，欲利用噴霧乾燥法將其製備為粉末狀產品，下列何者為最佳的乾燥助劑？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "胺基酸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "矽藻土",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "酪蛋白",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "飽和油脂",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 精油具疏水性與揮發性，噴霧乾燥時常添加具乳化與包覆成膜能力的壁材（如**酪蛋白**、麥芽糊精、阿拉伯膠等）形成乳化液再噴霧乾燥微膠囊化。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-36",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-4",
+        "food-prof-1:fp-prac-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-d",
+        "食品-實-加工實-D-c"
+      ],
+      "stemMd": "有關果醬生產加工技術與原理的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "草莓果醬加熱濃縮終點，最常使用比重計作判斷",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鳳梨果醬濃縮終點後熱充填並倒置，利用餘熱殺菌瓶蓋",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "製備橘子果醬常使用低甲氧基果膠，形成氫鍵促使凝膠",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "製備果醬時，果凍化凝膠主要成份為果膠酸或原果膠",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A)果醬終點多以**糖度計（Brix）**或杯水法判斷；(C)傳統橘子果醬利用**高甲氧基果膠**藉由氫鍵與脫水作用凝膠（低甲氧基果膠係與**鈣離子**形成離子鍵）；(D)凝膠主成分為**果膠質（Pectin）**（非果膠酸或原果膠）；(B)正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-37",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-c"
+      ],
+      "stemMd": "有關市售蔬果罐頭製程的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "低酸性蔬果罐頭食品在充填密封後，採用 100°C 熱水殺菌即可達到常溫保存",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "柑橘類罐頭製作過程應嚴密控制上部空隙及真空度，可以減少氧氣膨罐",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "蘆筍罐頭製作過程中，應儘量排除空氣，以避免製品發生脫錫現象",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "罐頭殺菌後冷卻目的，為防止嗜冷性芽孢微生物發芽生長",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A)低酸性罐頭須以 **121°C 高壓殺菌**；(B)氧氣存在與酸作用為化學/氫氣膨罐風險；(D)殺菌後快速冷卻係防**嗜熱性**芽孢繁殖與過度受熱褐變；(C)排除空氣可減緩錫層氧化腐蝕（脫錫），正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-38",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-f"
+      ],
+      "stemMd": "有關市售食品的乾燥方法對製作原理及品質之影響，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "利用自然乾燥法，需要的時間比較久，陰乾比熱風乾燥溫度低，製作的產品含水分低，容易復原",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "薄膜乾燥是將液狀食品濃縮至高黏度或添加起泡劑，再使用高壓氣體使其產生泡沫，增加乾燥表面積",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "油炸乾燥是以食用油脂作為傳熱媒介，油炸用油將變成乾燥食品的一部分，乾燥速度快，產品具多孔狀",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "微波具有加熱性質，照射在食品非極性即可轉換成熱，溫度是從外表進入內部，周邊金屬、空氣等不被加熱",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A)陰乾含水分相對較高、乾燥慢；(B)產生泡沫者為**泡沫層乾燥**（非薄膜乾燥）；(D)微波作用於**極性分子**（水）且由內外同時生熱；(C)正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-39",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-10",
+      "topicTags": [
+        "food-prof-1:fp-10:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-J-e"
+      ],
+      "stemMd": "有關欄柵技術的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可用來避免單一加工方式處理，因須要較大的強度，造成對食品的傷害",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "亦稱組合式保存 (抑菌) 技術，將每一種加工保藏因素或技術視為一個欄柵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "主要利用抗氧化與抗褐變作用的交互反應，有效控制產品中微生物之繁殖",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "應用在鮮食食品，控制儲藏溫度、產品 pH 值及外包裝，可延長產品保存期限 1～5 天",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 欄柵技術（Hurdle technology）係結合多種溫和的**抑菌因子**（如低溫、水活性、pH、氧化還原電位、防腐劑、氣變包裝等）產生加乘效果，而非抗氧化與抗褐變的交互反應。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-40",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-b"
+      ],
+      "stemMd": "有關利用逆滲透製備濃縮果汁的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "須經加熱處理促進濃縮",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "設備成本低且耗能小",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "適合果肉多者的產品",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "風味香氣成分變化少",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 逆滲透濃縮可在常溫/低溫下進行，不須加熱，故**風味與揮發性香氣成分損失最少**；缺點為設備成本高且易阻塞，不適合果肉纖維多的混濁果汁。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-41",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-3",
+      "topicTags": [
+        "food-prof-1:fp-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-C-b"
+      ],
+      "stemMd": "下列何種產品在機械化生產製程中，須要經過壓延機壓延？\n① 泡芙　② 麵條　③ 饅頭　④ 麵筋",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ②麵條與③饅頭在機械化製程中均需經**壓延機**反覆壓延，使組織均勻細緻並促進麵筋網狀結構排列；①泡芙為擠花糊狀麵糊，④麵筋經洗筋煮炸。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-42",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-3",
+      "topicTags": [
+        "food-prof-1:fp-prac-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-C-a"
+      ],
+      "stemMd": "有關傳統發粿及其製作的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "屬於米漿類",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "添加酵母菌產氣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "盛裝容器裝約八分滿",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以大火蒸熟",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 傳統發粿一般使用**化學膨大劑（發粉/泡打粉）**或老麵產生氣體（考試標準多指添加發粉膨鬆以大火蒸製開花裂頂，非一般單靠酵母菌產氣發酵）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-43",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-3",
+      "topicTags": [
+        "food-prof-1:fp-prac-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-C-a"
+      ],
+      "stemMd": "有關台式米粽子製作及其產品的敘述，下列何者正確？\n① 外觀多呈錐立三角形狀\n② 北部粽體積較小、油較多且味較鹹\n③ 一般使用麻竹葉或桂竹籜葉包\n④ 北部粽用煮的，南部粽用蒸的",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ①台式肉粽多呈**三角錐狀（四面體）**而非立體單純平三角形描述之辨析；④**北部粽用蒸的**（糯米先炒半熟），**南部粽用水煮的**（生米包餡水煮），說法顛倒；②、③正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-44",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-prac-3",
+      "topicTags": [
+        "food-prof-1:fp-prac-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-加工實-C-a"
+      ],
+      "stemMd": "有關市售麻糬製作的敘述，下列何者正確？\n① 屬於米漿型製品\n② 以在來米為主要原料\n③ 水：米穀粉比例約為 5：3～4\n④ 可利用蒸熟米糰攪拌製成",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** ①麻糬屬**漿糰/米糰類**；②以**圓糯米（糯米）**為主要原料（非在來米）；③水與糯米粉比例約 5:3～4，④可將蒸熟米糰經攪拌捶打製成，正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-45",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-6",
+      "topicTags": [
+        "food-prof-1:fp-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-F-c"
+      ],
+      "stemMd": "有關市售酒類加工與釀製原理的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "啤酒原料中加入蛇麻花 (Humulus lupulus)，可賦予啤酒製品獨特的芳香和苦味",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "日式大吟釀酒採用稻米、米麴和水發酵而成，為一種單行複式發酵法的釀造酒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "夏天製作米酒，前三天為糖化階段須靜置，第 4～14 天須通入空氣攪拌以產生酒精",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "荔枝酒製程中，醣類生成酒精的化學反應為 \\((\\text{C}_6\\text{H}_{12}\\text{O}_6)_n \\to \\text{C}_6\\text{H}_{12}\\text{O}_6 \\to 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (B)清酒（大吟釀）屬**並行複式發酵**；(C)酒精發酵階段須**嫌氣**（不可通入空氣）；(D)荔枝含單/雙醣（非澱粉），直接進行酒精發酵；(A)蛇麻花（啤酒花）賦予芳香苦味並具抑菌防腐作用，正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-46",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-9",
+      "topicTags": [
+        "food-prof-1:fp-9:kp-3",
+        "food-prof-1:fp-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-I-c",
+        "食品-專-加工-I-d"
+      ],
+      "stemMd": "有關市售水產品加工及其製作原理的敘述，下列何者正確？\n① 製作魷魚乾之發花過程產生的白色粉末，主要成分為甘露糖醇\n② 鰹節 (Katsuobushi) 製程中的發黴操作，會增加其脂肪含量及提升製品風味\n③ 仿干貝 (Scallop analogues) 係以魚漿為原料，做成外形圓柱狀的水產煉製品\n④ 製作石花凍的石花菜屬於紅藻類，其多醣主要成分為洋菜糖 (Agarose) 及洋菜硫酸糖 (Agaropectin)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** ①魷魚乾表面白粉主成分為**牛磺酸**與胺基酸/氯化鈉（甘露糖醇見於昆布）；②鰹節發黴可**降低**脂肪與水分含量並提升風味；③、④正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-47",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-7",
+      "topicTags": [
+        "food-prof-1:fp-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-G-d"
+      ],
+      "stemMd": "林同學試驗 4 種肉乾乾燥條件，其成品含水量分別為 5%、12%、22% 及 32%，其中有幾種產品的含水量合乎 CAS 之規定？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 依 CAS 優良農產品肉類驗證基準，肉乾類成品水分含量須在 **25% 以下**（部分標準為 25% 或以下），故 5%、12%、22% 共 **3 種**符合規定（32% 超標）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-48",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-7",
+      "topicTags": [
+        "food-prof-1:fp-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-G-b"
+      ],
+      "stemMd": "有關肉品原料特性及其加工品的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "松阪肉是指豬屠體背脊部位的肉",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "培根常利用豬屠體的腹脇部位製成",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "貢丸常利用豬屠體的肩胛部位製成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "臘肉常利用豬屠體的後腿部位製成",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (A)松阪肉指豬**頸頰部**的肉；(C)貢丸常使用**後腿肉**；(D)臘肉常使用**腹脇肉（五花肉）**；(B)培根以豬腹脇肉醃燻製成，正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-49",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-5",
+      "topicTags": [
+        "food-prof-1:fp-5:kp-3",
+        "food-prof-1:fp-prac-4:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-E-c",
+        "食品-實-加工實-D-g"
+      ],
+      "stemMd": "林同學進行罐頭捲封的量測，相關數據如表(二)所示，依其計算鈎疊長度 (mm)，下列數值何者最為接近？\n\n表(二) 二重捲封量測相關數據\n\n| 量測部位 | 捲封寬度 | 蓋深 | 罐鈎 | 蓋鈎 | 罐身鐵皮厚度 | 罐蓋鐵皮厚度 |\n|---|---|---|---|---|---|---|\n| (mm) | 2.62 | 3.64 | 1.90 | 1.88 | 0.28 | 0.22 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1.2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1.4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.5",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 鈎疊長度公式：\\(\\text{OL} = \\text{罐鈎} + \\text{蓋鈎} + \\text{罐蓋鐵皮厚度} - \\text{捲封寬度} = 1.90 + 1.88 + 0.22 - 2.62 = 1.38\\,\\text{mm}\\)，最接近 1.4 mm。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-1-112-50",
+      "subject": "food-prof-1",
+      "year": 112,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-1:fp-4",
+      "topicTags": [
+        "food-prof-1:fp-4:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-加工-D-g"
+      ],
+      "stemMd": "陳同學以玉米澱粉加水、加熱製成糊化澱粉後，放置在冷藏條件下，經過一段時間發現逐漸形成堅硬組織，此現象為何種品質變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "解膠",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "凍燒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "回凝",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "濃縮效應",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 糊化澱粉（\\(\\alpha\\)-澱粉）在低溫冷藏（特別是 0～4°C）放置一段時間後，澱粉分子重新排列結晶並析出水份、質地變硬，此現象稱為**回凝（老化，Retrogradation）**。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

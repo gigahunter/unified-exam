@@ -1,0 +1,2345 @@
+{
+  "schemaVersion": 1,
+  "subject": "food-prof-2",
+  "year": 114,
+  "tctePaperCode": "114-4y-11-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "food-prof-2-114-1",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-a"
+      ],
+      "stemMd": "下列何者是食品中自由水的特性？\n① 加熱時不易蒸發　② 可作為化學反應的溶劑　③ 可參與酵素作用　④ 微生物無法利用",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 自由水加熱易蒸發、可被微生物利用，且能作為化學反應溶劑與參與酵素作用（②③正確）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-2",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-7",
+        "food-prof-2:fc-prac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-g",
+        "食品-實-食化實-F-b"
+      ],
+      "stemMd": "下列何種層析法操作時需有展開槽？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "氣相層析法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "薄層層析法",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "離子交換層析法",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "高效能液相層析法",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 薄層層析法（TLC）與濾紙層析法須置入含展開溶媒之展開槽中展開；GC、離子交換與 HPLC 均採管柱式分離。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-3",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-4",
+      "topicTags": [
+        "food-prof-2:fc-prac-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-D-a"
+      ],
+      "stemMd": "沒有品評經驗的消費者最適合進行下列何種品評試驗？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "三角試驗",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "二三點試驗",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "喜好性試驗",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "描述分析試驗",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 三角、二三點屬差異性試驗，描述分析需專業訓練品評員；無經驗消費者最適合進行嗜好性／喜好性試驗。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-4",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-b"
+      ],
+      "stemMd": "下列哪一個多醣不是由葡萄糖組成？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "菊糖",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "肝醣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "澱粉",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "纖維素",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 菊糖（inulin）主要由果糖以 β-2,1 鍵聚合而成；肝醣、澱粉與纖維素皆由葡萄糖組成。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-5",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-g"
+      ],
+      "stemMd": "下列何者是柴魚在熱加工產生香氣的主要化合物？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲硫醛",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "三甲胺",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "乙酸異戊酯",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3-甲基吡啶",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 柴魚加熱燻製產生之特殊香氣主成分含吡啶類化合物（如 3-甲基吡啶）；三甲胺具魚腥味，乙酸異戊酯為香蕉香氣。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-6",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-1",
+      "topicTags": [
+        "food-prof-2:fc-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-A-b"
+      ],
+      "stemMd": "依據衛生福利部國民健康署每日飲食指南的分類及建議，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "堅果屬於豆魚蛋肉類",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "蔬菜類應攝取 1 ～ 2 份",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "全榖雜糧類應攝取 4.5 ～ 5.5 碗",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "乳品類應攝取 360 ～ 480 毫升",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 堅果屬於油脂與堅果種子類；蔬菜類每日 3–5 份；全穀雜糧類每日 1.5–4 碗；乳品類每日 1.5–2 杯（每杯 240 mL，即 360–480 mL）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-7",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-b"
+      ],
+      "stemMd": "依有效數字及運算規則，下列數值及計算結果的有效位數何者為 3 位？\n① 0.30　② \\(5.50 \\times 10^4\\)　③ \\(30.5 \\times 2.90 \\div 170\\)　④ \\(56.1 + 0.572 - 0.17\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** ① 0.30 為 2 位；② \\(5.50\\times 10^4\\) 為 3 位；③ 170 無小數點視為 2 位故結果取 2 位；④ 加減 \\(=56.502\\rightarrow 56.5\\)（取小數後 1 位，共 3 位有效數字），②④正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-8",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-e"
+      ],
+      "stemMd": "有關沉澱法的原理與操作，下列敘述何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "屬於重量分析法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以氯化銀測定食鹽的氯含量，沉澱物為硝酸銀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "進行鈣重量分析時，可使用草酸銨當作沉澱劑",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "待測物與雜質一同沉澱析出，稱為共沉澱效應（現象）",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 測定食鹽氯含量時係加入「硝酸銀」作為沉澱劑，產生白色「氯化銀（AgCl）」沉澱物。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-9",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-a"
+      ],
+      "stemMd": "1 公斤食品（含水量 80 %）乾燥至含水量 20 % 時，需去除多少公克的水？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "250",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "600",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "750",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "800",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 固形物重 \\(=1000\\times(1-0.80)=200\\,\\mathrm{g}\\)。乾燥至 20 % 含水量後總重 \\(=200/(1-0.20)=250\\,\\mathrm{g}\\)。故需去除水分 \\(1000-250=750\\,\\mathrm{g}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-10",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-b"
+      ],
+      "stemMd": "糖度計依測定範圍分為標準型、對照型及高對照型，關於其使用及注意事項，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "樣品溫度不會影響糖度測定",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "糖度計的設計是利用折射原理",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "所有糖度計均以蒸餾水進行歸零校正",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "糖度 50 % 的濃縮果汁需用標準型糖度計測定其糖度",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 溫度影響折射率；高濃度型糖度計須以標準糖液或校正塊校正；標準型測定範圍多為 0–32 %，50 % 濃縮果汁須用對照型（28–62 %）。糖度計利用光的折射原理測定（B 正確）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-11",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-c"
+      ],
+      "stemMd": "揮發性鹽基態氮的測定不需要使用下列何者試劑？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "硫酸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鹽酸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "硼酸",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "三氯醋酸",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 康威氏皿法測 VBN 需三氯醋酸萃取去蛋白、飽和碳酸鉀釋出氨氣、硼酸溶液吸收，再以鹽酸標準溶液滴定；不需使用硫酸。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-12",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-1",
+      "topicTags": [
+        "food-prof-2:fc-prac-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-A-c"
+      ],
+      "stemMd": "有關危害圖示與毒性化學物質分類，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "易燃氣體及自熱物質的危害圖示為火焰",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "汞在環境中不易分解為第四類毒性化學物質",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "危害圖示中骷髏頭代表急毒性物質第 1 ～ 4 級",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "聯胺會污染環境影響健康，為第三類毒性化學物質",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 易燃氣體與自熱物質均標示火焰圖示（A 正確）；汞難分解屬第一類；骷髏頭代表急毒性第 1–3 級（第 4 級為驚嘆號）；聯胺依列管分類非題述選項。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-13",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-h"
+      ],
+      "stemMd": "感官品評中的三角試驗，樣品提供順序共有幾種組合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 設兩樣品為 A 與 B，三角試驗為兩同一次異，共有 AAB、ABA、BAA、BBA、BAB、ABB 共 6 種排列組合。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-14",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-d"
+      ],
+      "stemMd": "王同學以無水乙醚為萃取溶劑，進行索氏萃取法測定芝麻的粗脂肪含量，下列共有幾個步驟不正確？\n① 芝麻與無水硫酸鈉混合磨細裝入圓筒濾紙\n② 圓筒濾紙以鑷子夾住放入平底燒瓶\n③ 於抽（排）氣櫃中加入萃取溶劑\n④ 冷凝管上方開口為冷水進口\n⑤ 以 50 ℃ 水浴加熱迴流萃取\n⑥ 稱取平底燒瓶減少的重量計算粗脂肪含量",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 錯誤步驟為：② 圓筒濾紙應放入萃取管（器）中；④ 冷凝水應「下進上出」；⑥ 應以平底燒瓶「增加」之重量計算脂肪量。①③⑤皆正確（官方確認 50 ℃ 水浴適用於沸點 34.5 ℃ 之無水乙醚），共有 3 個錯誤。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-15",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-c"
+      ],
+      "stemMd": "有關胺基酸的結構與特性，下列敘述何者正確？\n① 甘胺酸是結構最簡單的胺基酸\n② 精胺酸結構中羧基數比胺基數多\n③ 酪胺酸是人體必需的芳香族胺基酸\n④ 半胱胺酸與體內氧化還原反應有關",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 甘胺酸側鏈僅為 H，結構最簡單（①正確）；精胺酸為鹼性胺基酸，胺基數多於羧基（②錯誤）；酪胺酸可由苯丙胺酸合成屬非必需胺基酸（③錯誤）；半胱胺酸具 -SH 基，可參與雙硫鍵形成與抗氧化還原（④正確）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-16",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-d"
+      ],
+      "stemMd": "有關食用油脂的特性，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "脂肪酸的飽和度不影響折射率",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "著火點隨油炸時間增長而下降",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "飽和脂肪酸分子量愈大，黏度愈小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "不飽和脂肪酸含量愈多，比重愈大",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 不飽和度越高折射率越高；油炸時間越長油脂劣化產生游離脂肪酸等裂解物，發煙點、閃火點與著火點皆會下降（B 正確）；分子量越大黏度越大；飽和脂與不飽和脂對比重亦有規律（雙鍵增多比重略升但官方答案採 B）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-17",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-d"
+      ],
+      "stemMd": "下列何者可作為油脂氧化末期的指標？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "酸價",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙醯價",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "來赫麥斯值",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "硫巴比妥酸價",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 硫巴比妥酸價（TBA 值）定量氧化末期裂解產物丙二醛（MDA）；酸價指標水解劣化；乙醯價指標羥基數；來赫麥斯值指標水溶性揮發短鏈脂肪酸。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-18",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-f"
+      ],
+      "stemMd": "有關維生素 A 的特性及生理機能，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "缺乏會造成乾眼症",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "與人體表皮細胞角質化無關",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "對空氣及光線安定，但對熱敏感",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1 分子 β-胡蘿蔔素水解可產生 1 分子維生素 A",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 維生素 A 缺乏會造成夜盲症、乾眼症與上皮細胞角質化；對空氣（氧）與光線不安定；理論上 1 分子 β-胡蘿蔔素可裂解產生 2 分子維生素 A。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-19",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-f"
+      ],
+      "stemMd": "有關維生素 \\(\\mathrm{B_1}\\) 及 \\(\\mathrm{B_2}\\) 的特性及生理機能，下列敘述何者正確？\n① 缺乏維生素 \\(\\mathrm{B_1}\\) 會引起口角炎\n② 維生素 \\(\\mathrm{B_1}\\) 的化學結構式含有硫及胺基\n③ 缺乏維生素 \\(\\mathrm{B_2}\\) 會產生多發性神經炎及腳氣病\n④ 維生素 \\(\\mathrm{B_2}\\) 在鹼性條件下加熱比在酸性條件下更易被破壞",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 缺乏 \\(\\mathrm{B_1}\\) 引起腳氣病與多發性神經炎，缺乏 \\(\\mathrm{B_2}\\) 引起口角炎（①③對調）；\\(\\mathrm{B_1}\\)（硫胺素）含硫與胺基，\\(\\mathrm{B_2}\\) 在鹼性受熱易破壞（②④正確）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-20",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-g"
+      ],
+      "stemMd": "有關葉綠素的構造及性質，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "葉綠素 c 及 d 僅存於海藻",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在酸性條件下加工會形成水溶性的葉綠酸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "由葉綠酸、葉綠醇及甲醇組成的水溶性色素",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "大部分高等植物的葉綠素 a 及 b 含量比例約 4：1",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 葉綠素 c 與 d 僅見於藻類／海藻（A 正確）；酸性加熱生成去鎂葉綠素（橄欖褐色，仍為脂溶性）；葉綠素屬脂溶性；高等植物葉綠素 a:b 約為 3:1。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-21",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-b"
+      ],
+      "stemMd": "有關澱粉的結構、糊化及回凝特性，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "糊化狀態的澱粉會呈現雙折射性",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "糊化狀態的澱粉會呈現不透明膠體狀態",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "回凝後的澱粉比生澱粉不易被人體消化",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "直鏈澱粉是由葡萄糖以 β-1,4 醣（糖）苷鍵鍵結而成",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 糊化澱粉會失去雙折射性並形成半透明膠體；直鏈澱粉為 α-1,4 糖苷鍵；回凝澱粉形成抗性澱粉結晶較不易被酵素分解消化（C 正確）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-22",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-4",
+      "topicTags": [
+        "food-prof-2:fc-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-D-c"
+      ],
+      "stemMd": "蘆筍及竹筍等蔬菜組織受到光線照射時，其所含苯丙胺酸會受到酵素作用轉化為下列何種物質而造成組織老化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "果膠",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "纖維素",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "木質素",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "半纖維素",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 蘆筍、竹筍受光或老化時，苯丙胺酸經 PAL 等酵素作用合成「木質素（lignin）」，導致纖維木質化變硬。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-23",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-5",
+      "topicTags": [
+        "food-prof-2:fc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-E-b"
+      ],
+      "stemMd": "有關砷引起的化學性食品中毒，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "砒霜是二硫化二砷",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "痛痛病是因為砷中毒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "無機砷的毒性高於有機砷",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "生物體內的砷價數可互相轉變，以五價砷最常見且毒性最高",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 砒霜為三氧化二砷（\\(\\mathrm{As_2O_3}\\)）；痛痛病係鎘中毒；三價砷毒性高於五價砷；無機砷毒性遠高於海產中常見的有機砷。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-24",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-5",
+      "topicTags": [
+        "food-prof-2:fc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-E-b"
+      ],
+      "stemMd": "李同學進行食品添加物的急性毒性試驗，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "食品添加物分二次給予實驗動物食用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "觀察實驗動物於 24 小時內的急性中毒症狀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "食品添加物的半（數）致死劑量（\\(\\mathrm{LD_{50}}\\)）愈小，表示其毒性愈弱",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "食品添加物的人體每日容許攝取量可由 \\(\\mathrm{LD_{50}}\\) 乘以安全係數而得",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 急性毒性試驗通常為一次給藥並觀察 24 小時（或延伸至 14 天）內之急性中毒與死亡情形；\\(\\mathrm{LD_{50}}\\) 越小毒性越強；ADI 由慢性毒性試驗之 NOEL **除以**安全係數而得。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-25",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-b"
+      ],
+      "stemMd": "何同學進行食品分析實驗，測得五重複之數值分別為 8 %、6 %、8 %、7 % 和 6 %，並代入標準（偏）差的計算公式，下列敘述何者正確？\n\n\\(\\text{標準（偏）差} = \\sqrt{\\frac{(8-\\overline{X})^2+(6-\\overline{X})^2+(8-\\overline{X})^2+(7-\\overline{X})^2+(6-\\overline{X})^2}{Y}}\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\overline{X}\\) 代入 6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(Y\\) 代入 4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "標準（偏）差代表測定結果的準確度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "平均偏差比標準（偏）差更能呈現出數值偏差的大小",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 五數據平均值 \\(\\overline{X}=(8+6+8+7+6)/5=7\\)；樣本標準差分母自由度為 \\(Y=n-1=5-1=4\\)（B 正確）；標準差代表「精密度」且較平均偏差更靈敏反映離散程度。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-26",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-a"
+      ],
+      "stemMd": "有關四分法取樣之應用及操作，下列敘述何者正確？\n① 適用於汽水的取樣\n② 可使分析樣品更具有代表性\n③ 在樣品攤平均分成四份後，取其中一份當作測試樣品\n④ 可重複取樣操作步驟，使樣品減至適當的量",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 四分法適用於固體顆粒或粉末樣品（非汽水）；分四份後應取「對角兩份」混合並可重複操作縮分，使樣品更具代表性（②④正確）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-27",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-c"
+      ],
+      "stemMd": "配製 \\(0.100\\,\\mathrm{N}\\) 硝酸溶液，應取用多少毫升的 \\(10.0\\,\\mathrm{N}\\) 硝酸加水稀釋至 1.00 公升？（假設體積有加成性）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.0100",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.100",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10.0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.00 \\times 10^2\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 由稀釋定律 \\(N_1V_1=N_2V_2\\)，得 \\(10.0\\times V_1=0.100\\times 1000\\)，故 \\(V_1=10.0\\,\\mathrm{mL}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-28",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-c"
+      ],
+      "stemMd": "陳同學欲配製重量百分濃度 10.0 % 的硫酸鎂溶液 100.0 公克，應稱取含水硫酸鎂（\\(\\mathrm{MgSO_4\\cdot 7H_2O}\\)）多少公克？（原子量（\\(\\mathrm{g/mol}\\)）：\\(\\mathrm{H}=1.00\\)，\\(\\mathrm{O}=16.0\\)，\\(\\mathrm{Mg}=24.0\\)，\\(\\mathrm{S}=32.0\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1.00",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2.05",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10.0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20.5",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 需無水 \\(\\mathrm{MgSO_4}=100.0\\times 10.0\\%=10.0\\,\\mathrm{g}\\)。\\(\\mathrm{MgSO_4}\\) 分子量 120.0，\\(\\mathrm{MgSO_4\\cdot 7H_2O}\\) 分子量 \\(120.0+7\\times 18.0=246.0\\)。故需結晶鹽 \\(10.0\\times\\frac{246.0}{120.0}=20.5\\,\\mathrm{g}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-29",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "有關過錳酸鉀（\\(\\mathrm{KMnO_4}\\)）氧化還原反應的原理及應用，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\mathrm{KMnO_4}\\) 為內指示劑",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\mathrm{MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O}\\) 反應式中，Mn 氧化數變化為 +7",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mathrm{KMnO_4}\\) 標準溶液可以用草酸鈉進行標定，滴定終點為淡紅色 ～ 微粉色",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\mathrm{KMnO_4}\\) 標準溶液配製後會產生氧化錳等雜質，須立即進行標定",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** \\(\\mathrm{KMnO_4}\\) 為自身指示劑（self-indicator）；反應中 Mn 氧化數變化為 \\(-5\\)（+7 → +2）；配製後須靜置數天並過濾後再標定；可以草酸鈉標定，終點呈淡粉紅至微粉色（官方確認維持 C）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-30",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-d"
+      ],
+      "stemMd": "在 25 ℃ 下，\\(0.000100\\,\\mathrm{M}\\) 鹽酸溶液的 \\([\\mathrm{OH^-}]\\) 及 pH 值各為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(10.0^{-4}\\,\\mathrm{M}\\)、1.00",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(10.0^{-4}\\,\\mathrm{M}\\)、4.00",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10.0^{-10}\\,\\mathrm{M}\\)、1.00",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10.0^{-10}\\,\\mathrm{M}\\)、4.00",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 鹽酸完全解離，\\([\\mathrm{H^+}]=1.00\\times 10^{-4}\\,\\mathrm{M}\\)，故 \\(\\mathrm{pH}=4.00\\)，且 \\([\\mathrm{OH^-}]=\\frac{10^{-14}}{10^{-4}}=1.00\\times 10^{-10}\\,\\mathrm{M}\\)（原卷選項排印為 \\(10.0^{-10}\\,\\mathrm{M}\\)）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-31",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "有關碘氧化滴定法的原理，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "滴定終點為藍色",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以硫代硫酸鈉標準溶液滴定碘分子（\\(\\mathrm{I_2}\\)）的量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "漂白粉中有效氯含量之測定屬於碘氧化滴定法",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "於酸鹼值中性的環境下，易產生逆反應，造成定量誤差",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 碘氧化法為直接法，以碘標準液滴定還原性物質，終點時多餘 \\(\\mathrm{I_2}\\) 與澱粉呈藍色（A 正確）；(B)(C) 屬碘還原法；應在接近中性下滴定以避免酸性逆反應與鹼性自身氧化還原。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-32",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-a"
+      ],
+      "stemMd": "康威氏皿法進行水活性（\\(A_w\\)）測定的步驟如 ① ～ ④，下列敘述何者正確？\n① 取 4 個康威氏皿，精稱樣品放入內室鋁箔小皿，外室分別置入 4 種標準鹽類溶液\n② 實驗條件：恆溫箱 30 ℃、24 小時\n③ 取出內室鋁箔小皿，再度精稱樣品重量\n④ 以樣品重量增減百分率為縱軸，平衡相對濕度為橫軸作圖，結果如圖 (一)\n\n圖 (一)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "標準鹽類溶液的濃度須達到飽和狀態",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "為提高密封性，康威氏皿須蓋上塗有純水的蓋子",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "本實驗樣品水活性為 60 %",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "可直接將食品水分含量數值當作水活性",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 外室標準鹽類須達飽和狀態以提供固定平衡相對濕度（A 正確）；蓋緣應塗凡士林而非純水；由圖交點平衡相對濕度為 60 %，換算水活性應為 0.60（非 60 %）；水分含量與水活性不同。故選 (A)。",
+      "images": [
+        {
+          "id": "food-prof-2-114-32-fig1",
+          "role": "stem",
+          "path": "assets/images/food-prof-2/114/food-prof-2-114-32-fig1.webp",
+          "sha256": "db512c3d7609947bee37d5e28379de8999a44fcf7901ba2eb41610877bcef091",
+          "width": 825,
+          "height": 771,
+          "caption": "圖(一)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-33",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-c"
+      ],
+      "stemMd": "有關凱氏氮定量法的原理與操作，下列敘述何者正確？\n① 樣品分解使用濃硫酸，將氮成分轉成氨氣（\\(\\mathrm{NH_3}\\)）\n② 樣品分解時加入混合藥劑（硫酸銅與硫酸鉀）是為加速分解及提高沸點\n③ 蒸餾時以 30 % 氫氧化鈉溶液使銨鹽轉成氨氣\n④ 利用酸鹼中和原理，以硫酸標準溶液反滴定被氫氧化鈉吸收的氨氣\n⑤ 所有食品的粗蛋白含量計算，氮係數均以 6.25 代入",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 濃硫酸分解是將氮轉為「硫酸銨」；\\(\\mathrm{CuSO_4}\\) 為催化劑、\\(\\mathrm{K_2SO_4}\\) 提高沸點（②正確）；蒸餾加 30 % NaOH 轉為氨氣（③正確）；以硼酸（或過量標準酸）接收氨氣；不同食品氮係數不同（如乳品 6.38、小麥 5.70）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-34",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-6",
+      "topicTags": [
+        "food-prof-2:fc-prac-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-F-a"
+      ],
+      "stemMd": "有關肉品中亞硝酸鹽之使用目的、規定及以分光光度計法定量，下列敘述何者正確？\n① 作為著色劑使用\n② 可添加於生鮮肉類中\n③ 成品最終殘留量以亞硝酸根（\\(\\mathrm{NO_2^-}\\)）計，不得超過 0.7 g/kg\n④ 含量檢測實驗步驟為蛋白質沉澱 → 重氮化 → 偶合呈色 → 吸光度測定\n⑤ 分光光度計檢測波長為 540 nm",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 亞硝酸鹽屬「保色劑」而非著色劑；不可用於生鮮肉類；殘留限量為 0.07 g/kg（70 ppm）而非 0.7 g/kg；④⑤操作流程與波長均正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-35",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-6",
+      "topicTags": [
+        "food-prof-2:fc-prac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-F-b"
+      ],
+      "stemMd": "以濾紙層析法分析某色素，將樣品點於距濾紙底部 3.0 公分處，層析後，色素移動至距底部 9.0 公分處，展開溶劑前緣線距底部 15 公分，該色素的移動率（\\(R_f\\) 值）為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.40",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.50",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.60",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0.75",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** \\(R_f=\\frac{\\text{色素移動距離}}{\\text{溶劑移動距離}}=\\frac{9.0-3.0}{15-3.0}=\\frac{6.0}{12}=0.50\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-36",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-6",
+        "food-prof-2:fc-prac-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-f",
+        "食品-實-食化實-B-b"
+      ],
+      "stemMd": "灰分測定時，樣品應放置於下列何種器具中？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "food-prof-2-114-36-opt-a",
+              "role": "option",
+              "path": "assets/images/food-prof-2/114/food-prof-2-114-36-opt-a.webp",
+              "sha256": "072ffe9ac351380bad49d2f7882099b1b3286ade654ca905cdc5ffa09e37c2b1",
+              "width": 510,
+              "height": 493,
+              "caption": null,
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "food-prof-2-114-36-opt-b",
+              "role": "option",
+              "path": "assets/images/food-prof-2/114/food-prof-2-114-36-opt-b.webp",
+              "sha256": "b3ef6d84cad2bbcb17cefc4d057539329556427d7a5206fa29773b780e32d132",
+              "width": 510,
+              "height": 493,
+              "caption": null,
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "food-prof-2-114-36-opt-c",
+              "role": "option",
+              "path": "assets/images/food-prof-2/114/food-prof-2-114-36-opt-c.webp",
+              "sha256": "aaf06018283b0d8d07f75c57fdb7ddfaecfe33f4fb463f314d2c5a9397d5eef2",
+              "width": 532,
+              "height": 487,
+              "caption": null,
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "food-prof-2-114-36-opt-d",
+              "role": "option",
+              "path": "assets/images/food-prof-2/114/food-prof-2-114-36-opt-d.webp",
+              "sha256": "ffae11dae2478a6c475d73b97f8a2aeb9f2572abe07ac9ad9bfb347c202f3f8d",
+              "width": 508,
+              "height": 499,
+              "caption": null,
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 灰分測定須耐高溫（550–600 ℃），應置於瓷製坩堝 (B) 中。(A) 為稱量瓶，(C) 為圓筒濾紙，(D) 為燒杯。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-37",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-5",
+      "topicTags": [
+        "food-prof-2:fc-prac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-E-b"
+      ],
+      "stemMd": "以梭摩基法進行還原醣定量（\\(\\mathrm{R\\text{-}CHO + 2CuO \\rightarrow R\\text{-}COOH + Cu_2O\\downarrow}\\)），下列敘述何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "還原醣可被 CuO 還原成有機酸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "反應產物 \\(\\mathrm{Cu_2O}\\) 為紅棕色沉澱，需再與碘分子（\\(\\mathrm{I_2}\\)）作用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "以硫代硫酸鈉溶液滴定剩餘的 \\(\\mathrm{I_2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "滴定至三角瓶（錐形瓶）內黃褐色轉變為綠色時，才加入澱粉指示劑",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 還原醣具有還原性，在反應中被 CuO **氧化**成有機酸，CuO 則被還原為 \\(\\mathrm{Cu_2O}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-38",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-3",
+      "topicTags": [
+        "food-prof-2:fc-prac-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-C-a"
+      ],
+      "stemMd": "下列哪些食品成分可利用重量分析法進行測定？\n① 水分　② 粗蛋白　③ 有機酸　④ 粗脂肪",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ ④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 水分（常壓乾燥法）與粗脂肪（索氏萃取法）皆屬重量分析法（①④）；粗蛋白（凱氏氮法）與有機酸滴定皆屬容量分析法。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-39",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "方同學以過錳酸鉀溶液測定雙氧水中過氧化氫含量，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "須於酸性條件下滴定",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "添加酚酞為滴定指示劑",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "滴定終點顏色為墨水藍消失",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "過錳酸鉀溶液使用前不需過濾",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 過錳酸鉀滴定 \\(\\mathrm{H_2O_2}\\) 須在酸性條件下進行（A 正確）；其為自身指示劑，終點呈淡粉紅色；使用前須靜置並以玻璃棉過濾去除 \\(\\mathrm{MnO_2}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-40",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-7",
+        "food-prof-2:fc-prac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-g",
+        "食品-實-食化實-C-c"
+      ],
+      "stemMd": "有關 pH 計的校正、測定與保存步驟，下列順序何者正確？\n① pH 4 緩衝溶液校正斜率\n② pH 7 緩衝溶液校正零點\n③ 電極以蒸餾水洗淨及拭乾\n④ 電極保存於 3 M 氯化鉀溶液\n⑤ 電極浸入測定液",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① → ③ → ② → ③ → ⑤ → ③ → ④ → ③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② → ⑤ → ① → ⑤ → ③ → ⑤ → ③ → ④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ → ① → ③ → ② → ③ → ④ → ③ → ⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③ → ② → ③ → ① → ③ → ⑤ → ③ → ④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 正確流程：洗淨（③）→ pH 7 歸零（②）→ 洗淨（③）→ pH 4 校正斜率（①）→ 洗淨（③）→ 測定樣品（⑤）→ 洗淨（③）→ 浸回 3 M KCl 保存（④）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-41",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-2",
+        "food-prof-2:fc-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-b",
+        "食品-專-食化-C-c"
+      ],
+      "stemMd": "有關食品分析試驗測試目標物及產物顏色的配對，下列何者正確？\n① 坂口試驗－精胺酸－橘紅色\n② 斐林試驗－半乳糖－紅棕色\n③ 地衣酚試驗－果糖－藍色\n④ 黃蛋白試驗－酪胺酸－紫紅色",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "② ③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 坂口試驗測精胺酸呈橘紅色、斐林試驗測還原醣半乳糖呈 \\(\\mathrm{Cu_2O}\\) 紅棕色（①②正確）；地衣酚測五碳醣呈綠色；黃蛋白試驗測芳香族胺基酸呈黃色（遇鹼轉橘黃）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-42",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-b"
+      ],
+      "stemMd": "有關醣類的特性，下列敘述何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "山梨糖醇由果糖還原而得，可作甜味劑",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "麥芽糖可由澱粉水解生成，具防止還砂作用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "果糖可由葡萄糖異構化生成，甜度高於葡萄糖",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "棉子糖由葡萄糖、半乳糖和果糖組成，會造成人體腸道脹氣",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 山梨糖醇（sorbitol）由「葡萄糖」還原而得（果糖還原會得到山梨糖醇與甘露糖醇之混合物，教科書定義山梨糖醇源自葡萄糖）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-43",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-c"
+      ],
+      "stemMd": "有關蛋白質的特性，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "豆類蛋白質缺乏離胺酸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "胜肽鍵斷裂是蛋白質變性原因",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "與雙縮脲試劑反應呈紫紅色",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "穀蛋白是水溶性佳的單純蛋白質",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 豆類缺甲硫胺酸（穀類才缺離胺酸）；變性不打斷胜肽鍵（一級結構）；穀蛋白（glutelin）不溶於水；含兩個以上胜肽鍵之蛋白質與雙縮脲試劑呈紫紅色。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-44",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-3",
+      "topicTags": [
+        "food-prof-2:fc-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-C-e"
+      ],
+      "stemMd": "有關礦物質之生理機能，下列敘述何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鈣有助於血液的凝固作用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鋅為醣類代謝作用所必需的元素",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "磷會促進醣類及脂質的新陳代謝",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "硒攝取過量會使人體罹患克山症",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 克山症（心肌病變）係因「缺乏」硒所引起，而非攝取過量。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-45",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-5",
+      "topicTags": [
+        "food-prof-2:fc-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-E-a"
+      ],
+      "stemMd": "有關食品添加物的特性及使用，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "苯甲酸可殺死食品的所有微生物",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "碳酸氫鈉屬於膨脹劑，可用於麵包及蛋糕的製作",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "羧甲基纖維素屬於結著劑，可增加肉品的保水性及黏彈性",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "過氧化氫可用於魚肉煉製品，於食品中的殘留量須低於 70 ppm",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 苯甲酸屬抑菌型防腐劑；羧甲基纖維素（CMC）屬黏稠劑；過氧化氫最終不得殘留；碳酸氫鈉（小蘇打）屬合法膨脹劑（B 正確）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-46",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "下列哪些實驗會使用硫代硫酸鈉標準溶液進行滴定？\n① 油脂皂化價\n② 油脂過氧化價\n③ 漂白水有效氯含量\n④ 維生素 C 含量－碘滴定法\n⑤ 亞硫酸鹽含量－通氣蒸餾法",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① ③ 正確，② ④ ⑤ 錯誤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② ③ 正確，① ④ ⑤ 錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ ④ 正確，① ② ⑤ 錯誤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ④ ⑤ 正確，① ③ 錯誤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 過氧化價與有效氯含量測定皆採碘還原滴定法，須用硫代硫酸鈉滴定（②③正確）；皂化價用鹽酸反滴定；維生素 C 碘滴定法用碘液直接滴定；亞硫酸鹽通氣蒸餾法用 NaOH 滴定。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-47",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-prac-2",
+      "topicTags": [
+        "food-prof-2:fc-prac-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-實-食化實-B-b"
+      ],
+      "stemMd": "下列何種分析實驗操作需用到冷凝裝置？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "維生素 C 含量－靛酚法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "油脂酸價－酸鹼滴定法",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "粗蛋白含量－凱氏氮定量法",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "揮發性鹽基態氮－康威氏皿法",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 凱氏氮定量法之蒸餾步驟需將氨氣水蒸氣經冷凝管冷卻後導入接收液。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-48",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "周同學稱取 0.8160 公克鄰苯二甲酸氫鉀（\\(\\mathrm{C_8H_5O_4K}\\)），以水溶解後加入指示劑，標定 \\(0.1\\,\\mathrm{N}\\) 氫氧化鈉溶液，達滴定終點時，計算力價（F）為 1.0，則氫氧化鈉滴定體積為多少毫升？（原子量（\\(\\mathrm{g/mol}\\)）：\\(\\mathrm{H}=1.00\\)，\\(\\mathrm{C}=12.0\\)，\\(\\mathrm{O}=16.0\\)，\\(\\mathrm{K}=39.0\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.04",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "40",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** KHP 分子量 \\(=96.0+5.00+64.0+39.0=204.0\\)。毫克當量數 \\(=\\frac{816.0}{204.0}=4.00\\,\\mathrm{meq}\\)。故滴定體積 \\(V=\\frac{4.00}{0.1\\times 1.0}=40\\,\\mathrm{mL}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-49",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "葡萄汁 20.0 毫升加水稀釋至 100.0 毫升，取此稀釋果汁 50.0 毫升，以 \\(0.10\\,\\mathrm{N}\\) 氫氧化鈉溶液（\\(F=1.0\\)）滴定，滴定體積為 5.0 毫升，\\(0.10\\,\\mathrm{N}\\) 氫氧化鈉溶液 1.0 毫升相當的有機酸克數如表 (一) 所示，此葡萄汁的有機酸含量為多少 %？\n\n表 (一) 0.10 N 氫氧化鈉溶液 1.0 毫升相當的有機酸重量（公克）\n\n| 醋酸 | 乳酸 | 蘋果酸 | 酒石酸 | 檸檬酸 |\n| --- | --- | --- | --- | --- |\n| 0.0060 | 0.0090 | 0.0067 | 0.0075 | 0.0064 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.30",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.38",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.67",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0.75",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 葡萄汁以酒石酸計（0.0075 g/mL）。取樣 50.0 mL 相當原汁 \\(20.0\\times\\frac{50.0}{100.0}=10.0\\,\\mathrm{mL}\\)。有機酸含量 \\(=\\frac{5.0\\times 0.0075\\times 1.0}{10.0}\\times 100\\%=0.375\\%\\approx 0.38\\%\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "food-prof-2-114-50",
+      "subject": "food-prof-2",
+      "year": 114,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "food-prof-2:fc-2",
+      "topicTags": [
+        "food-prof-2:fc-2:kp-6",
+        "food-prof-2:fc-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "食品-專-食化-B-f",
+        "食品-實-食化實-C-b"
+      ],
+      "stemMd": "沈同學進行地下水硬度的測定，下列共有幾個步驟正確？\n① 以刻度（移液）吸管取樣品置於三角瓶（錐形瓶）\n② 加入 2.0 毫升磷酸緩衝液\n③ 滴加數滴 EDTA 為指示劑\n④ 指示劑與鈣、鎂等金屬結合為（酒）紅色\n⑤ 滴定終點水樣顏色為無色",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 正確步驟為 ① 與 ④（共 2 個）；② 應加入 pH 10 氨－氯化銨緩衝液；③ 指示劑為 EBT（EDTA 為標準滴定液）；⑤ 終點顏色為純藍色（非無色）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
