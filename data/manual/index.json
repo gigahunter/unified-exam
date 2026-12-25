@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "chapters": [
+    {
+      "id": "getting-started",
+      "titleZh": "快速開始",
+      "file": "getting-started.md",
+      "order": 1,
+      "targetRoute": "/settings/group"
+    },
+    {
+      "id": "daily-loop",
+      "titleZh": "每日學習閉環",
+      "file": "daily-loop.md",
+      "order": 2,
+      "targetRoute": "/today"
+    },
+    {
+      "id": "mock-exam",
+      "titleZh": "模擬考專區",
+      "file": "mock-exam.md",
+      "order": 3,
+      "targetRoute": "/quiz"
+    },
+    {
+      "id": "writing",
+      "titleZh": "寫作批改與二稿對比",
+      "file": "writing.md",
+      "order": 4,
+      "targetRoute": "/study/writing"
+    },
+    {
+      "id": "stats-review",
+      "titleZh": "統計與弱點複習",
+      "file": "stats-review.md",
+      "order": 5,
+      "targetRoute": "/stats"
+    },
+    {
+      "id": "faq",
+      "titleZh": "常見問題（FAQ）",
+      "file": "faq.md",
+      "order": 6,
+      "targetRoute": null
+    },
+    {
+      "id": "data-privacy",
+      "titleZh": "資料與隱私",
+      "file": "data-privacy.md",
+      "order": 7,
+      "targetRoute": "/settings"
+    }
+  ]
+}
