@@ -27,8 +27,13 @@ ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\
 REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "data/ai-batches"}
 
 
+TEXT_EXTENSIONS = {".json", ".md"}
+
+
 def sha256_file(path: Path) -> tuple[str, int]:
     raw = path.read_bytes()
+    if path.suffix.lower() in TEXT_EXTENSIONS:
+        raw = raw.replace(b"\r\n", b"\n")
     return hashlib.sha256(raw).hexdigest(), len(raw)
 
 
