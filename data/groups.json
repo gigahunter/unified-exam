@@ -106,6 +106,58 @@
       "historicalNote": null
     },
     {
+      "slug": "chemical-engineering",
+      "tcteCode": "05",
+      "nameZh": "化工群",
+      "shortNameZh": "化工群",
+      "sortOrder": 5,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "chem-prof-1",
+        "chem-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "civil-architecture",
+      "tcteCode": "06",
+      "nameZh": "土木與建築群",
+      "shortNameZh": "土建群",
+      "sortOrder": 6,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "civil-prof-1",
+        "civil-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
       "slug": "design",
       "tcteCode": "07",
       "nameZh": "設計群",
@@ -172,6 +224,32 @@
         "math-a",
         "health-bio-prof-1",
         "health-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "food-science",
+      "tcteCode": "11",
+      "nameZh": "食品群",
+      "shortNameZh": "食品群",
+      "sortOrder": 11,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "food-prof-1",
+        "food-prof-2"
       ],
       "curriculumGeneration": "108",
       "appliesToYears": [
@@ -262,6 +340,58 @@
       "historicalNote": null
     },
     {
+      "slug": "foreign-lang-english",
+      "tcteCode": "15",
+      "nameZh": "外語群英語類",
+      "shortNameZh": "英語類",
+      "sortOrder": 15,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "fl-eng-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "foreign-lang-japanese",
+      "tcteCode": "16",
+      "nameZh": "外語群日語類",
+      "shortNameZh": "日語類",
+      "sortOrder": 16,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "fl-jpn-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
       "slug": "hospitality",
       "tcteCode": "17",
       "nameZh": "餐旅群",
@@ -339,6 +469,115 @@
         114
       ],
       "crossCategoryNote": "跨考家政群幼保類與家政群生活應用類：共用專業科目(一) home-ec-prof-1（111–114 同卷 4-12-1，單一事實來源零複製），並同時含幼保類專二 childcare-prof-2 與生應類專二 living-prof-2。",
+      "historicalNote": null
+    },
+    {
+      "slug": "ba-fl-eng-cross",
+      "tcteCode": "53",
+      "nameZh": "商管外語群（一）",
+      "shortNameZh": "商外(一)",
+      "sortOrder": 53,
+      "isCrossCategory": true,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2",
+        "fl-eng-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": "跨考商管群與外語群英語類：共用專業科目(一) ba-prof-1（111–114 同卷 4-09-1，單一事實來源零複製），並同時含商管專二 ba-prof-2 與英語類專二 fl-eng-prof-2。",
+      "historicalNote": null
+    },
+    {
+      "slug": "ba-fl-jpn-cross",
+      "tcteCode": "54",
+      "nameZh": "商管外語群（二）",
+      "shortNameZh": "商外(二)",
+      "sortOrder": 54,
+      "isCrossCategory": true,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2",
+        "fl-jpn-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": "跨考商管群與外語群日語類：共用專業科目(一) ba-prof-1（111–114 同卷 4-09-1，單一事實來源零複製），並同時含商管專二 ba-prof-2 與日語類專二 fl-jpn-prof-2。",
+      "historicalNote": null
+    },
+    {
+      "slug": "fl-eng-jpn-cross",
+      "tcteCode": "55",
+      "nameZh": "商管外語群（三）",
+      "shortNameZh": "商外(三)",
+      "sortOrder": 55,
+      "isCrossCategory": true,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "fl-eng-prof-2",
+        "fl-jpn-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": "跨考外語群英語類與外語群日語類：共用專業科目(一) ba-prof-1（111–114 同卷 4-09-1，單一事實來源零複製），並同時含英語類專二 fl-eng-prof-2 與日語類專二 fl-jpn-prof-2。",
+      "historicalNote": null
+    },
+    {
+      "slug": "ba-fl-all-cross",
+      "tcteCode": "56",
+      "nameZh": "商管外語群（四）",
+      "shortNameZh": "商外(四)",
+      "sortOrder": 56,
+      "isCrossCategory": true,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2",
+        "fl-eng-prof-2",
+        "fl-jpn-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": "跨考商管群、外語群英語類與外語群日語類：共用專業科目(一) ba-prof-1（111–114 同卷 4-09-1，單一事實來源零複製），並同時含 ba-prof-2、fl-eng-prof-2 與 fl-jpn-prof-2。",
       "historicalNote": null
     }
   ]
