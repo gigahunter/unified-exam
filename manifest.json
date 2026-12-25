@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.24.w2",
-  "generatedAt": "2026-12-25T08:10:17Z",
+  "bundleVersion": "2026.12.24.w3",
+  "generatedAt": "2026-12-25T11:47:04Z",
   "minAppSchemaVersion": 10,
   "subjects": [
     {
@@ -228,9 +228,408 @@
         114
       ],
       "questionCount": 200
+    },
+    {
+      "slug": "pm-prof-1",
+      "nameZh": "專業科目(一)：應用力學、引擎原理、底盤原理",
+      "shortNameZh": "專一（力學・引擎・底盤）",
+      "tcteCode": "4-02-1",
+      "sortOrder": 17,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 160
+    },
+    {
+      "slug": "pm-prof-2",
+      "nameZh": "專業科目(二)：引擎實習、底盤實習、電工電子實習",
+      "shortNameZh": "專二（引擎・底盤・電工實習）",
+      "tcteCode": "4-02-2",
+      "sortOrder": 18,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 160
+    },
+    {
+      "slug": "health-bio-prof-1",
+      "nameZh": "專業科目(一)：生物(B)（衛護）",
+      "shortNameZh": "專一（生物 B・衛護）",
+      "tcteCode": "4-10-1",
+      "sortOrder": 19,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "health-prof-2",
+      "nameZh": "專業科目(二)：健康與護理",
+      "shortNameZh": "專二（健康與護理）",
+      "tcteCode": "4-10-2",
+      "sortOrder": 20,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "home-ec-prof-1",
+      "nameZh": "專業科目(一)：家政概論、家庭教育",
+      "shortNameZh": "專一（家政・家庭教育）",
+      "tcteCode": "4-12-1",
+      "sortOrder": 21,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "childcare-prof-2",
+      "nameZh": "專業科目(二)：嬰幼兒發展照護實務",
+      "shortNameZh": "專二（嬰幼兒照護）",
+      "tcteCode": "4-12-2",
+      "sortOrder": 22,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "living-prof-2",
+      "nameZh": "專業科目(二)：多媒材創作實務",
+      "shortNameZh": "專二（多媒材創作）",
+      "tcteCode": "4-13-2",
+      "sortOrder": 23,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "agri-bio-prof-1",
+      "nameZh": "專業科目(一)：生物(B)（農業）",
+      "shortNameZh": "專一（生物 B・農業）",
+      "tcteCode": "4-14-1",
+      "sortOrder": 24,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
+    },
+    {
+      "slug": "agri-prof-2",
+      "nameZh": "專業科目(二)：農業概論",
+      "shortNameZh": "專二（農業概論）",
+      "tcteCode": "4-14-2",
+      "sortOrder": 25,
+      "availableYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "questionCount": 200
     }
   ],
   "files": {
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-10-fig2.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "63989a6537debf9460244fe2d122bd1dbaf3f47e2f944698a1bfc654cfaf09c5",
+      "bytes": 22714
+    },
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-21-fig3.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "4fda67887261f3947df65c3f14372dc0b8687439ce1379651bc502ca3cd47f24",
+      "bytes": 15724
+    },
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-29-opt-a.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "92a3c4f62a816ba7ae2cd5ae814da9b8655fa0c8cee9a9142c8d4197ba915906",
+      "bytes": 82768
+    },
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-29-opt-b.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "b2f1fc6eac38c25044089c52e09d8c08bbc489bc8828ce4faaf2c410f7ee5feb",
+      "bytes": 60178
+    },
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-29-opt-c.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "39776b8ed1f6f0503fc85f4d6f74b12dcc9e2cedbde05179bd0a99eac783719f",
+      "bytes": 51978
+    },
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-29-opt-d.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "53bc90f12302571edcf295fdbdeab31b40ed7ade93c9c7944ecdcaad54e991c5",
+      "bytes": 31386
+    },
+    "assets/images/agri-bio-prof-1/111/agri-bio-prof-1-111-9-fig1.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "59bc3591776aea21d4f79d9a643c3b0769353cf7596f36aa42dde3a36ea1efea",
+      "bytes": 61656
+    },
+    "assets/images/agri-bio-prof-1/112/agri-bio-prof-1-112-6-fig1.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 112,
+      "sha256": "d7dbbbb32594eeb388a91505eb10f8aa4ecbe7860a2517b0d50a9f1dd70eed68",
+      "bytes": 139432
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-30-opt-a.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "9bc1412c1e817dd1fe702f8eedff44aac7a3fb329c7df0c6aac553b3b4adb850",
+      "bytes": 100834
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-30-opt-b.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "100445a24526436a415b0d66249891babad6948efcc7a641164d72b1ad073baa",
+      "bytes": 139440
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-30-opt-c.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "4de87d67810e6a3b1693bf764c3c3b88e43b4520f51ccdce7114703d465665c7",
+      "bytes": 45100
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-30-opt-d.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "c2487d0927739c57c431b26cb8f0fe634491c0cf958a8f6078ed95dba135bcb4",
+      "bytes": 112606
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-34-fig2.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "2cc3a6333d5abe5db018c0c2d505b1293b102064ce2fd77c302a8b8f180d307b",
+      "bytes": 6804
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-34-opt-a.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "59fd8674c77e47c350c98b9df0737f6f4e39ce24d39c3b33d27881cd1f2ad984",
+      "bytes": 6368
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-34-opt-b.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "2889e64afd87a71d0457d7ba807efb58d8a9b527e32660cca3535995ce211e13",
+      "bytes": 6634
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-34-opt-c.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "535d71c959a7a3e2b29a55f81bc02409d2285554b97af08a8a3c7021ace0cf3f",
+      "bytes": 6806
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-34-opt-d.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "b36f31f0b9fc471f088605f5cd18ec790c2057fc0e0a870afe2701a28431fb54",
+      "bytes": 6494
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-4-fig1.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "50e0b6cdc4b0f1989fa0daaa5f6e7ff52bcfd8b23a4b01f0c928ab74515661bb",
+      "bytes": 76534
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-g43-fig3.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "86efe9ccc418a9435676fe4edcee686cf120fd3e913ba40a742d2670eeff177f",
+      "bytes": 115164
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-g45-fig4.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "235eaaa2636eb06c8b7da3b974996ab9fe12bc31c9f8987dd175ccf39c98deb3",
+      "bytes": 98392
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-g47-fig5.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "df4bda6d679d18384eaced94628bc00af9b6cd446080f0efee21bc5cd6d0b615",
+      "bytes": 96416
+    },
+    "assets/images/agri-bio-prof-1/113/agri-bio-prof-1-113-g49-fig6.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "aa591cb5ec024fabecf887736796f2dab62eb203a1734dec59a4862c17e7f3af",
+      "bytes": 38008
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-a.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "96166726d1b4a8b2ad2abd39b5f081d5c977053c64ba09423ae2429cb8624b70",
+      "bytes": 20762
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-b.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "1eda611d1f89f2cfe1182af3630285bfd3c0abda6a475d3f4bfa6861e0fd8fa9",
+      "bytes": 20472
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-c.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "04beeb1cb319770b8cd07344c6f7aff31f2c5942550061ace86669769c239f2e",
+      "bytes": 19946
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-d.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "2bffd550c99c298fb92e3cdb2867e7434558a956742ef6b37dadadaee7b8e492",
+      "bytes": 21816
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-17-fig3.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "771da4ac13b2c61216ebf0d839dd8f521de1359961b815fd0522acae9157ad5c",
+      "bytes": 19228
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-18-fig4.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "b267ea4b24b3fef62aea8f05bb2455fe76f1856adf2ac621cdd96c67c0072295",
+      "bytes": 60954
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-22-fig5.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "9b559ef3c57c1db796fff2d33ed1bba2784560105e6471c410da1564b2a36848",
+      "bytes": 36380
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-3-fig1.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "fff563482a9ff0bb47b7c4cf53e6161fc8c228fde3c7b4e551e6630f8f446fa9",
+      "bytes": 31046
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-32-fig6.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "4cf724c9658cae93be406909a13934ffc28533b7c8685ff8a647c62507e26505",
+      "bytes": 175710
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-40-fig7.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "79627b866d4f08a67eba9f9b1d240a0ca06c8628339cace6271f692c21b13872",
+      "bytes": 4242
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-40-opt-a.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "8ed8924ddd895dfd4f05d491c2751e41d1a6537a152a9d5d91f0ec87d5e2f492",
+      "bytes": 4166
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-40-opt-b.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "cfa65f2ad6d5584c57cff9f9aef68db846bff80aae6a96227ef18b072f153d74",
+      "bytes": 4242
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-40-opt-c.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "ae12fbb4ca0cd532f54d5fa169b2e23473aba61000cbbcc4c8e2138ba154e1e5",
+      "bytes": 4152
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-40-opt-d.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "fda4c2465ad7c3a168d8152aa631eb54d45bc765117a17574c36d344bfe6ab24",
+      "bytes": 4184
+    },
+    "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-5-fig2.webp": {
+      "kind": "image",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "63ef86e7f1ec4e5611c65c82be72bcb28ffba430212df03274da024a6d6bb417",
+      "bytes": 34196
+    },
+    "assets/images/agri-prof-2/112/agri-prof-2-112-g28-fig1.webp": {
+      "kind": "image",
+      "subject": "agri-prof-2",
+      "year": 112,
+      "sha256": "657b0cdee4b9a55ee4eac682861467edd620b0e7c86787113f5070ffeb5902f2",
+      "bytes": 20590
+    },
+    "assets/images/agri-prof-2/112/agri-prof-2-112-g28-fig2.webp": {
+      "kind": "image",
+      "subject": "agri-prof-2",
+      "year": 112,
+      "sha256": "9a947bb0a14090b97e0f143ae7c05291e0ff747b2e6c1d53673c8b3b188ca4c1",
+      "bytes": 16698
+    },
     "assets/images/ba-prof-1/110/ba-prof-1-110-39-fig1.webp": {
       "kind": "image",
       "subject": "ba-prof-1",
@@ -566,6 +965,34 @@
       "year": 114,
       "sha256": "3e7e421e220a9b2b1f90c08a619c8ac1045c30f20dc217d6a581fd34d00733f4",
       "bytes": 9330
+    },
+    "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-a.webp": {
+      "kind": "image",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "sha256": "2a3e3c49bf09c7564f299920e27143f2997c39b5eb24f0e8c99e2fbe0ec838e8",
+      "bytes": 14706
+    },
+    "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-b.webp": {
+      "kind": "image",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "sha256": "f7e86503e4e83408acda2e2af212d156e90e8d21dba95eea94df8a7668d77a79",
+      "bytes": 40586
+    },
+    "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-c.webp": {
+      "kind": "image",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "sha256": "c8d9895e9867afe5c9b296b50ffa7a2e1c32b2b95bfc5d2c36f1be3a84b628ec",
+      "bytes": 8534
+    },
+    "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-d.webp": {
+      "kind": "image",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "sha256": "e353c8382d0ea15bc1983c105f6aed56937f26a666aef6519f2cf27900d9b628",
+      "bytes": 20252
     },
     "assets/images/chinese/110/chinese-110-23-fig1.webp": {
       "kind": "image",
@@ -3437,6 +3864,286 @@
       "sha256": "75c7931a77a64a9ad686ebb9b952063c246f6e7f8c9e0af7ac8d6e8e66804c42",
       "bytes": 10156
     },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-19-opt-a.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "2fad44a4c3ca714313d1643a997fa00b592b97fb92881397909e0605038957e4",
+      "bytes": 1402
+    },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-19-opt-b.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "39a11faa3dac7c725f877a514137f323915acb1c0cf3c68abfe029805c5c98fe",
+      "bytes": 1442
+    },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-19-opt-c.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "263a9b10b8750bc55a2602923f6f569886b1ac65d6950e660e55734266957c1f",
+      "bytes": 1490
+    },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-19-opt-d.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "f2a1ab16f55ac07e56d3ae94bd034aeff25e5380a69a80462c1294b6c70d558c",
+      "bytes": 1456
+    },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-36-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "4070b3bcda28ce5fd41a459eb4b0f7a71a76da12730f2c4d6f9a300978e4e1fb",
+      "bytes": 25810
+    },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-38-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "1e2731bee8bcf40ee22a828fd39311427e96f9a03ac1a4a741e7b448184e3c7d",
+      "bytes": 13688
+    },
+    "assets/images/health-bio-prof-1/111/health-bio-prof-1-111-g49-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "864786b706a0575e306ae9d3e195c01b7ff86ce81e49cd8da46a29aae094ae66",
+      "bytes": 40482
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-13-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "bad288ec9441dcacdfdc812b4f788e4cdab11c678d5f2c851618720d53f79564",
+      "bytes": 40434
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-14-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "3f23b166f077c70d67eb157482044705f999ee8368fc93366af3434b6c9d970b",
+      "bytes": 40344
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-19-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "358e949f2337ef380c2e5e9f431a0f5256327ee868eef1f474b97fa31245050e",
+      "bytes": 44304
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-32-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "bea4393e8a17b3c5590d34b43cf5f0716240044edfa7bbc053514d693af2e2bf",
+      "bytes": 29938
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-35-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "e730b6c38d1b255a04667b0fbcb26a15a423fb4b26c1142f03ef0ad284ed6ec7",
+      "bytes": 35892
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-38-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "beade0f1bfb956c6c511f7f8d258083f8d4b1eb45be73458d4586c1d980bd1e2",
+      "bytes": 9558
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-41-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "440b27c36714a28030e141b269daf312bb5a813b33382df0855cc37cce0624b6",
+      "bytes": 38518
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-5-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "b0e2a8df5145ce3bdfa11a36611d281f7db4c4db86ef3723cdfa99153134fdcf",
+      "bytes": 77840
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-g43-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "255fab020a3b7374d2a099e85a4b1402048e9a1306b37b83fd2666301edb1502",
+      "bytes": 33388
+    },
+    "assets/images/health-bio-prof-1/112/health-bio-prof-1-112-g49-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "b417e5789893125c5ca344502b1df7337bb48eb32520427b1d6fc8f02e44d541",
+      "bytes": 55398
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-32-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "f397477d7b8f281091397230bb978869c1ab37dc22cc1cb6b91e2c6ebaab7adf",
+      "bytes": 16282
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-33-opt-a.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "ae27cea733394db31b3994469e46b07bf554b649f7c7317e6e5904fef30c4177",
+      "bytes": 18470
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-33-opt-b.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "4629ae8b96fadbea6836be7b4a11417a8535ca4b9a738722a7dbdd875adbacad",
+      "bytes": 9482
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-33-opt-c.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "fcee9e736829a1d78c7819ef5ef5d90d7ffbe7c32529f42c78bffb20b9969d76",
+      "bytes": 10128
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-33-opt-d.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "001c4c23b7bf5d44ccb0aebfd540b7c4b2dc869049e1dbfe4ab6c9f335ff329b",
+      "bytes": 17854
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-34-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "508de67263c2803110f4f6de1bf1ff97cdfdd9d2897500f451106513905738e4",
+      "bytes": 40550
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-7-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "cdf63b5c073a638099d3638a5739e09b874b9906e3bc3edd6a2ca90e9cb0eacb",
+      "bytes": 93826
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-9-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "17f6c8902448a3ab907482a10a96ac61459b6c0d8acbddcc815206cfc7b1bca0",
+      "bytes": 41244
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-g43-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "f1adffad3b79fc7137d86a9f5ecfbefceb410aca4538063456787bbdcda3eb71",
+      "bytes": 61266
+    },
+    "assets/images/health-bio-prof-1/113/health-bio-prof-1-113-g49-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "81d9b847c282155054ff867fc17ad6c11ed95e7a961fa5beb0144e326be78456",
+      "bytes": 156606
+    },
+    "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-11-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "sha256": "3fe0125cc4d51e779953f2c7eac3365060e5f3dde3dcf48c3a60e712ca06247d",
+      "bytes": 39658
+    },
+    "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-26-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "sha256": "f7fdf310747445ea7e3f08db4445d65501100b164a11ebb6a9b133b3ad4fcd2c",
+      "bytes": 25694
+    },
+    "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-33-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "sha256": "560b218bd8302f05026e1d363075c60e280c9b75eb6260405580826fe1f0e937",
+      "bytes": 50702
+    },
+    "assets/images/health-bio-prof-1/114/health-bio-prof-1-114-g45-fig1.webp": {
+      "kind": "image",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "sha256": "21329e71273fc92faefadfc325b626037c71be982dd01cbb4f2b3c182f8043b7",
+      "bytes": 35234
+    },
+    "assets/images/health-prof-2/112/health-prof-2-112-6-fig1.webp": {
+      "kind": "image",
+      "subject": "health-prof-2",
+      "year": 112,
+      "sha256": "2bcd45ae3543f7c75cc52eda397ab814946f7c61d8b7cfab869513de21dffa97",
+      "bytes": 27660
+    },
+    "assets/images/health-prof-2/113/health-prof-2-113-27-fig1.webp": {
+      "kind": "image",
+      "subject": "health-prof-2",
+      "year": 113,
+      "sha256": "aa9976971f2a4c08f4c0281b8f10417379fc3d3e6635aec933eeb38a7fbceec1",
+      "bytes": 18462
+    },
+    "assets/images/health-prof-2/113/health-prof-2-113-40-fig1.webp": {
+      "kind": "image",
+      "subject": "health-prof-2",
+      "year": 113,
+      "sha256": "30e708e52c03db81cad22ce5750d72d0e5d475212cba1abe7c36c6acc216604c",
+      "bytes": 44570
+    },
+    "assets/images/home-ec-prof-1/111/home-ec-prof-1-111-36-fig1.webp": {
+      "kind": "image",
+      "subject": "home-ec-prof-1",
+      "year": 111,
+      "sha256": "1fbf2ba21de4f45a8d3b4f36eb782ffd6bd845d9a8aa04d8f9919eb23f24957c",
+      "bytes": 2852
+    },
+    "assets/images/home-ec-prof-1/112/home-ec-prof-1-112-14-fig1.webp": {
+      "kind": "image",
+      "subject": "home-ec-prof-1",
+      "year": 112,
+      "sha256": "b73ca0a3872e7a8d6224987f3b549a2d39b6aee15e153b9b3739c86941d8b78c",
+      "bytes": 48146
+    },
+    "assets/images/home-ec-prof-1/112/home-ec-prof-1-112-17-fig1.webp": {
+      "kind": "image",
+      "subject": "home-ec-prof-1",
+      "year": 112,
+      "sha256": "3cbce42d6b50835f8cf6290f7c3fde6ff3425d293744fd6fb4f1ead69c611fb0",
+      "bytes": 78218
+    },
+    "assets/images/home-ec-prof-1/112/home-ec-prof-1-112-3-fig1.webp": {
+      "kind": "image",
+      "subject": "home-ec-prof-1",
+      "year": 112,
+      "sha256": "768d18b3b54a908ad6a47bf48c9625fa3e4bc022347588108c2892f8d73dcb38",
+      "bytes": 29440
+    },
+    "assets/images/home-ec-prof-1/112/home-ec-prof-1-112-g47-fig1.webp": {
+      "kind": "image",
+      "subject": "home-ec-prof-1",
+      "year": 112,
+      "sha256": "3674dfffea3250158294626710f23d9394c34a2cf1a526680f7ba6903e9917e3",
+      "bytes": 37820
+    },
+    "assets/images/home-ec-prof-1/114/home-ec-prof-1-114-9-fig1.webp": {
+      "kind": "image",
+      "subject": "home-ec-prof-1",
+      "year": 114,
+      "sha256": "81905e4026d853afa236baeecebe3a8f789d5131f51960ce07df56125369435e",
+      "bytes": 33044
+    },
     "assets/images/hosp-prof-1/111/hosp-prof-1-111-10-fig1.webp": {
       "kind": "image",
       "subject": "hosp-prof-1",
@@ -4003,6 +4710,881 @@
       "year": 114,
       "sha256": "21fe304ca2a254585d0b4f1c0d96283cf9e57b5f30c95f849e9b5cda3e7feeb9",
       "bytes": 60136
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-17-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "2b114e877df137dd7fc9880727fc42475d39d85ddb7fb95ef96c768138dedab7",
+      "bytes": 39786
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-21-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "7ba57af1c815198d6180e6654c393d085aa1538a0891293be37c57948143c151",
+      "bytes": 50878
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-23-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "0a1b42baac45b04c379e7802e1b3c6c1199c59120d6643c5658810fcab7702a2",
+      "bytes": 26644
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-24-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "24882fb5ab21414ad0f1496304a218e0424ef49cb544f68f519e391b92928a56",
+      "bytes": 24238
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-24-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "18418d8b57be06b0be27c99750e9cd97bb223d97b5fc592a6d1ffba117dfd813",
+      "bytes": 42818
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-24-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "921dbc5a7e714aeeb5548605f8797f9f820a60b7a30ffb7ff5d0c3c336230930",
+      "bytes": 21200
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-24-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "f5db8161e43f1d3b2e86baef373bae9903ca41b79b887f048b91bd7f360b54d7",
+      "bytes": 26910
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-25-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "a8c69c07e1f7f6cb0b3ae320e31cde8e5df24e97d50f138823078d6d2b6281ff",
+      "bytes": 32048
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-27-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "fbc001c10157e5e55efb4bd1d3afe55bde1960419056bd9caee975f73e4eb213",
+      "bytes": 30562
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-28-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "2a10db3aafefb1775163e40941a68f901eb91cffb7a00e37f824daa891722123",
+      "bytes": 57356
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-28-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "a0e3bbe337545d1633da71802f153721c8dd7ab20f2fc999ca488dfcb3843d38",
+      "bytes": 40730
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-28-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "e9841428e6f2372de411c893a64b619ba6b39f2ae0c430f930e3f2f68daae985",
+      "bytes": 26148
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-28-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "da63ecdd46c41daf7fb53ac9b800b9ca67a121974e2095611d63e6fa13c271b4",
+      "bytes": 25200
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-33-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "7a358305af5d319111bc5b1a061d737f8aa6e4081027b4a6dc03b5b2edc91e74",
+      "bytes": 101464
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-33-fig2.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "8d3c88eac600e27ac002f7be8a9fe04a3a5627bf9aa685210fad5a4d494314fe",
+      "bytes": 47970
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-34-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "8e67c06900a64e8de6e38a657337e5b44944b65949191884195a98a51e892cb0",
+      "bytes": 34286
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-34-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "2316ab321be36ab230e72c19f5edd32c087a85e6fca51bd4911c55e2905c8aba",
+      "bytes": 32958
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-34-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "b08e8b7134020072a2b2277fb8ae9c2b27840d4857ff3379bd08691833400c4d",
+      "bytes": 23570
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-34-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "237b708e940d9eed39746068c8ec7498ed2dbd3c14dbd5212b258bed3811525f",
+      "bytes": 36294
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-35-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "e9f296ace439c6f2fa488cd74eda8039431f06dc9658712d8e8dbb63fd90353a",
+      "bytes": 20868
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-35-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "e7eb98a14ae54f17f126e28501a930092550aa8285c4a67658ee8fe54229fba0",
+      "bytes": 13342
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-35-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "b7bb48b016d35129d869b72c34cc2095084669721366293c015c90be4ea91b02",
+      "bytes": 23838
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-35-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "c61611549868093d55d969943074514081138ae2ce19a58a4b3d77a0b06086f3",
+      "bytes": 33022
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-36-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "450d77bc1c1072d12c7eee1952d648a9eda89860e610f9a1f8fd50f658b845ae",
+      "bytes": 119660
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-37-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "f861ac45e4301fc1680a7722c726ab7c9a3a6e0703908f46acfc4b2d60bd20cf",
+      "bytes": 45204
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-41-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "77b2540af87bf4ee1b94f2c1b06952047bc2436f17d9d535522f5c65911f3f08",
+      "bytes": 84012
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-42-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "9895fa378992c69ca57a3d9ee9aa8952b2cd0d69e4958f7505dce24bd0d76955",
+      "bytes": 31818
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-42-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "6f9d2e7d1e77fac56342b54f1c004a467f1651583ba1054592afe7a5aea1e7de",
+      "bytes": 28720
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-42-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "d6798580d52a31676323aedf53a6fdf06064c06ac76b980b8842c1e1c8213c32",
+      "bytes": 27798
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-42-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "42a7d1aadf838e447ae4d0e17131c33c8207fa78729170e9a76176ad5e8b51ca",
+      "bytes": 18646
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-43-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "6f4b2f662d8a96a9bc4dc66e3d687975eeff2f97e3f5042b7df1a7beeec32749",
+      "bytes": 14972
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-45-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "201d75ea2bd09d5b07123b4ebce44a7da872053d0b91f2b77a054eea9e6a67f0",
+      "bytes": 82818
+    },
+    "assets/images/living-prof-2/111/living-prof-2-111-47-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "ac6b69a9354e6d7e9809cdb0ca381c3992759ce4783ebde5b2f2016ff118fd40",
+      "bytes": 34066
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-11-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "d797115b019dbeb729fb2a3ef1fa677ce7f7453727c645706c0e7aa8ac80f92c",
+      "bytes": 34970
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-11-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "ded42800ab02165383697c963066b96df4dad7efc2ad2cc2312fa6757d946d28",
+      "bytes": 42378
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-11-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "c6802dd6319b1ad4e9a900a9ba5cd4bf4d2acf2c21a192559e46a287e3d8aa91",
+      "bytes": 26722
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-11-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "d68d8204f14cc30d5f7aadb20efe91c48b270cb6d16b444cdfe7df79a0c400bf",
+      "bytes": 47030
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-11-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "ffbbd82a857f3de184b2f561cc3fc0bc28efc6466b6cad3ff00db4e2dd0e1470",
+      "bytes": 13910
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-14-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "9736eaa2aa3f26c4381b0570f4f2591676f4db6ea8ef7cca9d205fa3f785e338",
+      "bytes": 47682
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-19-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "d4b16d3e6a04a017d3c59b5239c3a5e6c74dba34a1ca876da2b6ecf0074e7ef8",
+      "bytes": 21528
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-20-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "53be1f81ff06c583da9ac8c797483ea839045aa15b754aa16b6851b3aa3dce30",
+      "bytes": 38038
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-21-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "769ce8fd6b0b9b339251dca09114d8cb8686001f1d0dc697bbaa5ade05dea088",
+      "bytes": 15240
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-26-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "cef00c2981584221dc533c2d32d3a9c1888d2992d01d96dff7109130a32d83f2",
+      "bytes": 50998
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-33-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "d4db47e08b289f2e26c5d1e8ee256fa29dd6d47ff9554e2a11f4c4314f7956a8",
+      "bytes": 45120
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-33-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "b4ddb9ccbd12176826dda20f353e75692bba327314969ce6798624aacabb4580",
+      "bytes": 49400
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-33-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "cf3fddd56da12f8ffa62649085290051cbf71088acc3df78bfe096dc10147bc3",
+      "bytes": 27786
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-33-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "2e1ad4bc1fdbfc98da3e2808253805eaacf6d9bb53f70ca4b05b4899e69954e5",
+      "bytes": 40014
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-36-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "8e09e5ca6aa21eafa9624da9d231bd04f913c31b30801dfb2b5818ae2e0b9b0e",
+      "bytes": 17432
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-36-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "4eadce6d3cef9f2a3011f81967905f88169b3a7ab0207fb5541f2fcbdeaebb81",
+      "bytes": 29034
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-36-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "822c3d0409af515a7d36c2e093b9e06595287b814de4362737b55499c8e2bd24",
+      "bytes": 53094
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-36-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "3ec753514eb3d0b22b9d7c31447c0c6c1989177173d5749b5241ca8e190392d4",
+      "bytes": 41494
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-38-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "2d9d4330b7d5c65008aa01eba37b3b45d0a215d0ee89dc7eb2e10a0d660d3290",
+      "bytes": 30040
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-38-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "960e341708b6827c2db615d84b7ad6289d95d15b0939e8c95fc4b0ff4f39dcb4",
+      "bytes": 21810
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-38-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "3d61b37e873520e2885d9030b23526c39fd4d48bfb728d6c1cce364f2f720eb9",
+      "bytes": 16714
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-38-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "54ad99d8b2e3658107cdf58d3262ed0c206e4b181d67e920e50df6d7eed4ae7f",
+      "bytes": 58770
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-39-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "026cfe0779c0d65c68358d6e83c5b31230aca7e60d8be50f816b584efa34da41",
+      "bytes": 14172
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-42-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "99798ad3998d00801fedc9d1715ea6bd160105250cb53c17bab41c6a225aa933",
+      "bytes": 25578
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-5-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "4f27faee645a4c444b49ddfd3e4dc15ec66e30e34039756bf7d7ec55c40a14ed",
+      "bytes": 68652
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-7-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "7aaded8e5360e30749f1de379cb9b076492c8fe59649fd22b9b41bac9fbef3ae",
+      "bytes": 36738
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-g43-ctx1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "2214b79709a6a39836485ce5c0c84d82c2fb741364c51926d5e73e9c40790270",
+      "bytes": 247600
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-g46-ctx1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "03056a77ae327a91ef12c576a9aea0ab07e2a18afba78a1c2af496dc828fdd1d",
+      "bytes": 60804
+    },
+    "assets/images/living-prof-2/112/living-prof-2-112-g49-ctx1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "783afad9aec20f0c8cab2f76109425aecb6a601c83ba4ca4090af9935f476b52",
+      "bytes": 31000
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-10-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "8485445674d7f331dc2cb2b24efa10ac8971ad2b439734ae863304f53a4976b2",
+      "bytes": 29264
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-10-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "90048ed282af549b119ef3b9750ceb216f9488abe433140cb5563d2bccb1a711",
+      "bytes": 62836
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-10-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "49bf19bff182e31109b096b97d2911f1b74c3e623f96d9f1a7f4ebbd29c389ef",
+      "bytes": 56718
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-10-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "babaeaa7615fb64317bf7faea4b263989f3db5db9a17983fbbba91232234017c",
+      "bytes": 53960
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-11-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "f3d031945d8cb0df5bd5e8aa05552a9a6763cb95e41405c18124b6ce5b590997",
+      "bytes": 35160
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-12-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "67df210bd0f2aead6aeecdb6563098d473c4dd88b63c507ba03e7cb18f4cd2ec",
+      "bytes": 15238
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-22-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "412e90cb973c265f5d8e6933e9b58f403221ce339e0f86b557de4c25b4926609",
+      "bytes": 69020
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-29-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "8dd3be96b3050f39ac5c067593055df13ca16d9b57f28f79effdbb8bec29ba96",
+      "bytes": 38722
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-29-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "6884a72ec3b2c9646b64d291c297f34bd97f8186e71047481e5eeac97ff7244e",
+      "bytes": 24720
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-29-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "5db2e32174584a6430f3a5a7bddcc8cae5625a2040a9d1b212864e07188c728c",
+      "bytes": 29818
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-29-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "69fd9783d2f98de3febf616dc2ef06e6c08586bfc2c0ef88db92ee8a622f32c3",
+      "bytes": 42884
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-30-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "933a5067442234994167e0a196b4ce7a4b62a5e6310da969a3ff5488a5d822ff",
+      "bytes": 22092
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-32-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "1d6dd0c92f986a416c9660ea7bf964e19bb1a1672f7622dd674a74db6a01a2d2",
+      "bytes": 21228
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-32-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "ddaaa213bde960deff4ebf519011307fe5c9226576b71637622df69ee072f58f",
+      "bytes": 14270
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-32-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "49181d2759ca5ce704e14214c874f84353076caca3ac4c71536ad022ce3ff7fd",
+      "bytes": 22144
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-32-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "6228bafda664872ae1bc3ba03a69f8ff4b4fbd41f16c000f797efa3721a105d6",
+      "bytes": 25334
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-38-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "287117e6f316eaa80d84d765bbf26186cd050cff5caf64165c0b99267671e369",
+      "bytes": 153164
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-47-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "e0cc2a666eab9a1ef682b84589d00bbb9365b90654ea7f0f5970e412f961c9e9",
+      "bytes": 49574
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-47-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "f5a986c8237e5f96d15988fd794f532dc24ee501df68182e02ea74b7c626c849",
+      "bytes": 58550
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-47-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "4998477c7cac14c513c430045b1bbcdfab0dcbede24148dacda86da21f9963e2",
+      "bytes": 57378
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-47-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "d5cdb3d726445bc326f27d2065791f0d38727a2fa0960d6dd827d9c8c10c8188",
+      "bytes": 46468
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-7-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "7edc4b6bd027fafefb1a80bb5a346af934de8fab8d01bf7118bb21ef31b36ace",
+      "bytes": 118726
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-9-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "9aec8cba92afda19f1e25f9993eb5c0269a7906a76875a644604f51fe8885775",
+      "bytes": 81680
+    },
+    "assets/images/living-prof-2/113/living-prof-2-113-g49-ctx1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "7d7be3c5b630f23d6d6b0de00b255189dd8361aec7286e3f2d526ce10139b86c",
+      "bytes": 47012
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-10-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "fa5f51d8d7898ba8f100a5914777588c02188fd60d674a51bed23e7a0fc57a63",
+      "bytes": 10836
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-11-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "2fe0a9940b3f1e7665a43ae1e25fb0dfd2acf3946238e27926592f59497d5b82",
+      "bytes": 35260
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-14-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "ad3d673783d4932c4908b1279262979c3d571bec2fc6ac9ea5ebd44716acbd10",
+      "bytes": 31898
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-15-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "9a43b5728af70284c48400cd114ba8f9fc874817ec8abccbe975fe31d917c686",
+      "bytes": 22596
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-15-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "29bb6b9c1c54d1896fa2700910a3b08c85cc8d474b2e85f1bd8c70aa413c2a38",
+      "bytes": 22742
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-15-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "d23b4e98d9fb94d170857a2e7078b1402a8260bdbe66a4947545bfb213b3c1c5",
+      "bytes": 23290
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-15-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "a2578127c897471372c408534467ed74e901438fa027ec56b5ff16c2abdc2a23",
+      "bytes": 16448
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-17-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "668439144e0e2ed4e9492a51793fc6a9ad5cd5a4abe32cdb15695c54ef998624",
+      "bytes": 60588
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-20-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "3d5fd4880d67acf9bc586f4a71e8bf1e264a30da767352cfc4142c298ca0d9ca",
+      "bytes": 18890
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-21-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "1f0805916e73f06cb8df449d139364d24d2138e65245a39bc516f9a7d3d2f2e7",
+      "bytes": 25928
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-22-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "0a171421b912ba5fc0e423a8109b443f59be41086d0fc82e1964950a64c2a2a1",
+      "bytes": 67462
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-23-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "7320e94f4f93c50df95a2d1f977a9024127c33b4feed44ec0b3f1879c337c9a6",
+      "bytes": 52310
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-24-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "ca97de88ede1401800c5c84fd39d65a5d741fa3f157e947e807fc6847723fd0e",
+      "bytes": 29228
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-27-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "b83cc4b0350df3acc37daeeebc2c23cd014c2fd2d9822d9a80b94e4d05fd2308",
+      "bytes": 36862
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-28-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "7a9a78ff86b417be904f45515be7a8e6cbe74b93544790583bce4a9d3f32fb35",
+      "bytes": 14228
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-29-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "abe2efec13e3deac5a48b011f309c44664857644d13895baba0e86d879d47fd2",
+      "bytes": 77372
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-3-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "69e97bbf172a56d34ab7109bc54ca6f0aa46a707f5010fc13c70d22c111e3873",
+      "bytes": 59454
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-30-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "bd4fa3777f84d29aa6f24b92ad5cbc6e69a6689a4e97da1c01afe334d60b28d3",
+      "bytes": 44502
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-35-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "5a4bdb76a43442a3c65ad5ad00bc75d44ab0fcb0636a9bbf63d6a5ef4f5d2a0f",
+      "bytes": 21918
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-37-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "cc28934e6cc940b7a00ba2387250646040b6b0b0c11bd8c409ccd08bb0ca0dd3",
+      "bytes": 41720
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-39-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "be99b7b36f38fdab6465fa7cefb5caf6bd240d2d45edd3451b0bd6d6f7966852",
+      "bytes": 50216
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-40-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "2c8dc9eb5909b37ac97a61d8c9e889f9c3340e1353ff729f918b9d50f635dc43",
+      "bytes": 13012
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-40-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "779b796fce2d5f79c9713c9b55298f58a287673cc9435cbab4fcfb4f46f89fd6",
+      "bytes": 37416
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-40-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "65cd8380bc2ed3407b66415a99b4ad8980bc5c613830d3014fa1dd40e3692c65",
+      "bytes": 13158
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-40-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "36c9038cf170566628dcc19a49be597da4d88748f7f459d23572b4e89c265d1a",
+      "bytes": 11176
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-46-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "8e923eaf31bb1c7f7434768ecd914dcbd2cee765a4875b53f16582f5ba5704f4",
+      "bytes": 87504
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-5-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "0f028cf6a91fb060b7e4d609d951cd55b8241c6d5bac39c9847e1dcc23870545",
+      "bytes": 12496
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-50-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "3c088b6212fd96ca84f5b6b309116b58473f598864671680f9642139ef574602",
+      "bytes": 25132
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-50-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "ecda4258db5bd54669980149aee4e4206c42feac85260753e9f0ee46c5b73e2f",
+      "bytes": 21318
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-50-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "eb8803043ec4faca04fa134bb6b0217fd122942bca8094894dd72e5743e4d36e",
+      "bytes": 13970
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-50-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "3ddc931f87466ca40b253469be70bbfdf5b9f08408f6e80d63600c5ff8c3ce32",
+      "bytes": 16966
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-7-opt-a.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "b6669449d598093e6cf415ca7999f9124f296ef0cfe58ead7442b978b1281eb4",
+      "bytes": 37042
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-7-opt-b.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "d1e1479d5ff17a7bdedc49a70bfee67be16b6721be61529041b36b7cb0f767ce",
+      "bytes": 13028
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-7-opt-c.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "c1fd7ea5ed3084db7d5da2da9a10ddf251e28f32d03a3692c51d6fb0bcbb0a8f",
+      "bytes": 56358
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-7-opt-d.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "0cc924bec3777cc12b59c153bb24f9edfddd9a66c2d10d49c97532516ea96e6b",
+      "bytes": 22178
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-8-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "5294160d6887c75013ce95fb943bfd70da7df9c419656302705e1e02f176dde0",
+      "bytes": 31066
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-9-fig1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "556645e41077470b6380bf857662a0c2d1942fa18770504beaca30f20d03eba0",
+      "bytes": 23980
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-g41-ctx1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "998ee8f3170f2fe8ea058682edf7a515e953ef27cac0bd01fc203e6dc525f352",
+      "bytes": 114036
+    },
+    "assets/images/living-prof-2/114/living-prof-2-114-g48-ctx1.webp": {
+      "kind": "image",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "61a74da9faefc3b4143fd9fdc4b17bb4545dd0719d8ff526cd38ad6800c76883",
+      "bytes": 78104
     },
     "assets/images/mach-prof-1/111/mach-prof-1-111-11-fig1.webp": {
       "kind": "image",
@@ -6153,6 +7735,1063 @@
       "sha256": "d696ac73fdf2c1294942d85a2c61fca70142f54a2fbd8a45be9982580db8807d",
       "bytes": 10298
     },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-1-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "e3a31eeb331ed9b3021d2be7a06c64ddaf29e1a617a6a0fee85e6c098e8b93c4",
+      "bytes": 7340
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-10-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "73e0f93cacdc08cd86d57ae5337dbe12fa42ce994e596e1e43648b708c989fcf",
+      "bytes": 9156
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-15-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "d845b58d8cdc187f6ab3af80a5cd9251035982279213b329428f6a22fc9867a2",
+      "bytes": 42312
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-2-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "9b85a65392b9df9d9ec7bc268bb012b98eb278632d06de5ee12d003c84312215",
+      "bytes": 10724
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-3-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "2ed4bd5fdb63e10c09c90093aa62fbd736aed57e0c9f6a34d09a96bbe69bf446",
+      "bytes": 22192
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-33-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "6ead6048b502828b19aadb8d8c94513ce3a8c17517aaf377b26fe85e82bcf197",
+      "bytes": 26386
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-36-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "5549784aac18e3eb583bdf2cf3160297047b59a91fdd3a5de7f2d88e75a52a95",
+      "bytes": 127218
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-4-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "df9fda3f7ff9dbbba18623570ec7b0841cd8c421cf27dbaf627177fd135a3d94",
+      "bytes": 14898
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-5-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "97f5abb443207780ff57fe2da00e7227a4bb9f3b3b0f3391bc7a9a0f16fc1b92",
+      "bytes": 51410
+    },
+    "assets/images/pm-prof-1/111/pm-prof-1-111-9-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "9a6f2790861b736f7cbad943c771ce84d8a4645b53e3370cf13d6df90d3c3894",
+      "bytes": 31110
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-1-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "a7c239e1fa33305ab7603f049d12d6807be6e709822b35dde92518a5ebf24e3b",
+      "bytes": 10998
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-27-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "a1e7905de5d53ad40059c0c09b98a21b028da098e11d50232351cf7ad55e85e2",
+      "bytes": 1936
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-38-s2-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "4e7c8d966518583df4d3c9220963180bf46ad1e1addd7a62607555ddcdbf2fa6",
+      "bytes": 7970
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-4-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "d1edbc41e46825ea701d56526e5756c891e30d7dbd61eb81023666cc96065630",
+      "bytes": 9646
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-g21-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "cea5c35b4213fd67e8adb0dddb820c7d4a9ea118485f838044e784fb97f0e88e",
+      "bytes": 24752
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-g25-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "0259249f6f92b9e683b57dd1fecae8a3400afc28afba020b461b2afcf2021630",
+      "bytes": 22936
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-g35-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "bce92d5f083235b094c806498340ec6ce64da82bc78250f553926afbd2e22981",
+      "bytes": 13148
+    },
+    "assets/images/pm-prof-1/112/pm-prof-1-112-g37-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "3f127426e9b6d7a6d1affbcb9f5297e63f8fd5a5dc84bcecf03da3585055ced9",
+      "bytes": 11078
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-10-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "0f6618a168cd8dbd2faa23902d4224db27001524332703437253d293719c2b39",
+      "bytes": 43278
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-30-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "5dc0657568ba5056df29500c15d743cd418f8534ef4449d70a830911b7be6862",
+      "bytes": 31470
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-31-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "83340994015653af07d5cc847c530a851048e311e2cb7250fc5ca88dfde1c0b7",
+      "bytes": 29434
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-32-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "4a75150c2edf877a4f8efe91862fbb9d64248ac7d6774d19693fa3a77355de3b",
+      "bytes": 21664
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-33-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "eb2e6f34e45c0c79ab7494ea40ae613614455fd282ac3e220a29d2400c3ca412",
+      "bytes": 61352
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-36-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "9e4e78300a7401d285d07116472bf01223609fdd74d05874db25e690d84ba3f3",
+      "bytes": 10776
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-38-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "b8f26454a3f0784394217bc87d438360958f80ad5856aca281130de74cfd77be",
+      "bytes": 15176
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-39-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "301a59ad3ce73118c65e085761ef9ba69d66558f485b158d76fc73db76f951f1",
+      "bytes": 21294
+    },
+    "assets/images/pm-prof-1/113/pm-prof-1-113-g27-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "8041be4778e785005541d19a67479a8162d6adc193b13d92981be24505f5f95c",
+      "bytes": 32868
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-1-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "bd3faff335e493b2858fa88b62a91f5788c34322bbe924989dac6abc6cc70785",
+      "bytes": 11176
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-12-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "b6ab46942f8e97ca6e30b1bf97ec49ee9c7b70f2a05bb34222c4a5f5c90104f1",
+      "bytes": 3352
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-13-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "a792f46858de966991b2798d86abc2e3a9d8b1cc01c69e08e7a48dcf4c114ec5",
+      "bytes": 25588
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-2-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "8c276a5fd25266995ec6b9f99c98da08ad2b33674ba12b8c7e158604ff6ae2f1",
+      "bytes": 45608
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-3-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "2aaefafedefe29169803a6c50405b9019fadc7c21de34d1282226db9261ddc2f",
+      "bytes": 11886
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-34-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "8707d03d3baad185098774ad0a7b9c127b099abf08e8a861fa81b851ce84d5f3",
+      "bytes": 20372
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-35-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "fa760a7545786e14544e278365d6d3efd54d6188a7cbf4f46a7d0f0d6364bd0d",
+      "bytes": 41174
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-37-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "c7563d36fae7304fa13f05ccef872afb30218b3e01f8e66cf3a4881e95e56bbf",
+      "bytes": 29578
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-38-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "fba3d3dced861837ce89f949cecbd3b83d93d82950074a26d915de2461a549bb",
+      "bytes": 30588
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-6-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "daa4b3d3f9120c2b54810903b1f2dadd84e3b2607312aedc561c6f5ab264bd1c",
+      "bytes": 52398
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-7-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "eb9e78188a2157320f50566b8f6acbd8810444f58f9c9097adc053536200db61",
+      "bytes": 33308
+    },
+    "assets/images/pm-prof-1/114/pm-prof-1-114-8-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "73d0b51cb094162554ae5cfd3decae9317d80901b4db21f3a345681d6fa0ff2e",
+      "bytes": 10892
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-15-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "76052d072a5dedecf4cd5b7bb92c165184d3bec8161345bfc6c49871a3ab9411",
+      "bytes": 38240
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-18-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "ca3bc03117d43a0187cb4c62134c21fbe4d9867741b51bb93e0dd547854a1173",
+      "bytes": 31806
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-2-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "7028a8340323fae0a90868c22e09ac4cc3cca7757a270379f5b3cfc3b66182c1",
+      "bytes": 25328
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-20-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "359ddef4fd6ab7bb80ad5f48d4073dfe5e9877db7bece3a622be2b88f03bba38",
+      "bytes": 28400
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-30-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "cc455eecf4be031c6e8e32de204cc794da7377906db10a48d62316ad7b624c30",
+      "bytes": 3240
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-31-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "ef1a1e825be61bb00a18a82a31f9f79bf1a99399f830682b2fd8b3c879c74020",
+      "bytes": 25484
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-32-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "990dcfd2cda28eda357a5e3377cc8434043e61ee3765bf932e3df969d7df6fbe",
+      "bytes": 16272
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-35-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "3835254cfa45408a34bb59315f9bfd4742e037dc2ecc4808816476f007ce69d5",
+      "bytes": 24998
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-36-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "e501b2b04ca24ea60482d7032fef35894515fd216c607c5545131dc554ce48c2",
+      "bytes": 11876
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-37-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "71fdee53ac6261b5ced26dedd6ec3b55193179d5e99a9b17347ea4a4c45eab8f",
+      "bytes": 14854
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-38-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "e025c73b52a92c1de3328d7886e6a41bb2d0c3b1b51f8d3b1c53a8511af61013",
+      "bytes": 6508
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-39-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "56289dd5db1be05d3c9ae76b7bc62bffe342cf40db55ebaa5e6104a2ba980c58",
+      "bytes": 13868
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-4-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "0292f142d3434a781006d64824ea5a1f7743c1dbb6c577a9ccac217efedf930e",
+      "bytes": 72954
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-40-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "9cc714f608a405532260771a476400969c2ebde02de9e09e754184b6bb9ebbb4",
+      "bytes": 18958
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-5-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "204b8bb090d35c3d0af078c25fadeec704380c1bf394247a9e6b910392c6fa99",
+      "bytes": 82834
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-7-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "49b6fd97e91e5561f1c2d3921564393de9c73bec4efc627c8cd476af18fa7e29",
+      "bytes": 23252
+    },
+    "assets/images/pm-prof-2/111/pm-prof-2-111-8-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "6458475824be5813760ee12f9360aa5ebaeaf314fc6fa032edf4fc4c9b8c586e",
+      "bytes": 19430
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-1-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "c5276157980f10640aedd327f3d833d33f61864770083f824b9ceb62e1f7ea44",
+      "bytes": 71054
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-11-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "69764c863a706d7990d64e49147855036fb23953b76f94ef28392f9c0f610425",
+      "bytes": 56490
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-12-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "bae911b9f899ea1aa85e7c649abb9ddc643172c66a017a82f3b416bd8a9d45ef",
+      "bytes": 27242
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-13-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "035ecc019a6ac83b60116eeb1e453214feb7411f9552014b5a6a42cbc34d0aaf",
+      "bytes": 50312
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-15-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "6d91ead47da08ea1b0c0f3d44f9a3c7a898f0a240549049b02425e6b14101369",
+      "bytes": 37398
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-16-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "877850e0f84373c31a83aa9045d258a1b11951f7552dbb3bb529b932c685d675",
+      "bytes": 34092
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-17-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "234eddeb39b805c03c27652a5f904a1ed552add0187891e6f05b1927b568afb1",
+      "bytes": 68742
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-19-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "3e1a1c226b9739cf14b0f5c79edce5a74f474ba57f802c136f1ec1309146bacd",
+      "bytes": 21484
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-20-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "0f50e86145408c47ebb6bfb8e1fd6b65764e3f9feb67d2a66006a09d17d851d5",
+      "bytes": 45206
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-21-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "25ac63f47411283bc5429c5356678389459884d533a262075bdcd57f5fba1080",
+      "bytes": 31220
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-23-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "173af01bcb8f8d5626750f1e0a594378d2642447fe309cd4826589e39a5248cb",
+      "bytes": 68648
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-25-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "9ef30e0b4a4270f8e079ecc7bb7d1dbcb9a71fa643e5f0dbdf702038e1e21b3a",
+      "bytes": 2410
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-28-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "2a573660395f7312685b8dd485d1926e1e32bd670fc40e32fa2b81b16a7840e3",
+      "bytes": 11784
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-29-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "d0c63f73c664e336fd9a6d9ced91f952e4bf33fc880bfd8cae695cf50a12092c",
+      "bytes": 22020
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-3-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "625bc81ff5dc2d295dbca2ffff6cdb2476f6b26a312960877b62426399c3f0e5",
+      "bytes": 87348
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-30-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "df0c3bcbfa1d76665e9b28c3008df93d86e97ad6bad8b8674e5c1f1098324a31",
+      "bytes": 12146
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-32-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "9de870971f2b893b9e308ba045d9bd435448c3fdb4a36fb769210948f6c4776d",
+      "bytes": 30362
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-34-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "894fda8f73fffc15e11e26cd6ae8249c4b1394cd5d9a5bcd843a00615ce8b492",
+      "bytes": 27578
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-38-opt-a.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "0ca77e0d37cc5158979b78c75e826ecf67b7d11f6563d134fce31066acb1c09c",
+      "bytes": 24830
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-38-opt-b.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "45537e1d1078d97980c4d5d8602019b3e002487388221b67ddf34506d5b05881",
+      "bytes": 25110
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-38-opt-c.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "114fd5ed3d8d8bae240d391d5ce71bc91c0eb8c43356bd49d5b24a61f3db9143",
+      "bytes": 9968
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-38-opt-d.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "82eab70294c829205db9cb3a8471372b077e2ef7073db0c13f480a82c099f8b6",
+      "bytes": 6308
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-4-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "7b55a7da837551103ba7e3719bf19f5b9258df1a88168b011f5cea87d4463a58",
+      "bytes": 27460
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-40-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "f6df756dd1465662fc376890bf28c2b6d901b0bd7c42fba759e06f020cd3dbcf",
+      "bytes": 25050
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-7-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "c027178852b1c22ef05d1d36bb57769270f055c76d9a31c70d83484520b89578",
+      "bytes": 26726
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-g35-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "6b4e450ed1380bdecc24aac77a61e246ff78f3392263e88a0384829d077f5ade",
+      "bytes": 76514
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-g37-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "0ce554fede1d8650c23c47809559fc26c546349bcc15f8c4c4b04c4cc7809d48",
+      "bytes": 62134
+    },
+    "assets/images/pm-prof-2/112/pm-prof-2-112-g39-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "3e6f5df2e7e0974cb32dc5c269e1ef486dfb9a47fb4d8c9f7d35b79fd7b356a1",
+      "bytes": 5610
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-17-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "68395e4e387ad1325362b8cb4836351f6a61e4a91b965bf0c323d4bc3612fbfe",
+      "bytes": 40754
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-18-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "930e10f0d57c8449a0946ec0f262f21ddfc1b77a051b1163edfc8513163224a4",
+      "bytes": 26774
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-19-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "c1eec70d534cd728e4d505bb17db8555cbf423c0a25cb5e2708a0e75405656b8",
+      "bytes": 37144
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-20-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "5e021f273946538d57e2f90dd949a545136989b2e42c8bafa04cdf17c1dbfbbd",
+      "bytes": 35328
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-22-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "04126f33e035613feb068d81348a5cfcb340a450d1da51500d64666458ba248b",
+      "bytes": 58640
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-23-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "503657a69ba23e224827452a1b60632c6bc2d380b5360bf41572013b600947d2",
+      "bytes": 115004
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-24-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "1a03fbac046788571e56820739922189b29f829783e8ffb6bc7ba6c872ee5b83",
+      "bytes": 95514
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-26-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "b9afe01f34b526a44f829d00d225b6a5b801feb9ab16a3dbbf15f3a243180f9e",
+      "bytes": 43462
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-27-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "9283c344294c48cc18d6b22cd92a08d8bbba7890fe1068d100279c73f9a01ceb",
+      "bytes": 49382
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-28-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "2f765243d8c6e3f72f41675fbb61cc36c7414d97e63d1fb21e4e3bfe10f303a8",
+      "bytes": 32090
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-29-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "31bda55443f77cc848c72857460e6dc90026112474961ad3cf5a1cabee98e66a",
+      "bytes": 19052
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-30-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "6bd8a34985c6892eab90590a46dce5d8ef32a7914ba17c014b2f8ae893437657",
+      "bytes": 17348
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-31-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "5cd15e2a8083b8fdbb3c07c203a9f132d0ddbdf0d76d7b5ec9eae585c0e4c5bb",
+      "bytes": 17192
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-32-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "db48918d6ef26361949ff47fe0952fd55076bc2d1d07d922885f922ed7d46a46",
+      "bytes": 47042
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-33-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "215423915c79755617d1306abc838652dc9920bfe44c96f945bf66ee9cef45ef",
+      "bytes": 40830
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-35-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "0b748e189a11cf5f5ff44f1efcf2e216d87feb723524c8c6f3d449d3f2fdc02a",
+      "bytes": 17218
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-36-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "e0f61e0c910319a6d15b34dfedc5b54452e4994ebc987490f57b613c7d192c3c",
+      "bytes": 41678
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-37-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "04f6fb8fdc8780cd6cbbc78e9243ccde6fa226af89b7c8e44511823b62e17e3c",
+      "bytes": 22192
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-38-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "d408fbb136fa87b48726070e6e8ce75792d14215791107df8b2c00158498e0d4",
+      "bytes": 40286
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-5-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "6858b7cdc6bef0971d11837380274092e32b1600883076b5e86a82250a0a4f79",
+      "bytes": 48212
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-g11-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "ca0697c369a68593dba8194495325a5fbed90efb064804e4516cd8d55384479b",
+      "bytes": 86800
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-g13-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "9aecb6e4f4a48a715bcb89c5d10db4df7e00f696d51881d69380a85208af2e58",
+      "bytes": 29646
+    },
+    "assets/images/pm-prof-2/113/pm-prof-2-113-g39-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "b4106385a9f020085495cd0e7bd38e1dc47d3fecb2228d1b3b433b47a10c4109",
+      "bytes": 70336
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-1-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "39bcc941781293c240bcd1b52a25e0eabd2a888f1098fb0ee020085584731b13",
+      "bytes": 24324
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-11-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "6b1cdcc0aa69b4105afa663c56ce57ddfc162efd3222045b65ee6cb5ff402899",
+      "bytes": 28158
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-15-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "475e0a89c5399eaf02712212bad0d1f13859eaaf6c3f9416e516b9b7a0d0380d",
+      "bytes": 26900
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-16-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "2c6341e612306860bd9763808d768693fe3feda2cf5a7f628d0d792b11e449fa",
+      "bytes": 69740
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-17-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "1c6ddac190069525637960a33d98dcbba75ba85f51b1cf22cdbeb7682389edc9",
+      "bytes": 36396
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-18-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "8794a04154a078b454539c9e6c8100e8854d781113366f2a717abd79840369af",
+      "bytes": 40560
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-19-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "57f21ae8fc2e7d1b63f93f4deda27a2e0e5b4bea75cc5e5105354b1da02f5fa8",
+      "bytes": 31162
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-20-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "80103e84def5647d7ccf207528a4be4e78a392157f60aaec3becdd7571c5af7d",
+      "bytes": 54918
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-21-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "0f556c558089169578fa2cdd9cc4873ab7c3bbee5cffe8e13c067deb9531c10e",
+      "bytes": 58974
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-22-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "688d7a2b59aaeb03edf9eb8ef531082f7f20ad54a5071798b6e8c8640a25ce69",
+      "bytes": 16460
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-23-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "9bfd7f20b7743df2c08e670914717a78da43b74027ff6c7ed87afd9d8b66cf03",
+      "bytes": 29004
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-24-opt-a.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "c97594a5eeed4e99b55f3164b3512a7154da5ee1b92d83e7fe965dc980eeda3f",
+      "bytes": 23350
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-24-opt-b.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "4f56d6263f63529be0b6f5db7333e265df1b08d8e8e7fdb2324abf4c7fd4a6c5",
+      "bytes": 37906
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-24-opt-c.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "804ddc6701e8fe50fcbf1a847adaa6a75adc68418aad34138226ccd3a9bae3cc",
+      "bytes": 33974
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-24-opt-d.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "6b409917396b3584be14da3c840d68299186b3e9031a122c394f541b582db103",
+      "bytes": 25396
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-26-opt-a.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "f86fff35c2ae8330f5a9accbff3992819ec0a12cae6df1fdd33ec74d7cf5cf15",
+      "bytes": 35682
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-26-opt-b.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "59953bc7a9e9f6355a20752cac20507de57db16c15b2328466d51769e5037b49",
+      "bytes": 28768
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-26-opt-c.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "e67019a0ce4cfc1807ce6075c4edf07bad43282d51351ebe932982c266e1cd08",
+      "bytes": 28516
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-26-opt-d.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "e120cbca3df8b44aa9833b4473deb7d50b6721f4de1c4112221795559a726640",
+      "bytes": 34504
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-30-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "0b6996400b2714e4b6c3f744747ff12d33ea3fa925057c59b1bb5f9459ab9c5a",
+      "bytes": 12778
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-31-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "a5034166b6671a062f9b983cd6b2bcdd9251a4c2dc1e0085ebe03d03fa9c8d59",
+      "bytes": 18342
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-32-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "93182c773aa82be48ab96b005d022ec0c9da0c5be505ba5d8bed487897b160b4",
+      "bytes": 27746
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-33-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "10c7fd91689233a057c899eefdc60e9d1345ebcd719f9342515c692f75aad066",
+      "bytes": 17858
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-34-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "0cd705177771f48c68650c97f9ab9831c82e801da8e4787995b4451f303e66fa",
+      "bytes": 7364
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-35-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "d2b4360997c01e70216acc562fcab316e8519b687d96cafab6a00c2ae8cc806c",
+      "bytes": 21592
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-36-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "37d2fa155bc03c508d3f55069549acb3bf5ba370ed74cf9c526fd68c4bb062c5",
+      "bytes": 9362
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-37-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "4b5b58c2df3fcafaa7de2a8706c977296e6544fa9ed22a4d4fddd9bce642b3d2",
+      "bytes": 6884
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-38-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "b06aedad7db753d4268ec3954990550955c80c3e4ac5a614fd3602b1be7eaeb8",
+      "bytes": 8204
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-5-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "735b98faabc29d329e509c8d292858e2cb607d13e5103043bb761715054af007",
+      "bytes": 117128
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-6-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "f42a942a801fd29f1e732201fd750a941baf8ef9bf3fbe9478fa81c5cddfa1c9",
+      "bytes": 41060
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-8-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "832244e966310248cce190ab1b5b8db53d08fe6589eeda744135b6b61f4e028e",
+      "bytes": 49138
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-g13-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "9e76035a6b9acaf18deeafe8681aadb9d5aaeac901e474c189361ad91f72bd0c",
+      "bytes": 73348
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-g25-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "23a20496f0f7788df860bc7e261c03af71f254a2899ae3dabf819a521a43ccbd",
+      "bytes": 34414
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-g27-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "885f199157a86fefcfe55c3687e155b437323d8118920e86dc4082efd22d701d",
+      "bytes": 118836
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-g39-fig1.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "5abb4bd06ea5cd1baf5d0df11ee94bf1099ec93b8f8b2c680c48edf74a7544e7",
+      "bytes": 85334
+    },
+    "assets/images/pm-prof-2/114/pm-prof-2-114-g39-fig2.webp": {
+      "kind": "image",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "c47c520e859013837f00076361f8255e17e3668fb54b33827141d245726d1f8a",
+      "bytes": 77756
+    },
+    "data/blueprints/agri-bio-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "3104ff0936af082deb8dbed330706cf39ec27c97241913ed570446422e482cf2",
+      "bytes": 13274
+    },
+    "data/blueprints/agri-bio-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "agri-bio-prof-1",
+      "year": 112,
+      "sha256": "5094e94783b688cfd2522ae180fc42a90385566e7211ca6fd1ef5a176a55c526",
+      "bytes": 13280
+    },
+    "data/blueprints/agri-bio-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "4cb86981e16d11a722b25456f66fa0adb6056bf93cf850f4e0b2b16f1fb59520",
+      "bytes": 13316
+    },
+    "data/blueprints/agri-bio-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "de553ca4cd040fe41e0c4ed98f64f1048458cf2e5d2caee75fdbc3b7b9217485",
+      "bytes": 13286
+    },
+    "data/blueprints/agri-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "agri-prof-2",
+      "year": 111,
+      "sha256": "0f73734ee55840a2d1442c077384fb291b179d01f4a3e8f6edc797ceec9b84d6",
+      "bytes": 12647
+    },
+    "data/blueprints/agri-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "agri-prof-2",
+      "year": 112,
+      "sha256": "2d74598875ecfff5e6c3ae76cfcddc4efb200f98e174fac8c29e03956de397b3",
+      "bytes": 12656
+    },
+    "data/blueprints/agri-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "agri-prof-2",
+      "year": 113,
+      "sha256": "fb906756d337fdeca335e420016a0bb7426e9d9df534a664b9bed7382570691d",
+      "bytes": 12641
+    },
+    "data/blueprints/agri-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "agri-prof-2",
+      "year": 114,
+      "sha256": "2fe15519ab1f20f57821d51bfa917151ea188ee3f575fbefb386f4c3c93880da",
+      "bytes": 12650
+    },
     "data/blueprints/ba-prof-1/110.json": {
       "kind": "blueprint",
       "subject": "ba-prof-1",
@@ -6222,6 +8861,34 @@
       "year": 114,
       "sha256": "f86374c3cb9b06af741cd6b7344fcebef24e93eef68ed167531c9df4fbe3d8e1",
       "bytes": 12511
+    },
+    "data/blueprints/childcare-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "childcare-prof-2",
+      "year": 111,
+      "sha256": "d04d66b4329ab6fb6a20df5bb84e6aa9f49c341083e0e129110181e5141b1d9f",
+      "bytes": 12907
+    },
+    "data/blueprints/childcare-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "sha256": "86051a6cb25dc071eed0fbadf700ea80c9c1ba2b81bb3e714967ece55c21df92",
+      "bytes": 12916
+    },
+    "data/blueprints/childcare-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "childcare-prof-2",
+      "year": 113,
+      "sha256": "2b39001535f6588feb740325533e345505847a36c988db5f5033f8f9c1f6e4e4",
+      "bytes": 12919
+    },
+    "data/blueprints/childcare-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "childcare-prof-2",
+      "year": 114,
+      "sha256": "cd58e5c5672ea50d9cc633700a9ff31037f694a2cf4876950d743326db9f6fc5",
+      "bytes": 12919
     },
     "data/blueprints/chinese/110.json": {
       "kind": "blueprint",
@@ -6405,6 +9072,90 @@
       "sha256": "6524508844c5def95749d62c3b858592cdf8830564112b5112d071a725e68555",
       "bytes": 13399
     },
+    "data/blueprints/health-bio-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "fe5b6d51daeb9a7bc4c6767165285336f51ca258ec29f2e44a72172fdafd33f1",
+      "bytes": 13396
+    },
+    "data/blueprints/health-bio-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "65c2bed77e3ed28924842547c87ecfdb8af1e2d117b7fefb0211abf71e4e29e5",
+      "bytes": 13402
+    },
+    "data/blueprints/health-bio-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "b5caa8dbabf4aed75a674a5534d5e94789f03ee0c90f44e56a0fce4102153c45",
+      "bytes": 13411
+    },
+    "data/blueprints/health-bio-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "sha256": "e6e0f6979492f13dec72aaecc2c4e954e6aaec3bc70b909f464ba11c5d405a05",
+      "bytes": 13402
+    },
+    "data/blueprints/health-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "health-prof-2",
+      "year": 111,
+      "sha256": "14ced4eb386ef3e62845c61f5410a6934a595182919c7cead61562a1f66f8856",
+      "bytes": 13176
+    },
+    "data/blueprints/health-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "health-prof-2",
+      "year": 112,
+      "sha256": "c5750e49d100df2efa0eb3b66917f44454861f54e09158e6467132af2d865c62",
+      "bytes": 13176
+    },
+    "data/blueprints/health-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "health-prof-2",
+      "year": 113,
+      "sha256": "7ccffeef4bbe733cb16f9052992c69c24fc6f01d6c1434205d39e2af83f87233",
+      "bytes": 13170
+    },
+    "data/blueprints/health-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "health-prof-2",
+      "year": 114,
+      "sha256": "989c8c3535c596ef4b3aae7a203ebb41a59aefbb49397d38abf97e3b95acc714",
+      "bytes": 13176
+    },
+    "data/blueprints/home-ec-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "home-ec-prof-1",
+      "year": 111,
+      "sha256": "7c0802ecf0b5add2814a6e13ca58b82688506742bb0cdcf9a19dbe0b4a20b969",
+      "bytes": 13264
+    },
+    "data/blueprints/home-ec-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "home-ec-prof-1",
+      "year": 112,
+      "sha256": "6fc3ca8d834049b024b4ce1e8e413d4fc697e878dfcfa696a156ff5dea0c98a4",
+      "bytes": 13276
+    },
+    "data/blueprints/home-ec-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "home-ec-prof-1",
+      "year": 113,
+      "sha256": "411e6e48945a609dbe16c5912edaa53c52d14e1aba90103753792eda0b4a030f",
+      "bytes": 13252
+    },
+    "data/blueprints/home-ec-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "home-ec-prof-1",
+      "year": 114,
+      "sha256": "f60bf71618ecd0d34eae2c522db2d56e4c4ddf453087e89a10a3ce2c21308f4e",
+      "bytes": 13252
+    },
     "data/blueprints/hosp-prof-1/111.json": {
       "kind": "blueprint",
       "subject": "hosp-prof-1",
@@ -6460,6 +9211,34 @@
       "year": 114,
       "sha256": "4e090db4d590d19ea8d68be619077a28f45d48f0d2dc24e82f193e367ba0beb2",
       "bytes": 11175
+    },
+    "data/blueprints/living-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "f199bb968ddf49adb40711ec1f58345a9552cf4098104d695731c083e1d04d86",
+      "bytes": 13179
+    },
+    "data/blueprints/living-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "ef66432062a59453235e1759a6e54736237d06907e3adeb96e2e694641aafe88",
+      "bytes": 13194
+    },
+    "data/blueprints/living-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "b0359ba776b9cbf3db12d69f4d7c5171bf81a3836e3b90f6d75ef549855527b9",
+      "bytes": 13185
+    },
+    "data/blueprints/living-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "b9ae0d0b215a9e3dc593e42ad005c00a193fe85d9b1344fe81e9525a992adc81",
+      "bytes": 13197
     },
     "data/blueprints/mach-prof-1/111.json": {
       "kind": "blueprint",
@@ -6608,6 +9387,74 @@
       "sha256": "e3dfd329f9c02093cd3be9765eaf28812bdcfbf7f1702b5fe88d75322f46e1d7",
       "bytes": 6649
     },
+    "data/blueprints/pm-prof-1/111.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "adfd3d2e1038aea94c23986ae36af1626a5185325235553285e55caf67212b28",
+      "bytes": 10560
+    },
+    "data/blueprints/pm-prof-1/112.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "d1c06316d92841ace30452f8d4786630fc35bc48408aa9da4e9fb47695db8e01",
+      "bytes": 10590
+    },
+    "data/blueprints/pm-prof-1/113.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "337d2f6b3cff444436ab607ccff927811696f46ec08cc5c932995141bb458286",
+      "bytes": 10566
+    },
+    "data/blueprints/pm-prof-1/114.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "230077d989e926b6594b541416cf748707bffef6d59ca312d36a2311dea5525a",
+      "bytes": 10560
+    },
+    "data/blueprints/pm-prof-2/111.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "ed1b390ac3f3ec65b5eb280e97eed8d10a12fc801c12d8922c7f9146a3a3d5c2",
+      "bytes": 10560
+    },
+    "data/blueprints/pm-prof-2/112.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "d81d084439e4540e61d65656674031387bdf64ae4e982aa2724dcad10a8774f4",
+      "bytes": 10578
+    },
+    "data/blueprints/pm-prof-2/113.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "0e99c3f6f19253c716cafc36a7fa058cedd7c33b1503a955f40ada53483e5f4c",
+      "bytes": 10578
+    },
+    "data/blueprints/pm-prof-2/114.json": {
+      "kind": "blueprint",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "42a0ff1d168a47baa63698f7dabfc8f8cd56b5d0e34af70c5a4b34f0ca587bee",
+      "bytes": 10584
+    },
+    "data/curriculum/agri-bio-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "agri-bio-prof-1",
+      "sha256": "19bcf7792df7718f457b315ad0f43c3af9188d7e5e250e2164bf02346d9c7583",
+      "bytes": 22776
+    },
+    "data/curriculum/agri-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "agri-prof-2",
+      "sha256": "68b66eb88f220b10461027808d9827407958698731c2c80dd9ca2ed68fa48183",
+      "bytes": 34907
+    },
     "data/curriculum/ba-prof-1.json": {
       "kind": "curriculum",
       "subject": "ba-prof-1",
@@ -6619,6 +9466,12 @@
       "subject": "ba-prof-2",
       "sha256": "54b9c8aa1c8901c442d634cb3f440995870ad8b51567b8338e28deba10e83fc6",
       "bytes": 75069
+    },
+    "data/curriculum/childcare-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "childcare-prof-2",
+      "sha256": "3912a788c718d97d6320e2706a0216d595b5b462003a1a3c3d40d3929778ce96",
+      "bytes": 18424
     },
     "data/curriculum/chinese.json": {
       "kind": "curriculum",
@@ -6656,6 +9509,24 @@
       "sha256": "51a58482c067dfbe993ad9d2a0f7b67c91e2ef5f00ba2529a50dbc4426623fcb",
       "bytes": 52375
     },
+    "data/curriculum/health-bio-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "health-bio-prof-1",
+      "sha256": "4e659ee20fa8f09819bd739a47a91bb904225101c5ec87b155a1849901bf0272",
+      "bytes": 22976
+    },
+    "data/curriculum/health-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "health-prof-2",
+      "sha256": "91f005bd776503328966309c3015826bfbcbb39e036915a0063168ae35de59b5",
+      "bytes": 24176
+    },
+    "data/curriculum/home-ec-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "home-ec-prof-1",
+      "sha256": "2770104a09095abbe820199e68ea5bbb04a058e481b064499f941f0d8e1c967d",
+      "bytes": 58458
+    },
     "data/curriculum/hosp-prof-1.json": {
       "kind": "curriculum",
       "subject": "hosp-prof-1",
@@ -6667,6 +9538,12 @@
       "subject": "hosp-prof-2",
       "sha256": "118c7f495bde668414af14a8c7fe3b7c270c8128cd806be1e7f8e7f872826beb",
       "bytes": 51502
+    },
+    "data/curriculum/living-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "living-prof-2",
+      "sha256": "6ce36df55c924b157e9371602c2d1a03d0349dc435b1377f4675e3d1e5a7f828",
+      "bytes": 23569
     },
     "data/curriculum/mach-prof-1.json": {
       "kind": "curriculum",
@@ -6698,10 +9575,118 @@
       "sha256": "ee4a76bf39a136210413cbb6cb026a8ed8a0b3b785f14edbe632efd0445ac6a9",
       "bytes": 37312
     },
+    "data/curriculum/pm-prof-1.json": {
+      "kind": "curriculum",
+      "subject": "pm-prof-1",
+      "sha256": "e1f08cb0a9a9a012e187615c88a3d4fa70b981bbbe73346dcf79c13f7fedf413",
+      "bytes": 72170
+    },
+    "data/curriculum/pm-prof-2.json": {
+      "kind": "curriculum",
+      "subject": "pm-prof-2",
+      "sha256": "d1a4c5bbe1ad27f29fa099acb967307d15f4a754b08b68efa86b3a086548c8c3",
+      "bytes": 67684
+    },
     "data/groups.json": {
       "kind": "groups",
-      "sha256": "32926c8551e9ca537c6b59d8557e53d0e0e94242024e6689c76d306f910fab5f",
-      "bytes": 4437
+      "sha256": "91d6f68c94ca62026b2e2fd2cb6a8f0b7d0da18364da1ca85e6b1f98a2c005cc",
+      "bytes": 8298
+    },
+    "data/manual/daily-loop.md": {
+      "kind": "manual",
+      "sha256": "2e31d2600a6a2331b69fab856f1b379c98e043c13cfe718ef1999c5cddca2edd",
+      "bytes": 2877
+    },
+    "data/manual/data-privacy.md": {
+      "kind": "manual",
+      "sha256": "a3ce7adedb7c17a5bfd44a00f6948e16f080fb73b0d38df330cf058e0a083633",
+      "bytes": 2011
+    },
+    "data/manual/faq.md": {
+      "kind": "manual",
+      "sha256": "ce903c71f826015b819f1bb9a544aeff06da5f83e7137698fcbd1e438e5e7af7",
+      "bytes": 3021
+    },
+    "data/manual/getting-started.md": {
+      "kind": "manual",
+      "sha256": "3c638dc99731f1d59b00781a432356fcea041aad3897004f4ee8966199ba5b6c",
+      "bytes": 2328
+    },
+    "data/manual/index.json": {
+      "kind": "manual",
+      "sha256": "9f5133f339fec5029e8d6e4314569357f96b5baa5d3c5c6d2b8fd746a0b58e37",
+      "bytes": 1158
+    },
+    "data/manual/mock-exam.md": {
+      "kind": "manual",
+      "sha256": "29c5e8041bc5b4b59475c411b371ed7acbc2ca071cfffffe106a75b1a72ecea9",
+      "bytes": 2284
+    },
+    "data/manual/stats-review.md": {
+      "kind": "manual",
+      "sha256": "961d4f1f49f06e4c6bea13aecf4d7a4ab1e8c12ba7e93330d29df28c2cf71ca7",
+      "bytes": 1847
+    },
+    "data/manual/writing.md": {
+      "kind": "manual",
+      "sha256": "d7fd10a68a8648e801f4b303f1d83015043fec6449b0f08e7227017e28b51cbd",
+      "bytes": 1850
+    },
+    "data/questions/agri-bio-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "agri-bio-prof-1",
+      "year": 111,
+      "sha256": "07e9d5650638006e579f7cd79639cdc1b18d5e767491099bd40f023217e50f57",
+      "bytes": 83640
+    },
+    "data/questions/agri-bio-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "agri-bio-prof-1",
+      "year": 112,
+      "sha256": "55b7f48f6fb432c3473f7cf7624e9484c034124ca66d459532838aaa9fd2d48a",
+      "bytes": 83996
+    },
+    "data/questions/agri-bio-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "agri-bio-prof-1",
+      "year": 113,
+      "sha256": "22b110dfde5d0becfb5ca5495cabdb877214e097e8ff30d3c426e8f2b440835c",
+      "bytes": 91240
+    },
+    "data/questions/agri-bio-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "agri-bio-prof-1",
+      "year": 114,
+      "sha256": "01d754fa09104f4ffd43b78e4565c2e23ebdf2fd36b6c57dafc250eb89d3d0cd",
+      "bytes": 94418
+    },
+    "data/questions/agri-prof-2/111.json": {
+      "kind": "questions",
+      "subject": "agri-prof-2",
+      "year": 111,
+      "sha256": "c9fa99e01843ce6b6c02e13ea95f81954fc9ad970802342978adc47cf4731b79",
+      "bytes": 70530
+    },
+    "data/questions/agri-prof-2/112.json": {
+      "kind": "questions",
+      "subject": "agri-prof-2",
+      "year": 112,
+      "sha256": "7cc2455d470676812f0e6eec0c4243b191c51f589ab8338d59fb733fc44ee151",
+      "bytes": 78454
+    },
+    "data/questions/agri-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "agri-prof-2",
+      "year": 113,
+      "sha256": "987b5dcdf32fbb38eb13e206f85ee26f16340c51acad96bbca2bb647cb1d1b3a",
+      "bytes": 72004
+    },
+    "data/questions/agri-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "agri-prof-2",
+      "year": 114,
+      "sha256": "7125c5df7730c4b5f6986b3e521d51e37ccabece18ac84c5121ff740c771f430",
+      "bytes": 71691
     },
     "data/questions/ba-prof-1/110.json": {
       "kind": "questions",
@@ -6788,6 +9773,34 @@
       "year": 900,
       "sha256": "4e75e77f5e6f49a7e82d9b8b92e1713a5624430b4b06a7d3dce3aa79d023cb1a",
       "bytes": 110404
+    },
+    "data/questions/childcare-prof-2/111.json": {
+      "kind": "questions",
+      "subject": "childcare-prof-2",
+      "year": 111,
+      "sha256": "8d77ec854bb0678ac165bc8c99cfbfd12b3978b703bab8ed4cec3886af68bca9",
+      "bytes": 82214
+    },
+    "data/questions/childcare-prof-2/112.json": {
+      "kind": "questions",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "sha256": "cc6efc9785bff4316914f9f475fe9f6d44c5e03e3c9d0d84d9d0dcd39e57a174",
+      "bytes": 86546
+    },
+    "data/questions/childcare-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "childcare-prof-2",
+      "year": 113,
+      "sha256": "08ea413a61adab9bf923c6ddfc15b86767a0416b663c1ad2d0cd6c4bf907b9b3",
+      "bytes": 86168
+    },
+    "data/questions/childcare-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "childcare-prof-2",
+      "year": 114,
+      "sha256": "1c1288da1bfee37bf70992f7489b09078ad11adbcf956e68792cc55881097ca8",
+      "bytes": 83733
     },
     "data/questions/chinese/110.json": {
       "kind": "questions",
@@ -6987,6 +10000,90 @@
       "sha256": "5ed99a51169a02ffa2ecb7a41435fc1fc4ea68606e27887fbe11ba990308096c",
       "bytes": 74456
     },
+    "data/questions/health-bio-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "health-bio-prof-1",
+      "year": 111,
+      "sha256": "1ef225045a6ed18432a111052071af0ee89199e0a00e86b2788eb7bbf34a213d",
+      "bytes": 92443
+    },
+    "data/questions/health-bio-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "health-bio-prof-1",
+      "year": 112,
+      "sha256": "10e2d3f5b7e945e08f716cf43dd9978352d71669d46f1f9b31238ee24a76b36a",
+      "bytes": 92746
+    },
+    "data/questions/health-bio-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "health-bio-prof-1",
+      "year": 113,
+      "sha256": "f9589444436079d9a1a4dfee6847383586c077696e9752c4d4fce41f3154a3cb",
+      "bytes": 92953
+    },
+    "data/questions/health-bio-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "health-bio-prof-1",
+      "year": 114,
+      "sha256": "be2a215d8abe1da7151dbaabbccadf0bf33974753b36693c27e2dfc5d412d605",
+      "bytes": 93563
+    },
+    "data/questions/health-prof-2/111.json": {
+      "kind": "questions",
+      "subject": "health-prof-2",
+      "year": 111,
+      "sha256": "0cd91125b8df22850b2bf71b88e6aa5c383986990138db3ce9f63ae0cfa60678",
+      "bytes": 86776
+    },
+    "data/questions/health-prof-2/112.json": {
+      "kind": "questions",
+      "subject": "health-prof-2",
+      "year": 112,
+      "sha256": "7974b6cd89fcaccf3f2a7007fb3f54291431d036395e281e2cd1d7104343dbdc",
+      "bytes": 87022
+    },
+    "data/questions/health-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "health-prof-2",
+      "year": 113,
+      "sha256": "59c79969570dbdf383d53314d2ac715e1aad493dce619c2e5f92007c92f4c85b",
+      "bytes": 86589
+    },
+    "data/questions/health-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "health-prof-2",
+      "year": 114,
+      "sha256": "7c5bc9cd9f2b59a85d6a513618a21e91d3398be983a8f65d89abe93e964e8ffb",
+      "bytes": 85446
+    },
+    "data/questions/home-ec-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "home-ec-prof-1",
+      "year": 111,
+      "sha256": "406bc68fa58a65b206e6727343a3f664a6fd512904c610d8059d66034d8f4721",
+      "bytes": 88705
+    },
+    "data/questions/home-ec-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "home-ec-prof-1",
+      "year": 112,
+      "sha256": "68c9c9ba8a822f2affb0d034b6d1e4b1bbcf958472f664cce469f03f70d2f3fb",
+      "bytes": 92437
+    },
+    "data/questions/home-ec-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "home-ec-prof-1",
+      "year": 113,
+      "sha256": "002738ecf6021b87151a06f0d7aae31fcad54e07ce02368dca10508156ade1b0",
+      "bytes": 87329
+    },
+    "data/questions/home-ec-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "home-ec-prof-1",
+      "year": 114,
+      "sha256": "659e67f23b61fe5ee6c11b194e16c5dcb3c660045251582899c5aee73b42623a",
+      "bytes": 89067
+    },
     "data/questions/hosp-prof-1/111.json": {
       "kind": "questions",
       "subject": "hosp-prof-1",
@@ -7042,6 +10139,34 @@
       "year": 114,
       "sha256": "c27811dfa624c111f7138f97089b251af73e9cee263fe1dd172c66e2f796276d",
       "bytes": 88954
+    },
+    "data/questions/living-prof-2/111.json": {
+      "kind": "questions",
+      "subject": "living-prof-2",
+      "year": 111,
+      "sha256": "f7b9f74467cbce622987290d864a605c92cddaee98c1d50ecd3c9b8f6d872ef1",
+      "bytes": 95231
+    },
+    "data/questions/living-prof-2/112.json": {
+      "kind": "questions",
+      "subject": "living-prof-2",
+      "year": 112,
+      "sha256": "05981394c1ea240233fd1ed8ffc76a2e5a4f36d36aa21101f998e5a01477baa7",
+      "bytes": 103204
+    },
+    "data/questions/living-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "living-prof-2",
+      "year": 113,
+      "sha256": "f174a2afc179aacfe343082b040c96e47d1ba166f4ee8e88196b9619080c225c",
+      "bytes": 99410
+    },
+    "data/questions/living-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "living-prof-2",
+      "year": 114,
+      "sha256": "a59d8a13abca49b8215aa8ff2bea57f213bc34d575924f62a747ad908e458e79",
+      "bytes": 104533
     },
     "data/questions/mach-prof-1/111.json": {
       "kind": "questions",
@@ -7197,6 +10322,62 @@
       "year": 114,
       "sha256": "6b9702457033f973ce920ba8d132e2c524a09db07b478db9210c0eca789c59fe",
       "bytes": 50910
+    },
+    "data/questions/pm-prof-1/111.json": {
+      "kind": "questions",
+      "subject": "pm-prof-1",
+      "year": 111,
+      "sha256": "daea82dab5fc12ab21f1dfc5a8b752fd1a3c4719302a944a3f744b1ff3739488",
+      "bytes": 71889
+    },
+    "data/questions/pm-prof-1/112.json": {
+      "kind": "questions",
+      "subject": "pm-prof-1",
+      "year": 112,
+      "sha256": "f5fe282e252bb6417878f37afe2bb823f19566d154dd85090c772d400a6bdb85",
+      "bytes": 70470
+    },
+    "data/questions/pm-prof-1/113.json": {
+      "kind": "questions",
+      "subject": "pm-prof-1",
+      "year": 113,
+      "sha256": "5e97300cae0c8adfc690e6bfc8fb56702e04b7d85178ead80ad8a5e402196277",
+      "bytes": 72793
+    },
+    "data/questions/pm-prof-1/114.json": {
+      "kind": "questions",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "sha256": "42b6b908afcabf3e1279e94a7a9b322ade52f8eee83af5e2923c7f399a13f9ee",
+      "bytes": 76045
+    },
+    "data/questions/pm-prof-2/111.json": {
+      "kind": "questions",
+      "subject": "pm-prof-2",
+      "year": 111,
+      "sha256": "45ac0df68221910d71d0c98ae85e747fcf28cd5953a386175423f35b4e9d8978",
+      "bytes": 74867
+    },
+    "data/questions/pm-prof-2/112.json": {
+      "kind": "questions",
+      "subject": "pm-prof-2",
+      "year": 112,
+      "sha256": "58965d955a3dbd7581ee29ad39477ab2b513085e73a318c7b9bc5fb35ac56dae",
+      "bytes": 78779
+    },
+    "data/questions/pm-prof-2/113.json": {
+      "kind": "questions",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "sha256": "0b671c509d11c00f73dfa41e17d57b67b0cdfe419b3dbf20a28359609987536f",
+      "bytes": 78455
+    },
+    "data/questions/pm-prof-2/114.json": {
+      "kind": "questions",
+      "subject": "pm-prof-2",
+      "year": 114,
+      "sha256": "c256d176dca20070e42c2bd3275adb6427fedbc5bf6c3f551269b123a1c07281",
+      "bytes": 86143
     },
     "data/reference/design-prof-2/booklets/111.json": {
       "kind": "reference",
@@ -7383,8 +10564,8 @@
     },
     "data/subjects.json": {
       "kind": "subjects",
-      "sha256": "45b0f9aa090c5d9f5164baf89eed9d9ba0f9a4e79edec310267c95dd53c952ec",
-      "bytes": 5145
+      "sha256": "81b1b062395a3b3cc81576482ebb37ff5a6ff32a5d87a1be5338fed0bc9a4d19",
+      "bytes": 8110
     },
     "data/writing/chinese.json": {
       "kind": "writing",

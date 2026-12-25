@@ -28,6 +28,32 @@
       "historicalNote": null
     },
     {
+      "slug": "power-machinery",
+      "tcteCode": "02",
+      "nameZh": "動力機械群",
+      "shortNameZh": "動力機械群",
+      "sortOrder": 2,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "pm-prof-1",
+        "pm-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
       "slug": "electrical-engineering",
       "tcteCode": "03",
       "nameZh": "電機與電子群電機類",
@@ -132,6 +158,110 @@
       "historicalNote": null
     },
     {
+      "slug": "health-nursing",
+      "tcteCode": "10",
+      "nameZh": "衛生與護理類",
+      "shortNameZh": "衛護類",
+      "sortOrder": 10,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-a",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-a",
+        "health-bio-prof-1",
+        "health-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "home-ec-childcare",
+      "tcteCode": "12",
+      "nameZh": "家政群幼保類",
+      "shortNameZh": "幼保類",
+      "sortOrder": 12,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-a",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-a",
+        "home-ec-prof-1",
+        "childcare-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "home-ec-living",
+      "tcteCode": "13",
+      "nameZh": "家政群生活應用類",
+      "shortNameZh": "生應類",
+      "sortOrder": 13,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-a",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-a",
+        "home-ec-prof-1",
+        "living-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "agriculture",
+      "tcteCode": "14",
+      "nameZh": "農業群",
+      "shortNameZh": "農業群",
+      "sortOrder": 14,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "agri-bio-prof-1",
+        "agri-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
       "slug": "hospitality",
       "tcteCode": "17",
       "nameZh": "餐旅群",
@@ -182,6 +312,33 @@
         114
       ],
       "crossCategoryNote": "跨考電機類與資電類：共用專業科目(一) ee-prof-1（111–114 同卷 4-04-1，單一事實來源零複製），並同時含電機類專二 ee-elec-prof-2 與資電類專二 ee-info-prof-2。",
+      "historicalNote": null
+    },
+    {
+      "slug": "home-ec-cross",
+      "tcteCode": "52",
+      "nameZh": "家政群（跨考）",
+      "shortNameZh": "家政跨考",
+      "sortOrder": 52,
+      "isCrossCategory": true,
+      "status": "active",
+      "mathSlug": "math-a",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-a",
+        "home-ec-prof-1",
+        "childcare-prof-2",
+        "living-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": "跨考家政群幼保類與家政群生活應用類：共用專業科目(一) home-ec-prof-1（111–114 同卷 4-12-1，單一事實來源零複製），並同時含幼保類專二 childcare-prof-2 與生應類專二 living-prof-2。",
       "historicalNote": null
     }
   ]
