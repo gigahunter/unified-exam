@@ -1,0 +1,2438 @@
+{
+  "schemaVersion": 1,
+  "subject": "maritime-prof-1",
+  "year": 111,
+  "tctePaperCode": "111-4y-18-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "maritime-prof-1-111-g30",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "title": "閱讀下文，回答第 30-31 題",
+      "contextMd": "關於圖(二)之錨鏈部位，回答下列問題：",
+      "images": [
+        {
+          "id": "maritime-prof-1-111-g30-fig1",
+          "role": "context",
+          "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-g30-fig1.webp",
+          "sha256": "61983553d1ea949b76831d687126fc8dc00ceb717548a3e3694873086a1151a2",
+          "width": 1295,
+          "height": 519,
+          "required": true,
+          "caption": "圖(二) 錨鏈部位示意圖"
+        }
+      ],
+      "questionIds": [
+        "maritime-prof-1-111-30-s1",
+        "maritime-prof-1-111-31-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "maritime-prof-1-111-1",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-1",
+      "topicTags": [
+        "maritime-prof-1:seam-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-A-a"
+      ],
+      "stemMd": "非排水量型(Non-displacement type)船，如滑行艇(Planing boat)，當其全速航行時部分船體離開水面，此時排水量與船體重量間之敘述何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "排水量大於船體重量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "排水量小於船體重量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "排水量等於船體重量",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "此時船體重量為零",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "滑行艇等非排水量型船於全速航行時，船底產生流體動升力（hydrodynamic lift）將部分船體抬離水面，故所排開水的重量（排水量）小於船體總重量。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-2",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-1",
+      "topicTags": [
+        "maritime-prof-1:seam-1:kp-1",
+        "maritime-prof-1:seam-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-A-a",
+        "海事-專-船藝-F-a"
+      ],
+      "stemMd": "有關大小船型名稱，如：超巴拿馬極限型(Post-panamax)、新巴拿馬極限型(New panamax)，最有可能是指下列何種類型的船舶？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "移民船(Excursion ship)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "領港船(Pilot boat)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "貨船(Cargo ship)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "運河挖泥船(Dredger)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "超巴拿馬極限型（Post-panamax）與新巴拿馬極限型（New panamax）係依巴拿馬運河船閘尺度區分之貨櫃船、散裝船等大型貨船船型分類名稱。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-3",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-1",
+      "topicTags": [
+        "maritime-prof-1:seam-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-A-b"
+      ],
+      "stemMd": "有關船舶噸位中，排水量(Displacement)之計算單位為下列何種？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "立方公尺",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "立方呎",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "公尺",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "公噸",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "排水量（Displacement）為船舶排開水的重量，屬於重量噸位，常用公噸（metric ton）或長噸為計算單位。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-4",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-4",
+        "maritime-prof-1:seam-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-d",
+        "海事-專-船藝-E-e"
+      ],
+      "stemMd": "若船舶縱向之貨物裝卸不均勻，可觀察下列何者最容易得知？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "俯仰差",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩舷吃水",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "艙深",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "模深",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "縱向貨物裝卸不均會導致艏吃水與艉吃水不同，其差值即稱為俯仰差（Trim），因此觀察俯仰差最容易判斷。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-5",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-1",
+      "topicTags": [
+        "maritime-prof-1:seam-1:kp-1",
+        "maritime-prof-1:seam-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-A-a",
+        "海事-專-船藝-F-a"
+      ],
+      "stemMd": "圖(一)所示，為下列何種船舶？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "LNG ship",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "RO/RO ship",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Bulk carrier",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Oil tanker",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "圖中船艉設有大型跳板（ramp），可供卡車、貨櫃拖車等車輛直接駛上駛下裝卸，為駛上駛下船（RO/RO ship）。故選 (B)。",
+      "images": [
+        {
+          "id": "maritime-prof-1-111-5-fig1",
+          "role": "stem",
+          "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-5-fig1.webp",
+          "sha256": "55b649b8a2f8c05310220804835abea86ba8bcf97d77c58823b3a1141a83a872",
+          "width": 1035,
+          "height": 357,
+          "required": true,
+          "caption": "圖(一)"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-6",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-1",
+        "maritime-prof-1:seam-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-a",
+        "海事-專-船藝-F-b"
+      ],
+      "stemMd": "有關船體部位的中(英)文名稱，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "船體(Bow)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "船艏(Stern)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "船艉(Hull)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "左舷(Port side)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "正確對應為：船體（Hull）、船艏（Bow）、船艉（Stern）、左舷（Port side）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-7",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-b"
+      ],
+      "stemMd": "為使輸油管、壓載水管等可順利通過二重底，將平板龍骨上之中線底縱樑(Center girder)以形成管路通道之兩側縱樑(Side girder)代替，這種船舶結構的名稱為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "箱型龍骨(Duct keel)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "舭龍骨(Bilge keel)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "平板龍骨(Flat keel)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "中線龍骨(Bar keel)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "箱型龍骨（Duct keel）係由兩條平行側縱樑構成之水密箱型通道，供鋪設輸油管、壓載水管與電纜等管線通過二重底。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-8",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-b"
+      ],
+      "stemMd": "有關船殼外板之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A板列為龍骨翼板",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "D4P為右舷D板列由艉向艏的第4塊殼板",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "G5S為左舷G板列由艏向艉的第5塊殼板",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "I6S為左舷I板列由艉向艏的第6塊殼板",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "船殼外板自龍骨翼板（A板列）向上依序編號（省略I以免與1混淆），每一板列由艉向艏編 1、2、3…，P代表左舷（Port）、S代表右舷（Starboard）。僅(A)正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-9",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-c"
+      ],
+      "stemMd": "下列和船體結構有關的「縱向肋骨系統(Longitudinal framing system)」與「橫向肋骨系統(Transverse framing system)」之敘述，何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "現代新建船船體長度超過120公尺的商船多採用縱向肋骨系統",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "船舶之橫向肋骨系統主要是用來抵抗航行中的巨大彎矩",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "縱向肋骨系統雙重底結構中，各肋骨位置均設置實體橫肋板",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "橫向肋骨系統雙重底結構中，間隔3～4個肋骨位置設置一實體橫肋板",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "船長超過 \\(120\\,\\text{m}\\) 之大型商船承受較大縱向彎矩，多採用縱向肋骨系統以增強縱向強度；橫向肋骨系統主要抵抗橫向應力，且雙重底中各肋骨位置多設實體或板肋板，縱向系統則間隔設實體肋板。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-10",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-2",
+        "maritime-prof-1:seam-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-b",
+        "海事-專-船藝-F-b"
+      ],
+      "stemMd": "下列四項船體結構：樑、肋骨、肋板、甲板，依序所對應的英文名稱為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Frame、Beam、Floor、Deck",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Floor、Beam、Frame、Deck",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Beam、Floor、Frame、Deck",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Beam、Frame、Floor、Deck",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "船體結構對應英文：樑為 Beam、肋骨為 Frame、肋板為 Floor、甲板為 Deck。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-11",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-2",
+        "maritime-prof-1:seam-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-b",
+        "海事-專-船藝-B-c"
+      ],
+      "stemMd": "有關船體大肋骨系統(Web frame system)之敘述，下列何者不適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "位於船艙內側",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "每隔4至6肋骨間距設置大肋骨",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "可加強船側外板的強度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "是橫向肋骨系統在舷側部位的縱向構件",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "大肋骨（Web frame）是橫向肋骨系統中用來補強船側外板之「橫向」構件，並非縱向構件，因此(D)不適當。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-12",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-b"
+      ],
+      "stemMd": "下列何者在船體結構強度上較為特殊，且主要用於抵抗船體橫搖(Rolling)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "中線龍骨(Bar keel)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "舭龍骨(Bilge keel)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "箱形龍骨(Duct keel)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "平板龍骨(Flat keel)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "舭龍骨（Bilge keel）裝設於船體舭部兩側外側，主要功能為增加阻尼以減緩船體橫搖（Rolling）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-13",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-2",
+      "topicTags": [
+        "maritime-prof-1:seam-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-B-c"
+      ],
+      "stemMd": "有關大型油輪船體結構之敘述，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "船體的橫向構件直接穿過艙壁，結構的連續性佳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "船體為縱向肋骨系統，可提供足夠的強度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "船體採縱橫混構系統，可提供較多的貨艙容積",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "多採用單底結構，增加船體的容量",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "大型油輪因船體長、縱向彎矩大，採用縱向肋骨系統提供足夠縱向強度；依 MARPOL 規定現行大型油輪須採雙重殼（雙重底）結構。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-14",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-3",
+      "topicTags": [
+        "maritime-prof-1:seam-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-C-a"
+      ],
+      "stemMd": "載重線標誌又稱為普林索標誌(Plimsoll mark)，就航行國際間的船舶而言，係由一圓圈與一橫線兩者組合而成。依載重線勘劃規定，該圓圈之內徑(mm)，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "250",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "275",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "300",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "325",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依《國際載重線公約》規定，載重線圈之外徑為 \\(300\\,\\text{mm}\\)、線寬 \\(25\\,\\text{mm}\\)，故內徑為 \\(300 - 2 \\times 25 = 250\\,\\text{mm}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-15",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-3",
+      "topicTags": [
+        "maritime-prof-1:seam-3:kp-1",
+        "maritime-prof-1:seam-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-C-a",
+        "海事-專-船藝-C-b"
+      ],
+      "stemMd": "根據國際載重線公約將全球海域所劃分的載重線期節區域圖，某艘航行在臺灣近海東北部海域之雜貨船，於冬季時其最小乾舷依規定不得少於該船甲板線至下列何載重線的垂直距離？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "T",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "S",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "W",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "WNA",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依《國際載重線公約》全球期節區域圖，臺灣近海東北部海域屬於「夏季區域」（Summer zone），因此即使於冬季航行，最小乾舷仍不得少於甲板線至夏季載重線 S 之垂直距離。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-16",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-3",
+      "topicTags": [
+        "maritime-prof-1:seam-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-C-c"
+      ],
+      "stemMd": "下列出現於某船船殼上的圖形符號，何者為船舶法定標誌之暗俥標誌？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "maritime-prof-1-111-16-optA",
+              "role": "option",
+              "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-16-opta.webp",
+              "sha256": "83bfbb130108d85f92e0b8308a79c087ee84b61fafab8d2db7614b53a74cb3eb",
+              "width": 261,
+              "height": 258,
+              "required": true,
+              "caption": "選項 (A)",
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "maritime-prof-1-111-16-optB",
+              "role": "option",
+              "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-16-optb.webp",
+              "sha256": "64d4b090c895006c19450978ff572ab1fcac7bd67e8ef7f31d7fd50f8c0fe62a",
+              "width": 259,
+              "height": 257,
+              "required": true,
+              "caption": "選項 (B)",
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "maritime-prof-1-111-16-optC",
+              "role": "option",
+              "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-16-optc.webp",
+              "sha256": "2a476f0c5a0b28ceebb0204cb2c009bc487a118b9a065670fd4219128ec98750",
+              "width": 252,
+              "height": 299,
+              "required": true,
+              "caption": "選項 (C)",
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "maritime-prof-1-111-16-optD",
+              "role": "option",
+              "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-16-optd.webp",
+              "sha256": "ffdffcbb29ff2732623f18d40444ffbc8634b6cd53c34c4bd75ce210926c61b3",
+              "width": 444,
+              "height": 294,
+              "required": true,
+              "caption": "選項 (D)",
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "(A) 為艏橫向推進器標誌；(B) 為四葉螺槳圖樣之暗俥（警告船艉螺旋槳）標誌；(C) 為拖船推頂位置標誌（TUG）；(D) 為分艙標誌。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-17",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-3",
+      "topicTags": [
+        "maritime-prof-1:seam-3:kp-1",
+        "maritime-prof-1:seam-3:kp-2",
+        "maritime-prof-1:seam-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-C-a",
+        "海事-專-船藝-C-b",
+        "海事-專-船藝-E-d"
+      ],
+      "stemMd": "某船正平浮於標準淡水時之平均吃水為 5.75 公尺，恰位在其夏期淡水載重線的下緣，若已知該船在其夏期載重線之滿載排水量與每公分吃水噸數分別為 12000 噸及 30 噸，則該船於夏期載重線滿載時的平均吃水應為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5.85",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5.775",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5.675",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5.65",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "淡水修正量 \\(\\text{FWA} = \\frac{\\Delta}{4 \\times \\text{TPC}} = \\frac{12000}{4 \\times 30} = 100\\,\\text{mm} = 0.10\\,\\text{m}\\)，為淡水載重線（F）**上緣**至夏季載重線（S）**上緣**之距離。依載重線規定各橫線寬度為 \\(25\\,\\text{mm} = 0.025\\,\\text{m}\\)，題目水線位於 F 線**下緣** \\(5.75\\,\\text{m}\\)，故 F 線上緣為 \\(5.75 + 0.025 = 5.775\\,\\text{m}\\)，因此 S 線上緣（即夏期載重線滿載吃水）為 \\(5.775 - 0.10 = 5.675\\,\\text{m}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-18",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-3",
+      "topicTags": [
+        "maritime-prof-1:seam-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-C-a"
+      ],
+      "stemMd": "關於船舶標誌之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "我國《船舶法》規定船舶應將船名標誌於船艉，而將船籍港標誌於船艏",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "我國《船舶法》規定中華民國船舶不需要標誌「船舶號數」",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "我國《船舶法》規定，100總噸位之動力船舶，船名字體不得小於25公分",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "我國《船舶標誌設置規則》規定動力船舶之船名所用字體大小",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "我國船名標誌於船艏兩舷及船艉，船籍港標誌於船艉，且須標誌船舶號數；字體大小與設置細則係由《船舶標誌設置規則》明確規定（非《船舶法》本法訂定 25 公分）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-19",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-3",
+      "topicTags": [
+        "maritime-prof-1:seam-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-C-b"
+      ],
+      "stemMd": "關於乾舷(Freeboard)之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Fresh water allowance是淡水與海水之最大乾舷差",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "實際乾舷是指甲板線下緣至任何水線間的垂直距離",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "法定乾舷是甲板線上緣至個別載重線下緣間的垂直距離",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "載重線標誌之圓心與甲板線上緣之垂直距離為夏季乾舷值",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "載重線標誌圓圈之水平線（與圓心同高）上緣與夏季載重線（S）上緣同高，故圓心（該水平線上緣）至甲板線上緣之垂直距離即為夏季乾舷值（Summer freeboard）。(A) 應為標準淡水與標準海水之乾舷差；(B)(C) 乾舷皆自甲板線上緣量至水線或載重線上緣。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-20",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-f"
+      ],
+      "stemMd": "依 SOLAS 公約的規定，總噸位 1000 以上之船舶，針對住艙空間、服務空間及控制站應配置至少幾具符合規範的手提式輕便型滅火器？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "12",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依 SOLAS 公約規定，總噸位 \\(1000\\) 以上船舶之起居（住艙）、服務空間及控制站，應配置至少 \\(5\\) 具認可型式之手提式滅火器。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-21",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-f"
+      ],
+      "stemMd": "緊急逃生呼吸器 EEBD，根據 SOLAS 與 FSS 的規定，應提供人員從危害氣體或氧氣不足的艙間逃生時，至少能持續幾分鐘的空氣供應？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "15",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依 SOLAS 與 FSS Code 規定，緊急逃生呼吸器（EEBD）至少應提供 \\(10\\) 分鐘之空氣供應以利人員逃離危險空間。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-22",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-e"
+      ],
+      "stemMd": "已知 \\(6 \\times 12\\) 鋼索破斷力(公噸)之估算式 \\(\\text{BS} = 2C^2\\)（\\(C\\) 為鋼索圓周，單位英吋），若欲以直徑 \\(10\\,\\text{mm}\\) 鋼索替代一條直徑 \\(24\\,\\text{mm}\\) 鋼索於安全工作負荷下進行相同荷載時，則直徑 \\(10\\,\\text{mm}\\) 鋼索至少需多少條？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "9",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "破斷力與圓周平方（亦即直徑平方）成正比：\\(n \\ge \\left(\\frac{24}{10}\\right)^2 = 5.76\\)，取整數進位至少需 \\(6\\) 條。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-23",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-f"
+      ],
+      "stemMd": "依 SOLAS 公約的規定，一艘從事非短程國際航程之萬噸級客船，經主管機關許可得以具相同總容量的救生筏取代部分所需救生艇數量之情形下，其每舷側的救生艇應能容載 37.5% 之全船人員。若某客船全船人數為 1100 人，每艘救生艇容載人數為 52 人，則該客船應至少配置幾艘救生艇？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "16",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "每舷側須容載 \\(1100 \\times 37.5\\% = 412.5\\) 人，每艘可載 \\(52\\) 人，故每舷至少需 \\(\\lceil 412.5 / 52 \\rceil = \\lceil 7.93 \\rceil = 8\\) 艘，兩舷合計 \\(8 \\times 2 = 16\\) 艘。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-24",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-f"
+      ],
+      "stemMd": "目前航行於基隆與馬祖間的臺馬之星客輪，船長約 105 公尺，將近 5000 總噸，依 SOLAS 的規定其全船至少應配備多少個符合要求之救生圈？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "18",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依 SOLAS 規定，客船船長 \\(60\\,\\text{m}\\) 以上未滿 \\(120\\,\\text{m}\\) 者，全船至少應配備 \\(12\\) 個合格救生圈。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-25",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-a"
+      ],
+      "stemMd": "關於繫纜裝置與使用之敘述，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "碼頭帶纜工人將撇纜(Heaving line)拋投到船上，以協助靠泊帶纜",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "使用碰墊(Fender)可以減緩船體與碼頭岸壁的碰撞與摩擦，保護船殼外板",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "制止繩(Rope stopper)通常設置在船上的絞車附近，避免纜繩斷裂傷及船員",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "船舶靠泊碼頭後，應將防鼠擋板(Rat guard)套掛在舷梯上，避免COVID-19疫情傳染",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "碰墊（Fender）用於緩衝船體與碼頭間的碰撞與摩擦、保護船殼外板。(A) 通常由船上拋撇纜至碼頭；(C) 制止繩設於纜樁旁用於移纜時暫時承力；(D) 防鼠擋板係套掛於繫船纜繩上以防止老鼠沿纜登船。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-26",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-a"
+      ],
+      "stemMd": "關於船用絞車(Winch)使用之敘述，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電動絞車電源切斷後，應立即鬆開手煞車，防止貨吊滑回",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "為避免纜繩發生異常張力致破斷，自動繫纜機會自動收緊",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電動絞車吊重物時，應先檢查附屬裝置及索具現況，確認能勝任此種負荷",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電動液壓絞車之遙控裝置可安裝於任何地點，缺點是須多人分工操作",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "吊重作業前應確實檢查附屬裝置及索具狀況，確認能勝任該負荷以維護安全。(A) 斷電時電磁煞車會立即制動，不可隨意鬆開手煞車；(B) 自動繫纜機張力過大時會自動鬆纜而非收緊；(D) 電動液壓絞車通常單人即可操作。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-27",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-c"
+      ],
+      "stemMd": "關於吊桿裝置之安全措施，下列敘述何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "吊桿、索具等裝卸裝置不應上油，避免油汙",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "對於固定索具，其牽索與吊桿方向應盡量接近90度，並勿使鬆弛",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "為確保工作安全，絞車使用速度越快越好，使吊索承受拉力的時間縮短",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "吊桿揚起角度低，吊桿頂索所受到之應力，較揚起角度高時為小",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "牽索（Guy）與吊桿方向越接近 \\(90^\\circ\\) 且保持適當張力，控制吊桿橫移的效果最佳且受力較合理。(A) 活動件與鋼索應適當潤滑防鏽；(C) 絞車操作須平穩不可過快；(D) 吊桿仰角愈低，頂索張力愈大。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-28",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-3",
+        "maritime-prof-1:seam-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-c",
+        "海事-專-船藝-F-d"
+      ],
+      "stemMd": "關於裝卸裝置之安全工作負荷，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "即能安全承受的最大載重量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "即能安全承受的最大破斷力乘以安全係數",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "即能預期負載的最大安全係數",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "英文稱為Security Working Load，簡寫為S.W.L.",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "安全工作負荷（Safe Working Load, S.W.L.）指裝卸設備在安全狀況下能承受之最大載重量，等於破斷力「除以」安全係數。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-29",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-4",
+        "maritime-prof-1:seam-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-d",
+        "海事-專-船藝-F-d"
+      ],
+      "stemMd": "舵令下達應清晰簡潔明瞭，關於舵令及其涵義，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Steady：穩舵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Midships：正在航行",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Ease to five：反舵5度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Hard starboard：難以右轉",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "Steady 為穩舵（保持當前航向）；Midships 為正舵；Ease to five 為減至 \\(5^\\circ\\)；Hard starboard 為右滿舵。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-30-s1",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": "maritime-prof-1-111-g30",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-b"
+      ],
+      "stemMd": "圖(二) A 所示，為何種型式之連接卸扣？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "肯特無梢連接卸扣",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "肯特有梢連接卸扣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "D型有梢連接卸扣",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "D型無梢連接卸扣",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由圖(二)可見 A 部位呈 D 字形且一端有圓點（橫梢／固定梢）標記，屬於 D 型有梢連接卸扣（Lugged joining shackle）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-31-s2",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": "maritime-prof-1-111-g30",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-b"
+      ],
+      "stemMd": "圖(二) B 處繞有銅絲，顯示為第幾節錨鏈？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "一",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "二",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "三",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "四",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "錨鏈自錨端算起，第 1 個連接卸扣前後各第 1 個有檔鏈環以銅絲纏繞標記（並塗白漆），圖中箭頭向左為錨方向，B 位於卸扣旁第 1 個鏈環，故顯示為第一節錨鏈。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-32",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-e"
+      ],
+      "stemMd": "依 SOLAS 公約規定，關於領港梯之敘述，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "領港梯若攀爬距離超過7公尺，即須搭配舷梯或其他同等安全的階梯",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "領港梯踏板長度應不小於380公釐，寬度105公釐，厚度15公釐",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "領港梯踏級距離，應小於300公釐，大於180公釐之間",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "領港梯踏板須使用硬木，由無枝節且表面不光滑之木板製成",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "依 SOLAS 規定，領港梯踏板應以硬木（無節且防滑）製成，最小長 \\(400\\,\\text{mm}\\)、寬 \\(115\\,\\text{mm}\\)、厚 \\(25\\,\\text{mm}\\)，踏級間距 \\(310 \\sim 350\\,\\text{mm}\\)；攀爬高度超過 \\(9\\,\\text{m}\\) 時須搭配舷梯。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-33",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-e"
+      ],
+      "stemMd": "依 SOLAS 公約對領港登離輪裝置之要求，乾舷高度 9 公尺(含)以下領港梯之安裝，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "抗扭撐板必須在180公分以上",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩抗扭撐板間可設12個符合規定之踏板",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "手扶繩支柱之間距離最多為60公分",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "手扶繩支柱應高於舷牆不超過80公分",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "領港梯抗扭撐板（Spreader）長度至少應在 \\(180\\,\\text{cm}\\)（\\(1.8\\,\\text{m}\\)）以上；相鄰兩撐板間最多設 \\(9\\) 塊踏板；手扶繩支柱間距 \\(70 \\sim 80\\,\\text{cm}\\) 且高出舷牆至少 \\(120\\,\\text{cm}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-34",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-d"
+      ],
+      "stemMd": "船舶裝載少量輕貨物時，假設不改變其水線面積，欲保持艏艉平行下沉，貨物應放置於船體何處最佳？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "船艏(Bow)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "定傾中心(Metacenter)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "浮面中心(Center of floatation)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "船艉(Stern)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "將少量貨物裝載於水線面形心——浮面中心（Center of floatation, LCF）之垂直線上，不會產生俯仰力矩，船體將維持平行下沉（bodily sinkage）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-35",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-1",
+        "maritime-prof-1:seam-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-a",
+        "海事-專-船藝-E-c"
+      ],
+      "stemMd": "當船舶小角度傾斜時，若要增加扶正力臂(Righting arm) GZ 值，須採取下列哪一種措施？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "降低船體重心高度，定傾中心(Metacenter)不變",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "提高船體重心高度，定傾中心(Metacenter)不變",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "降低定傾中心(Metacenter)，船體重心高度不變",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "降低定傾中心(Metacenter)，提高船體重心高度",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "小角度傾斜時 \\(\\text{GZ} = \\text{GM} \\sin\\theta = (\\text{KM} - \\text{KG})\\sin\\theta\\)，若定傾中心 M 不變，降低重心高度 KG 可增大 GM，進而增加扶正力臂 GZ。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-36",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-4",
+        "maritime-prof-1:seam-5:kp-5",
+        "maritime-prof-1:seam-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-d",
+        "海事-專-船藝-E-e",
+        "海事-專-船藝-F-e"
+      ],
+      "stemMd": "有關船體處於 Hogging 之狀態，下列敘述何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "亦即舯垂",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "此時船底板形狀將維持不變形",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "此時船底板將承受壓縮力(Compression)作用",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在風平浪靜水面上的船不會產生此狀態",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "Hogging 為舯拱（船中向上拱起、兩端下垂），此時甲板受張力（Tension），船底板受壓縮力（Compression）；靜水中若兩端載重過大亦可能發生舯拱。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-37",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-1",
+      "topicTags": [
+        "maritime-prof-1:seam-1:kp-2",
+        "maritime-prof-1:seam-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-A-b",
+        "海事-專-船藝-A-c"
+      ],
+      "stemMd": "某材質製成之一均質圓柱體橫躺正平浮於比重 1.03 的海水中，其長度 20 公尺，圓柱直徑 4 公尺，水面正好通過剖面圓心，此圓柱體重量為多少公噸？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "125.6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "129.4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "133.5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "138.1",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "半徑 \\(r = 2\\,\\text{m}\\)，水面通過圓心即沒入半個圓柱體積：\\(V = \\frac{1}{2} \\pi r^2 L = \\frac{1}{2} \\times 3.1416 \\times 2^2 \\times 20 \\approx 125.66\\,\\text{m}^3\\)。由阿基米得原理，重量 \\(W = V \\times \\rho = 125.66 \\times 1.03 \\approx 129.4\\) 公噸。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-38",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-1",
+        "maritime-prof-1:seam-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-a",
+        "海事-專-船藝-E-e"
+      ],
+      "stemMd": "圖(三)為一原本正平浮水面且重心位於 G0 之船舯剖面，當把一重心位於船上 g 位置，且重量為 W1 的貨物卸下至岸邊碼頭後，此時此船整體的重心位置將位於圖上之何點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "G0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "G1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "G2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "G3",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "卸下重量 \\(W_1\\)（位於 g）時，船體整體重心將沿原重心 G0 與 g 連線之「相反方向」移動（遠離 g），即移向左下方之 G1。故選 (B)。",
+      "images": [
+        {
+          "id": "maritime-prof-1-111-38-fig1",
+          "role": "stem",
+          "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-38-fig1.webp",
+          "sha256": "62ef2d92554ddf48d78291a060f41558e08dcdaf6fa1fd39ed2c6f318559de98",
+          "width": 1064,
+          "height": 824,
+          "required": true,
+          "caption": "圖(三)"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-39",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-2",
+        "maritime-prof-1:seam-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-b",
+        "海事-專-船藝-E-c"
+      ],
+      "stemMd": "圖(四)為一橫傾浮於靜水中船舶的橫剖面圖，圖上 G 點為船舶重心，B 點為浮心位置，下列對於此時船舶的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\text{M}_\\text{T}\\) 點稱為浮面中心(Center of floatation)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "此時稱為隨遇平衡狀態(Neutral equilibrium)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\text{GM}_\\text{T}\\) 之距離稱為復原力臂(Righting arm)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "船體將受到一復原力矩(Righting moment)作用使其回復至原來正浮位置",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "圖中橫向定傾中心 \\(\\text{M}_\\text{T}\\) 位於重心 G 之上，具正定傾中心高度（\\(\\text{GM}_\\text{T} > 0\\)），屬穩定平衡，會產生復原力矩使船體回復正浮位置。故選 (D)。",
+      "images": [
+        {
+          "id": "maritime-prof-1-111-39-fig1",
+          "role": "stem",
+          "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-39-fig1.webp",
+          "sha256": "8ad09ce4aa1b57335781723a3848207f3ed188ee24251e93e43e2603625669a6",
+          "width": 877,
+          "height": 711,
+          "required": true,
+          "caption": "圖(四)"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-40",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-1",
+        "maritime-prof-1:seam-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-a",
+        "海事-專-船藝-E-b"
+      ],
+      "stemMd": "船舶之液體艙未能完全裝滿，當船體傾斜時艙內液體隨之移動，其所造成船舶重心位置改變的現象稱為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "史密斯效應",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "艉俯現象",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "橫擺現象",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "自由液面效應",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "未裝滿之液體艙於船體傾斜時液面移動導致重心虛升、降低穩度之現象，稱為自由液面效應（Free surface effect）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-41",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-d"
+      ],
+      "stemMd": "某船長 100 公尺，排水量 5200 公噸，其 MTC (Moment to change trim one cm) 為 65 公噸-公尺，現將船上已有的 130 公噸貨物往船艏方向移動 10 公尺，求俯仰差改變量為多少公分？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "25",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "35",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "俯仰差改變量 \\(\\Delta T = \\frac{w \\times d}{\\text{MTC}} = \\frac{130 \\times 10}{65} = 20\\,\\text{cm}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-42",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-d"
+      ],
+      "stemMd": "德國漢堡港乃位於易北河中游的港口，港區水之相對密度為 1.003，某船於此裝貨至夏季吃水線，然後駛至水相對密度為 1.018 的出海口時，水線恰又達夏季吃水，途中消耗油水 30 公噸且再裝貨 105 公噸，求該船在相對密度 1.025 標準海水中的夏季吃水排水量為多少公噸？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4703",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4855",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5125",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "兩次皆位於夏季吃水，排水體積 \\(V\\) 相等。設漢堡港排水量為 \\(W_1\\)，則淨增重 \\(105 - 30 = 75\\) 噸，由 \\(\\frac{W_1}{1.003} = \\frac{W_1 + 75}{1.018}\\) 解得 \\(W_1 = \\frac{75 \\times 1.003}{0.015} = 5015\\) 噸。故 \\(V = \\frac{5015}{1.003} = 5000\\,\\text{m}^3\\)，於標準海水中排水量為 \\(5000 \\times 1.025 = 5125\\) 公噸。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-43",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-5",
+      "topicTags": [
+        "maritime-prof-1:seam-5:kp-4",
+        "maritime-prof-1:seam-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-E-d",
+        "海事-專-船藝-E-e"
+      ],
+      "stemMd": "在船舶「載重表(Deadweight scale)」上用來查詢裝卸貨物之噸位的對應吃水(Draft)為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Fore draft",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Mean draft",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Light draft",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Aft draft",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "載重表（Deadweight scale）係以船舶之平均吃水（Mean draft）為索引查詢對應排水量、載重量與 TPC 等數據。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-44",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-6",
+      "topicTags": [
+        "maritime-prof-1:seam-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-F-e"
+      ],
+      "stemMd": "有關船舶專業名詞之中、英文對照，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "橫向浮面中心：Transverse center of buoyancy",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "縱向浮力中心：Longitudinal center of floatation",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "縱向定傾中心：Longitudinal metacenter",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "橫向定傾中心：Transverse gravity center",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "縱向定傾中心英文為 Longitudinal metacenter（(C)正確）。(A) Transverse center of buoyancy 為橫向浮心；(B) Longitudinal center of floatation 為縱向浮面中心；(D) Transverse gravity center 為橫向重心。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-45",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-1",
+      "topicTags": [
+        "maritime-prof-1:seam-1:kp-1",
+        "maritime-prof-1:seam-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-A-a",
+        "海事-專-船藝-F-a"
+      ],
+      "stemMd": "船體使用「強化玻璃纖維塑膠」材質製成的船舶，稱為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Steel ship",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Wooden ship",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Aluminum ship",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "FRP ship",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "強化玻璃纖維塑膠英文縮寫為 FRP（Fiber Reinforced Plastic），故稱為 FRP ship。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-46",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-6",
+      "topicTags": [
+        "maritime-prof-1:seam-6:kp-2",
+        "maritime-prof-1:seam-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-F-b",
+        "海事-專-船藝-F-c"
+      ],
+      "stemMd": "位於船艏左右兩舷滿載水線以上的船殼外板之標誌如圖(五)，其代表之意義為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "艏橫向推進器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乾舷標誌",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "拖船推頂部位",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "球形船艏",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "圖(五)為船艏外板上的球形船艏（Bulbous bow）標誌，用來警示水線下有向前突出之球形艏部。故選 (D)。",
+      "images": [
+        {
+          "id": "maritime-prof-1-111-46-fig1",
+          "role": "stem",
+          "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-46-fig1.webp",
+          "sha256": "49e6e8011a7e608d796de7b29d7e2949cac1c64ed049696f532901e13ee37c00",
+          "width": 332,
+          "height": 293,
+          "required": true,
+          "caption": "圖(五)"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-47",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-6",
+        "maritime-prof-1:seam-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-f",
+        "海事-專-船藝-F-d"
+      ],
+      "stemMd": "下列何種個人救生設備係以防水材料製成且具浮力，並依 SOLAS 規定在貨船上每人應有一件，主要用以減緩正確穿著後之落水者在冷水中體熱散失的全身式連身防護衣？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Thermal protective aids",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Anti-exposure suits",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Inflatable lifejackets",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Immersion suits",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "浸泡衣／救生衣型浸水防護服（Immersion suits）以防水且具浮力材料製成，全身式連身設計，依 SOLAS 規定貨船每人須配置一件以防止失溫。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-48",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-4",
+      "topicTags": [
+        "maritime-prof-1:seam-4:kp-5",
+        "maritime-prof-1:seam-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-D-e",
+        "海事-專-船藝-F-d"
+      ],
+      "stemMd": "如圖(六)所示之船用繩結，係為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Clove hitch",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Sheet bend",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Fisherman’s bend",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Bowline",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "圖(六)將繩索在橫桿上先繞兩圈再打半結固定於本繩，為常見用於綁繫錨環與橫桿之漁人結／錨結（Fisherman's bend / Anchor hitch）。故選 (C)。",
+      "images": [
+        {
+          "id": "maritime-prof-1-111-48-fig1",
+          "role": "stem",
+          "path": "assets/images/maritime-prof-1/111/maritime-prof-1-111-48-fig1.webp",
+          "sha256": "8cd85cd41b0aadfd2134a63bb932c84fa9e98dccacb118bd5ddfba600ed45203",
+          "width": 502,
+          "height": 491,
+          "required": true,
+          "caption": "圖(六)"
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-49",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-7",
+      "topicTags": [
+        "maritime-prof-1:seam-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-G-b"
+      ],
+      "stemMd": "商船新進船員比一般陸上社會新鮮人起薪較高，其造成的原因不包含下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "必須遠離家鄉與親情疏離",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "長時間封閉的船上工作環境",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "航行任務具專業性與風險性",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "需同時兼顧工作與學業",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "商船船員起薪較高主要反映遠離家鄉、封閉工作環境及專業性與高風險性；「需同時兼顧工作與學業」並非新進船員之典型條件。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-1-111-50",
+      "subject": "maritime-prof-1",
+      "year": 111,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-1:seam-7",
+      "topicTags": [
+        "maritime-prof-1:seam-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-船藝-G-b"
+      ],
+      "stemMd": "有關於船舶對環境污染之敘述，下列何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "船用燃料以重油為主，燃燒生成的 \\(\\text{NO}_x\\) 和 \\(\\text{SO}_x\\) 是形成酸雨的元凶",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "機艙艙底水在排出前應先分離所含汙油量以符合排放標準",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "壓艙水異地排放會造成外來物種的遷移現象，造成環境的生態衝擊",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "船長小於25公尺之船舶可用含有三丁基錫(TBT)的油漆，減少海生物附著船殼以減少船舶阻力",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "依 IMO《國際控制船舶有害防污系統公約》（AFS Convention），三丁基錫（TBT）對海洋生物具嚴重毒性，已全面禁止於各類船舶防污塗料中使用，與船長無關。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

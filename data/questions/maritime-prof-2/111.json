@@ -1,0 +1,2300 @@
+{
+  "schemaVersion": 1,
+  "subject": "maritime-prof-2",
+  "year": 111,
+  "tctePaperCode": "111-4y-18-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "maritime-prof-2-111-1",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-b"
+      ],
+      "stemMd": "船舶輔機管路系統中，「蝶閥」之英文名稱為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "gate valve",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "check valve",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "globe valve",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "butterfly valve",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 蝶閥為 butterfly valve；gate valve 為閘閥，check valve 為止回閥，globe valve 為球形閥。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-2",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-g"
+      ],
+      "stemMd": "工作介質於某裝置中吸收熱量而由液體變為汽體，則此裝置的英文名稱為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "heater",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "cooler",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "condenser",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "evaporator",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 液體吸熱汽化為蒸汽之裝置稱為蒸發器（evaporator）；condenser 為冷凝器，heater 為加熱器，cooler 為冷卻器。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-3",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "在四衝程引擎中，下列何種裝置係用以連接活塞與曲柄軸？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "connecting rod",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "cam shaft",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "push rod",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "exhaust valve",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 連桿（connecting rod）用來連接活塞與曲柄軸，將活塞往復運動轉為曲柄軸旋轉運動。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-4",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "為防止高壓噴油泵之間歇性作動，而造成燃油管路之脈動，在機器進油及回油管路系統上須安裝何種裝置？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "混合管（mixing tube）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "制壓器（damping vessel）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "緩衝櫃（buffer tank）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "過濾器（strainer）",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 制壓器（damping vessel）可吸收高壓噴油泵間歇作動所產生之壓力脈動。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-5",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "下列何者為柴油機（Diesel engine）的理想循環？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "等壓循環",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "等溫循環",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "等容循環",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "等熵循環",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 傳統柴油機之理想循環為等壓循環（Diesel cycle）；汽油機為等容循環（Otto cycle）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-6",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-b"
+      ],
+      "stemMd": "於實務上，監控柴油機滑油細過濾器進、出口端壓力差之主要目的為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "辦別過濾器是否髒污",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "辨別滑油黏度是否變差",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "辨別滑油泵是否故障",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "辨別滑油冷卻器是否阻塞",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 滑油細過濾器濾網堵塞髒污時，進、出口端壓差會顯著升高，故藉由壓差監控判斷是否需清洗或更換濾芯。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-7",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "下列何者裝置中的冷卻水係屬於集中式淡水冷卻系統之高溫系統？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "發電機空氣冷卻器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "主機滑油冷卻器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "發電機之缸套",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "空氣壓縮機",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 集中式淡水冷卻系統中高溫系統冷卻主機與發電機缸套、氣缸蓋等；空氣冷卻器、滑油冷卻器與空壓機皆屬低溫系統。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-8",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "為確保水及沉積物的疏放效果，目前船舶燃油沉澱櫃與日用櫃之底部設計為何種形狀？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "凹形",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "凸形",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "波浪形",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "傾斜形",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 燃油沉澱櫃與日用櫃底部設計成傾斜形，利於水分與沉積物集中並從最低處疏放閥排出。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-9",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "有關柴油主機冷卻水系統膨脹櫃（expansion tank）的功能與操作時所應注意事項之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可提供高溫冷卻水熱脹冷縮的空間",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "可補充引擎冷卻水之漏失",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "其容量為引擎全部循環水量之 10 %",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "於主機運轉時須保持加滿",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 膨脹櫃必須保留適當空氣空間以容納冷卻水受熱膨脹，不可加滿，通常維持約 2/3 液位。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-10",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "現今大型柴油機為防止曲柄箱油槽內的滑油受到污染，其活塞使用何種方式冷卻？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "空氣冷卻式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "淡水冷卻式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "海水冷卻式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "油冷卻式",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 現代大型柴油機活塞多採油冷卻式，即使冷卻管路洩漏也不會污染曲柄箱內之滑油。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-11",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "圖(一)為四衝程柴油機的氣門定時圖，圖中符號①所代表之意義為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "進氣閥開",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "進氣閥關",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "排氣閥開",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "排氣閥關",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 圖中曲柄依逆時針方向旋轉，自上死點（TDC）起依序為進氣、壓縮、爆發、排氣；符號①位於爆發衝程下死點（BDC）前，為排氣閥開啟（EVO）。故選 (C)。",
+      "images": [
+        {
+          "id": "111-q11-fig1",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/maritime-prof-2/111/111-q11-fig1.webp",
+          "sha256": "c06a396108df38c888863b00dfb020f5d557c302dd00fff7fb3d53a386501156",
+          "width": 379,
+          "height": 578,
+          "caption": "圖(一) 四衝程柴油機氣門定時圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-12",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "圖(二)為二衝程柴油機的構造圖，其中③所指的部件名稱為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "活塞桿",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "活塞桿填料函",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "十字頭",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "大端軸承",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 二衝程十字頭式柴油機由上至下依序為：①活塞、②活塞桿、③十字頭、④連桿、⑤曲柄軸。故選 (C)。",
+      "images": [
+        {
+          "id": "111-q12-fig2",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/maritime-prof-2/111/111-q12-fig2.webp",
+          "sha256": "317e4a6f106dffe7b220284c6cbb1bf3bc79be7b66761762f9585c4d3aacf881",
+          "width": 438,
+          "height": 734,
+          "caption": "圖(二) 二衝程柴油機構造圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-13",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "若柴油主機之摩擦馬力為 250 kW，機械效率為 80 %，則其制動馬力為多少 kW？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1500",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1250",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "750",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 由 \\(\\eta_m = \\frac{\\text{BHP}}{\\text{BHP} + \\text{FHP}} = 0.8\\)，代入 \\(\\text{FHP} = 250\\text{ kW}\\) 得 \\(0.8(\\text{BHP}+250)=\\text{BHP}\\)，故 \\(\\text{BHP}=1000\\text{ kW}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-14",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "四衝程柴油機之燃油噴射閥安裝於何處？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "排氣總管",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "曲柄軸箱",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "氣缸蓋",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "渦輪增壓機",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 燃油噴射閥安裝於氣缸蓋上，直接將高壓燃油霧化噴入燃燒室。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-15",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "大型二衝程單流掃氣式柴油機之掃氣口位於何處？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "曲軸箱周圍",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "氣缸蓋中央",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "氣缸周圍上端",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "氣缸周圍下端",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 單流掃氣式二衝程柴油機於氣缸套下部圓周開設掃氣口，排氣閥則設於氣缸蓋中央，形成單向掃氣。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-16",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "下列何項裝置介於活塞與氣缸之間，具有保持氣密的功能？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "活塞栓",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "活塞桿",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "活塞環",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "燃燒室",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 活塞環（壓縮環）裝於活塞環槽內，緊貼氣缸壁以防止高壓燃氣下漏，維持氣密。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-17",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "下列何種裝置有助於柴油機之轉俥及定時？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "飛輪",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "十字頭",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "凸輪",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "平衡配重",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 飛輪除儲存迴轉能量外，其外緣刻有角度刻度並配齒環，可供轉俥機嚙合轉俥及校對正時。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-18",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "大型柴油機在氣缸體（cylinder block）與氣缸襯套（cylinder liner）間通道流體之主要功能為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "潤滑",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "冷卻",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "氣密",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "清潔",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 氣缸體與氣缸襯套間構成冷卻水套，流動之冷卻淡水用以帶走燃燒所產生的熱量，避免過熱。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-19",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-b"
+      ],
+      "stemMd": "在水管鍋爐中，自然循環鍋爐係藉著何種方式而使得管子中的爐水產生循環流動？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "爐水的壓力差",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "爐水所含的雜質量差",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "爐水的密度差",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "爐水的黏度差",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 自然循環鍋爐利用上升管受熱產生汽水混合物密度較小，與較冷、密度較大的下降管爐水間之密度差形成對流循環。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-20",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-2",
+      "topicTags": [
+        "maritime-prof-2:eng-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-B-a"
+      ],
+      "stemMd": "船舶柴油機推進系統產生動力傳遞至推進器，其傳遞裝置之正確順序為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "凸輪軸、中間軸、艉軸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "曲柄軸、凸輪軸、艉軸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "曲柄軸、艉軸、中間軸",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "曲柄軸、中間軸、艉軸",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 主機動力依序經曲柄軸 →（減速齒輪/推力軸）→ 中間軸 → 艉軸 → 推進器。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-21",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-b"
+      ],
+      "stemMd": "下列何種裝置安裝於煙道，係利用主機排氣的廢熱將鍋爐水加熱以提高熱效率？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "再熱器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "節熱器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "空氣預熱器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "吹灰器",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 節熱器（economizer）安裝於煙道內，利用廢氣餘熱預熱鍋爐給水，提升整體熱效率。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-22",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-2",
+      "topicTags": [
+        "maritime-prof-2:eng-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-B-a"
+      ],
+      "stemMd": "推進軸安裝於船艉端且貫穿艉部船體，一端安裝推進器，另一端與何種傳動裝置連接？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "曲柄軸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "中間軸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "凸輪軸",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "飛輪軸",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 推進軸（艉軸）穿過艉軸管，外端裝設螺旋槳（推進器），內端與中間軸法蘭連接。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-23",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-3",
+      "topicTags": [
+        "maritime-prof-2:eng-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-C-b"
+      ],
+      "stemMd": "由於船舶的機件於摩擦過程會產生許多雜質，下列何種系統具有清潔這些雜質的功能？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "海水系統",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "燃油系統",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "淡水系統",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "滑油系統",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 滑油系統具潤滑、冷卻、密封、防鏽、緩衝及清潔（帶走磨屑與積碳雜質）等功能。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-24",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-3",
+      "topicTags": [
+        "maritime-prof-2:eng-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-C-b"
+      ],
+      "stemMd": "在大型船舶潤滑油管路系統中，過濾器一般的配置方式為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1 組粗過濾器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1 組細過濾器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "不必裝設過濾器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "粗、細過濾器各 1 組",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 滑油泵吸入端設粗過濾器保護油泵，吐出端設細過濾器過濾微粒，以保護主機軸承等精密摩擦面。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-25",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-1",
+      "topicTags": [
+        "maritime-prof-2:eng-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-A-c"
+      ],
+      "stemMd": "下列何種方法為現行商船中央淡水冷卻系統的冷卻模式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "先利用淡水冷卻設備，再用空氣冷卻淡水",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "先利用海水冷卻設備，再用淡水冷卻海水",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "先利用淡水冷卻設備，再用海水冷卻淡水",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "先利用海水冷卻設備，再用空氣冷卻海水",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 集中式（中央）淡水冷卻系統先以淡水分高、低溫迴路冷卻各設備，再將吸收熱量的淡水送至中央冷卻器以海水冷卻。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-26",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-3",
+      "topicTags": [
+        "maritime-prof-2:eng-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-C-f"
+      ],
+      "stemMd": "機器於船舶機艙中運轉時所洩漏的廢水，必須經過下列何種系統的處理，直到符合排放標準後才能夠排放到船外？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "艙底水系統",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "壓艙水系統",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "海水冷卻系統",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "生活污水處理系統",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 機艙運作洩漏之含油廢水集於艙底水井，須經艙底水系統（油水分離器）處理使含油量低於 15 ppm 方可排海。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-27",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "在壓艙水系統中，一般常用的壓艙水泵是屬於何種型式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "齒輪式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "離心式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "往復式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "柱塞式",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 壓艙水需大流量且揚程要求不高，故常選用流量大、結構簡單的離心式泵。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-28",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "船舶機艙管路系統按「互為備用」的原則來進行設計，通用泵一般不作為下列何種泵之備用？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "艙底水泵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "壓艙水泵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "消防水泵",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "淡水冷卻泵",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 通用泵（general service pump）一般兼作艙底、壓艙及消防等海水系統之備用，不與封閉循環之淡水冷卻泵共用，以免海水污染淡水系統。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-29",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-3",
+      "topicTags": [
+        "maritime-prof-2:eng-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-C-g"
+      ],
+      "stemMd": "船舶之生活污水須經處理後才能排放，下列何者不是處理要求的項目？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "有機物",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "大腸桿菌",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "懸浮固體",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "生化耗氧量",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 依 MARPOL 附錄 IV 生活污水處理標準，檢測項目包括大腸桿菌數、懸浮固體（SS）與生化需氧量（BOD），不包含一般泛稱之有機物。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-30",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-f"
+      ],
+      "stemMd": "空氣壓縮機需裝設安全閥，使其輸出管路在關閉時積聚之空氣壓力，不致超過最高工作壓力之多少百分比？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "10",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 依船舶設備法規規定，空氣壓縮機安全閥之設定壓力應防止關閉輸出管路時壓力超過最高工作壓力的 10 %。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-31",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-b"
+      ],
+      "stemMd": "圖(三)所示的閥，流體流通容易，壓力損失小，且適用於全開或全關之管路，此為何種閥？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "閘閥",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "球形閥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "止回閥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "蝶閥",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 圖中閥盤呈楔形閘板狀，沿垂直於流道方向升降啟閉，全開時通道直通、壓損極小，為閘閥（gate valve）。故選 (A)。",
+      "images": [
+        {
+          "id": "111-q31-fig3",
+          "role": "stem",
+          "optionKey": null,
+          "path": "assets/images/maritime-prof-2/111/111-q31-fig3.webp",
+          "sha256": "afd5a02852d6ef6ce81e98e638453aa16395dad7d54a867f89e643e7bae1b9a5",
+          "width": 513,
+          "height": 736,
+          "caption": "圖(三) 閘閥構造圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-32",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "船舶上所使用的泵中，下列何者不是正排量泵（positive displacement pump）？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "離心泵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "齒輪泵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "往復泵",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "螺桿泵",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 離心泵依靠葉輪旋轉離心力輸送液體，屬非正排量泵（動力式泵）；齒輪泵、往復泵及螺桿泵均屬正排量泵。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-33",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "下列何種泵無活動或運轉部件，且構造簡單與操作方便？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "噴射泵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "齒輪泵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "離心泵",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "往復泵",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 噴射泵（ejector）利用高速驅動流體通過噴嘴產生真空抽吸，無任何活動運轉元件，構造簡單且故障少。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-34",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-g"
+      ],
+      "stemMd": "熱交換器利用熱傳遞原理來進行熱能的交換，其熱傳遞的方法可分為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "顯熱、潛熱與昇華",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "傳導、對流與輻射",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "凝結、蒸發與沸騰",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "內能、勢能與電能",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 熱傳遞之三種基本方式為熱傳導（conduction）、熱對流（convection）與熱輻射（radiation）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-35",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-i"
+      ],
+      "stemMd": "冷凍系統中的膨脹閥會隨著何種裝置負載之高低，而自動調整冷媒流量的大小，以發揮最高的冷卻效率？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "蒸發器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "壓縮機",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "油分離器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "冷凝器",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 熱力膨脹閥利用感溫筒偵測蒸發器出口過熱度，隨蒸發器熱負載變化自動調節進入蒸發器之冷媒流量。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-36",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-i"
+      ],
+      "stemMd": "有一冷凍機每小時可以除去 9960 kcal 的熱量，則此冷凍機具有多少公制冷凍噸？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 1 公制冷凍噸等於每小時移除 \\(3320\\text{ kcal}\\) 之熱量，故 \\(9960 / 3320 = 3\\) 公制冷凍噸。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-37",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-f"
+      ],
+      "stemMd": "空氣壓縮機使用下列何種裝置來控制其自動起動與停止？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "壓力開關",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "溫度開關",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "空氣過濾器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "卸荷開關",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 空氣壓縮機藉壓力開關偵測空氣櫃壓力，當壓力低於下限時自動起動、達到上限時自動停止。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-38",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-3",
+      "topicTags": [
+        "maritime-prof-2:eng-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-C-a"
+      ],
+      "stemMd": "下列何者為重燃油加熱器將燃油加熱的主要目的，以利其輸送與噴射？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "將燃點升高",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "將黏度降低",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將比重升高",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "將含水分降低",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 重燃油常溫下黏度高不易泵送與霧化，加熱可降低其黏度，便於輸送、淨油及良好噴射霧化。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-39",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-g"
+      ],
+      "stemMd": "板式熱交換器使用下列何種金屬作為板的材料時，其傳熱效果好，且不易受海水腐蝕與沖蝕的影響？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "生鑄鐵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "青銅",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "黃銅",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鈦",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 鈦合金導熱佳且耐海水腐蝕與沖蝕能力極強，廣泛作為船用板式熱交換器及淡水機之換熱板材。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-40",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-i"
+      ],
+      "stemMd": "在冷凍系統中，高壓的冷媒於何種裝置由過熱汽體變成飽和或過冷液體？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "壓縮機",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "冷凝器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "膨脹閥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "蒸發器",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 冷凝器（condenser）將壓縮機排出之高溫高壓過熱冷媒汽體散熱凝結為飽和或過冷液體。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-41",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-b"
+      ],
+      "stemMd": "下列何種管路具有較佳耐高溫高壓之特性，且常用來作為鍋爐管及蒸汽管？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鋼管",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銅管",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "塑膠管",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "帆布管",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 鋼管（尤其是無縫鋼管）機械強度高且耐高溫高壓，適用於鍋爐管、高壓蒸汽管與高壓燃油管。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-42",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-b"
+      ],
+      "stemMd": "為方便船員識別，船舶柴油主機排氣管路以何種顏色標示？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紅色",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銀色",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "黑色",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "藍色",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 依機艙管路識別色標準，主機及鍋爐之排氣管路通常標示為銀色；紅色為消防、藍色為淡水、黑色多用於污水/廢油。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-43",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-f"
+      ],
+      "stemMd": "由於船舶上所需使用空氣的壓力範圍較廣，一般船舶用空氣壓縮機多為下列何種型式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "離心式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "軸流式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "往復式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "迴旋式",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 船舶起動主機需高壓空氣（約 25–30 bar），往復式（活塞式）空氣壓縮機能涵蓋較寬之壓力範圍並產生高壓，故最為常見。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-44",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "噴射泵於作動時，工作流體通過各構造的順序為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "擴散管→混合室→噴嘴",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "擴散管→噴嘴→混合室",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "噴嘴→混合室→擴散管",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "噴嘴→擴散管→混合室",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 高速驅動流體先經噴嘴降壓增速產生真空，於混合室抽吸並與被抽流體混合，再進入擴散管減速升壓排出。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-45",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "下列何種泵之排出量具脈動且均勻性最差？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "往復泵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "螺旋泵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "齒輪泵",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "離心泵",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 往復泵因活塞作週期性往復吸入與排出，流量脈動最明顯、均勻性最差；離心泵流量最均勻。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-46",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-d"
+      ],
+      "stemMd": "下列有關液壓系統之描述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "溫度變化大時仍保持極佳工作穩定性",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "不需要液壓源即可遠距離傳輸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "各組件製作精度高，系統不會發生洩漏",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "體積小，機件慣性力亦較小",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 液壓系統具有單位體積輸出功率大、結構緊湊、機件慣性力小與反應靈敏等優點；但油液黏度受溫度影響且仍可能有洩漏，並須液壓源驅動。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-47",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-h"
+      ],
+      "stemMd": "下列何種裝置可以維持船舶淡水製造機內部適度的真空，以進行給水低溫蒸發？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "除霧器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "空氣抽射器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "中間冷卻器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "祛水器",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 真空造水機藉由空氣抽射器（air ejector）抽出不凝結氣體，維持殼體內高真空，使海水於低溫下沸騰蒸發。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-48",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-d"
+      ],
+      "stemMd": "液壓系統是根據提高下列何者的比值來舉起較重的物體？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "黏度",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "面積",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "衝程",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "速度",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 依巴斯卡原理 \\(F_1/A_1 = F_2/A_2\\)，提高大、小活塞之截面積比 \\(A_2/A_1\\) 即可用小力舉起較重物體。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-49",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-3",
+      "topicTags": [
+        "maritime-prof-2:eng-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-C-c"
+      ],
+      "stemMd": "船舶上所使用的海水，係經由何種裝置將船殼外側的海水引入？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "舵軸管",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "海底門",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "通氣閥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "側推器",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 海底門（sea chest）設於船殼水線下，用以將船外海水引入機艙供冷卻、消防、壓艙等系統使用。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "maritime-prof-2-111-50",
+      "subject": "maritime-prof-2",
+      "year": 111,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "maritime-prof-2:eng-4",
+      "topicTags": [
+        "maritime-prof-2:eng-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "海事-專-輪機-D-c"
+      ],
+      "stemMd": "下列何種泵之出口端可無須裝設安全閥？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "往復泵",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "齒輪泵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "離心泵",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "螺桿泵",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 離心泵屬非正排量泵，出口關閉時壓力不會無限升高，故無須裝設安全閥；其餘三者皆為正排量泵，須設安全閥保護。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
