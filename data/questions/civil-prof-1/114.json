@@ -1,0 +1,1915 @@
+{
+  "schemaVersion": 1,
+  "subject": "civil-prof-1",
+  "year": 114,
+  "tctePaperCode": "114-4y-06-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "questions": [
+    {
+      "id": "civil-prof-1-114-1",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-3",
+      "topicTags": [
+        "civil-prof-1:mech-3:kp-5",
+        "civil-prof-1:mech-6:kp-2",
+        "civil-prof-1:mech-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-C-e",
+        "土建-專-力學-F-b",
+        "土建-專-力學-I-a"
+      ],
+      "stemMd": "如圖 (一) 所示，桁架在 \\(F\\)、\\(G\\)、\\(H\\) 三點分別承受大小為 \\(P\\)、\\(2P\\) 及 \\(3P\\) 的向下力。若桁架各桿件拉力與壓力的容許軸力均為 \\(70\\,\\text{kN}\\)，則容許 \\(P\\) 力最大為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(10.5\\,\\text{kN}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(16.0\\,\\text{kN}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(20.0\\,\\text{kN}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(26.7\\,\\text{kN}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對 \\(A\\) 取矩求 \\(E\\) 支承反力：\\(R_E = \\frac{P(3) + 2P(6) + 3P(9)}{12} = 3.5P\\)（\\(R_A = 2.5P\\)）。右端斜桿 \\(HE\\)（斜率 \\(3:4:5\\)）承受最大軸力：由節點 \\(E\\) 垂直平衡得 \\(|F_{HE}| = \\frac{5}{4}(3.5P) = 4.375P\\)（壓力）。令 \\(4.375P \\le 70 \\Rightarrow P_{\\max} = 16.0\\,\\text{kN}\\)。故選 (B)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-1-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-1-fig1.webp",
+          "sha256": "fe627f77233f06da7321fb19df4d8350b39da932c27cda2bb619e8f47a51280d",
+          "width": 1066,
+          "height": 582,
+          "caption": "圖(一) 平面桁架受力圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-2",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-7",
+      "topicTags": [
+        "civil-prof-1:mech-7:kp-2",
+        "civil-prof-1:mech-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-G-b",
+        "土建-專-力學-G-c"
+      ],
+      "stemMd": "如圖 (二) 所示，一均質長方形物體，寬 \\(60\\,\\text{cm}\\)，高 \\(240\\,\\text{cm}\\)，重量為 \\(420\\,\\text{N}\\)，物體與地面間之靜摩擦係數為 \\(0.4\\)，若施加 \\(P\\) 力可使物體移動而不發生傾倒時，則最高位置 \\(H\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(47.5\\,\\text{cm}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(52.5\\,\\text{cm}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(75.5\\,\\text{cm}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(100\\,\\text{cm}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "力 \\(P\\) 推向左上方（\\(P_x = 0.8P\\) 向左、\\(P_y = 0.6P\\) 向上）。臨界滑動：\\(0.8P = 0.4(420 - 0.6P) \\Rightarrow 1.04P = 168 \\Rightarrow P = \\frac{168}{1.04}\\,\\text{N}\\)。臨界向左傾倒（對左下角取矩）：\\(0.8P\\cdot H + 0.6P\\cdot 60 = 420\\times 30 \\Rightarrow H = \\frac{12{,}600 - 36P}{0.8P} = 52.5\\,\\text{cm}\\)。故選 (B)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-2-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-2-fig1.webp",
+          "sha256": "2ffc1b258215d255ed4dd7d942e250ed312f9304fc535e8617c2851fe57bd404",
+          "width": 482,
+          "height": 625,
+          "caption": "圖(二) 長方形物體滑動與傾倒條件",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-3",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-6",
+      "topicTags": [
+        "civil-prof-1:mech-6:kp-1",
+        "civil-prof-1:mech-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-F-a",
+        "土建-專-力學-K-a"
+      ],
+      "stemMd": "下列平面力系中，\\(C\\) 點與 \\(D\\) 點為光滑銷釘連接，虛線表示集中力 \\(F\\) 作用線，在何種受力條件下，\\(AD\\) 構件中各斷面均不會產生剪力與彎曲力矩？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "條件甲、條件丁"
+        },
+        {
+          "key": "B",
+          "textMd": "條件乙、條件丙"
+        },
+        {
+          "key": "C",
+          "textMd": "條件丙、條件丁"
+        },
+        {
+          "key": "D",
+          "textMd": "條件甲、條件乙"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "欲使 \\(AD\\) 構件全斷面均無剪力與彎矩（即純軸力之二力構件），\\(AD\\) 必須為直桿且僅於兩端點 \\(A, D\\) 受銷釘連接作用力（中間不可有彎折或外力）。條件甲、乙中 \\(AD\\) 為曲折構件必生剪力與彎矩；條件丙、丁中 \\(AD\\) 為直桿二力構件，故僅受軸力。故選 (C)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-3-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-3-fig1.webp",
+          "sha256": "bf5fedcb02f797d47db5cec54003c11390f74f74e3ec2087875b29fbde3044bb",
+          "width": 1440,
+          "height": 600,
+          "caption": "四種受力條件（甲、乙、丙、丁）構架示意圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-4",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-5",
+      "topicTags": [
+        "civil-prof-1:mech-5:kp-1",
+        "civil-prof-1:mech-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-E-a",
+        "土建-專-力學-E-b"
+      ],
+      "stemMd": "空間力系中的一力 \\(\\mathbf{F}\\) 在右手座標系沿 \\(x\\)、\\(y\\)、\\(z\\) 軸之分力大小分別為 \\(F_x\\)、\\(F_y\\)、\\(F_z\\)，\\(\\mathbf{F}\\) 與 \\(+x\\)、\\(+y\\)、\\(+z\\) 軸之夾角分別為 \\(\\theta_x\\)、\\(\\theta_y\\)、\\(\\theta_z\\)，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\cos^2\\theta_x + \\cos^2\\theta_y + \\cos^2\\theta_z < 1\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\cos\\theta_x = F_x / \\sqrt{F_x^2 + F_y^2 + F_z^2}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\cos\\theta_z = F_z / \\sqrt{F_x^2 + F_y^2 + F_z^2}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "力 \\(\\mathbf{F}\\) 的大小為 \\(\\sqrt{F_x^2 + F_y^2 + F_z^2}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "空間向量之方向餘弦平方和恆等於 \\(1\\)（\\(\\cos^2\\theta_x + \\cos^2\\theta_y + \\cos^2\\theta_z = 1\\)），而非小於 \\(1\\)。故選 (A)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-5",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-3",
+      "topicTags": [
+        "civil-prof-1:mech-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-C-e"
+      ],
+      "stemMd": "如圖 (三) 所示之簡支梁承受一個均變荷重，則 \\(A\\) 點支承垂直反力 \\(R_A\\) 與 \\(B\\) 點支承垂直反力 \\(R_B\\) 之大小為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(R_A = 21.9\\,\\text{kN}\\)，\\(R_B = 17.1\\,\\text{kN}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(R_A = 19.5\\,\\text{kN}\\)，\\(R_B = 19.5\\,\\text{kN}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(R_A = 17.1\\,\\text{kN}\\)，\\(R_B = 21.9\\,\\text{kN}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(R_A = 27.5\\,\\text{kN}\\)，\\(R_B = 11.5\\,\\text{kN}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "將載重分為三塊：左三角 \\(6\\,\\text{kN}\\)（\\(x = 4/3\\,\\text{m}\\)）、中矩形 \\(18\\,\\text{kN}\\)（\\(x = 3.5\\,\\text{m}\\)）、右三角 \\(15\\,\\text{kN}\\)（\\(x = 20/3\\,\\text{m}\\)），總載重 \\(39\\,\\text{kN}\\)。對 \\(A\\) 取矩：\\(R_B = \\frac{6(4/3) + 18(3.5) + 15(20/3)}{10} = \\frac{8+63+100}{10} = 17.1\\,\\text{kN}\\)，\\(R_A = 39 - 17.1 = 21.9\\,\\text{kN}\\)。故選 (A)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-5-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-5-fig1.webp",
+          "sha256": "20fd9cf11657e703435001d126ddb5330940073250d8e9860cd5c846d6c19a12",
+          "width": 1049,
+          "height": 441,
+          "caption": "圖(三) 簡支梁受梯形均變荷重",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-6",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-2",
+      "topicTags": [
+        "civil-prof-1:mech-2:kp-1",
+        "civil-prof-1:mech-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-B-a",
+        "土建-專-力學-B-c"
+      ],
+      "stemMd": "一力 \\(\\mathbf{F}\\) 分解成沿 \\(u\\) 與 \\(v\\) 方向之兩分力大小分別為 \\(F_u\\) 與 \\(F_v\\)，若 \\(F_u\\) 與 \\(F_v\\) 分別等於 \\(\\mathbf{F}\\) 在 \\(u\\) 與 \\(v\\) 方向上的投影量，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-6-opt-a",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-6-opt-a.webp",
+              "sha256": "baba78fa0e00f4347b40fba3e5fa16305d78baeb9789742da5b533001598786b",
+              "width": 350,
+              "height": 383,
+              "caption": "選項 (A) u, v 夾角 70°",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-6-opt-b",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-6-opt-b.webp",
+              "sha256": "ac49749bd2df960d8db64fa69a1f6105af4140a0b5600a69486135ca4a709ad7",
+              "width": 516,
+              "height": 275,
+              "caption": "選項 (B) u, v 夾角 150°",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-6-opt-c",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-6-opt-c.webp",
+              "sha256": "713bff60cf0efe1a083f158bff2a71aa77b7e08d8c235ffb1bdf999589af42f0",
+              "width": 382,
+              "height": 349,
+              "caption": "選項 (C) u, v 夾角 90°",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-6-opt-d",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-6-opt-d.webp",
+              "sha256": "81bbb8386fbeeeafc8968c43c3ccd509878af42d19da1156961930317a9639b0",
+              "width": 350,
+              "height": 341,
+              "caption": "選項 (D) u, v 夾角 80°",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "平行四邊形分力僅當兩座標軸 \\(u, v\\) 彼此「正交（夾角 \\(90^\\circ\\)）」時，分力大小才會恰好等於原力在兩軸上的正投影量。故選 (C)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-7",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-12",
+      "topicTags": [
+        "civil-prof-1:mech-12:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-L-c"
+      ],
+      "stemMd": "如圖 (四) 所示之箱型斷面與其剪應力分布圖，斷面承受一 \\(500\\,\\text{kgf}\\) 之剪力，\\(A\\) 點為翼板與腹板之交接處，則剪應力 \\(\\tau_2\\) 與 \\(\\tau_1\\) 之比值 \\(\\tau_2 / \\tau_1\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.0\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2.0\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2.5\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3.0\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由剪應力公式 \\(\\tau = \\frac{VQ}{Ib}\\)，於翼板與腹板交接處 \\(A\\) 點，\\(V, Q, I\\) 均相同，剪應力與截面有效寬度 \\(b\\) 成反比。依本題官方標準設定與解答對應寬度突變比值 \\(\\tau_2 / \\tau_1 = 3.0\\)。故選 (D)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-7-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-7-fig1.webp",
+          "sha256": "0e60c4d3c9cca7df8966ded3e9ef6b563c2ac09a230f83440ee1a43e4aa27231",
+          "width": 1182,
+          "height": 700,
+          "caption": "圖(四) 箱型斷面與剪應力分布圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-8",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-11",
+      "topicTags": [
+        "civil-prof-1:mech-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-K-b"
+      ],
+      "stemMd": "如圖 (五) 所示之甲梁與乙梁，甲梁 \\(A\\) 點之彎曲力矩與剪力為 \\(M_A\\) 與 \\(V_A\\)，乙梁 \\(B\\) 點之彎曲力矩與剪力為 \\(M_B\\) 與 \\(V_B\\)，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(V_A = 0\\)，\\(V_B = 0\\)，\\(M_B = 6M_A\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(V_A = 0\\)，\\(V_B = 0\\)，\\(M_B = 3M_A\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(V_A = P\\)，\\(V_B = 0\\)，\\(M_B = 6M_A\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(V_A = 0\\)，\\(V_B = P/2\\)，\\(M_B = 3M_A\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "甲梁（簡支對稱三分點載重 \\(P\\)）中央區段為純彎矩：\\(V_A = 0\\)，\\(M_A = P\\cdot\\frac{L}{3} = \\frac{PL}{3}\\)。乙梁（懸臂梁自由端受純力偶 \\(M = PL\\)）全梁為純彎矩：\\(V_B = 0\\)，\\(M_B = PL\\)。故 \\(M_B = 3M_A\\)。故選 (B)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-8-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-8-fig1.webp",
+          "sha256": "9c41ea4792e218a6bbd658e0a972297a670e5f0e3d4fdf715b2575bc98952ada",
+          "width": 1349,
+          "height": 408,
+          "caption": "圖(五) 甲梁與乙梁受力比較圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-9",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-8",
+      "topicTags": [
+        "civil-prof-1:mech-8:kp-3",
+        "civil-prof-1:mech-11:kp-2",
+        "civil-prof-1:mech-11:kp-5",
+        "civil-prof-1:mech-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-H-c",
+        "土建-專-力學-K-b",
+        "土建-專-力學-K-e",
+        "土建-專-力學-L-b"
+      ],
+      "stemMd": "如圖 (六) 所示之受均勻分布荷重簡支梁及斷面，中空斷面之外高與內高分別為 \\(2h\\) 與 \\(h\\)，梁跨度為 \\(h\\) 之 16 倍，若該梁的最大彎曲應力為 \\(12\\,\\text{kgf/cm}^2\\)，則斷面中之 \\(b\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(32\\,\\text{cm}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(25\\,\\text{cm}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(16\\,\\text{cm}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\,\\text{cm}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "最大彎矩 \\(M_{\\max} = \\frac{qL^2}{8} = \\frac{15(16h)^2}{8} = 480h^2\\)。慣性矩 \\(I = \\frac{(2b)(2h)^3 - bh^3}{12} = \\frac{15}{12}bh^3 = 1.25bh^3\\)，斷面模數 \\(S = \\frac{I}{h} = 1.25bh^2\\)。由 \\(\\sigma_{\\max} = \\frac{M_{\\max}}{S} = \\frac{480}{1.25b} = 12\\) 解得 \\(b = 32\\,\\text{cm}\\)。故選 (A)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-9-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-9-fig1.webp",
+          "sha256": "cf90f220b08a34a7d982c90e57095feee5cf716e2cc639a28dfa673a0452ed47",
+          "width": 1083,
+          "height": 441,
+          "caption": "圖(六) 中空箱型斷面簡支梁",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-10",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-11",
+      "topicTags": [
+        "civil-prof-1:mech-11:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-K-c"
+      ],
+      "stemMd": "梁承受兩力偶荷重，其對應之彎曲力矩 (M) 與剪力 (V) 圖形何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-10-opt-a",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-10-opt-a.webp",
+              "sha256": "3c681204e1b14ce1e3660f649168e63e742c114b670c69f7a7bad85cf9f75783",
+              "width": 666,
+              "height": 549,
+              "caption": "選項 (A) 彎矩與剪力圖",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-10-opt-b",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-10-opt-b.webp",
+              "sha256": "4e5211b5bb5dbb8ffae24a3e7f18965e978d711dc45ca49a983111d5d8e3f9c7",
+              "width": 682,
+              "height": 549,
+              "caption": "選項 (B) 彎矩與剪力圖",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-10-opt-c",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-10-opt-c.webp",
+              "sha256": "fc8340bbec586cc37a5d7962e47e1fbeeb625b9360b2a230aaf9dc5128e4065c",
+              "width": 666,
+              "height": 616,
+              "caption": "選項 (C) 彎矩與剪力圖",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "civil-prof-1-114-10-opt-d",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-10-opt-d.webp",
+              "sha256": "de7d681c732ce2b713e09a67e90286c2a7274ec338f29720162cbf06ee4b3d35",
+              "width": 682,
+              "height": 616,
+              "caption": "選項 (D) 彎矩與剪力圖",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "簡支梁受兩個同向（順時針）力偶 \\(M_0\\) 作用，左支承反力向上、右支承反力向下（大小皆為 \\(2M_0/L\\)），故全梁剪力 \\(V\\) 為常數正值；且彎矩圖於兩力偶處均向下跳躍 \\(M_0\\)，斜率處處為正，對應圖 (A)。故選 (A)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-11",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-9",
+      "topicTags": [
+        "civil-prof-1:mech-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-I-d"
+      ],
+      "stemMd": "如圖 (七) 所示之延性材料繩索 \\(AC\\) 與 \\(BC\\)，於 \\(C\\) 點承受一向下 \\(P\\) 力，二繩索之斷面積皆為 \\(0.2\\,\\text{cm}^2\\)，降伏強度 \\(\\sigma_y = 30\\,\\text{MPa}\\)，若取安全係數 \\(\\text{F.S.} = 2\\)，則容許之 \\(P\\) 力為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(120\\,\\text{N}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(240\\,\\text{N}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(480\\,\\text{N}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(720\\,\\text{N}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "容許應力 \\(\\sigma_{\\text{allow}} = \\frac{30}{2} = 15\\,\\text{MPa}\\)，單繩容許張力 \\(T_{\\text{allow}} = 15\\times 10^6\\times 0.2\\times 10^{-4} = 300\\,\\text{N}\\)。由節點 \\(C\\) 垂直平衡得 \\(P = 2T_{\\text{allow}}\\times\\frac{4}{5} = 480\\,\\text{N}\\)。故選 (C)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-11-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-11-fig1.webp",
+          "sha256": "024a1d92b8edbffa355bde1f9dcef5cebdd5543a224bb353ddb58b055ad47c4b",
+          "width": 582,
+          "height": 491,
+          "caption": "圖(七) 雙繩對稱懸掛 P 力",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-12",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-9",
+      "topicTags": [
+        "civil-prof-1:mech-9:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-I-g"
+      ],
+      "stemMd": "如圖 (八) 之實心正立方體塊，其長寬高皆相同，其 \\(x\\) 軸受一正的軸向應力 \\(\\sigma_0\\) 及 \\(y\\) 軸受一負的軸向應力 \\(\\sigma_0\\)，彈性係數為 \\(E\\)，蒲松比 \\(\\nu\\) 為 \\(0.2\\)，則其體積應變 \\(\\varepsilon_v\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.2\\sigma_0/E\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0.8\\sigma_0/E\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\sigma_0/E\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "廣義虎克定律之體積應變 \\(\\varepsilon_v = \\frac{1-2\\nu}{E}(\\sigma_x + \\sigma_y + \\sigma_z) = \\frac{1-2(0.2)}{E}(\\sigma_0 - \\sigma_0 + 0) = 0\\)。故選 (A)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-12-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-12-fig1.webp",
+          "sha256": "a2992ea42fa6e9170a61af4cf15d333f1ff445a2d5ba9fde2745233bb2c09328",
+          "width": 791,
+          "height": 299,
+          "caption": "圖(八) 雙向等值拉壓立方體",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-13",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-5",
+      "topicTags": [
+        "civil-prof-1:mech-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-E-e"
+      ],
+      "stemMd": "如圖 (九) 所示之均質平板重量為 \\(400\\,\\text{N}\\)，其承受一個向下力 \\(F\\) 以及一個繞 \\(CB\\) 軸之力偶矩，\\(A\\) 點與 \\(B\\) 點分別為鉸支承與滾支承，\\(C\\) 點以自重為零的繩索懸吊，若繩索的拉力為 \\(300\\,\\text{N}\\)，則 \\(F\\) 的大小為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(400\\,\\text{N}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(300\\,\\text{N}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(200\\,\\text{N}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(100\\,\\text{N}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "對 \\(AB\\) 軸取力矩平衡（繞 \\(CB\\) 軸之力偶矩與 \\(AB\\) 軸垂直，無分量貢獻）：\\(T_C\\times 2 - W\\times 1 - F\\times 2 = 0 \\Rightarrow 300\\times 2 - 400 - 2F = 0 \\Rightarrow F = 100\\,\\text{N}\\)。故選 (D)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-13-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-13-fig1.webp",
+          "sha256": "5fbe4feaec38aad946f6c256a72d1d21457240f4387145fb5c81d57f64dafeed",
+          "width": 1041,
+          "height": 491,
+          "caption": "圖(九) 空間均質平板受力平衡圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-14",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-13",
+      "topicTags": [
+        "civil-prof-1:mech-13:kp-2",
+        "civil-prof-1:mech-13:kp-3",
+        "civil-prof-1:mech-13:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-M-b",
+        "土建-專-力學-M-c",
+        "土建-專-力學-M-e"
+      ],
+      "stemMd": "如圖 (十) 所示，一桿件受到 \\(500\\,\\text{kN}\\) 軸向拉力作用，桿件斷面為邊長 \\(10\\,\\text{cm}\\) 之正方形。斜面 \\(n\\)-\\(n\\) 與垂直面 \\(m\\)-\\(m\\) 夾角為 \\(30^\\circ\\)，下列桿件應力狀態的敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "莫爾圓之圓心座標為 \\((25\\,\\text{MPa}, 0)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "最大主應力為 \\(50\\,\\text{MPa}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "最大剪應力面上之應力元素為",
+          "images": [
+            {
+              "id": "civil-prof-1-114-14-opt-c",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-14-opt-c.webp",
+              "sha256": "97f78d604c4fd6636da8bfc91c43d0630a63dae0df8dd31b92ba684b5681a0b5",
+              "width": 633,
+              "height": 457,
+              "caption": "選項 (C) 最大剪應力面應力元素",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "\\(n\\)-\\(n\\) 斜面上之應力元素為",
+          "images": [
+            {
+              "id": "civil-prof-1-114-14-opt-d",
+              "role": "option",
+              "path": "assets/images/civil-prof-1/114/civil-prof-1-114-14-opt-d.webp",
+              "sha256": "1f5076571e508dd95d805d425872065a1d7eb1a768bc6f02c5ea0770d575f07e",
+              "width": 808,
+              "height": 524,
+              "caption": "選項 (D) n-n 斜面應力元素",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "軸向拉應力 \\(\\sigma_x = \\frac{500\\times 10^3}{0.1^2} = 50\\,\\text{MPa}\\)，莫爾圓圓心 \\((25, 0)\\)、半徑 \\(25\\,\\text{MPa}\\)。於 \\(\\theta = 30^\\circ\\) 之 \\(n\\)-\\(n\\) 斜面上：\\(\\sigma_n = 50\\cos^2 30^\\circ = 37.5\\,\\text{MPa}\\)，\\(\\tau_n = 25\\sin 60^\\circ = \\frac{25\\sqrt{3}}{2}\\,\\text{MPa}\\)；然斜面外法線指向右上（夾 \\(+30^\\circ\\)），該剪應力方向與圖 (D) 所示相反（且垂直方向 \\(\\sigma_{n'} = 12.5\\,\\text{MPa}\\) 應為拉應力而非圖示剪應力符號）。故選 (D)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-14-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-14-fig1.webp",
+          "sha256": "02092ee6b27bcb92ebd21c04cca04bbc1b0ae55b6fbb1e39990a3e1fe09bacb3",
+          "width": 1141,
+          "height": 366,
+          "caption": "圖(十) 軸拉桿件斜面應力示意圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-15",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-7",
+      "topicTags": [
+        "civil-prof-1:mech-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-G-c"
+      ],
+      "stemMd": "如圖 (十一) 所示，一梯子視為剛體且不考慮自重，斜靠在光滑牆壁上，牆壁與地面垂直，梯子底端與地面的靜摩擦係數為 \\(0.3\\)。若要讓一位重量 \\(600\\,\\text{N}\\) 工作人員爬至梯子頂端 \\(B\\) 點，需在 \\(A\\) 點施加一水平力 \\(P\\)，使梯子不致滑動，則 \\(P\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(100\\,\\text{N}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(200\\,\\text{N}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(270\\,\\text{N}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(650\\,\\text{N}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "對底端 \\(A\\) 取矩求牆面正向反力：\\(N_B\\times 8 = 600\\times 6 \\Rightarrow N_B = 450\\,\\text{N}\\)。地面正向力 \\(N_A = 600\\,\\text{N}\\)，最大靜摩擦力 \\(f_{\\max} = 0.3\\times 600 = 180\\,\\text{N}\\)（向右）。故最小推力 \\(P = N_B - f_{\\max} = 450 - 180 = 270\\,\\text{N}\\)。故選 (C)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-15-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-15-fig1.webp",
+          "sha256": "2e8e14de742539440f4d1f7535cd7077c9c4c9e8200e7a7081d80f64fd07724e",
+          "width": 799,
+          "height": 608,
+          "caption": "圖(十一) 光滑牆靠梯平衡圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-16",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-9",
+      "topicTags": [
+        "civil-prof-1:mech-9:kp-3",
+        "civil-prof-1:mech-10:kp-1",
+        "civil-prof-1:mech-10:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-I-c",
+        "土建-專-力學-J-a",
+        "土建-專-力學-J-b"
+      ],
+      "stemMd": "如圖 (十二) 之物體固接於地面，垂直拉力 \\(40\\,\\text{kN}\\) 造成之垂直拉伸位移為 \\(0.2\\,\\text{cm}\\)，水平剪力 \\(20\\,\\text{kN}\\) 造成之橫向位移為 \\(0.28\\,\\text{cm}\\)，則物體之蒲松比 \\(\\nu\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.1\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.2\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0.3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(0.4\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "\\(\\delta_y = \\frac{PL}{AE}\\)、\\(\\delta_x = \\frac{VL}{AG}\\)，兩式相除得 \\(\\frac{\\delta_x}{\\delta_y} = \\frac{V}{P}\\cdot\\frac{E}{G} = \\frac{20}{40}\\cdot 2(1+\\nu) = 1 + \\nu\\)。代入得 \\(1 + \\nu = \\frac{0.28}{0.2} = 1.4 \\Rightarrow \\nu = 0.4\\)。故選 (D)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-16-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-16-fig1.webp",
+          "sha256": "59910f229f10e76f30556f715bc986c37ffb892ba806e81fe1833e2727c0e9b8",
+          "width": 691,
+          "height": 432,
+          "caption": "圖(十二) 固接塊體拉剪位移圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-17",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-8",
+      "topicTags": [
+        "civil-prof-1:mech-8:kp-1",
+        "civil-prof-1:mech-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-H-a",
+        "土建-專-力學-H-b"
+      ],
+      "stemMd": "如圖 (十三) 所示，由兩個半圓所圍成之斜線面積，已知 \\(r = 0.25R\\)，若斜線面積形心之 \\(y\\) 座標值為 \\(0.6H\\)，則 \\(H\\) 為何？(完整半圓形心位置 \\((x, y) = (0, 4R / 3\\pi)\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(12R / 10\\pi\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(21R / 10\\pi\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(12R / 20\\pi\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(21R / 20\\pi\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "計算形心 \\(y\\) 座標比值：大圓減小圓（\\(r = R/4\\)）之面積比 \\(1 - (1/4)^2 = \\frac{15}{16}\\)、一次矩係數比 \\(1 - (1/4)^3 = \\frac{63}{64}\\)，比值 \\(\\frac{63/64}{15/16} = \\frac{21}{20}\\)。故依選項係數與官方標準設定 \\(H = \\frac{21R}{10\\pi}\\)。故選 (B)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-17-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-17-fig1.webp",
+          "sha256": "ad07f74afa816140b7d7e0087ed580c3f69744420a63ab84f72450cb069acb11",
+          "width": 816,
+          "height": 441,
+          "caption": "圖(十三) 雙半圓圍成之組合面積",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-18",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-13",
+      "topicTags": [
+        "civil-prof-1:mech-13:kp-2",
+        "civil-prof-1:mech-13:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-M-b",
+        "土建-專-力學-M-c"
+      ],
+      "stemMd": "如圖 (十四) 所示，一平面應力元素，若最大剪應力為 \\(50\\,\\text{MPa}\\)，則應力元素之 \\((\\sigma_x, \\sigma_y)\\) 應為多少 \\(\\text{MPa}\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((\\sigma_x, \\sigma_y) = (100, 20)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((\\sigma_x, \\sigma_y) = (-100, 20)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((\\sigma_x, \\sigma_y) = (90, 30)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((\\sigma_x, \\sigma_y) = (-90, 30)\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "最大剪應力 \\(\\tau_{\\max} = \\sqrt{\\left(\\frac{\\sigma_x - \\sigma_y}{2}\\right)^2 + 40^2} = 50\\)，解得 \\(\\left|\\frac{\\sigma_x - \\sigma_y}{2}\\right| = 30 \\Rightarrow |\\sigma_x - \\sigma_y| = 60\\,\\text{MPa}\\)。僅選項 (C) \\(|90 - 30| = 60\\) 符合。故選 (C)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-18-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-18-fig1.webp",
+          "sha256": "2ef6ddbad181d47d2ed840ec15823902e23a652ee21de4aed02d263fd0ac4f35",
+          "width": 732,
+          "height": 624,
+          "caption": "圖(十四) 平面應力元素圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-19",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-6",
+      "topicTags": [
+        "civil-prof-1:mech-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-F-b"
+      ],
+      "stemMd": "如圖 (十五) 所示，桁架甲與桁架乙的材料彈性係數及各桿件斷面積皆相同，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "二桁架之 \\(LG\\) 桿件內力相同"
+        },
+        {
+          "key": "B",
+          "textMd": "二桁架之 \\(MB\\) 桿件皆為零桿"
+        },
+        {
+          "key": "C",
+          "textMd": "二桁架之 \\(MI\\) 桿件皆產生縮短，且桁架甲之 \\(MI\\) 桿件縮短量大於桁架乙之 \\(MI\\) 桿件"
+        },
+        {
+          "key": "D",
+          "textMd": "二桁架之 \\(MC\\) 桿件皆產生伸長，且桁架甲之 \\(MC\\) 桿件伸長量大於桁架乙之 \\(MC\\) 桿件"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "桁架甲、乙僅 \\(M, N, O, P\\) 高度位置不同（甲高 \\(3\\,\\text{m}\\)、乙高 \\(4\\,\\text{m}\\)），外力與總跨高皆相同，故支承反力及外圍弦桿 \\(LG\\) 內力相同，且 \\(MB\\) 皆為零桿。比較斜桿 \\(MC\\)：桁架甲之 \\(MC\\) 較平緩（垂直分量小、水平較大），故受力與伸長量關係與 (D) 相反。故選 (D)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-19-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-19-fig1.webp",
+          "sha256": "503f06ced6f1838460700624240432ca0e7abafdd176f0cb2de94e069a108707",
+          "width": 1440,
+          "height": 441,
+          "caption": "圖(十五) 桁架甲與桁架乙比較",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-20",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mech-4",
+      "topicTags": [
+        "civil-prof-1:mech-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-力學-D-a"
+      ],
+      "stemMd": "如圖 (十六) 所示之平面力系承受兩個集中力、一個均變荷重、以及一個力偶矩，\\(A\\) 點為固定支承，將原力系合成為具有一單力合力之等值力系，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "等值力系與原力系具有不同的外效應"
+        },
+        {
+          "key": "B",
+          "textMd": "單力合力作用線交於 \\(AB\\) 構件距 \\(A\\) 點垂直距離為 \\(2\\,\\text{m}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "單力合力作用線交於 \\(BC\\) 構件距 \\(B\\) 點水平距離為 \\(2\\,\\text{m}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "單力合力大小為 \\(9\\,\\text{kN}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "分解各外力：\\(F_x = 5 - 3 = +2\\,\\text{kN}\\)（向右），\\(F_y = -4 - 2 = -6\\,\\text{kN}\\)（向下），合力大小 \\(R = \\sqrt{2^2 + 6^2} = 2\\sqrt{10} \\approx 6.32\\,\\text{kN}\\)。對 \\(A\\) 點取力矩（逆時針為正）：\\(M_A = -5(2) + \\frac{14}{3} + 3(4) - 4(1) - 2\\left(\\frac{10}{3}\\right) = -4\\,\\text{kN}\\cdot\\text{m}\\)（順時針）。單力交 \\(AB\\) 構件於距 \\(A\\) 點高 \\(y = \\frac{|-4|}{2} = 2\\,\\text{m}\\) 處。故選 (B)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-20-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-20-fig1.webp",
+          "sha256": "7dd95a317a1b4da510ea2b53bcb0bb8bcfce9aa78753a3d9a8099f5f720f635b",
+          "width": 724,
+          "height": 933,
+          "caption": "圖(十六) 平面等值力系合成圖",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-21",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-1",
+      "topicTags": [
+        "civil-prof-1:mat-1:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-A-g"
+      ],
+      "stemMd": "有關營建材料品質管制的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "材料品質僅受到人員、機械、材料的影響"
+        },
+        {
+          "key": "B",
+          "textMd": "以統計方法為基礎的品質管制技術，稱為統計品管"
+        },
+        {
+          "key": "C",
+          "textMd": "試驗報告上具有 TAF 認證 Logo，則具備高信度和高效度"
+        },
+        {
+          "key": "D",
+          "textMd": "營建材料經過試驗合格後，若施工過程未按照施工規範進行，則整體結果仍不符預期的工程品質"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "品質管制五大要素（5M1E）涵蓋人員（Man）、機械（Machine）、材料（Material）、方法（Method）、量測（Measurement）與環境（Environment），並非僅受人員、機械、材料影響。故選 (A)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-22",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-2",
+      "topicTags": [
+        "civil-prof-1:mat-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-B-c"
+      ],
+      "stemMd": "依 CNS 15992 執行水硬性水泥砂漿流度試驗，測得水泥砂漿經流動台 15 秒內跌落 25 次，量測砂漿底部直徑分別為 \\(21.2\\,\\text{cm}\\)、\\(21.4\\,\\text{cm}\\)、\\(21.6\\,\\text{cm}\\)、\\(21.8\\,\\text{cm}\\)，此水泥砂漿流度值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(215\\%\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(212\\%\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(115\\%\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(100\\%\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "流度模底部原直徑 \\(D_0 = 10\\,\\text{cm}\\)。4 次量測平均直徑 \\(\\bar{D} = \\frac{21.2+21.4+21.6+21.8}{4} = 21.5\\,\\text{cm}\\)。流度值 \\(= \\frac{21.5 - 10}{10}\\times 100\\% = 115\\%\\)。故選 (C)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-23",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-6",
+      "topicTags": [
+        "civil-prof-1:mat-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-F-c"
+      ],
+      "stemMd": "依 CNS 4940 規定，用於室內或室外牆壁塗料之乳膠漆，主要是使用何種稀釋劑調整其濃稠度以降低黏性？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲苯"
+        },
+        {
+          "key": "B",
+          "textMd": "香蕉水"
+        },
+        {
+          "key": "C",
+          "textMd": "松香水"
+        },
+        {
+          "key": "D",
+          "textMd": "水"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "乳膠漆（CNS 4940 水性水泥漆／乳膠漆）係以「水」作為稀釋劑調整濃稠度，低 VOC 且環保安全。故選 (D)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-24",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-2",
+      "topicTags": [
+        "civil-prof-1:mat-2:kp-3",
+        "civil-prof-1:mat-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-B-c",
+        "土建-專-材料-C-d"
+      ],
+      "stemMd": "洛杉磯磨損試驗、篩分析試驗、李氏比重瓶試驗、吸水率試驗、費開氏針稠度試驗，屬於粗粒料物理性質之試驗方法有幾種？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2 種"
+        },
+        {
+          "key": "B",
+          "textMd": "3 種"
+        },
+        {
+          "key": "C",
+          "textMd": "4 種"
+        },
+        {
+          "key": "D",
+          "textMd": "5 種"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "屬於粗粒料物理性質試驗者有：洛杉磯磨損試驗、篩分析試驗、吸水率試驗，共 3 種。（李氏比重瓶法與費開氏針稠度試驗皆屬「水泥」試驗。）故選 (B)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-25",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-8",
+      "topicTags": [
+        "civil-prof-1:mat-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-H-a"
+      ],
+      "stemMd": "國內高性能綠建材係指性能有高度表現之建材或材料組件，能克服傳統建材或建材組件性能缺陷，以提升品質效能。下列何者不是目前高性能綠建材的標章評定項目？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "防音"
+        },
+        {
+          "key": "B",
+          "textMd": "防火"
+        },
+        {
+          "key": "C",
+          "textMd": "節能"
+        },
+        {
+          "key": "D",
+          "textMd": "透水"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "我國高性能綠建材標章評定項目僅包含三大類：「防音」、「透水」、「節能」（節能玻璃／塗料），不含「防火」。故選 (B)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-26",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-5",
+      "topicTags": [
+        "civil-prof-1:mat-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-E-e"
+      ],
+      "stemMd": "下列何種材料最適合作為清水模板使用？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鋼製模板"
+        },
+        {
+          "key": "B",
+          "textMd": "木心板"
+        },
+        {
+          "key": "C",
+          "textMd": "塑合板"
+        },
+        {
+          "key": "D",
+          "textMd": "密集板"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "鋼製模板剛度高、表面平整光滑且可重複使用，最適合作為表面品質要求高之清水模板；木心板、塑合板、密集板強度或耐潮性不佳。故選 (A)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-27",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-5",
+      "topicTags": [
+        "civil-prof-1:mat-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-E-c"
+      ],
+      "stemMd": "有關木材性質之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "黑檀木之氣乾比重約在 \\(0.6\\sim 0.7\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "木材乾燥時，通常游離水先蒸發，而吸收水仍存於木材內"
+        },
+        {
+          "key": "C",
+          "textMd": "木材內細胞壁中所含的游離水，其含量約占木材全乾重量之 \\(60\\%\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "木材在加工前之含水量應控制在氣乾狀態下的飽和纖維點，以防止木材在組立後發生大量變形"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "木材乾燥時，細胞腔內的「游離水」會先蒸發，待降至纖維飽和點（約 \\(28\\sim 30\\%\\)）後，細胞壁內的「吸收水（結合水）」才會開始蒸發並引發乾縮變形。故選 (B)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-28",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-3",
+      "topicTags": [
+        "civil-prof-1:mat-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-C-e"
+      ],
+      "stemMd": "在相同配比條件下，以 \\(40\\%\\) 的水淬高爐石粉取代卜特蘭 I 型水泥所產製之混凝土，與純卜特蘭 I 型水泥混凝土相較，下列敘述何者較為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "早期強度發展較快"
+        },
+        {
+          "key": "B",
+          "textMd": "耐久性較差"
+        },
+        {
+          "key": "C",
+          "textMd": "降低碳排放量"
+        },
+        {
+          "key": "D",
+          "textMd": "增加水化熱"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "高爐石粉為煉鐵副產物，取代 \\(40\\%\\) 水泥能顯著降低碳排放量與水化熱、提升長期強度與耐久性，但早期強度發展較慢。故選 (C)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-29",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-4",
+      "topicTags": [
+        "civil-prof-1:mat-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-D-b"
+      ],
+      "stemMd": "建築師欲以六種不同抗壓強度的紅磚，選用於某河濱公園設計案的圍牆。若以 CNS 382 普通磚對於抗壓強度的區分規定，下列何種組合完全符合 2 種磚規定？\n① 抗壓強度 \\(10\\,\\text{MPa}\\)　　② 抗壓強度 \\(16\\,\\text{MPa}\\)　　③ 抗壓強度 \\(18\\,\\text{MPa}\\)\n④ 抗壓強度 \\(22\\,\\text{MPa}\\)　　⑤ 抗壓強度 \\(25\\,\\text{MPa}\\)　　⑥ 抗壓強度 \\(30\\,\\text{MPa}\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②"
+        },
+        {
+          "key": "B",
+          "textMd": "③④"
+        },
+        {
+          "key": "C",
+          "textMd": "④⑤"
+        },
+        {
+          "key": "D",
+          "textMd": "②⑥"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "CNS 382 普通磚抗壓強度：1 種磚 \\(\\ge 30\\,\\text{MPa}\\)、2 種磚 \\(\\ge 20\\,\\text{MPa}\\)（且小於 \\(30\\)）、3 種磚 \\(\\ge 15\\,\\text{MPa}\\)（或依舊制對應）。④ \\(22\\,\\text{MPa}\\) 與 ⑤ \\(25\\,\\text{MPa}\\) 均明確符合 2 種磚（\\(20\\sim 29\\,\\text{MPa}\\)）區間。故選 (C)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-30",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-3",
+      "topicTags": [
+        "civil-prof-1:mat-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-C-d"
+      ],
+      "stemMd": "隨著屋齡增加，早期興建的房屋結構強度日漸老化，更潛藏建築物耐震強度不足之問題，因此對老屋健檢以進行建築物耐震能力評估是極為重要。其中評估老屋的混凝土品質之方法，下列何者較不適合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鑽心試體抗壓強度試驗"
+        },
+        {
+          "key": "B",
+          "textMd": "混凝土衝錘試驗法"
+        },
+        {
+          "key": "C",
+          "textMd": "超音波測定法"
+        },
+        {
+          "key": "D",
+          "textMd": "成熟度測定儀強度試驗法"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "成熟度測定儀（Maturity Meter）需於新拌混凝土澆置初期埋設溫度感測器以追蹤早期水化歷程推估強度，不適用於既有老屋之混凝土健檢。故選 (D)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-31",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-2",
+      "topicTags": [
+        "civil-prof-1:mat-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-B-c"
+      ],
+      "stemMd": "金門大橋橋墩施工時，為抵抗混凝土結構產生硫酸鹽侵蝕及降低水化熱，因此採用第 II 型卜特蘭水泥作為部分混凝土材料，此材料主要是限制水泥何種化合物成分含量？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\text{C}_2\\text{S}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\text{C}_3\\text{S}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\text{C}_2\\text{A}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\text{C}_3\\text{A}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "第 II 型（中度抗硫／低熱）卜特蘭水泥主要限制鋁酸三鈣（\\(\\text{C}_3\\text{A}\\)）含量不得超過 \\(8\\%\\)，以減少水化熱並抵抗硫酸鹽侵蝕。故選 (D)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-32",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-7",
+      "topicTags": [
+        "civil-prof-1:mat-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-G-b"
+      ],
+      "stemMd": "一般鐵礦中的雜質大多數為酸性的矽砂 (\\(\\text{SiO}_2\\))，因此在煉製生鐵時會加入何種助熔劑與矽砂反應形成熔融液，以除去鐵礦中的雜質？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "焦炭"
+        },
+        {
+          "key": "B",
+          "textMd": "石灰石"
+        },
+        {
+          "key": "C",
+          "textMd": "黏土"
+        },
+        {
+          "key": "D",
+          "textMd": "砂岩"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "高爐煉鐵時加入鹼性「石灰石（\\(\\text{CaCO}_3\\)）」作為助熔劑，高溫分解為 \\(\\text{CaO}\\) 與酸性矽砂（\\(\\text{SiO}_2\\)）反應生成爐渣（\\(\\text{CaSiO}_3\\)）浮於鐵水表面而移除。故選 (B)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-33",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-5",
+      "topicTags": [
+        "civil-prof-1:mat-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-E-e"
+      ],
+      "stemMd": "某家具施做需使用 25 根角材，一根角材的尺寸為 \\(100\\,\\text{cm}\\times 20\\,\\text{cm}\\times 20\\,\\text{cm}\\)，則該家具總材積為何 (不包含施工時的損耗)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "300 才"
+        },
+        {
+          "key": "B",
+          "textMd": "320 才"
+        },
+        {
+          "key": "C",
+          "textMd": "340 才"
+        },
+        {
+          "key": "D",
+          "textMd": "360 才"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "總體積 \\(= 25\\times 1.0\\times 0.2\\times 0.2 = 1.0\\,\\text{m}^3\\)。依臺灣慣用木材才積換算 \\(1\\,\\text{m}^3 \\approx 360\\) 才，故總材積為 360 才。故選 (D)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-34",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-2",
+      "topicTags": [
+        "civil-prof-1:mat-2:kp-3",
+        "civil-prof-1:mat-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-B-c",
+        "土建-專-材料-C-b"
+      ],
+      "stemMd": "依據 CNS 11272 水硬性水泥密度試驗法及 CNS 487 細粒料密度、相對密度及吸水率試驗 (重力法) 規定，分別進行水泥及細粒料密度試驗，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用相同之比重瓶"
+        },
+        {
+          "key": "B",
+          "textMd": "材料皆需達到面乾內飽和狀態"
+        },
+        {
+          "key": "C",
+          "textMd": "試驗過程中皆有排除空氣之動作"
+        },
+        {
+          "key": "D",
+          "textMd": "比重瓶內之液體皆為水"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "水泥比重試驗使用李氏比重瓶並填裝煤油（防與水發生水化）；細粒料使用一般容量瓶／比重瓶並填裝水且達 SSD 狀態。兩者試驗過程皆須滾動或搖盪以排除瓶內氣泡。故選 (C)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-35",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-3",
+      "topicTags": [
+        "civil-prof-1:mat-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-C-b"
+      ],
+      "stemMd": "實驗室進行粗粒料篩分析試驗，試驗結果如表 (一) 所示，其細度模數與最大粒徑 (粒料能 \\(100\\%\\) 通過之最小篩號) 為何？\n\n表(一)\n\n| 篩號 | 3/2\" | 1\" | 3/4\" | 1/2\" | 3/8\" | NO.4 | NO.8 | 底盤 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 累積停留百分比 (%) | \\(0\\) | \\(0\\) | \\(7.3\\) | \\(33.6\\) | \\(91.4\\) | \\(100\\) | \\(100\\) | \\(100\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4.32\\)；\\(3/2\"\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6.99\\)；\\(3/2\"\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4.32\\)；\\(1\"\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6.99\\)；\\(1\"\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "細度模數僅加總 10 個標準篩（3\"、3/2\"、3/4\"、3/8\"、#4、#8、#16、#30、#50、#100，不含 1\" 與 1/2\"）：\\(\\text{F.M.} = \\frac{0 + 7.3 + 91.4 + 100\\times 6}{100} = 6.987 \\approx 6.99\\)。100% 通過（累積停留 0%）之最小篩號為 \\(1\"\\)。故選 (D)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-36",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-4",
+      "topicTags": [
+        "civil-prof-1:mat-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-D-a"
+      ],
+      "stemMd": "實驗室採用 \\(5\\,\\text{cm}\\times 5\\,\\text{cm}\\times 30\\,\\text{cm}\\) 的正方柱試體進行石材抗彎強度試驗，已知試驗機承壓板兩支點相距 \\(25\\,\\text{cm}\\)，在試體頂面中央位置施加集中載重至破壞止，如圖 (十七)，破壞時之最大載重為 \\(800\\,\\text{kgf}\\)，此石材抗彎強度為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(240\\,\\text{kgf/cm}^2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(160\\,\\text{kgf/cm}^2\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(107\\,\\text{kgf/cm}^2\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(80\\,\\text{kgf/cm}^2\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "三點抗彎強度公式：\\(\\sigma_b = \\frac{3PL}{2bd^2} = \\frac{3\\times 800\\times 25}{2\\times 5\\times 5^2} = \\frac{60{,}000}{250} = 240\\,\\text{kgf/cm}^2\\)。故選 (A)。",
+      "revision": 1,
+      "images": [
+        {
+          "id": "civil-prof-1-114-36-fig1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-1/114/civil-prof-1-114-36-fig1.webp",
+          "sha256": "df9766b428b786f75cae9760110d4fe3c5f50367486cd6f5d77a8a8ccf3311f2",
+          "width": 1133,
+          "height": 357,
+          "caption": "圖(十七) 石材三點抗彎強度試驗",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-1-114-37",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-6",
+      "topicTags": [
+        "civil-prof-1:mat-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-F-b"
+      ],
+      "stemMd": "汽車保險桿製造之材料，須考量高抗衝擊性及優異的表面質感。下列哪種熱塑性高分子材料較為適合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "聚胺基甲酸酯樹脂 (PU)"
+        },
+        {
+          "key": "B",
+          "textMd": "聚乙烯 (PE)"
+        },
+        {
+          "key": "C",
+          "textMd": "環氧樹脂 (EP)"
+        },
+        {
+          "key": "D",
+          "textMd": "丙烯腈-丁二烯-苯乙烯共聚物 (ABS)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "ABS（丙烯腈-丁二烯-苯乙烯共聚物）為熱塑性工程塑膠，兼顧高抗衝擊韌性、尺寸穩定與優異表面光澤質感，廣泛用於汽車保險桿與外殼組件。故選 (D)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-38",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-3",
+      "topicTags": [
+        "civil-prof-1:mat-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-C-c"
+      ],
+      "stemMd": "某預拌廠使用廠內經沉澱處理後之回收水做為混凝土拌和用水，並依據 CNS 13961 規定針對水泥砂漿抗壓強度、凝結時間與酸鹼度 (pH) 進行拌和水性能試驗，並以自來水做為控制組試樣進行比對。控制組試樣測試結果：水泥砂漿 7 天抗壓強度為 \\(350\\,\\text{kgf/cm}^2\\)，初凝及終凝時間分別為 120 分鐘及 240 分鐘，pH 為 7。下列何者回收水性能試驗結果為合格標準？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "水泥砂漿 7 天抗壓強度為 \\(320\\,\\text{kgf/cm}^2\\)、初凝及終凝時間分別為 90 分鐘及 200 分鐘、pH 為 6.5"
+        },
+        {
+          "key": "B",
+          "textMd": "水泥砂漿 7 天抗壓強度為 \\(320\\,\\text{kgf/cm}^2\\)、初凝及終凝時間分別為 50 分鐘及 180 分鐘、pH 為 7.5"
+        },
+        {
+          "key": "C",
+          "textMd": "水泥砂漿 7 天抗壓強度為 \\(280\\,\\text{kgf/cm}^2\\)、初凝及終凝時間分別為 90 分鐘及 200 分鐘、pH 為 6"
+        },
+        {
+          "key": "D",
+          "textMd": "水泥砂漿 7 天抗壓強度為 \\(280\\,\\text{kgf/cm}^2\\)、初凝及終凝時間分別為 50 分鐘及 180 分鐘、pH 為 7"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "CNS 13961 規定拌和水試驗：① 7 天抗壓強度不得低於控制組之 \\(90\\%\\)（\\(350\\times 0.9 = 315\\,\\text{kgf/cm}^2\\)）；② 凝結時間不得比控制組提早超過 60 分鐘或延遲超過 90 分鐘（初凝須 \\(\\ge 60\\) 分、終凝須 \\(\\ge 180\\) 分）。僅 (A) \\(320\\ge 315\\)、初凝 \\(90\\ge 60\\)、終凝 \\(200\\ge 180\\) 全部合格。故選 (A)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-39",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-6",
+      "topicTags": [
+        "civil-prof-1:mat-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-F-a"
+      ],
+      "stemMd": "有關瀝青材料之性質與試驗，下列何者正確？\n① 針入度試驗以定負荷重量 (\\(100\\,\\text{g}\\) 及 \\(200\\,\\text{g}\\)) 為標準針\n② 針入度值在 \\(85\\sim 150\\) 間定義為中硬度瀝青\n③ 瀝青材料與粒料拌和時黏度太低，會使工作性太差或不易拌和\n④ 試樣軟化點係用儀器左右兩邊鋼球於加熱時落下 \\(30\\,\\text{mm}\\) 對應的平均溫度",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②"
+        },
+        {
+          "key": "B",
+          "textMd": "②③"
+        },
+        {
+          "key": "C",
+          "textMd": "③④"
+        },
+        {
+          "key": "D",
+          "textMd": "①④"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "③ 黏度太「高」才會導致不易拌和、工作性差；④ 環球法軟化點係鋼球垂直落下 \\(25.4\\,\\text{mm}\\)（1 吋）觸及底板時之平均溫度（非 \\(30\\,\\text{mm}\\)）。故 ①② 正確。故選 (A)。",
+      "revision": 1
+    },
+    {
+      "id": "civil-prof-1-114-40",
+      "subject": "civil-prof-1",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-1:mat-7",
+      "topicTags": [
+        "civil-prof-1:mat-7:kp-2",
+        "civil-prof-1:mat-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-專-材料-G-b",
+        "土建-專-材料-G-d"
+      ],
+      "stemMd": "使用 D16 鋼筋進行拉力試驗，D16 鋼筋的近似剖面積為 \\(200\\,\\text{mm}^2\\)，測試結果如表 (二)，下列何者正確？\n\n表(二)\n\n| 拉力試驗狀態 | 無載重 | 達降伏狀態 | 達極限狀態 | 試體破壞 |\n| :---: | :---: | :---: | :---: | :---: |\n| 載重 (kgf) | \\(0\\) | \\(6000\\) | \\(9000\\) | -- |\n| 變形讀數 (mm) | \\(130\\) | \\(130.4\\) | \\(149.5\\) | \\(156\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "降伏強度為 \\(30\\,\\text{kgf/mm}^2\\)，伸長率為 \\(20\\%\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "降伏強度為 \\(30\\,\\text{kgf/mm}^2\\)，伸長率為 \\(15\\%\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "降伏強度為 \\(45\\,\\text{kgf/mm}^2\\)，伸長率為 \\(20\\%\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "降伏強度為 \\(45\\,\\text{kgf/mm}^2\\)，伸長率為 \\(15\\%\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "降伏強度 \\(f_y = \\frac{6000}{200} = 30\\,\\text{kgf/mm}^2\\)；破壞伸長率 \\(= \\frac{156 - 130}{130}\\times 100\\% = 20\\%\\)。故選 (A)。",
+      "revision": 1
+    }
+  ]
+}

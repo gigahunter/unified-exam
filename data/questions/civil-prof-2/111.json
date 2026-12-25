@@ -1,0 +1,1948 @@
+{
+  "schemaVersion": 1,
+  "subject": "civil-prof-2",
+  "year": 111,
+  "tctePaperCode": "111-4y-06-2",
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "groups": [],
+  "questions": [
+    {
+      "id": "civil-prof-2-111-1",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-4",
+        "civil-prof-2:surv-6:kp-3",
+        "civil-prof-2:draw-7:kp-2",
+        "civil-prof-2:draw-11:kp-3",
+        "civil-prof-2:draw-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-d",
+        "土建-實-測量實-F-c",
+        "土建-實-製圖實-G-b",
+        "土建-實-製圖實-K-c",
+        "土建-實-製圖實-K-b"
+      ],
+      "stemMd": "進行全套管基樁工程，利用水準儀做套管頂部高程放樣，如圖(一)所示，水準儀觀測 A 點，獲得水準尺讀數為 \\(1.324\\text{ m}\\)，再觀測套管頂部 B 點獲得水準尺讀數為 \\(1.344\\text{ m}\\)。A 點高程為 \\(103.120\\text{ m}\\)，今套管頂部 B 點設計高程為 \\(103.500\\text{ m}\\)，則供施工單位用之放樣指示應註記要向上(或向下)移動多少距離，才是套管頂部設計位置？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "向上移 20 cm"
+        },
+        {
+          "key": "B",
+          "textMd": "向下移 20 cm"
+        },
+        {
+          "key": "C",
+          "textMd": "向上移 40 cm"
+        },
+        {
+          "key": "D",
+          "textMd": "向下移 40 cm"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "視準軸高程 \\(HI = 103.120 + 1.324 = 104.444\\text{ m}\\)，目前套管頂部 B 點高程為 \\(104.444 - 1.344 = 103.100\\text{ m}\\)。與設計高程 \\(103.500\\text{ m}\\) 相差 \\(103.500 - 103.100 = +0.400\\text{ m} = +40\\text{ cm}\\)，故須向上移 \\(40\\text{ cm}\\)。故選 (C)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-1-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q01_stem.webp",
+          "sha256": "a800460a986d26a3478b2fb8de831cd0b0dfbda0f81877fff6666cb5ea5b3cac",
+          "width": 959,
+          "height": 346
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-2",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-1",
+      "topicTags": [
+        "civil-prof-2:surv-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-A-e"
+      ],
+      "stemMd": "任何測量工作均含有不可避免之誤差存在，以下 ①～⑥ 為有關測量誤差種類之定義及改善方法，何者正確？\n① 錯誤之產生係由於人為之疏忽，無經驗或因精神緊張、不細心所引起\n② 錯誤可採用精密的測量儀器、多加檢核測量記錄，當可減少發生\n③ 系統誤差之產生係由於儀器本身或儀器校正欠完善所引起\n④ 系統誤差應於施測前將儀器妥為檢點與校正，或於施測後加以改正\n⑤ 偶然誤差係由於儀器不夠精密、自然環境之變化等所引起\n⑥ 偶然誤差經採用精密的測量儀器、選擇良好的氣象因素時測量改善",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②③④"
+        },
+        {
+          "key": "B",
+          "textMd": "②③④⑤"
+        },
+        {
+          "key": "C",
+          "textMd": "③④⑤⑥"
+        },
+        {
+          "key": "D",
+          "textMd": "①③④⑤"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "② 錯誤（粗差）源於人為疏忽，應靠檢核與複測消除，無法單靠提高儀器精度減少；⑥ 偶然誤差具隨機性，應靠增加觀測次數並採平差（取最或是值）降低影響，並非僅靠儀器或氣象就能消除。①③④⑤ 皆正確。故選 (D)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-3",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-2",
+      "topicTags": [
+        "civil-prof-2:surv-2:kp-4",
+        "civil-prof-2:surv-2:kp-1",
+        "civil-prof-2:surv-1:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-B-d",
+        "土建-實-測量實-B-a",
+        "土建-實-測量實-A-h"
+      ],
+      "stemMd": "手持式雷射測距儀是一種方便輕巧的電子測距儀器，有關手持式雷射測距儀特性說明何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "室外工程因陽光較雷射光點強仍適用"
+        },
+        {
+          "key": "B",
+          "textMd": "具內建公式，可解算測距範圍內之面積或體積"
+        },
+        {
+          "key": "C",
+          "textMd": "多具有雷射光點指示測距位置"
+        },
+        {
+          "key": "D",
+          "textMd": "一般測距範圍約為 40～250 公尺"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "室外強光環境下陽光會干擾雷射光點接收與肉眼判讀，使測距距離縮短或無法量測，通常需搭配反射板或改採室外機種，並非「仍適用」。(B)(C)(D) 皆為正確特性。故選 (A)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-4",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-4",
+        "civil-prof-2:surv-3:kp-3",
+        "civil-prof-2:surv-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-d",
+        "土建-實-測量實-C-c",
+        "土建-實-測量實-A-e"
+      ],
+      "stemMd": "在一次水準測量觀測過程中，觀測後視點後，接著觀測前視點上水準尺時，突然發生下列情況，何者結果正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "水準尺向後傾斜，導致計算得到二點間高程差值變小"
+        },
+        {
+          "key": "B",
+          "textMd": "架設儀器處突然沉陷，導致計算得到二點間高程差值變小"
+        },
+        {
+          "key": "C",
+          "textMd": "水準尺突然沉陷，導致計算得到二點間高程差值變大"
+        },
+        {
+          "key": "D",
+          "textMd": "儀器管狀水準器氣泡朝向前視點方向偏移，導致計算得到二點間高程差值變大"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依技專校院入學測驗中心官方確認說明：原答案設定適合上坡（高程差為正）情境；若為下坡（高程差為負），除儀器沉陷使計算高程差值變小外，其餘情況皆使高程差值變大，題意未明確限定坡向，故公告答案變更為送分。",
+      "images": [],
+      "errataNote": "官方公告答案變更為送分"
+    },
+    {
+      "id": "civil-prof-2-111-5",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-4",
+      "topicTags": [
+        "civil-prof-2:surv-4:kp-4",
+        "civil-prof-2:surv-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-D-d",
+        "土建-實-測量實-A-b"
+      ],
+      "stemMd": "對於架設經緯儀的敘述，下列何者為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在斜坡地上架設儀器，應縮短兩支腳架且將兩腳架置於上坡，另一支腳架拉長置於下坡"
+        },
+        {
+          "key": "B",
+          "textMd": "定心主要目的是使儀器中心與地面測點在同一垂直線上；又可分為初步定心與精確定心"
+        },
+        {
+          "key": "C",
+          "textMd": "定平的目的是使水準軸與直立軸平行；可分為初步定平與精確定平"
+        },
+        {
+          "key": "D",
+          "textMd": "照準目標，需要調整踵定螺旋，使其對準目標；可分初步照準與精確照準"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "(A) 斜坡架站應兩腳在下坡（拉長）、一腳在上坡（縮短）較穩定；(C) 定平係使水準軸與直立軸「垂直」（即直立軸鉛直）；(D) 照準應調整微動螺旋（制動螺旋先固定後再微調），無「踵定螺旋」一詞。(B) 正確。故選 (B)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-6",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-4",
+      "topicTags": [
+        "civil-prof-2:surv-4:kp-2",
+        "civil-prof-2:surv-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-D-b",
+        "土建-實-測量實-F-c"
+      ],
+      "stemMd": "進行導線測量，觀測資料如圖(二)所示，在進行導線方位角改正時，若 AB 的方位角為 \\(237^{\\circ}59'30''\\)，GH 的方位角為 \\(45^{\\circ}44'48''\\)，且無角度閉合差，進行導線計算時，DE 直線的方位角 \\(\\phi_{DE}\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(237^{\\circ}59'30''\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(157^{\\circ}00'30''\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(144^{\\circ}46'06''\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(87^{\\circ}57'30''\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由圖(二)各折角為右側順時針角，依 \\(\\phi_{\\text{次}} = \\phi_{\\text{前}} - 180^{\\circ} + \\beta_{\\text{右}}\\) 依序推算：\\(\\phi_{BC} = 237^{\\circ}59'30'' - 180^{\\circ} + 99^{\\circ}01'00'' = 157^{\\circ}00'30''\\)；\\(\\phi_{CD} = 157^{\\circ}00'30'' - 180^{\\circ} + 167^{\\circ}45'36'' = 144^{\\circ}46'06''\\)；\\(\\phi_{DE} = 144^{\\circ}46'06'' - 180^{\\circ} + 123^{\\circ}11'24'' = 87^{\\circ}57'30''\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-6-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q06_stem.webp",
+          "sha256": "096fb867210f7c3829423c073c289a580e8bf1b1020eeec309f82e08443aaca5",
+          "width": 1265,
+          "height": 679
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-7",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-6",
+      "topicTags": [
+        "civil-prof-2:surv-6:kp-4",
+        "civil-prof-2:surv-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-F-d",
+        "土建-實-測量實-F-c"
+      ],
+      "stemMd": "在深山裡的森林區域，進行地形測量，由於位處深山，手機收訊不良，下列哪些測量方式適用於該區域之地形測量？\n① VBS-RTK 測量\n② 光達測量\n③ 全站儀配合光線法\n④ RTK 測量\n⑤ 航空攝影測量",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②③④"
+        },
+        {
+          "key": "B",
+          "textMd": "①③④⑤"
+        },
+        {
+          "key": "C",
+          "textMd": "①②④⑤"
+        },
+        {
+          "key": "D",
+          "textMd": "②③④⑤"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "VBS-RTK（虛擬基準站即時動態定位）需仰賴行動通訊網路連線控制中心接收差分修正資料，深山手機收訊不良時無法使用；而傳統雙機 RTK（無線電台傳輸）、光達測量、全站儀配合光線法及航空攝影測量均不依賴手機訊號。故選 (D)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-8",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-5",
+        "civil-prof-2:surv-3:kp-4",
+        "civil-prof-2:surv-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-e",
+        "土建-實-測量實-C-d",
+        "土建-實-測量實-A-e"
+      ],
+      "stemMd": "為了進行自來水幹管埋設工程，在管路沿線布設一些加密控制點，使用逐差水準測量方法，從 BM1 已知點引測，沿線經過 S1、S2、S3、S4 點，最後閉合回到 BM1 點，各測段間距離與高程差觀測結果如下表(一)，且 BM1 高程已知為 \\(73.56\\text{ m}\\)，若改正數依照距離比例平差配賦，則 S2 點高程最接近何值？\n\n| 水準測線 | BM1→S1 | S1→S2 | S2→S3 | S3→S4 | S4→BM1 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| 距離 (km) | 4 | 4 | 3 | 3.5 | 1.5 |\n| 高程差 (m) | \\(-3.94\\) | \\(+6.32\\) | \\(+5.68\\) | \\(-2.08\\) | \\(-5.96\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "75.93 m"
+        },
+        {
+          "key": "B",
+          "textMd": "75.95 m"
+        },
+        {
+          "key": "C",
+          "textMd": "75.97 m"
+        },
+        {
+          "key": "D",
+          "textMd": "75.99 m"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "閉合差 \\(W = -3.94 + 6.32 + 5.68 - 2.08 - 5.96 = +0.02\\text{ m}\\)，總距離 \\(L = 4+4+3+3.5+1.5 = 16\\text{ km}\\)。BM1→S2 累計距離 \\(8\\text{ km}\\)，改正數為 \\(-0.02 \\times \\frac{8}{16} = -0.01\\text{ m}\\)。故 \\(H_{S2} = 73.56 - 3.94 + 6.32 - 0.01 = 75.93\\text{ m}\\)。故選 (A)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-9",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-1",
+        "civil-prof-2:surv-3:kp-3",
+        "civil-prof-2:surv-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-a",
+        "土建-實-測量實-C-c",
+        "土建-實-測量實-F-c"
+      ],
+      "stemMd": "在一坑道中測量，由上層坑道一水準點 T1（高程值為 \\(27.650\\text{ m}\\)）引測至下層坑道水準點 T2，水準尺觀測結果如圖(三)所示，則水準點 T2 高程值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "11.960"
+        },
+        {
+          "key": "B",
+          "textMd": "11.971"
+        },
+        {
+          "key": "C",
+          "textMd": "11.982"
+        },
+        {
+          "key": "D",
+          "textMd": "11.993"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由圖(三)逐站計算：上層儀器視準軸高程 \\(HI_1 = 27.650 + 1.812 = 29.462\\text{ m}\\)，倒尺觀測頂板 \\(0.556\\text{ m}\\) 得頂板高程 \\(29.462 + 0.556 = 30.018\\text{ m}\\)；下層儀器視準軸高程 \\(HI_2 = 30.018 - 18.915 = 11.103\\text{ m}\\)；倒尺觀測 T2 點讀數 \\(0.868\\text{ m}\\)，得 \\(H_{T2} = 11.103 + 0.868 = 11.971\\text{ m}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-9-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q09_stem.webp",
+          "sha256": "360786d24b071b7e713e099877552a2b8e5e76fdfe98f7a904d5e98517c8a942",
+          "width": 715,
+          "height": 275
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-10",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-5",
+      "topicTags": [
+        "civil-prof-2:surv-5:kp-1",
+        "civil-prof-2:surv-4:kp-4",
+        "civil-prof-2:surv-4:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-E-a",
+        "土建-實-測量實-D-d",
+        "土建-實-測量實-D-f"
+      ],
+      "stemMd": "使用經緯儀測量一座水塔高度，觀測方式如圖(四)，先在此水塔前方 A 點架設經緯儀，測出水塔頂端的垂直角為 \\(25^{\\circ}\\)，並且水平觀測 B 點上水準尺，獲得上、中、下絲讀數分別為 \\(1.575\\text{ m}\\)、\\(1.500\\text{ m}\\)、\\(1.425\\text{ m}\\)。接著將儀器架設於 B 點上，測出水塔頂端的垂直角為 \\(36^{\\circ}\\)，若二次架設儀器高均為 \\(1.50\\text{ m}\\)，且測設區域為一平坦地，則水塔高度為何？（註：\\(\\tan 25^{\\circ}=0.47\\)；\\(\\tan 36^{\\circ}=0.73\\)；視距常數 \\(K=100\\)；\\(C=0\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "27.115 m"
+        },
+        {
+          "key": "B",
+          "textMd": "28.615 m"
+        },
+        {
+          "key": "C",
+          "textMd": "19.794 m"
+        },
+        {
+          "key": "D",
+          "textMd": "21.294 m"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "AB 水平距 \\(L = 100 \\times (1.575 - 1.425) = 15.0\\text{ m}\\)。設塔頂高出視準軸 \\(h\\)，則 \\(h = \\frac{L \\tan 25^{\\circ} \\tan 36^{\\circ}}{\\tan 36^{\\circ} - \\tan 25^{\\circ}} = \\frac{15 \\times 0.47 \\times 0.73}{0.73 - 0.47} = \\frac{5.1465}{0.26} \\approx 19.794\\text{ m}\\)。加上儀器高 \\(1.50\\text{ m}\\)，水塔總高為 \\(19.794 + 1.50 = 21.294\\text{ m}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-10-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q10_stem.webp",
+          "sha256": "105a57258af2a98bb35c4bc33a65bae31a337932076c40e8122552f575d7b368",
+          "width": 1076,
+          "height": 414
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-11",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-1",
+        "civil-prof-2:surv-3:kp-3",
+        "civil-prof-2:surv-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-a",
+        "土建-實-測量實-C-c",
+        "土建-實-測量實-C-e"
+      ],
+      "stemMd": "一段附合水準測量紀錄如表(二)，下列驗算數值何者正確？\n\n| 測站 | 後視 | 間視 | 前視 | 高程差(改正數) | 改正後高程值 | 備註 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| BM103 | 1.524 | | | | 73.560 | 已知 |\n| S1 | | 0.763 | | | | |\n| TP1 | 3.158 | | 2.367 | \\(-0.843(+0.001)\\) | | 轉點 |\n| S2 | | 1.251 | | \\(1.907(+0.001)\\) | 甲 | |\n| TP2 | 乙 | | 0.481 | \\(2.677(+0.001)\\) | | 轉點 |\n| S3 | | 0.559 | | \\(0.874(+0.002)\\) | | |\n| S4 | | 1.062 | | 丙\\((+0.002)\\) | | |\n| TP3 | 2.025 | | 1.746 | \\(-0.313(+0.002)\\) | | 轉點 |\n| BM104 | | | 丁 | \\(0.379(+0.001)\\) | 75.465 | 已知 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲結果為 74.622"
+        },
+        {
+          "key": "B",
+          "textMd": "乙結果為 1.433"
+        },
+        {
+          "key": "C",
+          "textMd": "丙結果為 0.375"
+        },
+        {
+          "key": "D",
+          "textMd": "丁結果為 1.642"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "逐項驗算：\\(H_{TP1} = 73.560 - 0.843 + 0.001 = 72.718\\)；甲 \\(= 72.718 + 1.907 + 0.001 = 74.626\\)（A 錯）；由 S3 列 \\(乙 - 0.559 = 0.874\\) 得乙 \\(= 1.433\\)（B 對）；丙 \\(= 1.433 - 1.062 = 0.371\\)（C 錯）；由 BM104 列 \\(2.025 - 丁 = 0.379\\) 得丁 \\(= 1.646\\)（D 錯）。故選 (B)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-12",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-4",
+      "topicTags": [
+        "civil-prof-2:surv-4:kp-1",
+        "civil-prof-2:surv-4:kp-5",
+        "civil-prof-2:surv-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-D-a",
+        "土建-實-測量實-D-e",
+        "土建-實-測量實-D-d"
+      ],
+      "stemMd": "進行水平角觀測，觀測資料如表(三)所示，則觀測水平角為何？\n\n| 測站 | 測點 | 鏡位 | 度 | 分 | 秒 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| P | A | 正 | 0 | 01 | 00 |\n| P | A | 倒 | 180 | 00 | 50 |\n| P | B | 正 | 215 | 22 | 30 |\n| P | B | 倒 | 35 | 22 | 40 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(35^{\\circ}21'40''\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(125^{\\circ}21'40''\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(215^{\\circ}21'40''\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(305^{\\circ}21'40''\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "A 點正倒鏡平均 \\(= \\frac{0^{\\circ}01'00'' + (180^{\\circ}00'50'' - 180^{\\circ})}{2} = 0^{\\circ}00'55''\\)；B 點正倒鏡平均 \\(= \\frac{215^{\\circ}22'30'' + (35^{\\circ}22'40'' + 180^{\\circ})}{2} = 215^{\\circ}22'35''\\)。水平角 \\(\\angle APB = 215^{\\circ}22'35'' - 0^{\\circ}00'55'' = 215^{\\circ}21'40''\\)。故選 (C)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-13",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-1",
+      "topicTags": [
+        "civil-prof-2:surv-1:kp-4",
+        "civil-prof-2:surv-6:kp-3",
+        "civil-prof-2:surv-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-A-d",
+        "土建-實-測量實-F-c",
+        "土建-實-測量實-F-d"
+      ],
+      "stemMd": "在某測區利用全球導航衛星系統（GNSS）進行高程測量，若在 TWVD 2001 系統下，測得 A、B 及 C 三點的量測資訊如表(四)所示，則 B 點正高為何？\n\n| 點位 | 橢球高 (m) | 大地起伏 (m) | 正高 (m) |\n| :--- | :---: | :---: | :---: |\n| A | 231.45 | 48.32 | 183.13 |\n| B | 238.65 | 45.32 | |\n| C | 235.46 | 46.67 | 188.79 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "193.33 m"
+        },
+        {
+          "key": "B",
+          "textMd": "194.33 m"
+        },
+        {
+          "key": "C",
+          "textMd": "195.33 m"
+        },
+        {
+          "key": "D",
+          "textMd": "196.33 m"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "高程系統關係為「正高 \\(H =\\) 橢球高 \\(h -\\) 大地起伏 \\(N\\)」（以 A、C 驗證：\\(231.45 - 48.32 = 183.13\\)、\\(235.46 - 46.67 = 188.79\\)）。故 B 點正高 \\(H_B = 238.65 - 45.32 = 193.33\\text{ m}\\)。故選 (A)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-14",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-2",
+      "topicTags": [
+        "civil-prof-2:surv-2:kp-1",
+        "civil-prof-2:surv-2:kp-2",
+        "civil-prof-2:surv-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-B-a",
+        "土建-實-測量實-B-b",
+        "土建-實-測量實-B-c"
+      ],
+      "stemMd": "使用鋼捲尺（不考慮尺長改正）在平坦地上二點 A、B 往返測量距離之紀錄為：往測 \\(39.255\\text{ m}\\)、返測 \\(39.245\\text{ m}\\)。若張三於 A、B 二點間往返步行，步數分別為 51 步、49 步；張三另於一未知距離之平坦地直線上步行測得平均步數為 110 步，則此次應用步幅量距計算所得之距離為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "84.350 m"
+        },
+        {
+          "key": "B",
+          "textMd": "85.350 m"
+        },
+        {
+          "key": "C",
+          "textMd": "86.350 m"
+        },
+        {
+          "key": "D",
+          "textMd": "87.350 m"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "AB 平均距離 \\(= \\frac{39.255 + 39.245}{2} = 39.250\\text{ m}\\)，平均步數 \\(= \\frac{51 + 49}{2} = 50\\) 步，步幅 \\(= \\frac{39.250}{50} = 0.785\\text{ m/步}\\)。未知距離 \\(= 110 \\times 0.785 = 86.350\\text{ m}\\)。故選 (C)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-15",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-2",
+      "topicTags": [
+        "civil-prof-2:surv-2:kp-1",
+        "civil-prof-2:surv-2:kp-2",
+        "civil-prof-2:surv-2:kp-3",
+        "civil-prof-2:surv-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-B-a",
+        "土建-實-測量實-B-b",
+        "土建-實-測量實-B-c",
+        "土建-實-測量實-A-e"
+      ],
+      "stemMd": "使用一電子測距儀觀測一距離 \\(L\\)，此電子測距儀使用手冊所記載之測距精度為 \\(\\pm(a\\text{ mm} + b\\text{ ppm})\\)，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "a 為固定誤差屬於偶然誤差"
+        },
+        {
+          "key": "B",
+          "textMd": "b 為比例誤差又稱測程誤差"
+        },
+        {
+          "key": "C",
+          "textMd": "此距離測量之精度為 \\(\\sqrt{a^2 + (b\\text{ ppm} \\times L)^2}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "ppm 表示百萬分之一的精度，即 1 mm/km"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "電子測距儀之固定誤差 \\(a\\)（如儀器加常數、稜鏡常數校正殘差等）屬於「系統誤差」而非偶然誤差，故 (A) 錯誤。(B)(C)(D) 皆正確。故選 (A)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-16",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-1",
+      "topicTags": [
+        "civil-prof-2:surv-1:kp-4",
+        "civil-prof-2:surv-4:kp-2",
+        "civil-prof-2:surv-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-A-d",
+        "土建-實-測量實-D-b",
+        "土建-實-測量實-F-a"
+      ],
+      "stemMd": "在 \\((N, E)\\) 坐標系統下，若 A 點座標 \\((2345125.546, 289456.652)\\) 與 B 點座標 \\((2345115.236, 289436.672)\\)，使用工程計算機計算方位角 \\(\\phi_{AB}\\)，其步驟為何？\n① 按「÷」，按「(」\n② 按「289436.672 − 289456.652」，再按「=」\n③ 按「SHIFT」，按「tan」，按「Ans」\n④ 按「+」，按「180」，再按「=」\n⑤ 按「2345115.236 − 2345125.546」，按「)」，再按「=」",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "②④③⑤①"
+        },
+        {
+          "key": "B",
+          "textMd": "②⑤④①③"
+        },
+        {
+          "key": "C",
+          "textMd": "②①⑤③④"
+        },
+        {
+          "key": "D",
+          "textMd": "②③①④⑤"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "\\(\\Delta N = 2345115.236 - 2345125.546 < 0\\)、\\(\\Delta E = 289436.672 - 289456.652 < 0\\)，故 AB 位於第三象限。計算順序：先算 \\(\\Delta E\\)（②）÷（①）\\(\\Delta N\\)（⑤），取 \\(\\tan^{-1}\\)（③），再加 \\(180^{\\circ}\\)（④）。順序為 ②①⑤③④。故選 (C)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-17",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-5",
+      "topicTags": [
+        "civil-prof-2:surv-5:kp-1",
+        "civil-prof-2:surv-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-E-a",
+        "土建-實-測量實-E-b"
+      ],
+      "stemMd": "對於視角（甲法）、視距（乙法）、正切視角（又稱為雙高法，丙法）這三種間接距離與高程測量方法，當觀測點距離使用儀器越遠時，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲法：視角變大；乙法：視距間隔變小；丙法：二垂直角正切函數差值變小"
+        },
+        {
+          "key": "B",
+          "textMd": "甲法：視角變小；乙法：視距間隔變小；丙法：二垂直角正切函數差值變大"
+        },
+        {
+          "key": "C",
+          "textMd": "甲法：視角變小；乙法：視距間隔變大；丙法：二垂直角正切函數差值變小"
+        },
+        {
+          "key": "D",
+          "textMd": "甲法：視角變大；乙法：視距間隔變小；丙法：二垂直角正切函數差值變大"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "觀測距離 \\(D\\) 越遠時：甲法（固定標尺長度）所夾視角變小；乙法（固定視角）對應之水準尺上視距間隔 \\(s \\approx D/K\\) 變大；丙法（固定標尺兩指標高差 \\(b\\)）因 \\(b = D(\\tan\\alpha_1 - \\tan\\alpha_2)\\)，故正切函數差值變小。故選 (C)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-18",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-b"
+      ],
+      "stemMd": "檢定甲、乙兩部水準儀的水準氣泡靈敏度時，若甲、乙兩部水準儀與一水準尺之距離分別為 \\(D_1\\)、\\(D_2\\)，甲、乙水準儀視線水平（水準管氣泡居中）時，讀得尺上讀數分別為 \\(a_1\\)、\\(b_1\\)；接著調整腳螺旋使兩儀器視線傾斜時，分別再讀得甲、乙兩儀器水準氣泡移動之格數為 \\(N_1\\)、\\(N_2\\)，水準尺讀數分別為 \\(a_2\\)、\\(b_2\\)，\\(\\Delta a = a_2 - a_1\\)，\\(\\Delta b = b_2 - b_1\\)，若 \\(\\Delta a = \\Delta b\\)，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當 \\(D_1 = 2 \\times D_2\\)；\\(N_1 = N_2 / 2\\)，甲靈敏度大"
+        },
+        {
+          "key": "B",
+          "textMd": "當 \\(D_1 = D_2 / 2\\)；\\(N_1 = N_2 / 2\\)，乙靈敏度大"
+        },
+        {
+          "key": "C",
+          "textMd": "當 \\(D_1 = D_2 / 2\\)；\\(N_1 = 2 \\times N_2\\)，甲靈敏度大"
+        },
+        {
+          "key": "D",
+          "textMd": "當 \\(D_1 = 2 \\times D_2\\)；\\(N_1 = 2 \\times N_2\\)，乙靈敏度大"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "氣泡靈敏度角值 \\(s = \\frac{\\Delta L}{D \\cdot N}\\)（秒/格），\\(s\\) 越小表示越靈敏。因 \\(\\Delta a = \\Delta b\\)，故比較 \\(D \\cdot N\\) 乘積，乘積越大越靈敏。檢查 (B)：\\(D_1 N_1 = \\frac{D_2 N_2}{4} < D_2 N_2\\)，故乙靈敏度大。(A) 中 \\(D_1 N_1 = D_2 N_2\\) 一樣大；(C) 中 \\(D_1 N_1 = D_2 N_2\\) 一樣大；(D) 中 \\(D_1 N_1 = 4 D_2 N_2\\) 甲較大。故選 (B)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-19",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-1",
+      "topicTags": [
+        "civil-prof-2:surv-1:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-A-h"
+      ],
+      "stemMd": "欲應用距離測量測算公園路與光明路交叉之路口邊緣線夾角 \\(\\theta\\)，如圖(五)所示，若 AC 垂直 CB，且經距離測量得到各邊長分別為：\\(AB = c\\)、\\(BC = a\\)、\\(AC = b\\)，則以下哪一選項計算 \\(\\theta\\) 公式錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\theta = \\sin^{-1}(a/c)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\theta = \\cos^{-1}(b/c)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\theta = \\tan^{-1}(a/b)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\theta = \\cos^{-1}[(a^2 + c^2 - b^2)/(2ac)]\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "依餘弦定理，\\(\\theta\\) 之對邊為 \\(a\\)，故正確式為 \\(\\cos\\theta = \\frac{b^2 + c^2 - a^2}{2bc}\\)；選項 (D) 寫成 \\(\\frac{a^2 + c^2 - b^2}{2ac}\\)，求得的是 \\(\\angle B\\) 而非 \\(\\theta\\)。(A)(B)(C) 皆符合直角三角函數定義。故選 (D)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-19-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q19_stem.webp",
+          "sha256": "8a2e53a75aa7548abc58f23fe72941eb01b4192cbcf23d48736d4c9bd136b29f",
+          "width": 662,
+          "height": 432
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-20",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:surv-3",
+      "topicTags": [
+        "civil-prof-2:surv-3:kp-4",
+        "civil-prof-2:surv-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-測量實-C-d",
+        "土建-實-測量實-C-b"
+      ],
+      "stemMd": "下列有關水準儀構造之特性敘述哪幾個完全正確？\n甲、使用半半改正法檢查視準軸與水準軸是否平行\n乙、使用定樁法檢查直立軸與水準軸是否垂直\n丙、若管狀水準器氣泡玻璃曲率半徑越大，則水準器越靈敏\n丁、若於戶外場地使用旋轉雷射儀，必須搭配感應器使用",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙"
+        },
+        {
+          "key": "B",
+          "textMd": "丙、丁"
+        },
+        {
+          "key": "C",
+          "textMd": "甲、丙"
+        },
+        {
+          "key": "D",
+          "textMd": "乙、丁"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "甲錯：半半改正法用於校正「水準軸垂直於直立軸」，檢查視準軸平行水準軸應採定樁法；乙錯：定樁法係檢查視準軸與水準軸是否平行。丙對：曲率半徑越大，單位移動角值越小、越靈敏；丁對：戶外強光下雷射光束難以肉眼辨識，須搭配雷射接收器（感應器）。故選 (B)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-21",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-1",
+      "topicTags": [
+        "civil-prof-2:draw-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-A-c"
+      ],
+      "stemMd": "當不同尺寸的工程圖紙折疊成 A4 大小時，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以「裝訂」方式由 A0 折疊成 A4 大小時，圖紙最少需要折疊 7 次"
+        },
+        {
+          "key": "B",
+          "textMd": "以「裝訂」方式由 A1 折疊成 A4 大小時，圖紙最少需要折疊 5 次"
+        },
+        {
+          "key": "C",
+          "textMd": "以「不裝訂」方式由 A0 折疊成 A4 大小時，圖紙最少需要折疊 4 次"
+        },
+        {
+          "key": "D",
+          "textMd": "以「不裝訂」方式由 A1 折疊成 A4 大小時，圖紙最少需要折疊 3 次"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "依 CNS 圖紙折疊規範：A1（594×841 mm）採「不裝訂」折成 A4（210×297 mm）時，橫向先折一次（對折 841→420→210 等）共 2 次加上縱向對折 1 次（594→297），最少僅需 3 次。(A)(B)(C) 次數皆錯誤。故選 (D)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-22",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-3",
+      "topicTags": [
+        "civil-prof-2:draw-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-C-c"
+      ],
+      "stemMd": "有關線條交接時的畫法之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "虛線圓弧轉變為虛直線時，圓弧起點與圓弧切點之間應留 1 mm 空隙"
+        },
+        {
+          "key": "B",
+          "textMd": "當兩條平行虛線相距甚近時，虛線出現的間隔位置應一致"
+        },
+        {
+          "key": "C",
+          "textMd": "虛線與實線相交時，其交點結合處應維持相交"
+        },
+        {
+          "key": "D",
+          "textMd": "虛線為實線的延長時，虛線起點不留空隙"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "(A) 虛線圓弧與直線相切時，起點與切點應「相接」不留空隙；(B) 兩平行虛線相距甚近時，間隔位置應「交錯」；(D) 虛線為實線延長時，虛線起點應「留空隙」；(C) 虛線與實線相交（成 T 字或十字）時交點處應維持相交，正確。故選 (C)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-23",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-11",
+      "topicTags": [
+        "civil-prof-2:draw-11:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-K-c"
+      ],
+      "stemMd": "建築物之立面圖如圖(六)所示，以下何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "本建築的 ② 處斜屋頂簷高為 805 cm"
+        },
+        {
+          "key": "B",
+          "textMd": "本建築的 ② 處斜屋頂斜率為 1/3"
+        },
+        {
+          "key": "C",
+          "textMd": "本建築的屋頂鋪面材料為防火鋼板"
+        },
+        {
+          "key": "D",
+          "textMd": "① 處表示此空間無牆阻擋，為透空廊道"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由圖(六)右側尺寸：\\(GL\\) 至 \\(1FL\\) 為 \\(40\\text{ cm}\\)，\\(1FL\\) 至 \\(2FL\\) 為 \\(330\\text{ cm}\\)，\\(2FL\\) 至屋頂簷口為 \\(270\\text{ cm}\\)，總簷高 \\(= 40 + 330 + 270 = 640\\text{ cm}\\)（加上斜面高 \\(150\\text{ cm}\\) 之屋脊為 \\(790\\text{ cm}\\)，加女兒牆/收邊 \\(15\\text{ cm}\\) 始為 \\(805\\text{ cm}\\)），故 (A) 稱簷高為 805 cm 錯誤。(B)(C)(D) 皆正確。故選 (A)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-23-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q23_stem.webp",
+          "sha256": "91e91ed8ed8c992b7770f84e40d05dbecc14f6cad079d0354886d9a24ccd2de1",
+          "width": 1440,
+          "height": 830
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-24",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-4",
+      "topicTags": [
+        "civil-prof-2:draw-4:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-D-g"
+      ],
+      "stemMd": "利用「三角形法」進行正八邊形的平移並旋轉角度 \\(\\theta\\) 後如圖(七)所示，已知其作圖過程中求出新圖形各點的先後依序為 H'→A'→G'→B'→F'→C'→E'→D'，下列何者不屬於過程中所進行的三角形分割？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-24-opt-A",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q24_opta.webp",
+              "sha256": "8beab79c10cc2bf6eea7da8c0124d17d998a47a80351f70d626aaf7e9fcfb844",
+              "width": 448,
+              "height": 278,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-24-opt-B",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q24_optb.webp",
+              "sha256": "46cf1fd7bddcd029243cf5d3bff484505dfafa967aa17a7670e4c4299d880469",
+              "width": 447,
+              "height": 449,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-24-opt-C",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q24_optc.webp",
+              "sha256": "bf9e537548203ce04670d9b214c9b385ab431288844300f6036b1f67801da8db",
+              "width": 437,
+              "height": 289,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-24-opt-D",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q24_optd.webp",
+              "sha256": "3bf01914fcaca904522919385d6bed43977fb61d72118b020c322e2c02c62e1f",
+              "width": 413,
+              "height": 187,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "三角形法係由已知的連續兩點決定下一點：求 B' 由已知之 A'、G' 構成 \\(\\triangle A'B'G'\\)（A）；求 F' 由 G'、B' 構成 \\(\\triangle G'F'B'\\)；求 C' 由 B'、F' 構成 \\(\\triangle B'C'F'\\)；求 E' 由 F'、C' 構成 \\(\\triangle C'E'F'\\)（C）；求 D' 由 C'、E' 構成 \\(\\triangle C'D'E'\\)（D）。選項 (B) 的 \\(\\triangle B'C'G'\\) 不在此順序中。故選 (B)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-24-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q24_stem.webp",
+          "sha256": "7b4f23b4d1ca1b7c68ecbe5224985631fcb98cac38ea6e7df0ec974205940546",
+          "width": 1156,
+          "height": 638
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-25",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-11",
+      "topicTags": [
+        "civil-prof-2:draw-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-K-b"
+      ],
+      "stemMd": "Emily 設計一幢無地下室的三層透天住宅，其某一層平面圖如圖(八)，下列組合何者完全正確？\n① 空間 A 為陽台\n② 空間 B 為陽台\n③ 空間 E 沒有樓地板\n④ 空間 F 為管道間\n⑤ D1 門有設門檻\n⑥ 此平面圖為二樓\n⑦ 標示 A 應寫 UP，標示 B 應寫 DN\n⑧ 從梯廳走到空間 C，其階梯一階高度為 21 公分",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①③⑤⑧"
+        },
+        {
+          "key": "B",
+          "textMd": "②④⑤⑥"
+        },
+        {
+          "key": "C",
+          "textMd": "④⑤⑥⑧"
+        },
+        {
+          "key": "D",
+          "textMd": "②⑥⑦⑧"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由圖(八)：梯廳高程 \\(+340\\)、且同時標示 UP 與 DN 可知為二樓（⑥對）；空間 B 突出於外且有外推門，為陽台（②對，①空間 A 為花台/冷氣平台）；空間 F 打叉斜線為管道間（④對）；空間 C（浴廁）之 D1 門有門檻（⑤對）；空間 C 高程 \\(+382\\)，比梯廳 \\(+340\\) 高 \\(42\\text{ cm}\\)，共有 3 階故每階 \\(14\\text{ cm}\\)（⑧錯）；標示 A、B 方向與⑦相反。正確組合為 ②④⑤⑥。故選 (B)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-25-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q25_stem.webp",
+          "sha256": "0b15d2c40a5097b94020860c71566f9b6127a8407e9b7e462d979850430776b7",
+          "width": 1294,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-26",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-8",
+      "topicTags": [
+        "civil-prof-2:draw-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-H-b"
+      ],
+      "stemMd": "有關圖(九)公園設計圖說，下列何者不屬於尺度標註的形式內容？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "基地寬度為 2500 cm"
+        },
+        {
+          "key": "B",
+          "textMd": "分割線角度為 \\(72^{\\circ}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "座位區內圈半徑為 665 cm"
+        },
+        {
+          "key": "D",
+          "textMd": "座位區面積為 \\(304\\text{ m}^2\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "尺度標註包含長度（如寬度 2500 cm）、半徑（如 R665）、角度（如 \\(72^{\\circ}\\)）等幾何尺度要素；「面積 \\(304\\text{ m}^2\\)」屬於文字註解說明，不屬於尺度標註的形式內容。故選 (D)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-26-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q26_stem.webp",
+          "sha256": "170a7d20e3cd97ef5bf31c6e28011bbbe011c86568b5718ff056338789cef3f9",
+          "width": 1440,
+          "height": 633
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-27",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-11",
+      "topicTags": [
+        "civil-prof-2:draw-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-K-a"
+      ],
+      "stemMd": "有關門窗的平面圖、立面圖、剖面圖符號，下列何者完全正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-27-opt-A",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q27_opta.webp",
+              "sha256": "3f63a2b713de717257ad27c7c312e76655f703669d71dcc5b91a04da4d3e6215",
+              "width": 846,
+              "height": 240,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-27-opt-B",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q27_optb.webp",
+              "sha256": "31b0e01f05aef99c95f96388b7082f07cf024a702f8bf472cd769c1db9ea39a7",
+              "width": 905,
+              "height": 241,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-27-opt-C",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q27_optc.webp",
+              "sha256": "c9bb34bec6c561ab8a4ff7aa03685a91cc837cd6c3c0d7bbafb0c4fbba6f1fbb",
+              "width": 848,
+              "height": 193,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-27-opt-D",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q27_optd.webp",
+              "sha256": "1c2e58c2401a7084f99f5e961a528969bb5ce6414aaadd196d7e9b8370ad3239",
+              "width": 841,
+              "height": 187,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "檢視各選項平面、立面與剖面門窗符號：(A)(B) 剖面符號繪製錯誤或門片開啟方式不一致；(C) 立面圖橫拉/推開窗符號與剖面不符；(D) 為固定窗之平面、立面與剖面標準符號，三者完全一致。故選 (D)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-28",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-5",
+      "topicTags": [
+        "civil-prof-2:draw-5:kp-3",
+        "civil-prof-2:draw-5:kp-4",
+        "civil-prof-2:draw-5:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-E-c",
+        "土建-實-製圖實-E-d",
+        "土建-實-製圖實-E-e"
+      ],
+      "stemMd": "有關第三角法之線投影敘述如表(五)，下列何者的組合全部正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①③"
+        },
+        {
+          "key": "B",
+          "textMd": "②⑤"
+        },
+        {
+          "key": "C",
+          "textMd": "④⑥"
+        },
+        {
+          "key": "D",
+          "textMd": "③⑤"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第三角法中水平投影面 H 在 GL 上方，直立投影面 V 在 GL 下方：① 垂直 P 面之正垂線在 V、H 兩面皆應平行 GL（錯誤）；② 平行 V 面之單斜線，H 視圖平行 GL、V 視圖為傾斜實長（正確）；③ 平行 H 面之正垂線敘述錯誤（實為垂直 H 面或平行 P 面）；④ 平行 P 面之單斜線應 V、H 皆垂直 GL（錯誤）；⑤ 垂直 H 面之正垂線在 H 視圖為一點、V 視圖垂直 GL（正確）；⑥ 垂直 V 面應為一點（錯誤）。故選 (B)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-28-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q28_stem.webp",
+          "sha256": "31b2f49825bfacbedcb1b837311d04843b47af237cdc43aacb7c9cfd7fd5d104",
+          "width": 1440,
+          "height": 1045
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-29",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-7",
+      "topicTags": [
+        "civil-prof-2:draw-7:kp-2",
+        "civil-prof-2:draw-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-G-b",
+        "土建-實-製圖實-K-d"
+      ],
+      "stemMd": "Hank 依據某公寓單元的平面圖及基本資料（柱子 \\(80\\text{ cm} \\times 70\\text{ cm}\\)，外牆厚 \\(15\\text{ cm}\\)，內牆厚 \\(12\\text{ cm}\\)，G1 大樑 \\(60\\text{ cm} \\times 80\\text{ cm}\\)，b1 小樑 \\(50\\text{ cm} \\times 70\\text{ cm}\\)，樓高 \\(320\\text{ cm}\\)，樓板 \\(15\\text{ cm}\\)，D1 與 D2 門 \\(100\\text{ cm} \\times 220\\text{ cm}\\)，D3 門 \\(80\\text{ cm} \\times 220\\text{ cm}\\)），繪製其剖面線切過的剖面圖，如圖(十)，有關剖面圖內容，下列組合何者完全錯誤？\n① 樓高尺寸\n② G1 大樑尺寸及位置\n③ b1 小樑尺寸及位置\n④ D1 門與 D2 門\n⑤ D3 門\n⑥ A 處\n⑦ B 處\n⑧ C 處",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "②④⑥⑦"
+        },
+        {
+          "key": "B",
+          "textMd": "③④⑥⑦"
+        },
+        {
+          "key": "C",
+          "textMd": "④⑤⑥⑧"
+        },
+        {
+          "key": "D",
+          "textMd": "①②④⑧"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "檢視圖(十)剖面線切過位置與各標示：② G1 大樑在右側標為 \\(60 \\times 80\\) 符合但位置/樓板線有誤；④ 剖面視方向應見 D1、D2 正面與位置錯誤；⑥ A 處為樑下門框/牆剖線有誤；⑦ B 處小樑與門楣關係繪製錯誤。① 樓高 \\(15+65+240=320\\text{ cm}\\) 正確、③ b1 尺寸 \\(50 \\times 70\\) 正確、⑤ D3 門 \\(H=220\\) 正確。完全錯誤的組合為 ②④⑥⑦。故選 (A)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-29-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q29_stem.webp",
+          "sha256": "a53baba3cd15327ff52266a24763c98eb9e270ed4a57a6ebd08b2748c2b0716a",
+          "width": 1117,
+          "height": 1082
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-30",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-6",
+      "topicTags": [
+        "civil-prof-2:draw-6:kp-9",
+        "civil-prof-2:draw-10:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-F-i",
+        "土建-實-製圖實-J-b"
+      ],
+      "stemMd": "Apple 跟著老師去大溪老街做街屋的測繪紀錄，立面的牌樓非常細緻具有藝術風采，他將立面整個描繪完成後欲製成立體圖，為使牌樓立面呈正投影同時記錄尺寸，適合的圖法為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "蟲視圖"
+        },
+        {
+          "key": "B",
+          "textMd": "半斜圖"
+        },
+        {
+          "key": "C",
+          "textMd": "二點透視圖"
+        },
+        {
+          "key": "D",
+          "textMd": "鳥瞰圖"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "斜投影（含等斜圖、半斜圖）之正面與投影面平行，可保留牌樓正立面的真實形狀與正投影尺寸，適合記錄細緻立面同時呈現立體感。透視圖會產生近大遠小變形，無法直接記錄尺寸。故選 (B)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-31",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-2",
+      "topicTags": [
+        "civil-prof-2:draw-2:kp-7",
+        "civil-prof-2:draw-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-B-g",
+        "土建-實-製圖實-A-c"
+      ],
+      "stemMd": "某建築師在一張比例尺為 \\(1/500\\) 的圖面上，以實尺量測臺南市東區某正方形基地的總周長為 \\(48\\text{ cm}\\)，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "該正方形基地的實際面積為 \\(1296\\text{ m}^2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "該正方形基地的實際面積，等於兩塊 \\(45^{\\circ} \\times 45^{\\circ}\\) 的等腰三角形面積，其每塊三角形的二等邊腰長各為 75 m"
+        },
+        {
+          "key": "C",
+          "textMd": "該正方形的基地，若以 \\(1/300\\) 的比例尺繪製在 A5 直向的圖紙上，則基地範圍會超出圖紙，無法全部繪出"
+        },
+        {
+          "key": "D",
+          "textMd": "若在 \\(1/400\\) 比例尺上，以實尺量測某一塊同是正方形狀的基地，若量測後的總周長同為 48 cm，則其實際周長為 384 m"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "實際總周長 \\(= 48\\text{ cm} \\times 500 = 24000\\text{ cm} = 240\\text{ m}\\)，邊長為 \\(60\\text{ m}\\)，實際面積為 \\(3600\\text{ m}^2\\)（A 錯，B 之三角形面積為 \\(2 \\times \\frac{1}{2} \\times 75^2 = 5625\\text{ m}^2\\) 錯）；(D) \\(1/400\\) 實際周長為 \\(48 \\times 400 = 192\\text{ m}\\)（錯）；(C) 以 \\(1/300\\) 繪製時圖面邊長為 \\(6000 / 300 = 20\\text{ cm}\\)，大於 A5 直向寬度 \\(14.8\\text{ cm}\\)，確會超出圖紙無法全部繪出。故選 (C)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-32",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-11",
+      "topicTags": [
+        "civil-prof-2:draw-11:kp-1",
+        "civil-prof-2:draw-2:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-K-a",
+        "土建-實-製圖實-B-g"
+      ],
+      "stemMd": "承上題，若建築師針對這塊正方形基地內唯一一棟矩形建築物的平面，分別以比例尺 \\(1/200\\) 的刻度量取長邊為 \\(16\\text{ m}\\)、比例尺 \\(1/300\\) 的刻度量取短邊為 \\(18\\text{ m}\\)。假設這棟建築物為直立四角柱造型，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "假設該基地的建蔽率上限為 30%，則此方案必須縮小平面面積以合乎建蔽率之規定"
+        },
+        {
+          "key": "B",
+          "textMd": "假設該基地的建蔽率上限為 45%、容積率上限 400%，則其可開發之最大樓地板面積為 \\(14400\\text{ m}^2\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "若選用一張 A2 規格圖紙，以比例尺 \\(1/100\\) 繪製該建築物的平面圖時，雖可完整表達建築物全部平面形狀但無法繪出基地全部輪廓"
+        },
+        {
+          "key": "D",
+          "textMd": "以容積率上限 360%，假設不考慮屋頂突出物與地下室面積，且這棟建築物之每層樓地板面積均固定為 \\(1200\\text{ m}^2\\)，則其可興建之總樓層數為 12 層"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "基地面積 \\(3600\\text{ m}^2\\)，若容積率上限 360%，總容積樓地板面積上限 \\(= 3600 \\times 3.6 = 12960\\text{ m}^2\\)。每層固定 \\(1200\\text{ m}^2\\) 時，\\(12960 / 1200 = 10.8\\)，最多只能興建 10 層，而非 12 層。(D) 錯誤。故選 (D)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-33",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-6",
+      "topicTags": [
+        "civil-prof-2:draw-6:kp-7",
+        "civil-prof-2:draw-6:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-F-g",
+        "土建-實-製圖實-F-h"
+      ],
+      "stemMd": "有關相同立方體的等角圖與等角投影圖之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "等角投影圖較等角圖小"
+        },
+        {
+          "key": "B",
+          "textMd": "等角投影圖為等角圖三軸線長放大約 122%"
+        },
+        {
+          "key": "C",
+          "textMd": "等角投影圖屬於立體圖中的透視投影畫法"
+        },
+        {
+          "key": "D",
+          "textMd": "等角圖為立體圖，故無法透過比例轉換得知立方體之三邊長"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "等角投影圖三軸縮短率為 \\(\\sqrt{2/3} \\approx 0.816\\)（約 81.6%），而等角圖係按原實長比例 1:1 繪製（即等角投影圖放大約 122.5%）。因此相同立方體的等角投影圖較等角圖小。(B) 寫反，(C) 等角投影屬平行正投影，(D) 等角圖三軸可直接量測實長。故選 (A)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-34",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-9",
+      "topicTags": [
+        "civil-prof-2:draw-9:kp-3",
+        "civil-prof-2:draw-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-I-c",
+        "土建-實-製圖實-I-a"
+      ],
+      "stemMd": "Zoe 為設計今年新一代設計展之展場，構想如圖(十一)之具有對稱斜屋頂之展示空間量體，因需訂製屋頂斜面的開口造型與玻璃尺寸，擬以參考基準面法繪製輔助視圖，下列參考基準面（RP）設定何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可設定於地板平面"
+        },
+        {
+          "key": "B",
+          "textMd": "可設定於量體正立面"
+        },
+        {
+          "key": "C",
+          "textMd": "可設定於量體後面水泥牆"
+        },
+        {
+          "key": "D",
+          "textMd": "可設定於屋頂中心線 L 上"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "繪製圖(十一)屋頂斜面的法線輔助視圖時，參考基準面（RP）須平行於斜屋頂呈現邊視圖的正立面／背面垂直面（或通過屋脊之中心線 L 鉛直面），而地板平面與斜面之交線方向不適用於建立該單斜面的法線輔助參考基準。故選 (A)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-34-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q34_stem.webp",
+          "sha256": "b72a87932de8b96b68a49b31e8615f5e2cc34fa5cbfc4c4a0750bd84d6548b4f",
+          "width": 525,
+          "height": 535
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-35",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-10",
+      "topicTags": [
+        "civil-prof-2:draw-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-J-a"
+      ],
+      "stemMd": "Ann 的高層住宅建設案拿到了建築師繪製之蟲瞻視圖，有關此視圖的使用方式何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可了解建築大門的尺寸"
+        },
+        {
+          "key": "B",
+          "textMd": "可了解建築屋頂突出物的完整造型"
+        },
+        {
+          "key": "C",
+          "textMd": "可了解室內鋪面材質尺寸"
+        },
+        {
+          "key": "D",
+          "textMd": "可了解增設陽台在空間造型上面的差別"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "蟲瞻視圖（仰視透視圖）視點低於地面向上仰視，適合表現高層建築量體的宏偉感與突出部（如陽台、雨遮、底部造型）的空間層次差異，無法用來量測大門或鋪面尺寸，也看不到屋頂突出物完整造型。故選 (D)。",
+      "images": []
+    },
+    {
+      "id": "civil-prof-2-111-36",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-7",
+      "topicTags": [
+        "civil-prof-2:draw-7:kp-2",
+        "civil-prof-2:draw-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-G-b",
+        "土建-實-製圖實-K-d"
+      ],
+      "stemMd": "如圖(十二)所示為建築物一樓的局部剖面圖，下列組合何者完全正確？\n① 樑的深度為 50 cm\n② 柱子的寬度為 50 cm\n③ 一樓樓層高度為 300 cm\n④ W2 窗戶窗台高度為 140 cm\n⑤ 一樓室內地板面與 GL 高度差為 30 cm\n⑥ W1 為上下拉窗\n⑦ W2 為紗窗\n⑧ W2 的尺寸一般標示為 110(W)×150(H)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②④⑥"
+        },
+        {
+          "key": "B",
+          "textMd": "①③⑤⑥"
+        },
+        {
+          "key": "C",
+          "textMd": "③⑤⑥⑧"
+        },
+        {
+          "key": "D",
+          "textMd": "③⑥⑦⑧"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由圖(十二)：① 樑深 50 cm（對）；② 柱寬為 60 cm（錯）；③ 一樓樓高 \\(330 - 30 = 300\\text{ cm}\\)（對）；④ 窗台高度非 140 cm（錯）；⑤ 室內地板面 \\(\\nabla+30\\) 與 GL 高差 30 cm（對）；⑥ W1 剖面為雙層上下錯置之上下拉窗（對）；⑦ W2 橫線表示百葉窗（錯）；⑧ W2 尺寸為 150(W)×110(H)（錯）。故正確組合為 ①③⑤⑥。故選 (B)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-36-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q36_stem.webp",
+          "sha256": "69d05414b55a70065070deaffec2da0d929ae82433bfc730f7f040b4cd583b28",
+          "width": 1007,
+          "height": 850
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-37",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-7",
+      "topicTags": [
+        "civil-prof-2:draw-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-G-b"
+      ],
+      "stemMd": "Alex 欲繪製圖(十三)陽台平面之剖面圖，如不考量裝修，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-37-opt-A",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q37_opta.webp",
+              "sha256": "4673363f5909474968de032be2052dc1f9ebe05b0b0497e889da4e1c0fed8ea1",
+              "width": 493,
+              "height": 526,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-37-opt-B",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q37_optb.webp",
+              "sha256": "8b40d16535dee8c5644217ac427a9a925d8037536661dbb307662ca68fd0894d",
+              "width": 512,
+              "height": 523,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-37-opt-C",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q37_optc.webp",
+              "sha256": "965ff5af036ebe2a3b1cc7a352cb5f815a233586c3b8790570a3c0a431000367",
+              "width": 498,
+              "height": 520,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-37-opt-D",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q37_optd.webp",
+              "sha256": "249791b9711bac528faf3817b2951e283fc5a1fa2eca854a6c8590427567810e",
+              "width": 499,
+              "height": 520,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由圖(十三)剖面線切過位置與箭頭方向（向左看），切過落地窗/門、室內樓板、陽台地坪與右側陽台欄杆（女兒牆），且可見下方樑深結構；比對門窗立置位置、門檻高差與上方樑突出關係，選項 (C) 最為正確。故選 (C)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-37-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q37_stem.webp",
+          "sha256": "5734da0d80f4e1e61e4896939a220af2e1313a23722c12f98b3923ec0a87a9f9",
+          "width": 531,
+          "height": 637
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-38",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-11",
+      "topicTags": [
+        "civil-prof-2:draw-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-K-a"
+      ],
+      "stemMd": "有關中華民國建築製圖國家標準（CNS 11567, A 1042）電氣設備符號之規定，下表(六)組合何者完全正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "②④⑦⑧"
+        },
+        {
+          "key": "B",
+          "textMd": "②④⑥⑧"
+        },
+        {
+          "key": "C",
+          "textMd": "②④⑤⑧"
+        },
+        {
+          "key": "D",
+          "textMd": "①②③⑦"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依 CNS 11567 電氣設備符號規定：② 閃電符號為接戶點、④ 方框 H 為手孔、⑦ 為四連插座（附接地 G 符號）、⑧ 圓內 G 為發電機皆正確；① 電力分電盤與 ③ 總配電盤符號標反、⑤ 符號名稱錯誤、⑥ 避雷器符號不符規定。正確組合為 ②④⑦⑧。故選 (A)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-38-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q38_stem.webp",
+          "sha256": "1b38e8590557a5890df02dc0f5c144e6968c25508aef301c6b17120cb7c291b5",
+          "width": 1338,
+          "height": 641
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-39",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-11",
+      "topicTags": [
+        "civil-prof-2:draw-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-K-b"
+      ],
+      "stemMd": "Eric 繪製一幢獨棟建築，其平面圖與基地範圍如圖(十四)所示，其建築設計為地上二層、無地下室、只有一支樓梯，僅有二樓陽台懸挑，其一樓與二樓室內面積相同。柱子尺寸為 \\(40\\text{ cm} \\times 40\\text{ cm}\\)，外牆厚度為 \\(20\\text{ cm}\\)，樓梯級高為 \\(20\\text{ cm}\\) 其總階數如圖面呈現。以下組合何者完全正確？\n① 線型 A 代表建築線\n② 線型 B 代表地界線\n③ 一樓樓高為 280 cm\n④ A 陽台免計入建築面積的部分為 \\(2.2\\text{ m}^2\\)\n⑤ B 陽台免計入建築面積的部分為 \\(4\\text{ m}^2\\)\n⑥ 正方形磁磚鋪面（有上灰色色塊處）淨面積為 \\(45.66\\text{ m}^2\\)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②⑤⑥"
+        },
+        {
+          "key": "B",
+          "textMd": "①②④⑥"
+        },
+        {
+          "key": "C",
+          "textMd": "②④⑤⑥"
+        },
+        {
+          "key": "D",
+          "textMd": "③④⑤⑥"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "線型 A（臨基地外道路）為建築線（①對）；線型 B（兩點鏈線）為地界線（②對）；B 陽台寬 \\(2.00\\text{ m}\\)、深 \\(2.20\\text{ m}\\)，因突出超過 \\(2.0\\text{ m}\\)，依規定免計入建築面積部分為 \\(2.00 \\times 2.00 = 4\\text{ m}^2\\)（⑤對）；灰色磁磚鋪面淨面積扣除柱位與外牆厚度後為 \\(45.66\\text{ m}^2\\)（⑥對）。故選 (A)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-39-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q39_stem.webp",
+          "sha256": "35a8c05a23f9a66e13361bd671bab11eafe78a55713b1801c071829ffc9e5594",
+          "width": 1002,
+          "height": 1148
+        }
+      ]
+    },
+    {
+      "id": "civil-prof-2-111-40",
+      "subject": "civil-prof-2",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "civil-prof-2:draw-6",
+      "topicTags": [
+        "civil-prof-2:draw-6:kp-7",
+        "civil-prof-2:draw-6:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "土建-實-製圖實-F-g",
+        "土建-實-製圖實-F-f"
+      ],
+      "stemMd": "Grace 進行建築造型的立體分析，從上視圖繪製出等角圖如圖(十五)，下列視圖何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-40-opt-A",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q40_opta.webp",
+              "sha256": "01024950d412a4cb5d4bf48853017676b980d312f541a004836a7418bf3276f8",
+              "width": 338,
+              "height": 236,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-40-opt-B",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q40_optb.webp",
+              "sha256": "ec55573bf4798317e3499af177caa285270b5206a2ea0f9ba8cdd9d43f243a63",
+              "width": 501,
+              "height": 257,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-40-opt-C",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q40_optc.webp",
+              "sha256": "433103ba7fe14b27e8b837e36e4b8c2848a81ae719b4bfcb75bd50f085fc855f",
+              "width": 347,
+              "height": 233,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "（如圖所示）",
+          "images": [
+            {
+              "id": "civil-prof-2-111-40-opt-D",
+              "role": "option",
+              "path": "assets/images/civil-prof-2/111/q40_optd.webp",
+              "sha256": "374268404b5274631bd836880d8c1b9fdba3aa426d61666bfbf22ae7176ce3f3",
+              "width": 501,
+              "height": 238,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "對照圖(十五)等角圖與上視圖之各階梯量體與斜面位置：自 C 向觀看左側低階與右側斜塊輪廓，對應實線與隱藏虛線位置以選項 (C) 完全相符。故選 (C)。",
+      "images": [
+        {
+          "id": "civil-prof-2-111-40-img1",
+          "role": "stem",
+          "path": "assets/images/civil-prof-2/111/q40_stem.webp",
+          "sha256": "44611e93d03a3ba57c49a0158f324ffc523e296288ef277f6ab1fe9eebf7d118",
+          "width": 1038,
+          "height": 430
+        }
+      ]
+    }
+  ]
+}
