@@ -184,6 +184,32 @@
       "historicalNote": null
     },
     {
+      "slug": "engineering-management",
+      "tcteCode": "08",
+      "nameZh": "工程與管理類",
+      "shortNameZh": "工管類",
+      "sortOrder": 8,
+      "isCrossCategory": false,
+      "status": "historical",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "em-prof-1",
+        "em-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": "依技專校院入學測驗中心公告，本類組自 116 學年度起取消，保留 111–114 學年度歷屆試題供歷史參考。"
+    },
+    {
       "slug": "business-management",
       "tcteCode": "09",
       "nameZh": "商業與管理群",
@@ -406,6 +432,84 @@
         "math-b",
         "hosp-prof-1",
         "hosp-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "maritime",
+      "tcteCode": "18",
+      "nameZh": "海事群",
+      "shortNameZh": "海事群",
+      "sortOrder": 18,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "maritime-prof-1",
+        "maritime-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "fisheries",
+      "tcteCode": "19",
+      "nameZh": "水產群",
+      "shortNameZh": "水產群",
+      "sortOrder": 19,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "fish-prof-1",
+        "fish-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "arts-film",
+      "tcteCode": "20",
+      "nameZh": "藝術群影視類",
+      "shortNameZh": "藝術影視",
+      "sortOrder": 20,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-a",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-a",
+        "arts-prof-1",
+        "arts-prof-2"
       ],
       "curriculumGeneration": "108",
       "appliesToYears": [
