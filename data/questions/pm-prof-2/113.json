@@ -1,0 +1,2151 @@
+{
+  "schemaVersion": 1,
+  "subject": "pm-prof-2",
+  "year": 113,
+  "tctePaperCode": "113-4y-02-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "pm-prof-2-113-g11",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "title": "閱讀下文，回答第 11-12 題",
+      "contextMd": "某原廠修護技術資料之引擎機構分解維修資訊，關於汽缸蓋塑性螺栓安裝順序如圖 (二) 所示，其鎖緊扭力規範值分別為：\n\n- 步驟一：\\(3.7 \\sim 4.5\\,\\text{kgf-m}\\)（\\(36.0 \\sim 44.0\\,\\text{N-m}\\)，\\(26.6 \\sim 32.5\\,\\text{lbf-ft}\\)）\n- 步驟二：\\(0\\,\\text{kgf-m}\\)（拆鬆）\n- 步驟三：\\(3.7 \\sim 4.5\\,\\text{kgf-m}\\)（\\(36.0 \\sim 44.0\\,\\text{N-m}\\)，\\(26.6 \\sim 32.5\\,\\text{lbf-ft}\\)）\n- 步驟四：\\(180^\\circ \\sim 185^\\circ\\)\n\n依據上述資料，回答以下問題。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-g11-fig1",
+          "role": "context",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-g11-fig1.webp",
+          "sha256": "ca0697c369a68593dba8194495325a5fbed90efb064804e4516cd8d55384479b",
+          "width": 828,
+          "height": 607,
+          "caption": "圖(二) 汽缸蓋塑性螺栓安裝順序",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "pm-prof-2-113-11-s1",
+        "pm-prof-2-113-12-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "pm-prof-2-113-g13",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "title": "閱讀下文，回答第 13-14 題",
+      "contextMd": "圖 (三) 為汽油引擎點火系統局部示意圖，該系統作動正常，依據該圖回答下列問題。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-g13-fig1",
+          "role": "context",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-g13-fig1.webp",
+          "sha256": "9aecb6e4f4a48a715bcb89c5d10db4df7e00f696d51881d69380a85208af2e58",
+          "width": 1223,
+          "height": 1368,
+          "caption": "圖(三) 汽油引擎點火系統局部示意圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "pm-prof-2-113-13-s1",
+        "pm-prof-2-113-14-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "pm-prof-2-113-g39",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "title": "閱讀下文，回答第 39-40 題",
+      "contextMd": "有三個電阻：\\(R_1\\) 色碼：紅黑紅金，\\(R_2\\) 色碼：橙黑紅銀，\\(R_3\\) 色碼：藍黑紅金。將各電阻元件搭配單芯線配置電路於麵包板，並由電源供應器提供 DC 10 V 電源，如圖 (二十三) 所示。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-g39-fig1",
+          "role": "context",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-g39-fig1.webp",
+          "sha256": "b4106385a9f020085495cd0e7bd38e1dc47d3fecb2228d1b3b433b47a10c4109",
+          "width": 1440,
+          "height": 577,
+          "caption": "圖(二十三) 麵包板三電阻與電錶連接圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "pm-prof-2-113-39-s1",
+        "pm-prof-2-113-40-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "pm-prof-2-113-1",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-2",
+      "topicTags": [
+        "pm-prof-2:eng-prac-2:kp-1",
+        "pm-prof-2:eng-prac-5:kp-1",
+        "pm-prof-2:eng-prac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-B-a",
+        "動機-實-引擎實-E-a",
+        "動機-實-引擎實-E-b"
+      ],
+      "stemMd": "有關引擎進氣系統檢修之敘述，甲：「未裝空氣濾清器就讓引擎運轉，可能會造成人員傷害」；乙：「不可在節氣閥倒入汽油，嘗試起動引擎」；丙：「在電瓶周遭作業時，應配戴合適的護目鏡，並取下身上的金屬飾品」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 未裝空氣濾清器運轉可能吸入異物或發生異常回火傷人（甲正確）；直接倒汽油入節氣門可能引發液壓鎖死或火災損壞機件（乙正確）；電瓶作業應戴護目鏡並取下金屬飾品防短路與酸液噴濺（丙正確）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-2",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-6",
+      "topicTags": [
+        "pm-prof-2:eng-prac-6:kp-1",
+        "pm-prof-2:eng-prac-6:kp-3",
+        "pm-prof-2:eng-prac-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-F-a",
+        "動機-實-引擎實-F-c",
+        "動機-實-引擎實-F-d"
+      ],
+      "stemMd": "有關引擎燃料系統檢修之敘述，甲：「連接或拆開 ECM 的線束接頭前，先將點火開關 OFF，接著再拆開電瓶的負極樁頭導線」；乙：「在拆開燃油泵到噴油嘴間具有燃油壓力的管路前，必須先釋放管路油壓」；丙：「更換任何燃料系統管路的元件後，須於燃油管承受燃油壓力的狀態下，確認有無漏油現象」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 拆裝 ECM 接頭前須先斷電並拆開電瓶負極線（甲正確）；拆開高壓燃油管路前須先洩壓以免燃油噴濺起火（乙正確）；更換管路元件後須在系統保壓狀態下檢查是否洩漏（丙正確）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-3",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-7",
+      "topicTags": [
+        "pm-prof-2:eng-prac-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-G-a"
+      ],
+      "stemMd": "有關引擎機油使用注意事項之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "建議在工作前佩戴防護手套，以避免皮膚直接接觸機油",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "渦輪增壓式引擎的機油工作溫度較高，吹漏氣產生量也較少",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "應避免機油污染衣服，尤其是貼身衣物，以避免皮膚直接接觸機油",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "嚴禁將機油傾倒在地上、下水道、排水溝或任其流入水源地，以免觸法",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 渦輪增壓式引擎因增壓壓力高、熱負荷大，不僅機油工作溫度較高，且燃燒室與曲軸箱壓差變大，**吹漏氣產生量通常較多**（而非較少）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-4",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-2",
+      "topicTags": [
+        "pm-prof-2:eng-prac-2:kp-3",
+        "pm-prof-2:eng-prac-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-B-c",
+        "動機-實-引擎實-C-d"
+      ],
+      "stemMd": "有關引擎故障檢修之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用診斷電腦可以讀取短期燃油修正值",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "使用診斷電腦無法執行怠速控制閥作動測試",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "使用診斷電腦無法執行引擎動力平衡作動測試",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "引擎發生間歇性故障時，即刻會出現對應之故障碼",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 診斷電腦可讀取 STFT 短期燃油修正值與 LTFT 長期燃油修正值（(A) 正確）；多數診斷電腦支援雙向控制，可執行怠速控制閥及斷缸動力平衡作動測試（(B)(C) 錯誤）；間歇性故障常須連續發生或滿足特定診斷週期條件才會記錄故障碼（(D) 錯誤）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-5",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-10",
+      "topicTags": [
+        "pm-prof-2:eng-prac-10:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-J-d"
+      ],
+      "stemMd": "車輛引擎已熱車且在 2500 rpm 運轉下，以非接觸式紅外線測溫計分別量測氧化觸媒轉換器兩端之溫度，如圖 (一) 所示，甲：「觸媒轉換器在正常情況下，① 是其出口端，② 是其入口端」；乙：「由兩端之溫度可判定觸媒轉換器已劣化」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 正常運作之氧化觸媒轉換器會進行氧化放熱反應，因此**出口端溫度高於入口端溫度**。圖中 ① 側測得 \\(525\\,^\\circ\\text{F}\\)、② 側測得 \\(450\\,^\\circ\\text{F}\\)，故 ① 為出口端、② 為入口端（甲正確），且溫差顯著表示觸媒功能正常、未劣化（乙錯誤）。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-5-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-5-fig1.webp",
+          "sha256": "6858b7cdc6bef0971d11837380274092e32b1600883076b5e86a82250a0a4f79",
+          "width": 795,
+          "height": 800,
+          "caption": "圖(一) 氧化觸媒轉換器測溫示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-6",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-3",
+      "topicTags": [
+        "pm-prof-2:eng-prac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-C-c"
+      ],
+      "stemMd": "一般汽油引擎真空測試，怠速正常情況為真空錶指針穩定在 \\(17 \\sim 22\\,\\text{in-Hg}\\)。若某引擎怠速測試結果為指針約在 \\(5\\,\\text{in-Hg}\\) 左右，其可能故障原因之敘述，甲：「進氣歧管漏氣」；乙：「汽門黏滯或汽門導管磨損」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 進氣歧管嚴重漏氣會使怠速真空度大幅降低且維持偏低數值（約 \\(5\\,\\text{in-Hg}\\)，甲正確）；汽門黏滯會造成指針間歇性突然掉落，汽門導管磨損會造成指針快速微幅擺動，並非穩定維持於低壓 \\(5\\,\\text{in-Hg}\\)（乙錯誤）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-7",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-3",
+      "topicTags": [
+        "pm-prof-2:eng-prac-3:kp-1",
+        "pm-prof-2:eng-prac-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-C-a",
+        "動機-實-引擎實-C-b"
+      ],
+      "stemMd": "引擎測試項目有 ① 汽缸漏氣試驗，② 汽缸壓縮壓力測試，③ 引擎真空測試，④ 汽缸動力平衡測試。某四缸汽油引擎第 3 缸的汽缸或活塞環異常磨損，下列哪幾項測試可判斷該缸有前述異常現象？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①②③④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 汽缸漏氣試驗（①）可直接由機油加注口聽見漏氣聲，確認該缸活塞環磨損；汽缸壓縮壓力測試（②）可透過乾／濕測試比較判斷各缸活塞環密封性。真空測試（③）屬整體進氣歧管綜合判讀、動力平衡測試（④）僅知某缸動力較弱但無法區分是否為點火／噴油或活塞環問題。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-8",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-2",
+      "topicTags": [
+        "pm-prof-2:eng-prac-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-B-a"
+      ],
+      "stemMd": "有關檢查儀錶板燈號之敘述，甲：「充電指示燈在點火開關 ON 時點亮而引擎發動後熄滅，表示充電系統故障」；乙：「機油壓力警告燈在點火開關 ON 時點亮而引擎發動後熄滅，表示機油壓力正常」；丙：「引擎故障燈在點火開關 ON 時點亮而引擎發動後熄滅，表示有故障碼需要檢查」，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙錯誤，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 點火開關 ON（引擎未發動）時，充電指示燈、機油壓力警告燈與引擎故障燈皆應點亮進行燈泡自檢，發動引擎後若皆**熄滅**即代表系統**正常**。故甲錯誤、乙正確、丙錯誤。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-9",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-8",
+      "topicTags": [
+        "pm-prof-2:eng-prac-8:kp-2",
+        "pm-prof-2:eng-prac-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-H-b",
+        "動機-實-引擎實-H-c"
+      ],
+      "stemMd": "在冷車引擎不發動時檢查冷卻水，發現主水箱水量不足但副水箱的水位是滿的，其可能原因，甲：「節溫器故障」；乙：「壓力式水箱蓋真空閥故障」，則下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 引擎冷卻時水箱內形成負壓，正常會經由壓力式水箱蓋的**真空閥**吸回副水箱之冷卻水。若主水箱缺水但副水箱滿水，表示副水箱的水無法被吸回，最可能為水箱蓋真空閥卡死故障（乙正確），與節溫器無關（甲錯誤）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-10",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-2",
+      "topicTags": [
+        "pm-prof-2:eng-prac-2:kp-1",
+        "pm-prof-2:eng-prac-2:kp-2",
+        "pm-prof-2:eng-prac-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-B-a",
+        "動機-實-引擎實-B-b",
+        "動機-實-引擎實-B-d"
+      ],
+      "stemMd": "有關引擎檢查與調整之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "引擎發電機皮帶若裝有自動張力器，皮帶鬆緊度無須調整",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "液壓式汽門舉桿引擎，其汽門間隙應以墊片調整",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "直接點火式引擎，其點火正時可經由旋轉分電盤外殼調整",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電子式節氣閥引擎，其怠速可經由怠速調整螺絲調整",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 裝有自動張力器之皮帶會自動維持適當張力，無須人工調整，正確；(B) 液壓式汽門舉桿可自動補償間隙，不需墊片調整；(C) 直接點火系統無分電盤；(D) 電子節氣門無怠速調整螺絲。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-11-s1",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 11,
+      "groupId": "pm-prof-2-113-g11",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-4",
+      "topicTags": [
+        "pm-prof-2:eng-prac-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-D-c"
+      ],
+      "stemMd": "有關汽缸蓋塑性螺栓鎖緊步驟之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "步驟一：先依 ①→⑩ 順序與鎖緊扭力規範值安裝",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "步驟二：再將汽缸蓋塑性螺栓依 ①→⑩ 順序拆鬆",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "步驟三：再依 ①→⑩ 順序與鎖緊扭力規範值安裝",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "步驟四：最後依 ①→⑩ 順序與鎖緊角度規範值鎖緊",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 汽缸蓋螺栓「鎖緊」係由中央向外側對角交叉進行（①→⑩），但「拆鬆」應採相反順序**由外側向中央對角交叉拆鬆**（⑩→①），以防止汽缸蓋受力不均產生翹曲變形。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-12-s2",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 12,
+      "groupId": "pm-prof-2-113-g11",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-4",
+      "topicTags": [
+        "pm-prof-2:eng-prac-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-D-c"
+      ],
+      "stemMd": "有關汽缸蓋塑性螺栓之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "安裝前，螺栓孔無須清潔異物",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "為高強度材質，重複使用時無須檢查其總長度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "置入汽缸蓋前，不可將螺栓座面及螺牙塗佈機油",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鎖至塑性區域後，旋緊角度再增加時其螺栓軸向張力變化不大",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 安裝前必須清潔螺栓孔內油水或異物，以免液壓撐裂汽缸體；(B) 塑性螺栓鎖過會產生永久伸長，須量測長度或直接換新；(C) 依多數原廠規範須在螺牙及座面塗薄層機油降低摩擦；(D) 塑性螺栓進入降伏（塑性）區域後，再增加轉角時軸向拉張力幾乎維持恆定（變化不大），可獲得均勻鎖緊力，正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-13-s1",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 13,
+      "groupId": "pm-prof-2-113-g13",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-9",
+      "topicTags": [
+        "pm-prof-2:eng-prac-9:kp-1",
+        "pm-prof-2:eng-prac-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-I-a",
+        "動機-實-引擎實-I-b"
+      ],
+      "stemMd": "拆開 Cyl. No.1 點火模組的接頭，點火開關轉至 ON，若此時 ECM 控制接頭 30 號腳位搭鐵，分別量測 ECM 接頭 30 號腳位電壓、點火模組接頭 1 號腳位的線束端電壓各約多少 V？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0，0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0，12",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12，0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "12，12",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ECM 30 號腳位已經搭鐵，故其對地電壓為 \\(0\\,\\text{V}\\)。同時繼電器線圈通電吸合，電瓶 12 V 經主繼電器接點直接送達點火模組 1 號腳位（線束端），故測得電壓約為 \\(12\\,\\text{V}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-14-s2",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 14,
+      "groupId": "pm-prof-2-113-g13",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:eng-prac-9",
+      "topicTags": [
+        "pm-prof-2:eng-prac-9:kp-1",
+        "pm-prof-2:eng-prac-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-引擎實-I-a",
+        "動機-實-引擎實-I-b"
+      ],
+      "stemMd": "承上題條件，並接回 Cyl. No.1 點火模組的接頭，甲：「當 ECM 傳輸觸發信號至 Cyl. No.1 點火模組接頭 2 號腳位時，點火線圈係在充磁狀態」；乙：「當第 1 缸火星塞跳火時，此時電晶體在導通狀態」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ECM 輸送高電位觸發信號至點火模組 2 號腳位時，功率電晶體**導通**，一次線圈通電建立磁場（充磁狀態，甲正確）；當觸發信號結束、電晶體由導通瞬間**截止**時，一次線圈電流中斷引起磁通急劇變化，二次線圈感應高壓使火星塞跳火（乙錯誤）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-15",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-1",
+      "topicTags": [
+        "pm-prof-2:cha-prac-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-A-b"
+      ],
+      "stemMd": "有關常用基本手工具之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "尖嘴鉗有一滑動支點，可調整鉗口開度以利夾持使用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "棘輪扳手使用時快速方便，可直接拆卸車輪螺帽 (栓)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "扭力扳手不使用時，應將扭力值調整至最低刻度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "L 型六角扳手短邊的尾端設計成半球形，可在傾斜角度內轉動螺栓",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 具滑動支點者為鯉魚鉗（滑接鉗），非尖嘴鉗；(B) 車輪螺帽緊度高，應先以加力桿或套筒把手鬆開，不可直接用棘輪扳手硬拆以免損壞棘輪機構；(C) 預置音響式扭力扳手不用時應歸回最低刻度，避免內部彈簧疲乏失準，正確；(D) 球型端通常設計於 L 型六角扳手之**長邊**尾端。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-16",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-7",
+      "topicTags": [
+        "pm-prof-2:cha-prac-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-G-a"
+      ],
+      "stemMd": "有關手排變速箱離合器總成安裝之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用導軸固定離合器片時，導軸須插入至與嚮導軸承接觸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以飛輪固定器限制飛輪轉動，安裝離合器總成後，必須將其拆除",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "安裝釋放軸承前，應將其浸泡在煤油中清洗乾淨後，再塗抹高溫黃油",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "更換新離合器片時，可使用砂紙擦拭以磨除離合器片表層保護蠟",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 現代離合器釋放軸承多為密封預填潤滑脂之滾珠軸承，**嚴禁浸泡於煤油或溶劑中清洗**，以免沖掉內部黃油造成軸承早期燒毀異音。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-17",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-3",
+      "topicTags": [
+        "pm-prof-2:cha-prac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-C-c"
+      ],
+      "stemMd": "圖 (四) 為碟式煞車鉗夾零件圖，當進行維修作業時，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "安裝時 ② 須塗抹煞車油",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "更換煞車塊時 ④ 須換新品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "安裝時 ① 與 ③ 須塗抹高溫黃油",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "分解維修時 ①、②、③ 及 ⑤ 須換新品",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** ① 為活塞油封、② 為分泵活塞、③ 為活塞防塵套、④ 為卡鉗滑動導銷、⑤ 為導銷防塵套。安裝活塞 ② 與矩形油封 ① 時，應塗抹**乾淨煞車油**潤滑（不可塗黃油，以免膨脹變質）；滑動導銷才需塗抹專用高溫矽基潤滑脂。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-17-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-17-fig1.webp",
+          "sha256": "68395e4e387ad1325362b8cb4836351f6a61e4a91b965bf0c323d4bc3612fbfe",
+          "width": 1020,
+          "height": 570,
+          "caption": "圖(四) 碟式煞車鉗夾零件圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-18",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-3",
+      "topicTags": [
+        "pm-prof-2:cha-prac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-C-c"
+      ],
+      "stemMd": "圖 (五) 為鼓式煞車之煞車鼓，維修中若無法徒手將其從車上拆下時，應如何處置？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用鐵榔頭用力敲擊煞車鼓平面處，使煞車鼓震動後鬆動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "使用兩支大型一字起子緩緩將煞車鼓撬出，勿傷及煞車背板",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "選用符合兩螺紋孔規格的螺栓，平均旋入使煞車鼓退出",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "使用熱風槍將煞車鼓加熱至高溫，以利拆下煞車鼓",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 煞車鼓面通常設有兩個標準頂出螺紋孔，若因鏽蝕緊卡無法徒手拉下，應選用相符規格的螺栓平均交替旋入，藉此平穩頂出煞車鼓（避免用鐵鎚敲擊或起子硬撬造成變形破損）。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-18-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-18-fig1.webp",
+          "sha256": "930e10f0d57c8449a0946ec0f262f21ddfc1b77a051b1163edfc8513163224a4",
+          "width": 648,
+          "height": 518,
+          "caption": "圖(五) 鼓式煞車之煞車鼓",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-19",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-2",
+      "topicTags": [
+        "pm-prof-2:cha-prac-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-B-b"
+      ],
+      "stemMd": "有關使用圖 (六) 拆胎機進行汽車輪胎拆裝作業之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "操作壓胎夾將輪胎與輪圈分離時，注意勿壓到胎紋磨耗指示標記位置",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在拆裝頭上塗上少許機油，以利翹棒將胎唇翹至拆裝頭上",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "輪胎安裝入輪圈後，應將氣嘴對準胎紋磨耗指示標記",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "輪胎安裝完成後，應再進行車輪平衡作業",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) 壓胎時應注意避開胎壓偵測器 (TPMS) 氣嘴位置；(B) 應在胎唇塗抹專用**輪胎潤滑劑或肥皂水**，嚴禁塗機油（會腐蝕橡膠）；(C) 應將氣嘴對準胎壁上的**黃色輕點記號**（而非磨耗指示）；(D) 輪胎拆裝後質量分布改變，必須重新執行車輪平衡作業，正確。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-19-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-19-fig1.webp",
+          "sha256": "c1eec70d534cd728e4d505bb17db8555cbf423c0a25cb5e2708a0e75405656b8",
+          "width": 704,
+          "height": 869,
+          "caption": "圖(六) 拆胎機",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-20",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-4",
+      "topicTags": [
+        "pm-prof-2:cha-prac-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-D-a"
+      ],
+      "stemMd": "圖 (七) 為避震器分解圖，① 緩衝墊，② 防塵套，③ 圈狀彈簧，④ 避震器支柱，下列哪項零件對車身高度異常影響最大？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 車身靜態重量主要由 **③ 圈狀彈簧**支撐，因此彈簧疲乏或斷裂對車身高度異常影響最大；④ 避震器支柱主要負責阻尼減震，① 緩衝墊與 ② 防塵套分別用於防衝底與防塵。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-20-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-20-fig1.webp",
+          "sha256": "5e021f273946538d57e2f90dd949a545136989b2e42c8bafa04cdf17c1dbfbbd",
+          "width": 1016,
+          "height": 710,
+          "caption": "圖(七) 避震器分解圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-21",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-8",
+      "topicTags": [
+        "pm-prof-2:cha-prac-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-H-a"
+      ],
+      "stemMd": "有關液壓式動力轉向系統液壓油更換作業之洩放步驟，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "引擎發動前，將排檔桿排至 P 檔位置",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "引擎發動，並保持在怠速狀態下",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將轉向油泵的出油管拆下，並接至廢油回收桶中",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "將方向盤左右轉動到底數次，以利排空液壓油",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 洩放液壓動力轉向油時，應拆下**回油管**（低壓側）接至回收桶，切勿拆下高壓出油管，以免高壓油噴濺或危險。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-22",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-5",
+      "topicTags": [
+        "pm-prof-2:cha-prac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-E-b"
+      ],
+      "stemMd": "有關底盤檢修作業，圖 (八) 係執行下列哪項維修？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "更換輪轂軸承固定卡環",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "更換輪轂軸承油封",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "更換整體式輪轂軸承",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "更換壓入式輪轂軸承",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖 (八) 顯示使用油壓床油壓頭搭配推桿與圓型襯塊，將軸承自轉向節孔中壓出或壓入，係屬於**更換壓入式輪轂軸承**之作業。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-22-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-22-fig1.webp",
+          "sha256": "04126f33e035613feb068d81348a5cfcb340a450d1da51500d64666458ba248b",
+          "width": 977,
+          "height": 639,
+          "caption": "圖(八) 油壓床壓入輪轂軸承示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-23",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-5",
+      "topicTags": [
+        "pm-prof-2:cha-prac-5:kp-1",
+        "pm-prof-2:cha-prac-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-E-a",
+        "動機-實-底盤實-H-a"
+      ],
+      "stemMd": "有關底盤檢修作業，圖 (九) 中甲、乙操作項目分別執行下列哪項元件檢查？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲：避震器，乙：輪轂軸承",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲：輪轂軸承，乙：橫拉桿球接頭",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲：輪轂軸承，乙：避震器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲：橫拉桿球接頭，乙：輪轂軸承",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 甲圖雙手握車輪**左右**兩側搖動，用來檢查轉向系統的**橫拉桿球接頭**間隙；乙圖雙手握車輪**上下**兩側搖動，用來檢查**輪轂軸承**（及控制臂球接頭）間隙。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-23-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-23-fig1.webp",
+          "sha256": "503657a69ba23e224827452a1b60632c6bc2d380b5360bf41572013b600947d2",
+          "width": 1213,
+          "height": 625,
+          "caption": "圖(九) 底盤車輪搖動檢查示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-24",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-6",
+      "topicTags": [
+        "pm-prof-2:cha-prac-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-F-b"
+      ],
+      "stemMd": "圖 (十) 為麥花臣式懸吊系統，進行前輪驅動軸總成更換時，若採用拆離避震器支柱固定螺栓方式進行，下列何者為非必要作業？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "拆下驅動軸固定螺帽",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "將下控制臂與轉向節拆離",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將避震器支柱與轉向節拆離",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "安裝後須實施車輪定位",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 更換前驅動軸時，拆下驅動軸大螺帽與避震器支柱兩顆固定螺栓即可將轉向節向外傾擺，騰出空間抽出驅動軸，因此**不須拆離下控制臂與轉向節**；惟拆過避震器固定螺栓可能影響外傾角，建議安裝後實施車輪定位。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-24-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-24-fig1.webp",
+          "sha256": "1a03fbac046788571e56820739922189b29f829783e8ffb6bc7ba6c872ee5b83",
+          "width": 898,
+          "height": 902,
+          "caption": "圖(十) 麥花臣式懸吊系統",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-25",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-9",
+      "topicTags": [
+        "pm-prof-2:cha-prac-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-I-a"
+      ],
+      "stemMd": "有關懸吊系統具片狀彈簧之後軸總成拆卸操作，甲：「使用千斤頂將車輛頂起後，即可進行後軸拆卸」；乙：「車輛頂起穩固後，可將千斤頂置於差速器殼下方頂住以利拆卸」；丙：「必須先拆卸片狀彈簧上 U 型螺栓，才能夠將後軸總成與片狀彈簧分離」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確，丙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 僅用千斤頂頂起車身不可直接作業，必須加放安全頂車架（馬椅）穩固支撐（甲錯誤）；支撐穩固後可用另一具千斤頂托住差速器殼下方以利緩降拆卸（乙正確）；片狀彈簧中央係以 U 型螺栓鎖固於後軸殼，須先拆下 U 型螺栓才能分離（丙正確）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-26",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-7",
+      "topicTags": [
+        "pm-prof-2:cha-prac-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-G-b"
+      ],
+      "stemMd": "圖 (十一) 為機械式離合器踏板構造示意圖，當離合器組裝完成後進行調整時，若圖中調整螺帽旋入太多，造成鋼索作用長度過短，最有可能造成下列何種現象？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "易產生換檔困難",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "踏板高度變高，操作不便利",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "踏板彈力變強，踩踏費力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "易產生離合器打滑，加速性能變差",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 調整螺帽旋入過多會使鋼索過緊（作用長度過短）、自由行程消失，釋放軸承持續輕壓膜片彈簧導致壓板壓緊力不足，因此**易產生離合器打滑、加速性能變差**。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-26-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-26-fig1.webp",
+          "sha256": "b9afe01f34b526a44f829d00d225b6a5b801feb9ab16a3dbbf15f3a243180f9e",
+          "width": 1040,
+          "height": 917,
+          "caption": "圖(十一) 機械式離合器踏板構造示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-27",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-8",
+      "topicTags": [
+        "pm-prof-2:cha-prac-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-H-a"
+      ],
+      "stemMd": "圖 (十二) 為齒桿與小齒輪式液壓動力轉向系統，轉向機總成拆卸，其主要步驟為：① 滑動軛與轉向機輸入軸間做對正記號，② 拆離中間軸與轉向機輸入軸，③ 拆卸轉向機的供油管與回油管，④ 拆卸轉向機總成固定螺栓，⑤ 橫拉桿球接頭與轉向節臂分離，下列拆解順序何者最正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①→②→③→④→⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①→②→③→⑤→④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "④→⑤→①→②→③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④→⑤→③→②→①",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 拆卸轉向機總成應先在轉向柱連接處做好對正記號（①）→ 拆離中間軸（②）→ 拆下油管（③）→ 分離兩側橫拉桿球接頭（⑤）→ 最後才拆轉向機總成固定螺栓取出（④）。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-27-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-27-fig1.webp",
+          "sha256": "9283c344294c48cc18d6b22cd92a08d8bbba7890fe1068d100279c73f9a01ceb",
+          "width": 923,
+          "height": 771,
+          "caption": "圖(十二) 齒桿與小齒輪式液壓動力轉向系統",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-28",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:cha-prac-9",
+      "topicTags": [
+        "pm-prof-2:cha-prac-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-底盤實-I-a"
+      ],
+      "stemMd": "當進行後軸總成組合時，圖 (十三) 係對差速器總成進行下列哪項檢查？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "盆形齒輪偏搖度",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "盆形齒輪與角尺齒輪的齒隙",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "邊齒輪與差速小齒輪的齒隙",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "邊齒輪與角尺齒輪的接觸面",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 圖 (十三) 以手固定角尺齒輪輸入凸緣，將千分錶測針垂直頂於盆形齒輪齒面來回轉動量測游隙，即為測量**盆形齒輪與角尺齒輪的齒隙（backlash）**。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-28-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-28-fig1.webp",
+          "sha256": "2f765243d8c6e3f72f41675fbb61cc36c7414d97e63d1fb21e4e3bfe10f303a8",
+          "width": 570,
+          "height": 679,
+          "caption": "圖(十三) 差速器總成檢查示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-29",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-3",
+      "topicTags": [
+        "pm-prof-2:ee-prac-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-C-c"
+      ],
+      "stemMd": "如圖 (十四) (甲) 圖所示之變壓器電路，變壓器一次側與二次側匝數比 \\(N_1 : N_2 = 10 : 1\\)，當 \\(V_1\\) 為正弦波，其 \\(V_{\\text{rms}} = 70\\,\\text{V}\\)，頻率 \\(100\\,\\text{Hz}\\) 時，若示波器測試棒之衰減開關選 \\(1\\times\\) 位置，\\(V_2\\) 的波形在示波器所顯示如圖 (十四) (乙) 圖所示，假設示波器旋鈕刻度檔位如下，則下列設定位置何者較正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3.5 V/DIV，2.0 ms/DIV",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3.5 V/DIV，2.5 ms/DIV",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5.0 V/DIV，2.0 ms/DIV",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5.0 V/DIV，2.5 ms/DIV",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 二次側有效值 \\(V_{2,\\text{rms}} = 70 / 10 = 7\\,\\text{V}\\)，峰值 \\(V_{2,\\text{p}} = 7\\sqrt{2} \\approx 9.9\\,\\text{V}\\)。圖 (乙) 波形峰值占約 \\(2\\,\\text{DIV}\\)，故垂直檔位為 \\(9.9 / 2 \\approx 5.0\\,\\text{V/DIV}\\)。又頻率 \\(100\\,\\text{Hz}\\) 之週期 \\(T = 10\\,\\text{ms}\\)，圖 (乙) 一週期占約 \\(4\\,\\text{DIV}\\)，故水平檔位為 \\(10 / 4 = 2.5\\,\\text{ms/DIV}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-29-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-29-fig1.webp",
+          "sha256": "31bda55443f77cc848c72857460e6dc90026112474961ad3cf5a1cabee98e66a",
+          "width": 678,
+          "height": 709,
+          "caption": "圖(十四) 變壓器電路與示波器波形",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-30",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-6",
+      "topicTags": [
+        "pm-prof-2:ee-prac-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-F-a"
+      ],
+      "stemMd": "有關圖 (十五) 電容器之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "為電解質電容器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "不能使用於濾波電路",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "多個電容器並聯後，其總電容量增加",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "忽略誤差值，電容量為 \\(102\\,\\mu\\text{F}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 圖 (十五) 標示 102K / 25V 為**陶瓷電容器**（非電解質電容，(A) 錯誤）；可用於高頻旁路或濾波（(B) 錯誤）；電容量標示 102 代表 \\(10 \\times 10^2\\,\\text{pF} = 1000\\,\\text{pF} = 0.001\\,\\mu\\text{F}\\)（(D) 錯誤）；電容器並聯時總電容量等於各電容量相加，故並聯後總電容量增加（(C) 正確）。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-30-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-30-fig1.webp",
+          "sha256": "6bd8a34985c6892eab90590a46dce5d8ef32a7914ba17c014b2f8ae893437657",
+          "width": 190,
+          "height": 405,
+          "caption": "圖(十五) 陶瓷電容器 102K 25V",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-31",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-4",
+      "topicTags": [
+        "pm-prof-2:ee-prac-4:kp-1",
+        "pm-prof-2:ee-prac-4:kp-2",
+        "pm-prof-2:ee-prac-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-D-a",
+        "動機-實-電電實-D-b",
+        "動機-實-電電實-D-d"
+      ],
+      "stemMd": "圖 (十六) 電路圖中線性可變電阻 (B10k) 旋轉軸的轉動角度範圍為 \\(0^\\circ \\sim 270^\\circ\\)，若將此可變電阻從最左邊 \\(0^\\circ\\) (電阻值最小位置) 順時針轉 \\(90^\\circ\\) 後，流經可變電阻之電流約為多少 mA？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1.9",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2.5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3.2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4.3",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 線性 (B 型) 可變電阻轉動 \\(90^\\circ\\) 後阻值為 \\(R_{\\text{var}} = 10\\,\\text{k}\\Omega \\times \\frac{90^\\circ}{270^\\circ} \\approx 3.33\\,\\text{k}\\Omega\\)。右側負載網路為上支路 \\(2 + 4 = 6\\,\\text{k}\\Omega\\) 與下支路 \\(1 + 2 = 3\\,\\text{k}\\Omega\\) 並聯，等效電阻 \\(R_p = \\frac{6 \\times 3}{6 + 3} = 2\\,\\text{k}\\Omega\\)。故總電流 \\(I = \\frac{10\\,\\text{V}}{3.33 + 2\\,\\text{k}\\Omega} \\approx 1.875\\,\\text{mA} \\approx 1.9\\,\\text{mA}\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-31-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-31-fig1.webp",
+          "sha256": "5cd15e2a8083b8fdbb3c07c203a9f132d0ddbdf0d76d7b5ec9eae585c0e4c5bb",
+          "width": 870,
+          "height": 561,
+          "caption": "圖(十六) 線性可變電阻電路圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-32",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-5",
+      "topicTags": [
+        "pm-prof-2:ee-prac-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-E-c"
+      ],
+      "stemMd": "圖 (十七) 電路中數位電流錶顯示約為多少 mA？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4.4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "–4.4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "–0.4",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 此單迴路總電阻 \\(R_T = 1 + 1.5 + 0.5 + 2 = 5\\,\\text{k}\\Omega\\)。兩電源極性皆為上正下負（反接相減），取電流錶由 `+` 至 `-`（順時針方向）為正：\\(I = \\frac{10\\,\\text{V} - 12\\,\\text{V}}{5\\,\\text{k}\\Omega} = \\frac{-2}{5} = -0.4\\,\\text{mA}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-32-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-32-fig1.webp",
+          "sha256": "db48918d6ef26361949ff47fe0952fd55076bc2d1d07d922885f922ed7d46a46",
+          "width": 821,
+          "height": 596,
+          "caption": "圖(十七) 數位電流錶電路圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-33",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-10",
+      "topicTags": [
+        "pm-prof-2:ee-prac-10:kp-1",
+        "pm-prof-2:ee-prac-10:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-J-a",
+        "動機-實-電電實-J-b"
+      ],
+      "stemMd": "圖 (十八) 脈波電壓 \\(v_s\\) 的低電壓準位為 0 V，高電壓準位為 5 V；電阻 \\(R_1\\) 與 \\(R_2\\) 作為限流電阻，以避免 BJT 與 LED 因過電流而損壞，BJT 作開關動作，操作在飽和與截止模式，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當 \\(v_s\\) 為高電壓準位 5 V 時，BJT 操作在截止模式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "當 \\(v_s\\) 為高電壓準位 5 V 時，LED 呈現明亮狀態",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "當 \\(v_s\\) 為低電壓準位 0 V 時，LED 為順向偏壓操作",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當 \\(v_s\\) 為低電壓準位 0 V 時，繼電器的開關接點為閉合",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 當 \\(v_s = 5\\,\\text{V}\\) 時，NPN BJT 進入**飽和導通**模式，繼電器線圈通電吸合常開 (N.O.) 接點，使 12 V 電源經接點與 \\(R_2\\) 順向偏壓 LED 而**發亮**（(B) 正確、(A) 錯誤）；當 \\(v_s = 0\\,\\text{V}\\) 時，BJT 截止、繼電器斷開，LED 不亮（(C)(D) 錯誤）。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-33-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-33-fig1.webp",
+          "sha256": "215423915c79755617d1306abc838652dc9920bfe44c96f945bf66ee9cef45ef",
+          "width": 804,
+          "height": 509,
+          "caption": "圖(十八) 電晶體繼電器 LED 控制電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-34",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-7",
+      "topicTags": [
+        "pm-prof-2:ee-prac-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-G-a"
+      ],
+      "stemMd": "一 10 匝的線圈，在時間 100 ms 內，磁通量由 1 Wb 線性變化為 2 Wb，則線圈感應產生的電動勢，以電壓錶量測其磁通量變化過程中最大電壓值約為多少 V？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "100",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 依冷次與法拉第電磁感應定律，感應電動勢大小 \\(e = N \\frac{\\Delta\\Phi}{\\Delta t} = 10 \\times \\frac{2 - 1}{0.1} = 100\\,\\text{V}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-35",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-9",
+      "topicTags": [
+        "pm-prof-2:ee-prac-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-I-b"
+      ],
+      "stemMd": "圖 (十九) \\(v_p\\) 為正弦波電壓，輸入到變壓器一次側，變壓器二次側為中心抽頭，連接一 TO-220 包裝的二極體後，即可在電阻 \\(R\\) 上的端電壓 \\(v_o\\) 呈現全波整流電壓波形，TO-220 包裝內部具有兩個二極體，下列連接方式何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① 連接 b，② 連接 a，③ 連接 c",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① 連接 b，② 連接 c，③ 連接 a",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① 連接 c，② 連接 b，③ 連接 a",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "① 連接 a，② 連接 b，③ 連接 c",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** TO-220 封裝內部為共陰極雙二極體（腳位 ② 為共同陰極，① 與 ③ 為各自陽極）。中心抽頭全波整流電路須將二次側兩端 b、c 分別接至兩顆二極體的陽極（①、③），共同陰極 ② 接至負載電阻 \\(R\\) 的正端 a，即可獲得正全波脈動直流輸出。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-35-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-35-fig1.webp",
+          "sha256": "0b748e189a11cf5f5ff44f1efcf2e216d87feb723524c8c6f3d449d3f2fdc02a",
+          "width": 1416,
+          "height": 614,
+          "caption": "圖(十九) 中心抽頭變壓器與 TO-220 二極體",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-36",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-9",
+      "topicTags": [
+        "pm-prof-2:ee-prac-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-I-a"
+      ],
+      "stemMd": "圖 (二十) 電阻 \\(R_1 = 500\\,\\Omega\\)，稽納二極體 (Zener Diode) 的崩潰電壓 \\(V_z = 5\\,\\text{V}\\)，電阻 \\(R = 1\\,\\text{k}\\Omega\\)，不考慮數位電流錶與稽納二極體的內阻，則電流 \\(I\\) 為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5 mA",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5 A",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1 mA",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1 A",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 假設稽納二極體處於崩潰穩壓區，負載 \\(R\\) 兩端電壓為 \\(V_Z = 5\\,\\text{V}\\)，流經 \\(R\\) 之電流 \\(I = \\frac{5\\,\\text{V}}{1\\,\\text{k}\\Omega} = 5\\,\\text{mA}\\)。驗證 \\(I_{R1} = \\frac{15 - 5}{500} = 20\\,\\text{mA} > 5\\,\\text{mA}\\)，故 \\(I_Z = 15\\,\\text{mA} > 0\\)，確定穩壓成立。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-36-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-36-fig1.webp",
+          "sha256": "e0f61e0c910319a6d15b34dfedc5b54452e4994ebc987490f57b613c7d192c3c",
+          "width": 1013,
+          "height": 540,
+          "caption": "圖(二十) 稽納二極體電流錶電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-37",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-3",
+      "topicTags": [
+        "pm-prof-2:ee-prac-3:kp-1",
+        "pm-prof-2:ee-prac-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-C-a",
+        "動機-實-電電實-J-a"
+      ],
+      "stemMd": "使用可量測二極體導通電壓的數位電錶，將其開關旋鈕轉至二極體檔位，進行如圖 (二十一) 所示之電晶體量測操作，其顯示之電壓約為多少 V？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.7",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 圖中以數位電錶二極體檔量測 NPN 電晶體之 B-E 接面，紅棒接 E（N 型）、黑棒接 B（P 型）屬**逆向偏壓**斷路狀態，數位電錶面板應顯示「OL」或「1」，而非電壓數值。官方確認說明指出題幹提問錯誤、選項無最適答案，故公告變更答案為**送分**。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-37-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-37-fig1.webp",
+          "sha256": "04f6fb8fdc8780cd6cbbc78e9243ccde6fa226af89b7c8e44511823b62e17e3c",
+          "width": 506,
+          "height": 445,
+          "caption": "圖(二十一) 數位電錶量測電晶體示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": "官方公告答案變更為送分"
+    },
+    {
+      "id": "pm-prof-2-113-38",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-10",
+      "topicTags": [
+        "pm-prof-2:ee-prac-10:kp-2",
+        "pm-prof-2:ee-prac-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-J-b",
+        "動機-實-電電實-D-b"
+      ],
+      "stemMd": "圖 (二十二) 為電晶體電路，當電晶體操作在飽和模式，\\(V_{CE} = 0.2\\,\\text{V}\\)，\\(I = 20\\,\\text{mA}\\)，LED 的順向導通電壓 \\(V_F = 2.4\\,\\text{V}\\)，不考慮電阻的誤差，則電阻 \\(R_C\\) 應選擇下列哪一個四環色碼？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "黃紫棕金",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "黃紫紅金",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "黃紫橙金",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "黃紫黃金",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 由 KVL 得 \\(R_C = \\frac{12 - V_F - V_{CE}}{I} = \\frac{12 - 2.4 - 0.2}{0.02} = \\frac{9.4}{0.02} = 470\\,\\Omega\\)。四環色碼中 470 Ω 對應「黃（4）紫（7）棕（\\(10^1\\)）金（\\(\\pm 5\\%\\)）」。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-2-113-38-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-2/113/pm-prof-2-113-38-fig1.webp",
+          "sha256": "d408fbb136fa87b48726070e6e8ce75792d14215791107df8b2c00158498e0d4",
+          "width": 721,
+          "height": 805,
+          "caption": "圖(二十二) 電晶體 LED 電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-39-s1",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 39,
+      "groupId": "pm-prof-2-113-g39",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-2",
+      "topicTags": [
+        "pm-prof-2:ee-prac-2:kp-1",
+        "pm-prof-2:ee-prac-3:kp-1",
+        "pm-prof-2:ee-prac-3:kp-2",
+        "pm-prof-2:ee-prac-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-B-a",
+        "動機-實-電電實-C-a",
+        "動機-實-電電實-C-b",
+        "動機-實-電電實-B-b"
+      ],
+      "stemMd": "有關配置電路與實驗的作業，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "多功能電錶可以量測電晶體 \\(h_{FE}\\) 值",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電壓錶使用時應與待測元件成串聯",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電源供應器調整 VOLTAGE 旋鈕之功能是調整其輸入電壓",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若要剪斷線徑超過 1.6 mm 的單芯線，則必須使用斜口鉗",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 一般多功能數位電錶具備 \\(h_{FE}\\) 檔位插孔可量測電晶體電流增益，正確；(B) 電壓錶應與待測元件**並聯**；(C) VOLTAGE 旋鈕調整的是**輸出電壓**；(D) 斜口鉗僅適用於 1.6 mm 以下之細導線，粗線應使用鋼絲鉗或電纜剪。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-2-113-40-s2",
+      "subject": "pm-prof-2",
+      "year": 113,
+      "questionNumber": 40,
+      "groupId": "pm-prof-2-113-g39",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "pm-prof-2:ee-prac-3",
+      "topicTags": [
+        "pm-prof-2:ee-prac-3:kp-1",
+        "pm-prof-2:ee-prac-2:kp-1",
+        "pm-prof-2:ee-prac-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-實-電電實-C-a",
+        "動機-實-電電實-B-a",
+        "動機-實-電電實-E-b"
+      ],
+      "stemMd": "使用多功能電錶並將開關旋鈕轉至 DCV 20 的位置，二條測試棒的測試對象與電錶之連接方式，如圖 (二十三) 所示，若忽略電阻的誤差值，其顯示的電壓為多少 V？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "–5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由圖 (二十三) 檢視麵包板接線，電源正極（+）已接至 \\(R_1\\) 左端（第 12 欄），但 \\(R_2\\)、\\(R_3\\) 右端（第 25 欄）並**未接線至電源負極（–）**，整個電路形成**斷路（無迴路電流）**，故 \\(R_1\\) 兩端壓降為 \\(0\\,\\text{V}\\)。電錶量測 \\(R_1\\) 兩端，故顯示 **0 V**。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
