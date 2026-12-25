@@ -17,9 +17,9 @@
       "const": 1
     },
     "subject": {
-      "description": "首批僅國文（統測寫作測驗為共同科目國文題型）；擴科時以 enum 演進。",
+      "description": "首批僅國文（統測寫作測驗為共同科目國文題型）；Phase 24 Wave 4 擴充納入外語群英語類專二寫作測驗（fl-eng-prof-2）。",
       "type": "string",
-      "const": "chinese"
+      "enum": ["chinese", "fl-eng-prof-2"]
     },
     "provenance": {
       "$ref": "#/definitions/provenance"
