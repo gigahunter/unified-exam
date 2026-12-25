@@ -1,0 +1,2907 @@
+{
+  "schemaVersion": 1,
+  "subject": "arts-prof-1",
+  "year": 114,
+  "tctePaperCode": "114-4y-20-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "arts-prof-1-114-g4",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 4–5 題",
+      "contextMd": "視覺藝術技法多樣且具有特色，範圍包括：繪畫、攝影、版畫、雕塑、多媒體和電影…等，辨識圖(二)六件作品後，依題目作答。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-g4-fig1",
+          "role": "context",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-g4-fig1.webp",
+          "sha256": "360443b848044f6461bd10741f1040b91b96dc1d5fb6662dd2f21f46ed050d3e",
+          "width": 1440,
+          "height": 697,
+          "caption": "圖(二) 六件視覺藝術作品",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "arts-prof-1-114-4-s1",
+        "arts-prof-1-114-5-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "arts-prof-1-114-g6",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 6–8 題",
+      "contextMd": "圖(三)為藝術家巴布羅．畢卡索 (Pablo Picasso) 於 1937 年作品《哭泣的女人》，畫中大膽的色彩和線條創造了多重稜角的塊面和形狀，是他最著名的作品之一。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-g6-fig1",
+          "role": "context",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-g6-fig1.webp",
+          "sha256": "d2e709328d9afa9fb92c13757b70b676d01a87814fc1d2fb46946141497718c3",
+          "width": 559,
+          "height": 671,
+          "caption": "圖(三) 畢卡索《哭泣的女人》",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "arts-prof-1-114-6-s1",
+        "arts-prof-1-114-7-s2",
+        "arts-prof-1-114-8-s3"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "arts-prof-1-114-g11",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 11–12 題",
+      "contextMd": "圖(五)由左至右為臺灣新興藝術團體「豪華朗機工」作品《聆聽花開的聲音》與《波光之翼》，他們取材於自然環境，憑著狂想討論與對社會人性的審視，透過跨領域集結與科技模擬下，不斷展現令人驚艷的藝術作品。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-g11-fig1",
+          "role": "context",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-g11-fig1.webp",
+          "sha256": "c5b5452472a7b3d457bbb71e9547890f1c0197ef0b9c0b946d3f8fe18fb6dd5e",
+          "width": 1440,
+          "height": 532,
+          "caption": "圖(五) 豪華朗機工《聆聽花開的聲音》與《波光之翼》",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "arts-prof-1-114-11-s1",
+        "arts-prof-1-114-12-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "arts-prof-1-114-g22",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "title": "閱讀下文，回答第 22–24 題",
+      "contextMd": "外籍配偶與勞工在臺灣屬於相對較為弱勢的族群，許多藝術家以紀錄片、行動表演、視覺作品、歌曲演唱各種方式來為他們發聲，辨識圖(十一)四件作品後，依題目作答。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-g22-fig1",
+          "role": "context",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-g22-fig1.webp",
+          "sha256": "08001e12e5710c35df994172b4e799b50ce63aee92cc137c204f888f1de42c43",
+          "width": 1440,
+          "height": 678,
+          "caption": "圖(十一) 四件關懷移工與外籍配偶之作品",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "arts-prof-1-114-22-s1",
+        "arts-prof-1-114-23-s2",
+        "arts-prof-1-114-24-s3"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "arts-prof-1-114-1",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-6",
+      "topicTags": [
+        "arts-prof-1:art-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-F-a"
+      ],
+      "stemMd": "文化部將「文化創意產業」定義為：「源自創意或文化積累，透過智慧財產之形成及運用，具有創造財富與就業機會之潛力，並促進全民美學素養，使國民生活環境提升」，並列出十六類產業，下列何者不屬於「文化創意產業」的內容項目？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-1-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-1-opt-a.webp",
+              "sha256": "6d27f7c77a7c41de1ae965fd5ee0bc004e725933f24c1d0150ddd2a4f2a5ea0e",
+              "width": 363,
+              "height": 233,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-1-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-1-opt-b.webp",
+              "sha256": "0ebf8901c4709207805f61d1093b843214abf3ad157a7dc3295b5d141a7f8d3d",
+              "width": 363,
+              "height": 233,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-1-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-1-opt-c.webp",
+              "sha256": "4d83b23565dae2ab89e5d522f27983ba393a719c3abb99af3d1070d7d69646a4",
+              "width": 363,
+              "height": 233,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-1-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-1-opt-d.webp",
+              "sha256": "96fcc414745900fc66ce6d088a76cdeaeff9920a85eb0cfe5ecf7cad64304ec4",
+              "width": 364,
+              "height": 233,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (B) 優人神鼓、(C) 金枝演社、(D) 雲門舞集皆屬文化創意產業中的「表演藝術產業」；(A) 博客來為綜合網路書店／電子商務零售通路平臺，不屬於文化部定義之文創產業項目。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-2",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-7",
+      "topicTags": [
+        "arts-prof-1:art-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-G-a"
+      ],
+      "stemMd": "「普普藝術」(Pop Art) 特點在於從大眾文化取材，後來也影響了流行文化，圖(一)作品為下列哪位普普藝術家創作，運用一般大眾習以為常的漫畫影像，放大細節與網點的形式衝擊視覺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "羅伊．李奇登斯坦 (Roy Lichtenstein)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "克拉斯．歐登伯格 (Claes Oldenburg)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "皮特．蒙德里安 (Piet Mondrian)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "安迪．沃荷 (Andy Warhol)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 美國普普藝術家羅伊・李奇登斯坦以放大美式連環漫畫分鏡、粗黑輪廓線、三原色與班傑明網點（Ben-Day dots）為其標誌風格。故選 (A)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-2-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-2-fig1.webp",
+          "sha256": "f33de11a791e5bde24c7595def2e72ece0517f263db13a15d660567ed15d590a",
+          "width": 430,
+          "height": 435,
+          "caption": "圖(一) 普普藝術漫畫風格作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-3",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-6",
+      "topicTags": [
+        "arts-prof-1:art-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-F-b"
+      ],
+      "stemMd": "知名作家瓊瑤 2024 年 12 月 4 日離世，享壽 86 歲，留下眾多的文學作品如《窗外》、《煙雨濛濛》、《六個夢》、《幾度夕陽紅》等暢銷書。關於臺灣目前「著作財產權」的規定，上述瓊瑤的著作到了哪一年之後，會超過著作財產權存續期間？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2025 年",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2055 年",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2065 年",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2075 年",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 依我國《著作權法》規定，著作財產權存續於著作人生存期間及其死亡後 50 年，算至死亡後第 50 年之 12 月 31 日止。2024 + 50 = 2074 年底屆滿，故於 2075 年起進入公有領域。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-4-s1",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": "arts-prof-1-114-g4",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "水彩技法分為透明和不透明，透明的可表現一層一層的層次變化，不透明的則可以呈現飽和的色塊，使用此技法為圖(二)中哪一個編號作品？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "⑥",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** ① 藍蔭鼎《臺灣鄉景》為透明水彩代表作；② 郭雪湖《圓山附近》與 ⑥ 林玉山《蓮池》為膠彩畫；③ 黃心健《沙中房間》為 VR 互動藝術；④ 楊柳青年畫為木版年畫；⑤ 歐豪年《竹》為水墨畫。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-5-s2",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": "arts-prof-1-114-g4",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3",
+        "arts-prof-1:art-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c",
+        "藝術-專-藝概-D-e"
+      ],
+      "stemMd": "視覺藝術都需要透過媒介進行傳達，圖(二)哪一件作品運用虛擬實境 (Virtual Reality) 方式觀看？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "⑥",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ③ 黃心健與蘿瑞・安德森合作之《沙中房間》（La Camera Insabbiata）為運用 VR 頭戴式顯示器體驗的虛擬實境新媒體藝術作品。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-6-s1",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": "arts-prof-1-114-g6",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2",
+        "arts-prof-1:art-2:kp-1",
+        "arts-prof-1:art-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b",
+        "藝術-專-藝概-B-a",
+        "藝術-專-藝概-C-a"
+      ],
+      "stemMd": "從《哭泣的女人》繪畫與表現形式來看，此作品屬於下列哪個西方藝術時期的風格？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "未來主義 (Futurism)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "新表現主義 (Neo-expressionism)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "立體主義 (Cubism)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "超現實主義 (Surrealism)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 畢卡索《哭泣的女人》拆解並重組臉部多重視角，以幾何稜角塊面呈現人物極端情緒，屬於「立體主義」（Cubism）典型風格。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-7-s2",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": "arts-prof-1-114-g6",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2",
+        "arts-prof-1:art-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b",
+        "藝術-專-藝概-B-a"
+      ],
+      "stemMd": "從作品創作的背景與畫中女子圖像表現來看，藝術家想傳達的是下列哪種涵義？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "表達遭受感情傷害而飽受內心煎熬的女子",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "述說戰爭的恐懼造成女子內心痛苦陰影",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "呈現受貧窮壓迫而產生極度絕望的女子",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "描繪孤獨的壓抑感帶給女子悲傷的處境",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 《哭泣的女人》延續同年《格爾尼卡》的西班牙內戰主題，藉破碎尖銳的線條與臉部表情控訴戰爭暴力帶給無辜平民的創傷與恐懼。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-8-s3",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": "arts-prof-1-114-g6",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-1",
+        "arts-prof-1:art-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-a",
+        "藝術-專-藝概-C-b"
+      ],
+      "stemMd": "圖(四)是同期稍早於《哭泣的女人》所繪畫的另一幅畫作《格爾尼卡》，是畢卡索以象徵手法的方式表現之作品，關於該作品目前典藏於下列何處？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紐約現代藝術博物館",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "倫敦泰德美術館",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "維多利亞國立美術館",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "索菲亞王后國家藝術中心博物館",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 畢卡索《格爾尼卡》（Guernica）早年曾寄藏於紐約 MoMA，依其遺願於西班牙民主化後在 1981 年歸還西班牙，目前典藏於馬德里的「索菲亞王后國家藝術中心博物館」。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-8-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-8-fig1.webp",
+          "sha256": "eb84048e1c27429274e2f816a8b25f1b4b89d28f8c7f0b4a8daf68e2b49c5200",
+          "width": 945,
+          "height": 459,
+          "caption": "圖(四) 畢卡索《格爾尼卡》",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-9",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-7",
+      "topicTags": [
+        "arts-prof-1:art-7:kp-1",
+        "arts-prof-1:art-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-G-a",
+        "藝術-專-藝概-G-b"
+      ],
+      "stemMd": "當代的流行文化主要是以媒體作為媒介，尤其以自媒體 (Self-media) 為主要擴散機制，達到無遠弗屆的延伸功能，跨越了國界。下列何者不屬於自媒體的社群平台？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-9-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-9-opt-a.webp",
+              "sha256": "6fa44fa43d1308e83c3b50fb0a01424b18ae51b68aacdf35d0b4a6b2b59b629d",
+              "width": 269,
+              "height": 269,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-9-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-9-opt-b.webp",
+              "sha256": "ed265490bcdaa7dd9d2e7cf84f542955b8660fa32e4b80985f04c87c35b1393d",
+              "width": 269,
+              "height": 269,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-9-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-9-opt-c.webp",
+              "sha256": "7a3fa5e048055bab28b5804e1d3ea5c34f0ebba6197acd65dabd084039bd0795",
+              "width": 269,
+              "height": 269,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-9-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-9-opt-d.webp",
+              "sha256": "c8aeeeda461237858c335eae81d18c945bf132ae6da47dce796211a243d51395",
+              "width": 269,
+              "height": 269,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (A) TikTok、(B) X（原 Twitter）、(C) Instagram 皆為用戶自製內容（UGC）與互動擴散的自媒體社群平臺；(D) Netflix 為 OTT 影音串流訂閱平臺，非自媒體社群平臺。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-10",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-3",
+      "topicTags": [
+        "arts-prof-1:art-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-C-a"
+      ],
+      "stemMd": "《西遊記》是一部知名東方神魔文學，內容描述唐三藏與徒弟四人西天取經的故事，虛構情節驚險刺激，人物刻劃生動有趣，表現了懲惡揚善的事蹟，從文學體裁的分類來看，此部作品應屬於下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "史傳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "散文",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "小說",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "詩歌",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 《西遊記》為明代吳承恩所著長篇章回體神魔「小說」，具完整虛構情節與鮮明人物塑造。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-11-s1",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": "arts-prof-1-114-g11",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-1",
+        "arts-prof-1:art-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-a",
+        "藝術-專-藝概-D-e"
+      ],
+      "stemMd": "據說團隊中已故設計師張耿豪在自己電腦螢幕貼上一張標籤，上面有段話：「藝術不是再現真實，而是創造相同強度的真實。」，而這也是團員不斷追求的創作精神，關於這段話是出自下列哪位藝術家對藝術模仿說的主張？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "巴布羅．畢卡索 (Pablo Picasso)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "薩爾瓦多．達利 (Salvador Dali)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "阿爾伯多．傑克梅蒂 (Alberto Giacometti)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "查爾斯．波特萊爾 (Charles Baudelaire)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「藝術不是再現真實，而是創造相同強度的真實」出自瑞士當代雕塑家阿爾伯多・傑克梅蒂（Alberto Giacometti）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-12-s2",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": "arts-prof-1-114-g11",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-5",
+        "arts-prof-1:art-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-e",
+        "藝術-專-藝概-E-a"
+      ],
+      "stemMd": "圖(五)作品《波光之翼》，榮獲 2024 年第九屆公共藝術獎「藝術創作獎」殊榮，關於此作品設置地點為下列何處？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "高雄流行音樂中心",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "臺灣電力公司新竹區營業處",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺南市立圖書館總館",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "國立臺灣史前文化博物館",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 豪華朗機工創作之光電機械公共藝術《波光之翼》設置於「高雄流行音樂中心」（愛河灣畔），並榮獲第九屆公共藝術獎藝術創作獎。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-13",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-2",
+      "topicTags": [
+        "arts-prof-1:art-2:kp-1",
+        "arts-prof-1:art-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-B-a",
+        "藝術-專-藝概-G-c"
+      ],
+      "stemMd": "藝術在宗教上扮演相當重要的角色，有時宗教需藉由具體的形象表現以達到溝通的效果，因此常見宗教雕刻或繪畫出現於寺廟或教堂裡，圖(六)作品所在於大甲媽祖遶境進香活動重要駐駕地點，為下列哪一個臺灣傳統廟宇與創作技法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "嘉義新港奉天宮剪黏",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "新北三峽祖師廟交趾陶",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺南開基天后宮剪黏",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "臺北龍山寺交趾陶",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 大甲媽祖遶境九天八夜的傳統重要駐駕／祝壽地點為「嘉義新港奉天宮」；圖(六)為廟宇屋頂華麗的「剪黏」龍雕裝飾工藝。故選 (A)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-13-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-13-fig1.webp",
+          "sha256": "0b13779a8857fc07d0cbc3354cfaaa2b9c5c9c7bb8ea4baf39b14668bc1e9cdc",
+          "width": 632,
+          "height": 437,
+          "caption": "圖(六) 臺灣傳統廟宇作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-14",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-7",
+      "topicTags": [
+        "arts-prof-1:art-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-G-a"
+      ],
+      "stemMd": "圖(七)為迪士尼與潮流藝術家丹尼爾．阿爾軒 (Daniel Arsham) 合作的潮流玩具，「潮流藝術」是近幾年間竄出的新名詞，然而卻能瞬間攻佔藝術市場的目光，這種以商業性、話題性與行銷的觀點，承襲著下列哪個藝術運動以來的主張？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "未來主義 (Futurism)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "普普藝術 (Pop Art)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "福魯克薩斯 (Fluxus)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "達達主義 (Dadaism)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 「普普藝術」（Pop Art）打破純藝術與商業大眾文化的界線，大量結合消費商品、媒體符號與流行行銷，成為當代潮流藝術的重要源頭。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-14-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-14-fig1.webp",
+          "sha256": "1794d1f1a3d4db6c28275c15b99da102ad6cbd2d1580e9502065b2baa89ab002",
+          "width": 655,
+          "height": 448,
+          "caption": "圖(七) 迪士尼與丹尼爾·阿爾軒合作潮流玩具",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-15",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2",
+        "arts-prof-1:art-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b",
+        "藝術-專-藝概-G-d"
+      ],
+      "stemMd": "2024 年巴黎奧運開幕式的演出，因為一段跨性別者的表演橋段，如圖(八)所示，被認為指涉基督宗教的經典意象，此演出被認為指涉仿效的作品為下列哪一個創作者與作品？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "拉斐爾 (Raphael) /《西斯汀聖母》",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "多那太羅 (Donatello) /《創世紀》",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "米開朗基羅 (Michelangelo) /《最後的審判》",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "李奧納多．達文西 (Leonardo da Vinci) /《最後的晚餐》",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 該橋段因長桌橫向人物群像構圖而被外界聯想至達文西文藝復興名作《最後的晚餐》（主辦方後說明靈感亦源自希臘神話酒神宴席）。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-15-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-15-fig1.webp",
+          "sha256": "a7a83f42fcd26aebc13abc5d885cca7440c511e571f3494879cc486e56694e42",
+          "width": 1098,
+          "height": 492,
+          "caption": "圖(八) 2024 巴黎奧運開幕式演出",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-16",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-5",
+      "topicTags": [
+        "arts-prof-1:art-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-E-a"
+      ],
+      "stemMd": "最早在法規中開始明定大型建設都要設立公共藝術基金，為下列哪個國家？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "美國",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "澳大利亞",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "法國",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "日本",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「法國」於 1951 年率先頒布「1% 藝術法案」（1% artistique），規定公有建築興建經費須提撥 1% 用於公共藝術設置，早於美國費城 1959 年城市法案。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-17",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2",
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b",
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "圖(九)為一幅 1995 年所創作的抽象畫《無限》，圖像中融合「圓點」與「無限的網」的視覺表現，為下列哪位藝術家風格？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "草間彌生 (Kusama Yayoi)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "奈良美智 (Nara Yoshitomo)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鹽田千春 (Shiota Chiharu)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "六角彩子 (Rokkaku Ayako)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 日本當代藝術家草間彌生以反覆增生的「圓點」與「無限的網」（Infinity Nets）為最具辨識度的創作語彙，反映其自我消融與無限空間的心理經驗。故選 (A)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-17-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-17-fig1.webp",
+          "sha256": "7f3ffb228c9f1dfc341a93a37027adba25bae0ee9a26f2da0ec48fa5e0fb0b2f",
+          "width": 511,
+          "height": 741,
+          "caption": "圖(九) 1995 年《無限》",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-18",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-7",
+      "topicTags": [
+        "arts-prof-1:art-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-G-c"
+      ],
+      "stemMd": "下列何者為聯合國教科文組織的標誌？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-18-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-18-opt-a.webp",
+              "sha256": "2ed60ebba507ba08c29675b0af87f57a9dae091a128543fa44a5818b660f94fe",
+              "width": 335,
+              "height": 288,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-18-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-18-opt-b.webp",
+              "sha256": "ad67f71096a9226d7c106515a816957e7889916337766a42c50ec240e3db6d35",
+              "width": 337,
+              "height": 290,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-18-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-18-opt-c.webp",
+              "sha256": "59c638e9afd6d4e96f9a8094fd9621ac679a99bcefc10bae4296ef678966858f",
+              "width": 341,
+              "height": 267,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-18-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-18-opt-d.webp",
+              "sha256": "3c50cae0eb01a4b59b8bf25289a85cdcb727754b50a340c0c4ceea7737bd11e1",
+              "width": 337,
+              "height": 299,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (C) 以希臘神廟柱式結合「UNESCO」字樣，即為聯合國教育、科學及文化組織（UNESCO）官方標誌。(A) 為聯合國環境署 UNEP、(B) 為世界衛生組織 WHO、(D) 為聯合國工業發展組織 UNIDO。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-19",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-5",
+      "topicTags": [
+        "arts-prof-1:art-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-E-a"
+      ],
+      "stemMd": "西方自第一次工業革命後，因為經濟的逐漸發展，重視公共空間美感的營造，與下列哪一種文化的興起有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "中產階級文化",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "教育文化",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "政治文化",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "建築文化",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 第一次工業革命後工商業繁榮帶動「中產階級」（布爾喬亞）興起，休閒生活、藝文鑑賞與城市公共公園、博物館、咖啡館等空間美感需求隨之擴張。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-20",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "宋朝畫家郭熙在《林泉高致》一書中寫到三遠法，描述不同角度畫山，下列何者為三遠法之一？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "自山下仰望山巔的高遠",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "自前山窺視後山的長遠",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "自山谷眺望山峰的遙遠",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "自深山望向淺山的廣遠",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 北宋郭熙《林泉高致》提出山水畫構圖「三遠法」：高遠（自山下仰望山巔）、深遠（自山前窺山後）、平遠（自近山望遠山）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-21",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b"
+      ],
+      "stemMd": "記者阿村寫了一篇國際藝文新聞，如圖(十)所示，新聞畫面中提到的教堂與建築師分別是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "羅馬「沙特大教堂」/ 皮薩 (Nicola Pisa)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "佛羅倫斯「百花堂」/ 喬托 (Giotto di Bondone)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "柏林「科隆大教堂」/ 克維 (Master Gerhard)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "巴塞隆納「聖家堂」/ 高第 (Antonio Gaudi)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖(十)為西班牙巴塞隆納「聖家堂」（Sagrada Família），由天才建築師安東尼・高第接手設計，自 1882 年動工至今歷時逾 140 年仍持續興建。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-21-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-21-fig1.webp",
+          "sha256": "06b2f54b50a7bae7c1dd5742695fbd8b06272c080b074b2744faf92193987328",
+          "width": 1098,
+          "height": 739,
+          "caption": "圖(十) 國際藝文新聞教堂畫面",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-22-s1",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": "arts-prof-1-114-g22",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-5",
+      "topicTags": [
+        "arts-prof-1:art-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-E-a"
+      ],
+      "stemMd": "紀錄片《飄洋過海的家》，描述外籍配偶、新移民女性，經由婚姻進入臺灣社會的辛苦歷程，關於此作品與導演的配對，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① / 林筱芳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② / 陳界仁",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ / 吳平海",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ / 葉雨涵",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 圖(十一) ③ 為導演吳平海拍攝之紀錄片《飄洋過海的家》，真實記錄外籍新娘／新住民女性離鄉背井在臺生活的處境與心聲。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-23-s2",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": "arts-prof-1-114-g22",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-5",
+      "topicTags": [
+        "arts-prof-1:art-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-E-a"
+      ],
+      "stemMd": "圖(十一)哪個編號作品，描述一群原本於聯福製衣廠工作的女工，受到工廠惡性關廠，沒有拿到退休金或資遣費的故事？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** ② 為藝術家陳界仁代表作《加工廠》（Factory），邀請桃園聯福製衣廠失業女工重返荒廢廠房拍攝，見證產業外移與勞動正義議題。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-24-s3",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": "arts-prof-1-114-g22",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-5",
+      "topicTags": [
+        "arts-prof-1:art-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-E-a"
+      ],
+      "stemMd": "圖(十一)哪個編號作品，描述移工各自的工作與生命故事，每個人的生活處境與樣貌可能不盡相同，卻同樣都懷抱著或大或小的夢想，並且收錄在《夜色》專輯中，以 MV 方式呈現？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** ① 為紀錄與關懷移工夢想處境之影像作品，收錄於《夜色》專輯並以音樂錄影帶（MV）形式呈現。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-25",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-6",
+      "topicTags": [
+        "arts-prof-1:art-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-F-b"
+      ],
+      "stemMd": "深度偽造 (Deepfake) 技術的濫用是一個令人擔憂的議題，它對個人、社會乃至民主制度都帶來了巨大的挑戰，下列何者為深度偽造技術最主要的危害？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "提高影片製作的效率",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "降低影像編輯的成本",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "造成虛假訊息散播",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "促進藝術創作的多元性",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** Deepfake 運用深度學習合成逼真的假影像與假聲音，最主要危害在於遭惡意濫用製造假新聞、詐騙或抹黑，造成「虛假訊息散播」並破壞社會信任。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-26",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-6",
+      "topicTags": [
+        "arts-prof-1:art-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-F-a"
+      ],
+      "stemMd": "文化部 (前文建會) 將臺灣菸酒公司繳回國家之倉庫群共五個閒置空間，規劃為「文化創意產業園區」，希望能發揮集聚、擴散、示範與文化設施等多項功能。下列何者為文化部最初所規劃由閒置空間整建的五大文化創意產業園區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "華山文化創意產業園區",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "高雄駁二文化創意園區",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺南蕭壠文化創意園區",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "花蓮原民文化創意園區",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 文化部最初以臺灣菸酒公司繳回閒置舊酒廠整建的五大文創園區為：臺北華山、臺中、嘉義、臺南與花蓮文化創意產業園區。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-27",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-e"
+      ],
+      "stemMd": "建築應與自然環境和諧共生，考慮到節能、環保等因素，以打造永續家園，下列何者為獲得臺灣綠建築標章之建築？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "臺北總統府",
+          "images": [
+            {
+              "id": "arts-prof-1-114-27-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-27-opt-a.webp",
+              "sha256": "1dd1becd3a998eb0a09bb5de279a88394f93a650a45347f30c4a0c9a63246229",
+              "width": 650,
+              "height": 378,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "故宮南院",
+          "images": [
+            {
+              "id": "arts-prof-1-114-27-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-27-opt-b.webp",
+              "sha256": "33e69c2b3efb7aab409fa54bda0c8dff9dc6a0e902b8ba10f69f447fa53e7bb3",
+              "width": 505,
+              "height": 386,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "桃園客家文化館",
+          "images": [
+            {
+              "id": "arts-prof-1-114-27-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-27-opt-c.webp",
+              "sha256": "e6ac99e8a29a46462146179865d730a2d8eb97bce689c2d8a4291843d77324f5",
+              "width": 504,
+              "height": 387,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "屏東菸廠 1936 文化基地",
+          "images": [
+            {
+              "id": "arts-prof-1-114-27-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-27-opt-d.webp",
+              "sha256": "bdbf4fdaa8313762b6220629f09c7937a972f8429be807adf7ad6c5522d8161c",
+              "width": 505,
+              "height": 387,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 官方確認說明：(B) 故宮南院獲最高等級「鑽石級」臺灣綠建築標章；(C) 桃園客家文化館亦於民國 95 年通過綠建築標章審查（當時尚未分級），同樣符合綠建築認證建築。故本題公告答案為 (B) 或 (C) 皆可。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": "官方公告答案：B 或 C 皆可"
+    },
+    {
+      "id": "arts-prof-1-114-28",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-b"
+      ],
+      "stemMd": "圖(十二)為著名德國舞蹈家魯道夫．拉邦 (Rudolfvon Laban) 正在講解他所開創的舞蹈系統，他將動作的五大元素用各種形象的符號把舞蹈動作記錄下來，這個系統稱為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "舞蹈動作系統",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "舞蹈記譜系統",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "舞蹈軌跡系統",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "舞蹈語言系統",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 魯道夫・拉邦開發「拉邦舞譜」（Labanotation），運用幾何符號精確記錄人體動作的方向、時間、空間與力度，是國際通用的舞蹈記譜系統。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-28-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-28-fig1.webp",
+          "sha256": "2a70338ed30ae0435c97774f0fb37968b489cfd26840bd5fc8656c309cfa414f",
+          "width": 418,
+          "height": 578,
+          "caption": "圖(十二) 魯道夫·拉邦",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-29",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2",
+        "arts-prof-1:art-4:kp-1",
+        "arts-prof-1:art-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b",
+        "藝術-專-藝概-D-a",
+        "藝術-專-藝概-G-d"
+      ],
+      "stemMd": "編劇婉琳某天編寫一個動畫劇本內容：「內景 / 中世紀歐洲 / 白天，① 一位僧侶在哥德式教堂中，② 以馬賽克鑲嵌的方式在牆製作著聖畫，③ 繪畫內容是巴洛克風格的貴族，④ 城內響起複音音樂樂曲。」依照正確的中世紀時期藝術演進，哪一段劇情不存在實際中世紀歐洲藝術形式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① 一位僧侶在哥德式教堂中",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "② 以馬賽克鑲嵌的方式在牆製作著聖畫",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③ 繪畫內容是巴洛克風格的貴族",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④ 城內響起複音音樂樂曲",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「巴洛克風格」興起於 16 世紀末至 18 世紀初，遠晚於中世紀（約 5–15 世紀），因此 ③ 不可能存在於中世紀歐洲。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-30",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "小明要拍攝淺景深的人像照片，正在為選購哪顆鏡頭困擾，若他希望拍攝出背景失焦，虛化最明顯且主體不變形的人像照，下列哪顆鏡頭最符合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "24 - 70 mm F 2.8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "28 - 75 mm F 4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "70 - 200 mm F 4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "70 - 200 mm F 2.8",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 官方確認說明：欲同時獲得最明顯的背景虛化（淺景深）與最小的人像變形，應選最大光圈（F2.8 大於 F4）且長焦望遠端（70–200 mm 較廣角 24 mm 桶狀變形小）之鏡頭，即 70–200 mm F2.8。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-31",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-a"
+      ],
+      "stemMd": "天圓地方是古代先哲們認識世界的思維方式，諸多古代青銅器物多以天圓地方造形來具體體現這種概念，天圓地方的實踐觀念，是哪一個地區傳統思想？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "古埃及時代",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "巴比倫時代",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "古中國時代",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "中世紀西方封建時代",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「天圓地方」為中國古代宇宙觀，常見於青銅禮器、玉琮、錢幣與古建築（如北京天壇與地壇）造型中。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-32",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "藝術歷史脈絡中，許多藝術家試圖用繪畫在平面上表現空間。西方自文藝復興時代開始，逐漸發展出在平面上繪製出真實三度空間的「透視法」，下列哪一張電影海報，有明顯使用三點透視來構成畫面？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-32-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-32-opt-a.webp",
+              "sha256": "05109bbcd213587dd375b29865e26fce1870d40360475453ee32cd8261036872",
+              "width": 348,
+              "height": 505,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-32-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-32-opt-b.webp",
+              "sha256": "6611a21351db31e47aeb9ed762e4c66c6d8cceab58136b76b4d6ce839cc19cfa",
+              "width": 350,
+              "height": 483,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-32-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-32-opt-c.webp",
+              "sha256": "7014bd84d13a3848598595718213d763c7d23681c33316e9fbe92087f68022a9",
+              "width": 348,
+              "height": 505,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-32-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-32-opt-d.webp",
+              "sha256": "019e069aa592fad6c5fb7e47c9c6b0c4aaa680b957fd1ac0286abed62332092e",
+              "width": 348,
+              "height": 505,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A)《ID4 星際終結者》海報採用強烈仰角視點，高樓垂直線與兩側水平線向三個消失點收斂，構成典型「三點透視」以增強壓迫與宏偉感。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-33",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-6",
+      "topicTags": [
+        "arts-prof-1:art-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-F-a"
+      ],
+      "stemMd": "除了五大創意產業園區外，臺灣各地還有許多不同型態的文化創意園區，下列知名縣市與文創園區配對，何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "臺北四四南村",
+          "images": [
+            {
+              "id": "arts-prof-1-114-33-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-33-opt-a.webp",
+              "sha256": "03e49c10a04538c19949f24bfc1433e8b1f9cbae2eacf35eb36e98c5df075504",
+              "width": 504,
+              "height": 387,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "嘉義藍晒圖文創園區",
+          "images": [
+            {
+              "id": "arts-prof-1-114-33-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-33-opt-b.webp",
+              "sha256": "3d02a7adb064bcd15478e63ce3958040836f34414b1d56bed69f1842fa66b7dc",
+              "width": 504,
+              "height": 387,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "宜蘭中興文創園區",
+          "images": [
+            {
+              "id": "arts-prof-1-114-33-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-33-opt-c.webp",
+              "sha256": "279e9944162b1a5eed69075f46faf47a7bccbe72b36c7483a0e2ed8fb24c9f14",
+              "width": 505,
+              "height": 387,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "臺東原住民族文化創意產業聚落",
+          "images": [
+            {
+              "id": "arts-prof-1-114-33-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-33-opt-d.webp",
+              "sha256": "b1ebf7ca5338cdd59d390d42f95e01fbd99205cfb631e10054c41341dca95e5c",
+              "width": 504,
+              "height": 387,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 藍晒圖文創園區位於「臺南市」（南區新光三越對面，前身為司法宿舍群），而非嘉義市。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-34",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b"
+      ],
+      "stemMd": "圖(十三)為一幅運用小小兵 (Minions) 仿製知名畫作《戴珍珠耳環的少女》所進行的二創作品，而關於《戴珍珠耳環的少女》的作者是一位擅長靜物畫與暗箱 (Obscura) 技巧的荷蘭藝術家，這位藝術家為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "尼可拉．普桑 (Nicolas Poussin)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "約那斯．維梅爾 (Johannes Vermeer)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "弗蘭斯．哈爾斯 (Frans Hals)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "林布蘭 (Rembrandt Rijn)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 《戴珍珠耳環的少女》為 17 世紀荷蘭黃金時代畫家維梅爾（Johannes Vermeer）代表作，以細膩自然光線、靜謐氛圍與疑似暗箱輔助構圖著稱。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-34-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-34-fig1.webp",
+          "sha256": "80f7835d6ad651d0d221d2f1c9799a7b93b8169fa0d0a70da9266f1d6450584a",
+          "width": 478,
+          "height": 483,
+          "caption": "圖(十三) 小小兵二創《戴珍珠耳環的少女》",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-35",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-2",
+      "topicTags": [
+        "arts-prof-1:art-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-B-b"
+      ],
+      "stemMd": "如圖(十四)所示，美國 MUSE 設計大獎是由國際獎項協會 (IAA) 於 2015 年創建，獎項的主旨在滿足培養、推廣設計「繆斯」的需求，將設計發展推向新高度。繆斯女神傳說能讓人類擁有創作的力量，因此藝術家常向其祈求，渴望靈感的降臨。其中提到的「繆斯」起源下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "來自法國羅浮宮裡的勝利女神之名",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "來自希臘神話中的九位女神，據說是宙斯 (Zeus) 的九個女兒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "來自 1830 年德拉特洛瓦為法國革命的「女神領導群眾」",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "來自古希臘雅典帕德嫩神廟裡巨大的女神像",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 繆斯（Muses）源自古希臘神話，為宙斯與記憶女神謨涅摩敘涅所生的九位女兒，各自掌管史詩、抒情詩、悲劇、喜劇、音樂、舞蹈與天文等藝術科學領域。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-35-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-35-fig1.webp",
+          "sha256": "5f420f9cba79ad4669662355d3b36cb70c691d70c0e206941b2da565a1607294",
+          "width": 638,
+          "height": 348,
+          "caption": "圖(十四) 美國 MUSE 設計大獎標誌",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-36",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-a"
+      ],
+      "stemMd": "日治時期臺灣的音樂風格逐漸走向西化，音樂前輩鄧雨賢赴日學習音樂，成為新興音樂重要推動者，下列歌曲何者為鄧雨賢作品？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "《望春風》",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "《燒肉粽》",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "《魯冰花》",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "《心酸酸》",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 被譽為「臺灣歌謠之父」的鄧雨賢代表作「四月望雨」包含《四季紅》、《月夜愁》、《望春風》、《雨夜花》；《燒肉粽》為張邱東松、《魯冰花》為陳揚、《心酸酸》為姚讚福。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-37",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "圖(十五)為一臺相機內部構造圖，下列對這種類型的相機敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "標示 ① 的區域為感光元件",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "標示 ② 的區域目的在可以反射影像到菱鏡與目鏡",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "標示 ③ 的區域會依照光線強弱縮放光圈",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "這是無反光式相機",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 圖(十五)為單眼反光式相機（DSLR／SLR）光路圖：① 為五稜鏡（Pentaprism）、② 為反光鏡（將鏡頭進光向上反射至五稜鏡與光學觀景窗目鏡）、③ 為感光元件／底片。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-37-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-37-fig1.webp",
+          "sha256": "ff188be6b0e226ea7bc917475ca5efc172f02bb36cb56dd32bbb099eed1493dd",
+          "width": 599,
+          "height": 512,
+          "caption": "圖(十五) 相機內部構造圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-38",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2",
+        "arts-prof-1:art-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b",
+        "藝術-專-藝概-G-d"
+      ],
+      "stemMd": "許多藝術作品都有設計成商業產品，借用其藝術風格表現提高商品價值，下列哪一個作品年代，正是興起人文主義 (Humanism)，且藝術工作者的身分才逐受到重視的時期？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-38-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-38-opt-a.webp",
+              "sha256": "add53786b95eceb680b62171d5174a8329272de55d15d2a8aae2150441d67739",
+              "width": 319,
+              "height": 398,
+              "caption": "",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-38-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-38-opt-b.webp",
+              "sha256": "9e317ade43385b3065452d7cad58370a2942b9418f26a270b7b0a92874a87d2c",
+              "width": 318,
+              "height": 398,
+              "caption": "",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-38-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-38-opt-c.webp",
+              "sha256": "a564b3ecf8374cfa2471e7a6947132f04b9c04ff18dfee8039550843940a2640",
+              "width": 318,
+              "height": 398,
+              "caption": "",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-1-114-38-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-1/114/arts-prof-1-114-38-opt-d.webp",
+              "sha256": "8da7058891e04c4298defd804dc78c779304c476f74f4a7a1e96cbc577f081ce",
+              "width": 319,
+              "height": 398,
+              "caption": "",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (D) 錶面圖案取自達文西《抱銀貂的女子》等文藝復興時期肖像，該時期（14–16 世紀）正是「人文主義」興起、藝術家從工匠提升為獨立創作者的時代；(A) 畢卡索立體主義、(B) 李奇登斯坦普普藝術、(C) 蒙德里安風格派皆屬 20 世紀。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-39",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "唐．麥克林 (Don McLean) 是美國創作歌手，《梵谷之歌》是他最炙手可熱的作品，每當歌詞開頭一句「Starry, starry night…」總是讓人聯想起文森．梵谷 (Vincent Van Gogh) 的《星夜》，如圖(十六)，下列關於這幅作品的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "作品是透過對自然的觀察所繪製，屬於純寫實畫",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "曲捲的線條，是為了讓畫面更有飽和感",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "左邊插入天空的絲柏，象徵著梵谷精神內心的安詳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "畫面具有「律動」、「韻律」形式原理",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 梵谷《星夜》以漩渦狀厚塗筆觸表現夜空星辰與氣流，強烈展現「律動」與「韻律」之美學形式原理；該畫揉合記憶與主觀想像，非純寫實畫，絲柏亦常被解讀為連結生死與燃燒般的情感。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-39-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-39-fig1.webp",
+          "sha256": "0992726768527eb6848fc50b44f3b2fcd583224efb68f780b5b094240d08b7a8",
+          "width": 541,
+          "height": 437,
+          "caption": "圖(十六) 梵谷《星夜》",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-40",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-d"
+      ],
+      "stemMd": "如圖(十七)所示，「2024 國慶總統府建築光雕展演」特別以漫畫為主軸，向經典致敬，同時邀請 43 名漫畫及動畫創作者以作品參與，見證臺灣圖像創作能量，有關展出的動漫作品敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "漫畫作品《童話短路》作者為朱德庸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "《諸葛四郎》為臺灣著名漫畫家鄭問作品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "《妖果小學》是將兒童節目當中的「水果奶奶」角色 IP 製作成動畫電影",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "《魔法阿媽》上映於 2009 年的臺灣動畫電影，且曾獲得金馬獎最佳動畫片",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 《妖果小學》源自公視經典兒童節目《水果奶奶》IP 衍生動畫長片。(A)《童話短路》作者為蕭言中；(B)《諸葛四郎》作者為葉宏甲；(D)《魔法阿媽》於 1998 年上映且當年未獲金馬獎最佳動畫片。故選 (C)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-40-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-40-fig1.webp",
+          "sha256": "52e7c7daa44a228f035b2b7a8bf679a9cf1e0754b6402f03d470948f165b575a",
+          "width": 1121,
+          "height": 577,
+          "caption": "圖(十七) 2024 國慶總統府建築光雕展演",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-41",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-7",
+      "topicTags": [
+        "arts-prof-1:art-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-G-c"
+      ],
+      "stemMd": "臺灣廟宇文化是民間藝術中最具代表之一，其精湛的工匠手藝，有許多民間工藝技術與作品流傳下來。圖(十八)為葉王在臺南學甲慈濟宮所創作的作品，曾於法國巴黎世界博覽會中被評為「臺灣絕技」，是屬於何種代表性技藝？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "木雕",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "泥塑",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "剪黏",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "交趾陶",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 清代臺灣「交趾陶」名師葉王於臺南學甲慈濟宮創作大量釉彩鮮明、神態生動的交趾陶作品，並曾赴巴黎萬國博覽會展出獲譽「臺灣絕技」。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-41-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-41-fig1.webp",
+          "sha256": "dbfa74892dc862b85ab6b222aab914630c5d4e0fd46f17ab299b222bc0076c4d",
+          "width": 773,
+          "height": 587,
+          "caption": "圖(十八) 葉王臺南學甲慈濟宮作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-42",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-3",
+      "topicTags": [
+        "arts-prof-1:art-3:kp-2",
+        "arts-prof-1:art-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-C-b",
+        "藝術-專-藝概-G-d"
+      ],
+      "stemMd": "下列哪個建築擁有 800 多年歷史，於 2019 年 4 月 15 日遭遇大火，幾近焚毀。遊戲《刺客教條：大革命》提供完整 3D 圖檔協助修復，終於在 2024 年 12 月 7 日重生，頂端掛上象徵復甦的鳳凰風向標，並於隔日舉行首次公開彌撒？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "德國阿爾薩斯穆巴克教堂",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "法國巴黎聖母院",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "土耳其聖索菲亞大教堂",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "義大利聖十字堂",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 法國哥德式經典「巴黎聖母院」於 2019 年 4 月遭遇大火毀損屋頂尖塔，歷經五年修復後於 2024 年 12 月重新開放。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-43",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "印象派 (Impressionism) 藝術表現的特色，在其風格不依循傳統的法則，強調光與色彩的關係與表現，在這時期除了我們熟知的藝術家克勞德．莫內 (Claude Monet) 之外，下列哪些為印象派時期代表人物？\n\n① 亨利．馬諦斯 (Henri Matisse)\n② 愛德華．馬內 (Edouard Manet)\n③ 愛德嘉．竇加 (Edgar Degas)\n④ 皮耶-奧古斯特．雷諾瓦 (Pierre-Auguste Renoir)\n⑤ 卡米耶．畢沙羅 (Camille Pissarro)\n⑥ 愛德華．孟克 (Edvard Munch)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "② ③ ④ ⑥",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① ③ ④ ⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "① ② ③ ④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "② ③ ④ ⑤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 官方確認說明：② 馬內（印象派關鍵推手）、③ 竇加、④ 雷諾瓦與 ⑤ 畢沙羅皆屬印象派代表畫家；① 馬諦斯為野獸派代表，⑥ 孟克為表現主義先驅。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-44",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-3",
+      "topicTags": [
+        "arts-prof-1:art-3:kp-1",
+        "arts-prof-1:art-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-C-a",
+        "藝術-專-藝概-D-b"
+      ],
+      "stemMd": "關於戲劇表演藝術的敘述，何者不正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "劇本的情節通常可分為：「開始」、「發展」、「高潮」、「結局」四個階段",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "貧窮劇場，由葛羅托斯基 (Jerzy Grotowski) 提出，不強調華麗的布景，專注於劇場本質的探討，以演員為劇場藝術的核心",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "戲劇的四元素：「演員」、「舞台 (表演場地)」、「觀眾」、「故事 (情境)」",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "戲劇最初的起源大多來自創作者自我的生活感受與想像，所編導而成的故事情節，與宗教、祭典儀式毫無關係",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 東西方戲劇史（如古希臘酒神祭、歐洲中世紀宗教劇、中國巫覡儺戲）皆證明戲劇最早與「宗教、祭典儀式」密切相關，而非毫無關係。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-45",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-d"
+      ],
+      "stemMd": "「金馬獎」是臺灣每年舉行的電影獎頒獎典禮，也是歷史最悠久的華語電影獎，今為華語電影業界最具影響力與代表性的電影獎之一，亦為華語暨華人電影創作的最高榮譽，享有「華語的奧斯卡金像獎」的美譽。下列哪一部電影榮獲 2024 年第 61 屆「金馬獎」最佳劇情片？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "《鬼才之道》",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "《從今以後》",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "《一部未完成的電影》",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "《漂亮朋友》",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 2024 年第 61 屆金馬獎最佳劇情片與最佳導演皆由婁燁執導的《一部未完成的電影》奪得。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-46",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-3",
+      "topicTags": [
+        "arts-prof-1:art-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-C-a"
+      ],
+      "stemMd": "下列哪位韓國作家之作品《素食者》，以優雅準確的筆法呈現文化壓迫之下的家庭失和，讓讀者在閱讀中變成主角的同謀。此作品榮獲 2024 年諾貝爾文學獎，為首位亞洲榮獲此殊榮的女性作家？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "李珠慧",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "金寶英",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "韓江",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "朴賢珠",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 韓國作家韓江（Han Kang）以《素食者》、《少年來了》等作品著稱，榮獲 2024 年諾貝爾文學獎，成為首位獲得該獎項的亞洲女性作家。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-47",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-6",
+      "topicTags": [
+        "arts-prof-1:art-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-F-b"
+      ],
+      "stemMd": "「智慧財產權」是指人類精神活動之成果，而能產生財產價值之法律上的權利。下列敘述何者不構成觸犯「智慧財產權」的行為？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小華為了畢業製作，透過網路下載了三張不同意象的風景照片，藉由 AI 圖像生成合成為一張新的影像，再藉由所生成的圖像繪製成油畫作品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "小美喜歡追劇，在 Netflix 影音串流平台看到熱門的韓劇，感覺內容很不錯，將影片下載，透過客製化量產，兜售給她的姊妹淘觀看",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "阿達承接了一家幼稚園委託的壁畫設計，直接將國外可愛的卡通人物圖像集結繪製在牆上，因畫得逼真，博得小朋友的喜愛",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "阿智在網路搜尋到某位書法家所書寫的「臺灣尚勇」的文字圖樣，私下拿去註冊獨立品牌的 Logo，自行開發文創商品",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (B) 未經授權重製販賣串流影劇、(C) 未經授權繪製受著作權保護之卡通角色並營利、(D) 盜用書法家字體註冊商標商品化皆明確侵權；(A) 屬學校畢業製作之合理參考並經大幅轉化再創作。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-48",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "圖(十九)為凡爾賽宮鏡廳，是世界最著名的大廳之一，室內設計採用洛可可 (Rococo) 設計風格，有關洛可可藝術風格的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以對稱、直線、大色塊等要素設計出一種靜態風格",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "常見以葉形、貝殼形等元素雕琢裝飾",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "色彩喜用艷麗純色、消光色呈現",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "是一種能營造出莊嚴性的設計風格",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 洛可可（Rococo）一詞源自法語貝殼工藝（rocaille），特色為不對稱柔美曲線、貝殼與捲草葉形裝飾、鍍金雕花與粉嫩輕盈色彩，營造優雅奢華氛圍而非莊嚴靜態。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-48-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-48-fig1.webp",
+          "sha256": "129ac27653945cdcf63b399b173c6008d16bfde04ab39aa122ea7c299b889985",
+          "width": 884,
+          "height": 564,
+          "caption": "圖(十九) 凡爾賽宮鏡廳",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-49",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-4",
+      "topicTags": [
+        "arts-prof-1:art-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-D-c"
+      ],
+      "stemMd": "伊登 (Johannes Itten) 任教於德國著名設計學校包浩斯 (Bauhaus)，講授形態課程、素材特性、色彩等，有關伊登的色彩定義與敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "三原色定義為紅、藍、綠",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "三原色所調和出的二次色為綠、橙、紫",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "90 度內鄰近的顏色稱為互補色",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "180 度的顏色稱為相近色",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 伊登十二色相環以紅、黃、藍為三原色（一次色），等量混合得到橙、綠、紫三種二次色；相距 180 度正對面者為「互補色」，鄰近者為「類似／相近色」。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-1-114-50",
+      "subject": "arts-prof-1",
+      "year": 114,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-1:art-1",
+      "topicTags": [
+        "arts-prof-1:art-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-專-藝概-A-b"
+      ],
+      "stemMd": "圖(二十)為 2019 年荷蘭國家博物館為了紀念國寶級畫家林布蘭 (Rembrandt Rijn) 逝世 350 周年，宣布展開名為「夜巡行動」(Operation Night Watch) 所要修復的知名作品《夜巡》，關於該作品的敘述下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "繪畫採用日光畫 (Heliographie) 呈現戲劇效果",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "屬於貴族皇室訂製的肖像畫",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "畫中描述夜間民兵準備守城的畫面",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "有別於過往制式的人物排列，在構圖上刻意營造主配角的佈局",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 《夜巡》實為阿姆斯特丹市民民兵團訂製之白晝群像畫（因舊清漆變暗而誤稱夜巡），林布蘭打破傳統一字排開的呆板團體照模式，以戲劇化明暗對照法與動態構圖突出主角與配角層次。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-1-114-50-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-1/114/arts-prof-1-114-50-fig1.webp",
+          "sha256": "8033c137bed8d28298fe7cd94f753ac47b4e1abccabe217a404f73c7b927f297",
+          "width": 708,
+          "height": 624,
+          "caption": "圖(二十) 林布蘭《夜巡》",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

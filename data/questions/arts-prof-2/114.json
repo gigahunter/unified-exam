@@ -1,0 +1,2585 @@
+{
+  "schemaVersion": 1,
+  "subject": "arts-prof-2",
+  "year": 114,
+  "tctePaperCode": "114-4y-20-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "arts-prof-2-114-g38",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "title": "閱讀下文，回答第 38-39 題",
+      "contextMd": "電影製作的後期剪輯階段，每個在電影中能聽到的聲音都會被獨立出來，編輯在不同的音軌之中。混音師會對個別的聲音進行調整，以創造出整體的效果，有時會加入不同的聲音元素，讓場景更真實；有時則是彌補在拍攝期沒有錄製清楚的聲音，或是再增加新的對白。以下是某部電影中的一個場景描述：兩個好朋友（演員 A 及 B）在夜晚喧鬧的市區大街上邊走邊聊，前方忽然傳出緊急煞車聲，接著是兩聲槍響以及路人發出尖叫聲，最後警車鳴著警笛從兩人身邊呼嘯而過。\n在進行混音後製時，此場景目前包含的音軌有：\n\n①A 演員說話的聲音　②B 演員說話的聲音\n③A 演員高跟鞋走在街道上的腳步聲　④B 演員皮鞋走在街道上的腳步聲\n⑤公車開過的聲音　⑥車子喇叭聲\n⑦緊急煞車聲　⑧槍響聲\n⑨路人尖叫聲　⑩警笛聲",
+      "images": [],
+      "questionIds": [
+        "arts-prof-2-114-38-s1",
+        "arts-prof-2-114-39-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "arts-prof-2-114-1",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-2",
+      "topicTags": [
+        "arts-prof-2:perf-2:kp-3",
+        "arts-prof-2:perf-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-B-c",
+        "藝術-實-展演實-D-c"
+      ],
+      "stemMd": "舞臺劇演員在演出時，通常會固定某項設備於大腿內側或後腰部，透過可以任意黏貼材質進行固定，並調整至舒適的鬆緊度，不需另外使用膠帶固定，隱藏在衣物底層不影響服裝造型。圖(一)此項舞臺設備為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "音源訊號發射器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "動作訊號計時器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "直播訊號接收器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "音源訊號揚聲器",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 圖(一)以彈性綁帶（Mic Strap）固定於演員大腿內側的裝置為無線麥克風腰包（Bodypack Transmitter），即「音源訊號發射器」，將領夾／隱藏式麥克風收到的聲音無線傳送至前場混音控臺。故選 (A)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-1-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-1-fig1.webp",
+          "sha256": "7b7e8376d344a497f21fbe4f05b028257237b9bab891d88f4741685878f434b7",
+          "width": 628,
+          "height": 588,
+          "caption": "圖(一) 演員佩戴於腿部之無線設備",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-2",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-2",
+      "topicTags": [
+        "arts-prof-2:perf-2:kp-3",
+        "arts-prof-2:perf-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-B-c",
+        "藝術-實-展演實-D-c"
+      ],
+      "stemMd": "圖(二)是為了能協助演出順利，經常使用在戶外展演舞臺的設備，其名稱為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "手搖式麥克風架",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "手搖式樂譜架",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "手搖式樂器掛架",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "手搖式升降燈光架",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖(二)具有三腳支撐、橫桿吊架與手搖絞盤升降機構，主要用於懸掛並調整燈具高度，稱為「手搖式升降燈光架」。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-2-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-2-fig1.webp",
+          "sha256": "47cdcb0828a40d3f7368ad76d4dfc8f408bdd0b5acabcd873f0f2738e86c1156",
+          "width": 443,
+          "height": 734,
+          "caption": "圖(二) 戶外展演舞臺常見升降設備",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-3",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-4",
+      "topicTags": [
+        "arts-prof-2:perf-4:kp-1",
+        "arts-prof-2:perf-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-D-a",
+        "藝術-實-展演實-D-b"
+      ],
+      "stemMd": "依據圖(三)展演空間基本結構的配置敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②④⑧為靜態演出活動空間",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③⑤⑨為動態演出觀眾活動空間",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "④⑤⑥⑦為動態演出支援展演空間",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④⑤⑩為靜態演出支援展演空間",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 依圖(三)標示：①大廳觀眾席與③⑧⑨⑩皆屬觀眾活動／前臺空間；②大廳舞臺為演出空間；而④排練室、⑤服裝間、⑥化妝室、⑦浴室均屬供演出人員與製作團隊使用的後臺「動態演出支援展演空間」。故選 (C)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-3-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-3-fig1.webp",
+          "sha256": "cb85e5713b3cfbccd152b4d70d9b009faae05a7f96b0dc887ec5caf4cd5ebaf4",
+          "width": 1440,
+          "height": 871,
+          "caption": "圖(三) 展演空間平面配置圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-4",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-4",
+      "topicTags": [
+        "arts-prof-2:perf-4:kp-1",
+        "arts-prof-2:perf-4:kp-2",
+        "arts-prof-2:perf-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-D-a",
+        "藝術-實-展演實-D-b",
+        "藝術-實-展演實-D-c"
+      ],
+      "stemMd": "臺灣某個國家表演藝術館，空間規劃有大劇院、中劇院、小劇場，也有音樂廳、戲劇院與戶外劇場。其中音樂廳內採用葡萄園式座席，有德國百年製造的專業管風琴，而戲劇院有鏡框式與三面式的舞臺形式。根據以上敘述，這是哪一個表演藝術場館？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "國家兩廳院",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "衛武營國家藝術文化中心",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺中國家歌劇院",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "臺灣國家戲曲音樂中心",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 位於高雄的「衛武營國家藝術文化中心」設有歌劇院、音樂廳（臺灣首座葡萄園式音樂廳，配備德國 Klais 管風琴）、戲劇院（具鏡框式與三面式舞臺變化）、表演廳與戶外劇場。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-5",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-1",
+      "topicTags": [
+        "arts-prof-2:perf-1:kp-4",
+        "arts-prof-2:perf-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-A-d",
+        "藝術-實-展演實-B-d"
+      ],
+      "stemMd": "對於正規展演製作的行政編制，下列業務內容的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "行銷包括開發客源與增加周邊效益",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "宣傳包括公關與票務，也涵蓋前臺驗票諮詢工作",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "宣傳層面的告知項目，除了支出與收入，也包含薪資與場地財物支出",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "有關票務的售票與退票，還有結算與印製，都是在行銷範圍",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 展演行政中，「行銷」負責客群開發、市場分析、票務推廣與周邊商品效益延伸；前臺驗票諮詢屬「前臺服務」，薪資與收支管理屬「財務」，售票退票與結算印製屬「票務」業務。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-6",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-1",
+      "topicTags": [
+        "arts-prof-2:perf-1:kp-3",
+        "arts-prof-2:perf-1:kp-4",
+        "arts-prof-2:perf-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-A-c",
+        "藝術-實-展演實-A-d",
+        "藝術-實-展演實-B-d"
+      ],
+      "stemMd": "臺灣主要展演相關售票系統，不包括下列哪一個？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "年代售票系統",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "寬宏售票系統",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "博客來售票系統",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "中央售票系統",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 臺灣常見主流展演售票系統有 OPENTIX 兩廳院文化生活、年代售票系統、寬宏售票系統、博客來售票系統、KKTIX、拓元等，並無「中央售票系統」。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-7",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-1",
+      "topicTags": [
+        "arts-prof-2:perf-1:kp-5",
+        "arts-prof-2:perf-4:kp-4",
+        "arts-prof-2:perf-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-A-e",
+        "藝術-實-展演實-D-d",
+        "藝術-實-展演實-E-c"
+      ],
+      "stemMd": "2025 年 1 月，文化部宣布「文化部表演藝術偏鄉巡演計畫」持續推動，並表示將優先支持兒童劇團提案前往偏鄉地區展演。這項宣告主要聚焦何種議題？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "文化表意權",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "文化話語與再現權",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "反文化刻板印象",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "文化平權",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 政府投入資源推動表演藝術偏鄉巡演，縮小城鄉藝文資源落差、保障偏鄉學童也能平等享有欣賞藝術表演的權利，正是「文化平權」（與文化近用權）的核心體現。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-8",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-1",
+      "topicTags": [
+        "arts-prof-2:perf-1:kp-3",
+        "arts-prof-2:perf-2:kp-1",
+        "arts-prof-2:perf-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-A-c",
+        "藝術-實-展演實-B-a",
+        "藝術-實-展演實-B-d"
+      ],
+      "stemMd": "在正規展演製作中，主要負責展演形象塑造與觀眾服務運作，這是哪一個行政編制的工作？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "人事",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "財務",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "公關",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "企劃",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 展演行政部門中的「公關（Public Relations）」主要負責對外形象塑造、媒體聯繫溝通、貴賓接待與觀眾服務運作等工作。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-9",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-d"
+      ],
+      "stemMd": "下列何者是「分場大綱」的主要功能？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "呈現演員的動作與對話內容",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "描述故事發展的整體意義與想像",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "帶入故事與空間的概念，描述空間中的事件",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "描述鏡頭構圖與色彩光線運用",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「分場大綱（Treatment／Scene Outline）」位於故事大綱之後、對白劇本之前，主要依照場次劃分「日／夜、內／外景」空間概念，並概述每一場景內發生的事件與情節進展。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-10",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-3",
+      "topicTags": [
+        "arts-prof-2:perf-3:kp-2",
+        "arts-prof-2:perf-4:kp-1",
+        "arts-prof-2:perf-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-C-b",
+        "藝術-實-展演實-D-a",
+        "藝術-實-展演實-D-b"
+      ],
+      "stemMd": "臺灣的表演團隊，通常在演出開演前會有個重要儀式，大致上是由表演團隊的團長、製作人先行精神喊話、稟報演出資訊，所有人一起順時鐘方向轉四個方位，以祈求演出順利。這個儀式稱為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "祭舞",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "祭演",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "祭樂",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "祭臺",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 臺灣劇場界傳統在裝臺完畢或正式開演前，由團長或製作人帶領全體劇組與演員於舞臺上向四方拜拜或精神喊話祈求平安順遂的儀式稱為「祭臺」（或拜臺）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-11",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-4",
+      "topicTags": [
+        "arts-prof-2:perf-4:kp-1",
+        "arts-prof-2:perf-4:kp-2",
+        "arts-prof-2:perf-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-D-a",
+        "藝術-實-展演實-D-b",
+        "藝術-實-展演實-D-c"
+      ],
+      "stemMd": "如圖(四)內的箭頭所示，在衛武營國家藝術文化中心表演廳，觀眾席下方的地板，有著宛如蚊香造型的圓孔部件，其作用為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "能提供環繞音場的揚聲喇叭",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "能提供觀眾座位導引的裝置",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "能提供觀眾互動的網路連結裝置",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "能提供靜音、恆溫的空調氣孔",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 衛武營表演廳為避免空調出風噪音干擾音樂聆聽，採用「地板下置換式空調系統」，每個座位下方地板皆設有如蚊香旋渦狀的出風圓孔，可低速、靜音地提供恆溫空調。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-11-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-11-fig1.webp",
+          "sha256": "396020d48d07d63172c8347c79475165407d4e455877fe1da7745058eb6479e0",
+          "width": 935,
+          "height": 635,
+          "caption": "圖(四) 衛武營表演廳座椅下方地板圓孔",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-12",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-3",
+      "topicTags": [
+        "arts-prof-2:perf-3:kp-1",
+        "arts-prof-2:perf-3:kp-2",
+        "arts-prof-2:perf-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-C-a",
+        "藝術-實-展演實-C-b",
+        "藝術-實-展演實-C-c"
+      ],
+      "stemMd": "小高負責展演事務的整體設計企劃，他先評估展演預算能做到何種程度，隨後思考舞臺大小，再規劃團隊與觀眾，依序為六何法的哪些項目？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "How、Where、Who",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "When、How、What",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "What、How、Where",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "How、Where、What",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 評估預算規模與執行方式屬 **How**；思考舞臺空間大小與場地屬 **Where**；規劃團隊成員與目標觀眾對象屬 **Who**。故依序為 How、Where、Who。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-13",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-c"
+      ],
+      "stemMd": "圖(五)為臺灣紀錄片導演李香秀，在 2024 年於臉書平台，貼出正在進行的新片工作影像，這是哪個工作項目的畫面？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "分鏡",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "調光",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "音整",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "直播",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由圖(五)可見專業調色滾輪控制台與雙螢幕色彩監看環境，屬於電影後製階段的「調光（Color Grading）」作業。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-13-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-13-fig1.webp",
+          "sha256": "d6ffa1f204acb25f64189047f54b0890b7fc13d51471c902391b73da90349781",
+          "width": 970,
+          "height": 560,
+          "caption": "圖(五) 紀錄片後製工作室畫面",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-14",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-2",
+      "topicTags": [
+        "arts-prof-2:perf-2:kp-1",
+        "arts-prof-2:perf-2:kp-3",
+        "arts-prof-2:perf-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-B-a",
+        "藝術-實-展演實-B-c",
+        "藝術-實-展演實-B-d"
+      ],
+      "stemMd": "在展演專案重要階段與內容中，下列①、②、③三個項目，分別屬於展演工作的哪些階段？\n\n①技術協調會議與票務規劃　②技術排練與裝臺　③贊助單位與售票系統",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①是展演製作，②是展演執行，③是展演前製",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①是展演前製，②是展演執行，③是展演製作",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①是展演執行，②是展演前製，③是展演製作",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①是展演製作，②是展演前製，③是展演執行",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 依展演專案時程：③聯繫贊助單位與確認售票系統屬於「展演前製」；①召開技術協調會議與票務規劃屬於「展演製作」；②進場裝臺與技術排練屬於「展演執行」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-15",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-3",
+      "topicTags": [
+        "arts-prof-2:perf-3:kp-1",
+        "arts-prof-2:perf-3:kp-2",
+        "arts-prof-2:perf-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-C-a",
+        "藝術-實-展演實-C-b",
+        "藝術-實-展演實-C-c"
+      ],
+      "stemMd": "表(一)為下列哪一項製作流程的表格？\n\n**表(一)**\n\n| 日期 | 時間 | 劇本進度 | 法 | 凱 | 羅 | 驕 | 迪 |\n| :---: | :---: | --- | :---: | :---: | :---: | :---: | :---: |\n| 3/4（二） | 6.30~10.00 PM | 2-1,2-2,2-3,2-5,2-7 | | ＊ | ＊ | ＊ | |\n| 3/9（日） | 6.30~11.00 PM | 3,1-4,1-5,8~2-12 | ＊ | ＊ | ＊ | ＊ | ＊ |\n| 3/11（二） | 1.30~3.30 PM | 34-3/2-13,2-14 | | | | | ＊ |\n| 3/16（日） | 6.30~11.00 PM | 整排 幕前幕後檢討 | ＊ | ＊ | ＊ | ＊ | ＊ |\n| 3/17（一） | 9.30~12.00 AM | 2-15,2-16,3-1,3-2/40-8 | | | ＊ | | ＊ |\n| 3/18（二） | 1.30~3.30 PM | 40-9/3-2,3-3 | | | ＊ | ＊ | |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "排戲時間表",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "工作流程表",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "製作進度流程表",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "展演進度表",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 表(一)載明各日期與時段、對應排練場次進度（如 2-1, 2-2、整排、幕前幕後檢討）以及各角色／演員（法、凱、羅、驕、迪）出席標記，為標準的「排戲時間表（Rehearsal Schedule）」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-16",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-2",
+      "topicTags": [
+        "arts-prof-2:perf-2:kp-3",
+        "arts-prof-2:perf-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-B-c",
+        "藝術-實-展演實-D-c"
+      ],
+      "stemMd": "在展演執行中，工作人員操作圖(六)所示的設備，主要為控制何種效果的器材？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "音響",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "布幕",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "煙霧",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "燈光",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖(六)為配備多組推桿（Faders）、編程鍵、滾輪與螢幕的專業 **DMX 燈光控制台（Lighting Console）**，用於儲存與切換演出燈光 Cue 效果。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-16-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-16-fig1.webp",
+          "sha256": "225a4775f5f1b14ddf34caca4572e90a48704701c91220902e09de07244a75fd",
+          "width": 763,
+          "height": 433,
+          "caption": "圖(六) 劇場控制台設備照片",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-17",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:perf-1",
+      "topicTags": [
+        "arts-prof-2:perf-1:kp-2",
+        "arts-prof-2:perf-1:kp-3",
+        "arts-prof-2:perf-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-展演實-A-b",
+        "藝術-實-展演實-A-c",
+        "藝術-實-展演實-A-d"
+      ],
+      "stemMd": "就讀新北市某高職的小明，於校內辦理售票之畢業展演活動，他提出免徵娛樂稅的申請，這是下列哪個政府單位的業務權責？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "新北市政府文化局藝文推廣科",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "國家表演藝術中心稅務科",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "新北市政府稅捐稽徵處",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "教育部技職司教育品質及發展科",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 娛樂稅屬於地方稅，辦理減徵或免徵娛樂稅須向活動所在地的「地方稅捐稽徵機關」（本題為「新北市政府稅捐稽徵處」）提出申請。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-18",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-7",
+        "arts-prof-2:av-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-g",
+        "藝術-實-音像實-B-a"
+      ],
+      "stemMd": "正規專業的紀錄片製作流程中，通常會在哪一個階段的工作完成後，才開始訂定拍攝腳本？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "分鏡圖設計",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "市場問卷調查",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "收音與燈光配置設計",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "田野調查",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 紀錄片以真實人事物為基礎，必須先完成「田野調查」深入了解受訪者背景、空間與事件脈絡，才能據以擬定合理的拍攝腳本與訪問大綱。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-19",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-b"
+      ],
+      "stemMd": "在專業的劇組編制方面，下列何者是導演組所負責的工作內容？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "尋找臨時演員",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "拍攝行程規劃安排",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "影片拍攝與表演美學的基調",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "設計及製作道具",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 導演組的核心任務是確立整體作品的「影片拍攝與表演美學基調」，指導鏡頭敘事與演員演出。(A)(B) 多由副導與製片組統籌；(D) 為美術組職責。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-20",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-e"
+      ],
+      "stemMd": "若將某部原著小說改編為電影劇本，對該小說版權費的支出，應屬於電影製作預算中哪個成本項目費用？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "線上費用",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "線下費用",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "後製費用",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "預備金",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 電影製作預算中的「線上費用（Above-the-Line）」包含原著IP／小說改編版權費、劇本費、製片、導演與主要演員酬勞。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-21",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-6",
+        "arts-prof-2:av-1:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-f",
+        "藝術-實-音像實-A-g"
+      ],
+      "stemMd": "在專業編制的電影劇組，劇務的運作決定整個拍攝活動順暢度。下列何者為劇務組的工作範圍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "拍攝團隊的食衣住行",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "分鏡腳本的描繪",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "拍攝畫面的構成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "資金的籌措",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 「劇務組」（生活製片／行政執行）主要負責拍攝團隊的日常後勤支援，涵蓋便當茶水、住宿、交通車輛安排等「食衣住行」事宜。分鏡與畫面構成屬導演／攝影，資金籌措屬製片人。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-22",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-2",
+        "arts-prof-2:av-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-b",
+        "藝術-實-音像實-B-c"
+      ],
+      "stemMd": "李安導演在 2016 年的《比利．林恩的中場戰事》及 2019 年的《雙子殺手》兩部電影，皆採取「4K、3D、120 fps」的技術方式拍攝。關於前述三個數字所代表的意思，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4000K 色溫、3D 動畫、120 位元長度",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4K 解析度、3D 動畫、120 度廣角鏡頭",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4K 解析度、3D 攝影、每秒 120 影格率",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4K 負載輸出量、3D 攝影、投影機光輸出強度 120 流明",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「4K、3D、120 fps」依序指：4K 超高影像解析度（約 4096×2160）、3D 立體雙機攝影技術，以及每秒 120 格（frames per second）的高影格率規格。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-23",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-3:kp-1",
+        "arts-prof-2:av-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-C-a",
+        "藝術-實-音像實-C-b"
+      ],
+      "stemMd": "歐洲三大知名影展，分別為威尼斯影展、坎城影展及柏林影展。下列何者不屬於這些著名影展的主要策展形式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "主題策展",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "主題選映",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "作品競賽",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "器材發表",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 威尼斯、坎城與柏林三大國際影展核心內容為作品競賽、主題策展與主題選映。「器材發表」屬於影視設備商業展覽（如 NAB、IBC）的範疇，非影展主要策展形式。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-24",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-b"
+      ],
+      "stemMd": "當年 17 歲的桂綸鎂在西門町換乘捷運時，遇見電影《藍色大門》的劇組工作人員，桂綸鎂應工作人員的請求，對著他手裡的數位攝影機（DV）做出禮貌的微笑，並留下連絡電話。隔了幾天，她接到劇組打來的邀請電話，於是請哥哥陪同前往，最終成為《藍色大門》一片的女主角孟克柔。當時劇組人員在執行的工作為何？而劇組致電邀請桂綸鎂前往參加的活動為何？答案依序為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "勘景、宣傳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "選角、試鏡",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "試鏡、定裝",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "宣傳、彩排",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 在街頭挖掘並記錄合適人選的過程稱為「選角（Casting）」；隨後正式邀請潛力對象前往劇組現場接受表演考核與鏡頭測試的活動稱為「試鏡（Audition）」。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-25",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-4",
+        "arts-prof-2:av-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-d",
+        "藝術-實-音像實-A-e"
+      ],
+      "stemMd": "展演活動若使用液晶螢幕播放，考慮到影像亮度及播映品質，應注意下列哪一項要素？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "伏特數（Volt）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "安培數（Ampere）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "尼特數（Nit）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "流明數（Lumens）",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 液晶螢幕（LCD）、LED 顯示器等自發光或背光面板的亮度單位為「尼特數（Nit，cd/m²）」；「流明數（Lumens）」則適用於投影機。伏特與安培為電學單位。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-26",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-4",
+        "arts-prof-2:av-1:kp-5",
+        "arts-prof-2:av-1:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-d",
+        "藝術-實-音像實-A-e",
+        "藝術-實-音像實-A-g"
+      ],
+      "stemMd": "在正規專業編制的電影劇組中，針對拍攝現場進行佈置調整，讓環境構成能符合腳本及導演的要求，其中包含道具的視覺效果，這是屬於哪一組別的工作範圍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "製片組",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "美術組",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "燈光組",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "攝影組",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 「美術組」負責整體視覺場景設計、陳設佈置、道具製作與質感處理，使畫面環境完全符合劇本時代氛圍與導演要求。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-27",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-e"
+      ],
+      "stemMd": "小美想要舉辦攝影展，於是撰寫企劃書並在圖(七)顯示的網路平臺提案，以尋求資金支持。此類平臺通常稱為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "群眾集資 / 募資平臺",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "關鍵資源平臺",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "創投金流平臺",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "創業媒合平臺",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 由圖(七)可見目標金額（NT$ 25,000）、達成率（158%）、累積金額（NT$ 39,600）與贊助人數（30 人）等特徵，屬於透過大眾小額贊助籌措經費的「群眾集資／募資平臺」。故選 (A)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-27-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-27-fig1.webp",
+          "sha256": "b011c574ea8ed02221f2b286e712ac6cac7e80b11d84f2ba29c3fefeff343089",
+          "width": 1081,
+          "height": 729,
+          "caption": "圖(七) 網路提案募資平臺截圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-28",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-4",
+        "arts-prof-2:av-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-d",
+        "藝術-實-音像實-A-e"
+      ],
+      "stemMd": "17 歲的小文用自己儲存的零用錢，購買一架起飛重量 98 公克的空拍機，準備在學校的操場練習空拍技術。對於空拍方面的規範，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "為了使用這架空拍機，小文需要先取得由民航局核發的證照",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在使用這架空拍機之前，小文需要先登入民航局遙控無人機管理系統註冊",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "小文完成相關行政程序後，在不影響他人的前提下，白天及晚上都可進行空拍練習",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "小文在使用這架空拍機拍攝時，不可以飛越人群上方，並要遠離鐵路、公路及建物等 30 公尺以上",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 依臺灣《民用航空法》遙控無人機規定：起飛重量未達 250 公克（本題為 98 公克）之自然人娛樂用途無人機，無須註冊及考取證照，亦禁止夜間飛行；但仍須遵守基本飛航安全規範，不得飛越人群上方，並應遠離高速公路、快速道路、鐵路、建築物及障礙物 30 公尺以上。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-29",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-4",
+        "arts-prof-2:av-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-d",
+        "藝術-實-音像實-B-a"
+      ],
+      "stemMd": "在映演設計發散階段，經常透過團體的腦力激盪以激發創意點子，所以在此階段，參與者應抱持何種想法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "界定問題",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "紅燈思考",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "不自我設限",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "減法思考",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 發散階段的腦力激盪原則是暫緩批判、自由聯想與「不自我設限」，鼓勵大量產出多元點子。「紅燈思考」為收斂期之批評篩選，與發散目的相反。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-30",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-A-c"
+      ],
+      "stemMd": "在實況影片轉播時，圖(八)當中的設備配置，能接收多個攝影機訊號，由導播切換、組合不同機位的畫面。這是哪一種轉播作業？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "POV",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "DCP",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "SNG",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "EFP",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖(八)顯示導播透過多畫面監看器與切換臺（Switcher）即時切換多臺攝影機訊號，屬於 **EFP**（Electronic Field Production，電子多機現場製作）。POV 為主觀視角；DCP 為數位電影封包；SNG 為衛星新聞轉播。故選 (D)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-30-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-30-fig1.webp",
+          "sha256": "340447fdd5c62d1f1c6ead24007b8a12df63535e6f1b63304ea2d5751a65a54f",
+          "width": 759,
+          "height": 560,
+          "caption": "圖(八) 多機導播切換轉播作業現場",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-31",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-A-c"
+      ],
+      "stemMd": "下列哪一個傳媒設有「公民新聞校園採訪中心」計畫，播出臺灣大專校院相關系所學生製作的新聞報導，也接受一般公民記者的報導作品，並有機會在網路與實體電視兩種管道播出的是？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-2-114-31-opt-a",
+              "role": "option",
+              "path": "assets/images/arts-prof-2/114/arts-prof-2-114-31-opt-a.webp",
+              "sha256": "7e1a13873e08e2cc8604ad7e1706aab079c238e04a70dfcafa920b931459964f",
+              "width": 316,
+              "height": 222,
+              "caption": "選項 (A) 媒體標誌",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-2-114-31-opt-b",
+              "role": "option",
+              "path": "assets/images/arts-prof-2/114/arts-prof-2-114-31-opt-b.webp",
+              "sha256": "a24c319f448861cbb5f96a622df872982294cc9b7d5475cb295f73f79d5c8b67",
+              "width": 403,
+              "height": 222,
+              "caption": "選項 (B) 媒體標誌",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-2-114-31-opt-c",
+              "role": "option",
+              "path": "assets/images/arts-prof-2/114/arts-prof-2-114-31-opt-c.webp",
+              "sha256": "abad3ef1318f6ad9b8eda6946c059a535930a1703ec42def0cab1fe471740f60",
+              "width": 406,
+              "height": 138,
+              "caption": "選項 (C) 媒體標誌",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "arts-prof-2-114-31-opt-d",
+              "role": "option",
+              "path": "assets/images/arts-prof-2/114/arts-prof-2-114-31-opt-d.webp",
+              "sha256": "bbd4acad6ef7c79019d6b7704d7d28827aa97da5e0ad730d37bb69929b188b4d",
+              "width": 406,
+              "height": 102,
+              "caption": "選項 (D) 媒體標誌",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 公共電視設立的 **PeoPo 公民新聞平台**（選項 (C)）推動「公民新聞校園採訪中心」計畫，收錄大專校院學生及公民記者之報導，並精選於公視頻道節目播出。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-32",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-b"
+      ],
+      "stemMd": "圖(九)為影視製作團隊，屬於哪一個組別所使用的專業設備？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "美術組",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "燈光組",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "攝影組",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "成音組",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 圖(九)呈現多盞影視聚光燈具（附遮光葉片 Barn Doors）、備用燈泡、燈架、柔光與濾光片等照明控光器材，屬於「燈光組」之專業設備。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-32-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-32-fig1.webp",
+          "sha256": "92be332dcefef3ccf993ad4a2deb01ff62125f6ddf11841e6f7a1d090a60ad03",
+          "width": 622,
+          "height": 621,
+          "caption": "圖(九) 影視製作團隊專業設備",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-33",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-b"
+      ],
+      "stemMd": "電影系學生小文在拍攝「短片製作」課程的作業時，需要使用反光板為拍攝物體補光。但受限於經費預算因素，無法購買專業的反光板。若從生活環境當中，小文可以利用下列哪一些物品來替代反光板，以達到補光的需求？\n\n①珍珠板　②保力龍板\n③貼在硬紙板上的錫箔紙　④黑色雨傘\n⑤光滑的透明玻璃　⑥壓平的土黃色牛皮紙箱\n⑦白色的床單或布料",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②③⑦",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①②⑤⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②④⑤⑦",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④⑥⑦",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 補光反光板需具備高反射率且色溫中性的表面，因此①珍珠板、②保力龍板、③錫箔紙（銀面）及⑦白色床單／布料皆適合作為替代反光板。黑色雨傘吸光（負補光／遮光）、透明玻璃透光、土黃色紙箱會偏色且反光弱。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-34",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-2",
+        "arts-prof-2:av-1:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-b",
+        "藝術-實-音像實-A-c"
+      ],
+      "stemMd": "某校學生想要舉辦畢業成果展覽，若向某縣市文化局尋求場地或資金協助並獲得支持，在展覽時的文宣品上，該縣市文化局列為何種單位較為合適？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "特約單位",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "指導單位",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "承辦單位",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "主辦單位",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 依官方試題確認說明，該展覽為學生主導之畢業成果展，文化局係提供場地或資金協助而非主導執行，故不列為主辦或承辦單位，亦非特約關係，列為「指導單位」最為合適。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-35",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-2",
+        "arts-prof-2:av-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-b",
+        "藝術-實-音像實-B-c"
+      ],
+      "stemMd": "有關聲音檔格式 MP3 的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "相較於 WAV 格式，MP3 檔案需要更大的儲存空間",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "破壞性的壓縮導致音質品質下降，再編輯的彈性小",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "傳輸非常不方便，特別是透過網絡傳輸時，MP3 相較於 WAV 傳輸速度更加緩慢",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "是多數可攜式音樂播放器或設備，無法播放的音樂檔案格式",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** MP3 採破壞性（有損）壓縮，雖大幅縮小檔案體積並利於網路傳輸與各類裝置播放，但捨棄部分音訊細節導致音質下降，且重複編碼與再編輯彈性小。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-36",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-5",
+        "arts-prof-2:av-1:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-e",
+        "藝術-實-音像實-A-f"
+      ],
+      "stemMd": "劇組在勘景時，每一個職務都被分配到需要確認的事項。下列哪一項工作是專業編制的劇組中，有關於製片組在勘景時需要確認的？\n\n①拜訪拍攝場地周遭住戶進行溝通協調\n②場景的光線觀察與設計\n③拍攝場地建築物或路段是否需要提出申請\n④場景是否滿足劇本或故事的需求\n⑤場景的配電是否可以支援各組使用\n⑥附近是否有學校、工廠、機場或飛機航線會經過，考慮拍攝時候的噪音狀況",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③⑥",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 製片組在勘景時專注於行政協調與場地許可事宜，包含①拜訪鄰里溝通協調及③確認建築物與道路拍攝申請許可。②⑤為攝影／燈光組；④為導演／美術組；⑥為錄音組考量事項。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-37",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-6",
+        "arts-prof-2:av-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-f",
+        "藝術-實-音像實-B-a"
+      ],
+      "stemMd": "進行電影音效或廣告配音等工作時，聲音採樣率通常會設置在 48000 Hz（赫茲），此一數值調整代表的意思為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "將喇叭輸出的頻率響應，設定在 1 Hz 至 48000 Hz 之內",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "將觀眾耳朵能聽到的聲音頻率，設定為 1 Hz 至 48000 Hz 的範圍",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "錄音設備可生成介於 1 Hz 至 48000 Hz 之間的正弦波、方波、鋸齒波或三角波",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "錄音設備每秒從連續音頻中取樣 48000 次",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 採樣率（Sample Rate）係指將類比連續音波轉換為數位訊號時，每秒鐘對聲音波形進行測量的次數；48000 Hz（48 kHz）即代表每秒取樣 48,000 次，為影視業界標準規格。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-38-s1",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": "arts-prof-2-114-g38",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-2",
+        "arts-prof-2:av-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-b",
+        "藝術-實-音像實-B-c"
+      ],
+      "stemMd": "上述哪兩個聲音是一定要配合畫面動作，使用擬音（Foley）製造出來？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "⑥⑨",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②⑦",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 擬音（Foley）專指後製階段看著畫面同步演出、量身錄製人物的動作聲響（特別是腳步聲、衣物摩擦聲、物件接觸聲）。③高跟鞋腳步聲與④皮鞋腳步聲最需配合畫面步伐精準擬音。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-39-s2",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": "arts-prof-2-114-g38",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-c"
+      ],
+      "stemMd": "A 及 B 兩位演員在拍攝時，由於現場的背景過於吵雜，導致收到的對白錄音根本聽不清楚，所以需要重新錄製。而重新請演員錄製對白的過程，英文簡稱為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "VO（Voice Over）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "SFX（Special Sound Effect）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "ADR（Automated Dialogue Replacement）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "DIE（Diegetic Sound）",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 電影後製時安排演員進錄音室，對照畫面嘴型重新錄製對白以替換原現場瑕疵收音的技術稱為 **ADR**（Automated Dialogue Replacement，自動對白替換）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-40",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-d"
+      ],
+      "stemMd": "現代有些電影院放映時運用多重投影技術，從主螢幕延伸至戲院兩側，形成 270° 沉浸式的觀影視野，這種放映技術稱為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "ScreenX",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "IMAX",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3D Digital",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Dolby Atmos",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** **ScreenX** 是採用三面銀幕多重投影技術的沉浸式放映系統，除前方主銀幕外更延伸至左右兩側牆面，打造 270° 全景觀影視野。IMAX 為巨幕規格；Dolby Atmos 為全景聲系統。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-41",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-1",
+        "arts-prof-2:av-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-a",
+        "藝術-實-音像實-A-b"
+      ],
+      "stemMd": "關於「影音廣告」的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "為加強產品印象，過往電視節目廣告長度大多介於 60-120 秒",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "過去 30 分鐘電視節目的廣告破口多半採取四段二破",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "廣告影片時間雖然短促，但仍可運用劇情片「鋪陳、衝突、解決」的敘事結構",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "網路廣告強調廣泛投放，不需篩選目標族群",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 現代影音廣告即便短至 15～30 秒，仍常濃縮運用劇情片「鋪陳、衝突、解決」之三幕敘事結構以快速引發共鳴。(A) 傳統電視廣告多為 15～30 秒；(B) 30 分鐘節目多為三段二破；(D) 網路廣告高度仰賴精準受眾鎖定。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-42",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-3",
+        "arts-prof-2:av-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-c",
+        "藝術-實-音像實-A-d"
+      ],
+      "stemMd": "在映演形式分析與設計來說，有關設計路徑的議題，根據英國設計委員會出版內容，所謂的雙鑽石模型，亦稱為雙鑽石設計流程（The Double Diamond Design Process），是依照下列哪個路徑進行？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "收斂 → 探索 → 發展 → 表現",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "探索 → 定義 → 演化 → 傳達",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "探討 → 釐清 → 傳播 → 行銷",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "調研 → 歸納 → 分析 → 組織",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 英國設計委員會（Design Council）提出的雙鑽石設計流程（Double Diamond）包含兩個「發散→收斂」循環，四個階段依序為：Discover（探索／發現）→ Define（定義）→ Develop（演化／發展）→ Deliver（傳達／交付）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-43",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-4",
+        "arts-prof-2:av-1:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-d",
+        "藝術-實-音像實-A-g"
+      ],
+      "stemMd": "曾榮獲十三座金馬獎最佳錄音、最佳音效獎，並於 2022 年受邀為歌手張惠妹在《ASMR 世界巡迴演唱會》擔任聲音設計，以 11.1 聲道全音域環場音響設計，讓歌迷體驗環繞包覆的沉浸感受。此位臺灣知名的電影錄音師、音效師是誰？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "盧律銘",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "林強",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "杜篤之",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "林生祥",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 杜篤之為臺灣影壇國寶級錄音與音效大師，累積榮獲多達十三座金馬獎最佳錄音／音效獎（紀錄保持人），並跨界為張惠妹《ASMR 世界巡迴演唱會》操刀 11.1 聲道沉浸式音效設計。其餘三人主要專攻配樂創作。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-44",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-1",
+        "arts-prof-2:av-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-a",
+        "藝術-實-音像實-B-b"
+      ],
+      "stemMd": "正規專業的影音製作流程中，從故事、文字到影音，簡化的主要流程依序為：",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "田調 → 拍攝 → 前期 → 後期",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "田調 → 前期 → 拍攝 → 後期",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "田調 → 拍攝 → 企劃 → 後期",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "企劃 → 拍攝 → 前期 → 後期",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 影視製作標準線性流程為：先進行「田調（資料蒐集與構想）」→「前期（企劃、劇本、分鏡、選角勘景等籌備）」→「拍攝（現場製作期）」→「後期（剪輯、調光、混音、特效與輸出）」。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-45",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-2",
+        "arts-prof-2:av-2:kp-3",
+        "arts-prof-2:av-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-b",
+        "藝術-實-音像實-B-c",
+        "藝術-實-音像實-C-a"
+      ],
+      "stemMd": "圖(十)為影片拍攝現場，攝影師戴著安裝攝影機的頭盔，手握玩具風扇，坐在改裝模擬成兒童腳踏車的四輪推車上，後方助理協助推車往前運行。現場拍攝的這段鏡頭運鏡，下列哪一個敘述為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第一人稱模擬推車視角，Follow 鏡頭運鏡",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "第一人稱模擬兒童騎腳踏車視角，Dolly 鏡頭運鏡",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "第三人稱模擬推車視角，Crane 鏡頭運鏡",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "第三人稱模擬兒童騎腳踏視角，Dolly 鏡頭運鏡",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 攝影機架設於攝影師頭部並面向前方，呈現劇中人物所見的主觀「第一人稱視角」（模擬兒童騎腳踏車）；整體藉四輪推車平移前進則屬「Dolly（推軌）」運鏡。故選 (B)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-45-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-45-fig1.webp",
+          "sha256": "748d3aa791bc558d1f6556e0d7d8c753759bae7fd5ae8640aafb2d29a586ecca",
+          "width": 837,
+          "height": 935,
+          "caption": "圖(十) 拍攝現場頭盔攝影機與四輪推車",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-46",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-1",
+        "arts-prof-2:av-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-a",
+        "藝術-實-音像實-A-b"
+      ],
+      "stemMd": "圖(十一)為 2024 年 2 月 15 日，美國人工智慧研究機構 OpenAI，開發一款生成式人工智慧模型，透過文字的情節描述，創造出逼真的女子走在東京街道的高畫質影片，震撼科技界也顛覆影視產業的想像。此段影片是由哪個生成式 AI 模型所產出？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "FlexClip",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "海螺",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Sora",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Runway",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 2024 年 2 月 OpenAI 正式發表能依據文字提示詞生成長達一分鐘高逼真度影片的模型 **Sora**，其代表性示範作品之一即為霓虹雨夜中女子漫步東京街頭的畫面。故選 (C)。",
+      "images": [
+        {
+          "id": "arts-prof-2-114-46-fig1",
+          "role": "stem",
+          "path": "assets/images/arts-prof-2/114/arts-prof-2-114-46-fig1.webp",
+          "sha256": "1671ca8df1cdfe7d9772d5eb7eb7c3160c660720bc26551adec1ff4fe1128c41",
+          "width": 954,
+          "height": 551,
+          "caption": "圖(十一) OpenAI 生成式 AI 東京街道影片畫面",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-47",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-2",
+      "topicTags": [
+        "arts-prof-2:av-2:kp-2",
+        "arts-prof-2:av-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-B-b",
+        "藝術-實-音像實-B-c"
+      ],
+      "stemMd": "關於 RAW 檔的說明，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "對於拍攝環境不佳的畫面，在後製時處理寬容度相當大",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "是採用全彩的破壞型壓縮模式，在畫質和儲存檔案大小上相對平衡",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "是一種無法讓攝影師自由調整處理參數的資料格式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "是「Recorded as Well」的縮寫，意指最高品質的錄製格式",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** **RAW** 檔記錄感光元件捕獲的未經破壞性壓縮原始資料，保留最高位元深度與動態範圍，在後製調光、曝光補正與白平衡調整方面擁有極大寬容度。(D) RAW 並非縮寫，意為「原始、未經加工的」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-48",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-7",
+        "arts-prof-2:av-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-g",
+        "藝術-實-音像實-B-a"
+      ],
+      "stemMd": "下列何者是協助打理藝人的各種工作需求，包括照顧藝人的生活起居、接洽演出通告或廣告等演藝機會，並且開發各種可能的業務類型、媒體公關宣傳，同時也為藝人做心理建設等事項的專業職位人員？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "影片製作人",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "片場場記助理",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "演藝經紀人",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "片場化裝師",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 「演藝經紀人（Talent Manager／Agent）」專責規劃藝人生涯與演藝事業，處理通告洽談、合約管理、公關宣傳與心理支持等全方位事務。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-49",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-5",
+        "arts-prof-2:av-1:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-e",
+        "藝術-實-音像實-A-f"
+      ],
+      "stemMd": "根據 2015 年《行銷管理：亞洲觀點》一書對於行銷的闡述，其中列舉哪五個是以「直接接觸」的溝通方式，做為映演行銷的參考？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "找得到、看得到、聽得到、聞得到、吃得到",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "找得到、看得到、聽得到、拿得到、走得到",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "找得到、看得到、摸得到、聽得到、吃得到",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "找得到、看得到、聞得到、聽得到、摸得到",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 《行銷管理：亞洲觀點》指出在實體展演與映演行銷的「直接接觸」溝通方式中，消費者能透過五種可及與接觸面向產生體驗，即「找得到、看得到、聽得到、拿得到、走得到」。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "arts-prof-2-114-50",
+      "subject": "arts-prof-2",
+      "year": 114,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "arts-prof-2:av-1",
+      "topicTags": [
+        "arts-prof-2:av-1:kp-1",
+        "arts-prof-2:av-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "藝術-實-音像實-A-a",
+        "藝術-實-音像實-A-b"
+      ],
+      "stemMd": "下列哪一部作品，不是由漫畫改編而成的動畫電影？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "《排球少年!! 垃圾場的決戰》（Haikyu!!，2024）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "《阿基拉》修復版（AKIRA，2020）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "《宛如阿修羅》（Asura，2024）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "《驀然回首》（Look Back，2024）",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 《排球少年!!》（古舘春一）、《阿基拉》（大友克洋）與《驀然回首》（藤本樹）皆改編自同名日本漫畫；而《宛如阿修羅》改編自向田邦子的經典小說與電視劇本，並非漫畫改編之動畫電影。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
