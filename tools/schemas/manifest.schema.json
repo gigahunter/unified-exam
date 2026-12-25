@@ -43,7 +43,7 @@
       ],
       "propertyNames": {
         "type": "string",
-        "pattern": "^(data|assets)/[a-z0-9\\-_/]+\\.(json|webp)$"
+        "pattern": "^(data|assets)/[a-z0-9\\-_/]+\\.(json|webp|md)$"
       },
       "additionalProperties": {
         "$ref": "#/definitions/fileEntry"
@@ -127,7 +127,8 @@
             "writing",
             "blueprint",
             "reference",
-            "image"
+            "image",
+            "manual"
           ]
         },
         "source": {

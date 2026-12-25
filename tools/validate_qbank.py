@@ -34,7 +34,12 @@ APP_V10_SCHEMA_VERSION = 10
 # 專業科目課綱五段式 learning-content code（如 商管-專-會計-A-b）。
 PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]$")
 
-SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
+SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp|md)$")
+MANUAL_INDEX_PATH = "data/manual/index.json"
+MANUAL_CHAPTER_RE = re.compile(r"^data/manual/[a-z0-9\-]+\.md$")
+MANUAL_FILENAME_RE = re.compile(r"^[a-z0-9\-]+\.md$")
+MANUAL_ID_RE = re.compile(r"^[a-z0-9\-]+$")
+ROUTE_SCHEME_RE = re.compile(r"route://", re.IGNORECASE)
 SHA256_RE = re.compile(r"^[a-f0-9]{64}$")
 QUESTION_ID_RE = re.compile(
     r"^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(\d+)(?:-s(\d+))?$"
@@ -202,9 +207,19 @@ def validate_manifest_and_files(
                 f"[manifest.files[{rel_path}]] 科目 {entry_subject} 未登錄於 data/subjects.json"
             )
         kind = entry.get("kind")
-        if kind == "image" and not rel_path.endswith(".webp"):
-            errors.append(f"[manifest.files[{rel_path}]] image 類型必須為 .webp")
-        if kind != "image" and not rel_path.endswith(".json"):
+        if kind == "image":
+            if not rel_path.endswith(".webp"):
+                errors.append(f"[manifest.files[{rel_path}]] image 類型必須為 .webp")
+        elif kind == "manual":
+            if rel_path != MANUAL_INDEX_PATH and not MANUAL_CHAPTER_RE.match(rel_path):
+                errors.append(
+                    f"[manifest.files[{rel_path}]] manual 類型僅允許 {MANUAL_INDEX_PATH} 或 data/manual/[a-z0-9\\-]+.md"
+                )
+        elif rel_path.endswith(".md"):
+            errors.append(
+                f"[manifest.files[{rel_path}]] .md 檔案僅允許位於 data/manual/ 且 kind 為 manual"
+            )
+        elif not rel_path.endswith(".json"):
             errors.append(f"[manifest.files[{rel_path}]] {kind} 類型必須為 .json")
 
         if kind == "blueprint":
@@ -237,6 +252,10 @@ def validate_manifest_and_files(
 
     if strict:
         min_app_ver = manifest.get("minAppSchemaVersion", 0)
+        has_manual_in_manifest = any(
+            isinstance(v, dict) and v.get("kind") == "manual"
+            for v in files_map.values()
+        )
         disk_files: set[str] = set()
         for folder in ("data", "assets"):
             base = repo_root / folder
@@ -255,12 +274,128 @@ def validate_manifest_and_files(
                             and (rel == "data/groups.json" or rel.startswith("data/reference/"))
                         ):
                             continue
+                        if not has_manual_in_manifest and rel.startswith("data/manual/"):
+                            continue
                         disk_files.add(rel)
         unlisted = sorted(disk_files - set(files_map.keys()))
         for rel in unlisted:
             errors.append(f"[manifest.json] 磁碟存在未收錄於 manifest.files 之檔案：{rel}")
 
     return manifest
+
+
+def validate_manual_index(
+    repo_root: Path,
+    manifest_files: dict[str, Any],
+    errors: list[str],
+) -> None:
+    has_manual_in_manifest = any(
+        isinstance(v, dict) and v.get("kind") == "manual"
+        for v in manifest_files.values()
+    )
+    index_path = repo_root / MANUAL_INDEX_PATH
+    if not index_path.exists():
+        if has_manual_in_manifest:
+            errors.append(f"[{MANUAL_INDEX_PATH}] manifest 已收錄 manual 條目但缺少索引檔")
+        return
+    if has_manual_in_manifest and MANUAL_INDEX_PATH not in manifest_files:
+        errors.append(f"[{MANUAL_INDEX_PATH}] manifest.files 缺少 {MANUAL_INDEX_PATH}")
+
+    try:
+        doc = load_json(index_path)
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        errors.append(f"[{MANUAL_INDEX_PATH}] 無法解析 JSON：{exc}")
+        return
+
+    if not isinstance(doc, dict):
+        errors.append(f"[{MANUAL_INDEX_PATH}] 根節點必須為物件")
+        return
+
+    schema_version = doc.get("schemaVersion")
+    if type(schema_version) is not int or schema_version != 1:
+        errors.append(f"[{MANUAL_INDEX_PATH}] 不支援的 schemaVersion：{schema_version!r}")
+
+    chapters = doc.get("chapters")
+    if not isinstance(chapters, list) or len(chapters) == 0:
+        errors.append(f"[{MANUAL_INDEX_PATH}] chapters 必須為非空陣列")
+        return
+
+    resolved_root = repo_root.resolve()
+    seen_ids: set[str] = set()
+    seen_orders: set[int] = set()
+    seen_files: set[str] = set()
+
+    for idx, chapter in enumerate(chapters):
+        ctx = f"{MANUAL_INDEX_PATH}.chapters[{idx}]"
+        if not isinstance(chapter, dict):
+            errors.append(f"[{ctx}] 章節項目必須為物件")
+            continue
+
+        chapter_id = chapter.get("id")
+        if not isinstance(chapter_id, str) or not MANUAL_ID_RE.match(chapter_id):
+            errors.append(f"[{ctx}] 不合法的 id：{chapter_id!r}")
+        elif chapter_id in seen_ids:
+            errors.append(f"[{ctx}] 重複的 id：{chapter_id}")
+        else:
+            seen_ids.add(chapter_id)
+
+        title_zh = chapter.get("titleZh")
+        if not isinstance(title_zh, str) or not title_zh.strip():
+            errors.append(f"[{ctx}] 缺少非空字串欄位 titleZh")
+
+        order = chapter.get("order")
+        if type(order) is not int or order < 1:
+            errors.append(f"[{ctx}] order 必須為正整數：{order!r}")
+        elif order in seen_orders:
+            errors.append(f"[{ctx}] 重複的 order：{order}")
+        else:
+            seen_orders.add(order)
+
+        if "targetRoute" not in chapter:
+            errors.append(f"[{ctx}] 缺少必填欄位 targetRoute（可為 null）")
+        else:
+            target_route = chapter.get("targetRoute")
+            if target_route is not None and (
+                not isinstance(target_route, str) or not target_route.strip()
+            ):
+                errors.append(f"[{ctx}] targetRoute 必須為 null 或非空字串：{target_route!r}")
+
+        file_name = chapter.get("file")
+        if (
+            not isinstance(file_name, str)
+            or "/" in file_name
+            or "\\" in file_name
+            or ".." in file_name
+            or not MANUAL_FILENAME_RE.match(file_name)
+        ):
+            errors.append(f"[{ctx}] file 必須為符合 ^[a-z0-9\\-]+\\.md$ 的純檔名：{file_name!r}")
+            continue
+        if file_name in seen_files:
+            errors.append(f"[{ctx}] 重複的 file：{file_name}")
+        else:
+            seen_files.add(file_name)
+
+        rel_file = f"data/manual/{file_name}"
+        if has_manual_in_manifest and rel_file not in manifest_files:
+            errors.append(f"[{ctx}] 章節檔未被 manifest.files 收錄：{rel_file}")
+
+        disk_path = (repo_root / rel_file).resolve()
+        if resolved_root not in disk_path.parents or not disk_path.is_file():
+            errors.append(f"[{ctx}] 章節檔不存在於磁碟：{rel_file}")
+            continue
+
+        try:
+            content = disk_path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError) as exc:
+            errors.append(f"[{ctx}] 無法以 UTF-8 讀取 {rel_file}：{exc}")
+            continue
+
+        if "$$" in content:
+            errors.append(f"[{ctx}] {rel_file} 不可包含 $$ 定界符")
+        if EXTERNAL_IMAGE_LINK_RE.search(content):
+            errors.append(f"[{ctx}] {rel_file} 不可包含外部圖片連結")
+        if ROUTE_SCHEME_RE.search(content):
+            errors.append(f"[{ctx}] {rel_file} 不可包含 route:// 連結")
 
 
 def validate_subjects_file(
@@ -1719,7 +1854,7 @@ def run_validation_with_context(
         root, subjects_by_slug, errors, groups_schema=groups_schema
     )
     validate_subjects_vs_questions(root, errors)
-    validate_manifest_and_files(
+    manifest = validate_manifest_and_files(
         root, manifest_schema, known_subjects, strict=strict, errors=errors
     )
     chapters_by_subject, kps_by_subject, curr_codes_by_rel, curriculum_docs = (
@@ -1768,6 +1903,12 @@ def run_validation_with_context(
     )
     validate_blueprints(root, known_subjects, questions_by_path, errors)
     validate_ai_batches(root, questions_by_path, errors)
+    manifest_files = manifest.get("files", {}) if isinstance(manifest, dict) else {}
+    if (root / MANUAL_INDEX_PATH).exists() or any(
+        isinstance(v, dict) and v.get("kind") == "manual"
+        for v in manifest_files.values()
+    ):
+        validate_manual_index(root, manifest_files, errors)
     return {
         "errors": errors,
         "codes_by_subject": codes_by_subject,

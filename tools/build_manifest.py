@@ -9,7 +9,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp)$")
+SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp|md)$")
+MANUAL_INDEX_PATH = "data/manual/index.json"
+MANUAL_CHAPTER_RE = re.compile(r"^data/manual/[a-z0-9\-]+\.md$")
 CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
 QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
 AI_QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/ai-[a-z0-9\-]+\.json$")
@@ -39,6 +41,12 @@ def classify_file(rel_path: str) -> dict[str, Any]:
 
     if rel_path == "data/groups.json":
         return {"kind": "groups"}
+
+    if rel_path == MANUAL_INDEX_PATH or MANUAL_CHAPTER_RE.match(rel_path):
+        return {"kind": "manual"}
+
+    if rel_path.endswith(".md"):
+        raise ValueError(f"Markdown files are only allowed under data/manual/: {rel_path}")
 
     m_curr = CURRICULUM_FILE_RE.match(rel_path)
     if m_curr:
