@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "id": "fl-eng-prof-2-114",
+  "subject": "fl-eng-prof-2",
+  "year": 114,
+  "curriculumEra": "108",
+  "paperSource": "past",
+  "title": "114 學年度統測 外語群英語類 專業科目(二)：英文閱讀與寫作",
+  "durationMinutes": 100,
+  "totalPoints": 100,
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第一部分：選擇題",
+      "isSubjective": false,
+      "pointsPerItem": 2,
+      "slots": [
+        {
+          "slotKey": "q-1",
+          "displayNumber": "1",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-1-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g1"
+        },
+        {
+          "slotKey": "q-2",
+          "displayNumber": "2",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-2-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g1"
+        },
+        {
+          "slotKey": "q-3",
+          "displayNumber": "3",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-3-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g1"
+        },
+        {
+          "slotKey": "q-4",
+          "displayNumber": "4",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-4-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g1"
+        },
+        {
+          "slotKey": "q-5",
+          "displayNumber": "5",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-5-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g1"
+        },
+        {
+          "slotKey": "q-6",
+          "displayNumber": "6",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-6-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g6"
+        },
+        {
+          "slotKey": "q-7",
+          "displayNumber": "7",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-7-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g6"
+        },
+        {
+          "slotKey": "q-8",
+          "displayNumber": "8",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-8-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g6"
+        },
+        {
+          "slotKey": "q-9",
+          "displayNumber": "9",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-9-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g6"
+        },
+        {
+          "slotKey": "q-10",
+          "displayNumber": "10",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-10-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g6"
+        },
+        {
+          "slotKey": "q-11",
+          "displayNumber": "11",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-11-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g11"
+        },
+        {
+          "slotKey": "q-12",
+          "displayNumber": "12",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-12-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g11"
+        },
+        {
+          "slotKey": "q-13",
+          "displayNumber": "13",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-13-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g11"
+        },
+        {
+          "slotKey": "q-14",
+          "displayNumber": "14",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-14-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g11"
+        },
+        {
+          "slotKey": "q-15",
+          "displayNumber": "15",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-15-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g11"
+        },
+        {
+          "slotKey": "q-16",
+          "displayNumber": "16",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-16-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g16"
+        },
+        {
+          "slotKey": "q-17",
+          "displayNumber": "17",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-17-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g16"
+        },
+        {
+          "slotKey": "q-18",
+          "displayNumber": "18",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-18-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g16"
+        },
+        {
+          "slotKey": "q-19",
+          "displayNumber": "19",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-19-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g16"
+        },
+        {
+          "slotKey": "q-20",
+          "displayNumber": "20",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-20-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g16"
+        },
+        {
+          "slotKey": "q-21",
+          "displayNumber": "21",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-21-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g21"
+        },
+        {
+          "slotKey": "q-22",
+          "displayNumber": "22",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-22-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g21"
+        },
+        {
+          "slotKey": "q-23",
+          "displayNumber": "23",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-23-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g21"
+        },
+        {
+          "slotKey": "q-24",
+          "displayNumber": "24",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-24-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g21"
+        },
+        {
+          "slotKey": "q-25",
+          "displayNumber": "25",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-25-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g21"
+        },
+        {
+          "slotKey": "q-26",
+          "displayNumber": "26",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-26-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g26"
+        },
+        {
+          "slotKey": "q-27",
+          "displayNumber": "27",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-27-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g26"
+        },
+        {
+          "slotKey": "q-28",
+          "displayNumber": "28",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-28-s3",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g26"
+        },
+        {
+          "slotKey": "q-29",
+          "displayNumber": "29",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-29-s4",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g26"
+        },
+        {
+          "slotKey": "q-30",
+          "displayNumber": "30",
+          "questionType": "single_choice",
+          "questionId": "fl-eng-prof-2-114-30-s5",
+          "questionRefTable": "qbank_questions",
+          "points": 2,
+          "groupId": "fl-eng-prof-2-114-g26"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分 一、翻譯測驗",
+      "isSubjective": true,
+      "pointsPerItem": 4,
+      "slots": [
+        {
+          "slotKey": "tr-1",
+          "displayNumber": "非選-1",
+          "questionType": "translate",
+          "questionId": "fl-eng-prof-2-114-nc1-1",
+          "questionRefTable": "qbank_questions",
+          "points": 4
+        },
+        {
+          "slotKey": "tr-2",
+          "displayNumber": "非選-2",
+          "questionType": "translate",
+          "questionId": "fl-eng-prof-2-114-nc1-2",
+          "questionRefTable": "qbank_questions",
+          "points": 4
+        },
+        {
+          "slotKey": "tr-3",
+          "displayNumber": "非選-3",
+          "questionType": "translate",
+          "questionId": "fl-eng-prof-2-114-nc1-3",
+          "questionRefTable": "qbank_questions",
+          "points": 4
+        },
+        {
+          "slotKey": "tr-4",
+          "displayNumber": "非選-4",
+          "questionType": "translate",
+          "questionId": "fl-eng-prof-2-114-nc1-4",
+          "questionRefTable": "qbank_questions",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "第二部分 二、寫作測驗",
+      "isSubjective": true,
+      "pointsPerItem": 24,
+      "subjectiveRubric": "writing_english_essay",
+      "slots": [
+        {
+          "slotKey": "writing-1",
+          "displayNumber": "非選-寫作",
+          "questionType": "writing",
+          "questionId": "fl-eng-prof-2-writing-114",
+          "questionRefTable": "qbank_writing_topics",
+          "points": 24,
+          "suggestedMinChars": 450,
+          "suggestedMaxChars": 900,
+          "maxChars": 2000
+        }
+      ]
+    }
+  ]
+}

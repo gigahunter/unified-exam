@@ -128,7 +128,7 @@
         "id": {
           "description": "確定性 ID：{subject}-writing-{學年度三位碼}（比照題目 slug 慣例）。",
           "type": "string",
-          "pattern": "^chinese-writing-\\d{3}$"
+          "pattern": "^(?:chinese|fl-eng-prof-2)-writing-\\d{3}$"
         },
         "year": {
           "type": "integer",
