@@ -34,6 +34,15 @@ DEFAULT_PAPER_CODES = {
     "ee-prof-1": "{year}-4y-04-1",
     "ee-elec-prof-2": "{year}-4y-03-2",
     "ee-info-prof-2": "{year}-4y-04-2",
+    "pm-prof-1": "{year}-4y-02-1",
+    "pm-prof-2": "{year}-4y-02-2",
+    "health-bio-prof-1": "{year}-4y-10-1",
+    "health-prof-2": "{year}-4y-10-2",
+    "home-ec-prof-1": "{year}-4y-12-1",
+    "childcare-prof-2": "{year}-4y-12-2",
+    "living-prof-2": "{year}-4y-13-2",
+    "agri-bio-prof-1": "{year}-4y-14-1",
+    "agri-prof-2": "{year}-4y-14-2",
 }
 
 SAFE_FILENAME_RE = re.compile(r"^[A-Za-z0-9._-]+\.pdf$")
