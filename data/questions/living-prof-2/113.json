@@ -1,0 +1,2620 @@
+{
+  "schemaVersion": 1,
+  "subject": "living-prof-2",
+  "year": 113,
+  "tctePaperCode": "113-4y-13-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "living-prof-2-113-g46",
+      "subject": "living-prof-2",
+      "year": 113,
+      "title": "閱讀下文，回答第 46-48 題",
+      "contextMd": "日常生活中，所見之物大多是複合媒材的組合應用，換言之，多媒材創作已開啟一種新類型之特定當代作品的概念，並成為現今創作技法主流之一。",
+      "images": [],
+      "questionIds": [
+        "living-prof-2-113-46-s1",
+        "living-prof-2-113-47-s2",
+        "living-prof-2-113-48-s3"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "living-prof-2-113-g49",
+      "subject": "living-prof-2",
+      "year": 113,
+      "title": "閱讀下文，回答第 49-50 題",
+      "contextMd": "台北市立美術館 2022 年展出《瑪莉官：時尚革命者》，內容為英國維多利亞與亞伯特博物館（Victoria & Albert Museum）策劃之世界巡迴展，回顧英國知名時尚設計師瑪莉官（Mary Quant）的作品。圖(八)右圖展示陳列雨衣作品是以斗篷、拉鍊、對比色的衣領等，呈現實用性與視覺設計；左圖展示陳列的作品是將原本拿來製作紳士西裝或軍裝的剪裁及面料，演繹成輕鬆有趣的女裝。",
+      "images": [
+        {
+          "id": "living-prof-2-113-g49-ctx1",
+          "role": "context",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-g49-ctx1.webp",
+          "sha256": "7d7be3c5b630f23d6d6b0de00b255189dd8361aec7286e3f2d526ce10139b86c",
+          "width": 1440,
+          "height": 476,
+          "caption": "圖(八) 《瑪莉官：時尚革命者》展覽陳列（1960–1963 年與 1965–1967 年）",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "living-prof-2-113-49-s1",
+        "living-prof-2-113-50-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "living-prof-2-113-1",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-1",
+      "topicTags": [
+        "living-prof-2:mm-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-A-a"
+      ],
+      "stemMd": "有關多媒材的定義與種類，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "多媒材創作的種類已從實體材料的拼貼組合，演繹到實體與虛擬互動等創作形式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "進行多媒材的創作時，可運用點、線、面之基本技法，呈現出平面、半立體、立體的作品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "多媒材的表現形式可以很多元，但實體材料較能突顯作品的獨特性與質感，故不適合結合電子裝置與虛擬影像進行創作",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "生活隨手可得的材料都可以運用在多媒材的創作，例如：纖維材、塑膠材、金屬等",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 當代多媒材創作涵蓋實體與數位科技跨界整合，電子裝置、光影與虛擬影像皆非常適合與實體材料結合，創造互動與多元感官體驗，因此 (C) 敘述錯誤。(A)(B)(D) 皆正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-2",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-1",
+        "living-prof-2:mm-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-a",
+        "生應-實-多媒-B-a"
+      ],
+      "stemMd": "有關多媒材創作計畫，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "創作靈感來源必須透過文獻探討取得，若僅根據自己的經歷聯想產生，顯得不夠嚴謹",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "研究過程中透過材料的認識、選擇與應用，進行創作實務演練與觀察；文字或影像記錄太耗時，應直接撰寫成果報告",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "文獻探討是藉由前人的理論觀點，整理出支持自己主題相關的印證，不宜加入創作者本身的建議",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "創作主題的設定為首要，確認希望表達的方式與傳達的意象，然後進行主題方向計畫內容",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (D) 多媒材創作計畫應以「主題設定」為首要，確立表達方式與意象後再展開計畫內容。(A) 靈感來源多元，包含個人經驗與聯想，不限文獻探討。(B) 實務演練過程應妥善進行文字與影像記錄。(C) 文獻探討可歸納並提出創作者本身的觀點與連結。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-3",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-2",
+      "topicTags": [
+        "living-prof-2:mm-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-B-c"
+      ],
+      "stemMd": "有關美的形式原理，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "眼影色彩由濃到淡暈染，視覺上呈現出漸層（Gradation）的效果",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "孔雀開屏兩邊的羽翼平衡展開時，視覺上呈現出對稱（Symmetry）的效果",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "沙漠中起起伏伏的沙丘，視覺上呈現律動（Rhythm）的效果",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "臉部彩妝配比為了強調模特兒的眼睛，將創意眼妝的面積占全臉的三分之一，此設計具有希臘古典風格「黃金比例」的效果",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 希臘古典「黃金比例」約為 \\(1:1.618\\)（近似 \\(2:3\\) 或 \\(3:5\\)，較小部分約占整體 \\(0.382\\)），而非「三分之一」（\\(1:2\\) 或 \\(0.333\\)）。(A)(B)(C) 敘述皆正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-4",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-4",
+      "topicTags": [
+        "living-prof-2:mm-4:kp-3",
+        "living-prof-2:mm-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-D-c",
+        "生應-實-多媒-H-b"
+      ],
+      "stemMd": "臺灣設計師以「背」的設計概念，將以往常見於建築工地或農地的泥料袋，設計成為時尚背包；結合厚磅的牛皮泥料袋做成包體與工業用的重力吊繩 PP 編織布作為背帶，刻意保留牛皮紙與編織布的顏色，做成讓人一眼就能感受到作品來自工地意象的簡約包款，下列何者正確？\n①平凡的當代風格包　　②創作選用不同色系線材縫出疊色漸層層次感\n③部落風手提袋包　　　④透過繽紛色彩的織紋交錯展現開朗活潑風格\n⑤塑膠時尚風格袋包　　⑥透過立體剪裁技巧仔細塑形打造出俐落線條\n⑦繡花布袋包　　　　　⑧不起眼的素材融入設計轉化為時尚意象",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "⑤②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "⑦④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①⑧",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 將工地泥料袋（牛皮紙）與 PP 編織吊繩轉化為簡約實用的當代背包，保留原始樸實色調，屬於「①平凡的當代風格包」與「⑧不起眼的素材融入設計轉化為時尚意象」。②③④⑤⑥⑦皆與題幹描述不符。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-5",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-2",
+      "topicTags": [
+        "living-prof-2:mm-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-B-b"
+      ],
+      "stemMd": "有關傳達創作理念的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "著名畫作《星空》（The Starry Night）所描繪的是梵谷在聖雷米（Saint Remy）的精神療養院所幻想的景色與內心世界",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "托爾斯泰（Leo Tolstoy）認為藝術是情感的表達，透過作品反映出創作者的情感、思維與感受，由於內心的感受很難理解，因此創作理念通常不以追求讓人感動為目的",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "安格爾（Jean Auguste Dominique Ingres）作品《晚禱》（The Angelus）的題材是描繪現實生活中的農民形象",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "草間彌生（Kusama Yayoi）著名南瓜雕塑作品，傳達創作理念與創作者本身的觀念想法無關，創作時只需強調作品的造型、色彩、媒材等元素",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 《星空》是梵谷 1889 年於法國聖雷米療養院所繪，揉合窗外實景與內心幻想情感。(B) 托爾斯泰主張藝術旨在「傳遞情感並感染他人」。(C) 《晚禱》作者為米勒（Jean-François Millet），非安格爾。(D) 草間彌生作品深具其個人生命經驗與觀念表達。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-6",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-2",
+      "topicTags": [
+        "living-prof-2:mm-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-B-a"
+      ],
+      "stemMd": "有關創作靈感來源的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "擬摹大師的作品可以提昇技法並啟發創作靈感，但較無法發展具自我風格的特色作品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "創作靈感很多元，包含憑空想像、傳說故事題材的啟發、對人事物聯想等",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "臺灣導演魏德聖的著名電影《賽德克．巴萊》是以真實的事件和人物作為創作題材",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "靈感是根據生活經驗中聯想的創造性思維活動，透過觀察或是突然的一個想法得到創作靈感",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 學習與臨摹大師作品確實能提升技法、理解構成並激發創意，創作者仍可在此基礎上融合個人經驗、轉化發展出獨具自我風格的作品，因此 (A) 敘述「較無法發展具自我風格」過於武斷錯誤。(B)(C)(D) 皆正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-7",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-2",
+      "topicTags": [
+        "living-prof-2:mm-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-B-c"
+      ],
+      "stemMd": "圖(一)竹編的紋飾，下列敘述哪一個組合正確？\n①屬於連續、反覆的創作形式，呈現出秩序、規律的秩序之美\n②深色圓形線條具有強調編織紋路的效果，與淺色圖紋形成明顯的對比\n③編紋規律地重複排列，看起來具有速度活潑感\n④圖中的薄竹片呈現色彩深淺漸變的視覺效果",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 觀察圖(一)竹編紋飾，相同幾何花紋規則排列，呈現連續、反覆的秩序之美（①正確）；深色圓弧編條與淺色竹片形成明顯明暗對比並突顯紋理（②正確）。規律對稱排列較顯安穩秩序而非速度感（③誤），且畫面無明顯色彩漸變（④誤）。故選 (C)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-7-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-7-fig1.webp",
+          "sha256": "7edc4b6bd027fafefb1a80bb5a346af934de8fab8d01bf7118bb21ef31b36ace",
+          "width": 691,
+          "height": 801,
+          "caption": "圖(一) 竹編幾何紋飾",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-8",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-b"
+      ],
+      "stemMd": "畢業專題創作，作品甲：服裝設計為了訴求「自然」，設計故事看板使用了有關棉花和葉子的質感、圖形與顏色作隱喻。作品乙：學習藝術家收集許多生活中常見的商品，堆疊組合成誇張的量體，拍下裝置藝術型態的照片，讓人們省思走樣的消費模式。下列作品內容敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲：將有生命的植物作意象轉化；乙：具反諷意味的攝影作品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲：運用抽象圖形預測流行趨勢；乙：考量整體造型的櫥窗創作",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲：有關視覺比例的服裝作品；乙：多媒材裝置藝術表現",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲：表達未來科技的裝置藝術；乙：以抽象元素的意象詮釋",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 作品甲以棉花、葉子等自然植物元素隱喻訴求「自然」，屬將生命植物作意象轉化；作品乙堆疊日常商品拍成照片反思消費主義，屬具反諷意味的攝影作品（呼應克里斯·喬丹等批判消費文化創作）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-9",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-3",
+        "living-prof-2:mm-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-c",
+        "生應-實-多媒-C-b"
+      ],
+      "stemMd": "圖(二)髮型設計是屬於下列何種立體構成？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "點串連成線的立體構成",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "面組成的立體構成",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "線組成的立體構成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "塊組成的立體構成",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 圖(二)髮型為多條扭轉成束的髮辮（髒辮）向四方延伸交錯，具有明確的長度、方向性與線性空間張力，屬於「線組成的立體構成」。故選 (C)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-9-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-9-fig1.webp",
+          "sha256": "9aec8cba92afda19f1e25f9993eb5c0269a7906a76875a644604f51fe8885775",
+          "width": 682,
+          "height": 847,
+          "caption": "圖(二) 髮束線性立體髮型設計",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-10",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-3",
+      "topicTags": [
+        "living-prof-2:mm-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-C-a"
+      ],
+      "stemMd": "下列哪一個構圖方式容易產生線條的匯聚，排列上不同於常規的垂直線及水平線，在視覺上呈現動感、空間感及達到突出主體的強烈效果？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-10-opt-a",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-10-opt-a.webp",
+              "sha256": "8485445674d7f331dc2cb2b24efa10ac8971ad2b439734ae863304f53a4976b2",
+              "width": 475,
+              "height": 423,
+              "caption": "選項 (A)",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-10-opt-b",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-10-opt-b.webp",
+              "sha256": "90048ed282af549b119ef3b9750ceb216f9488abe433140cb5563d2bccb1a711",
+              "width": 449,
+              "height": 449,
+              "caption": "選項 (B)",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-10-opt-c",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-10-opt-c.webp",
+              "sha256": "49bf19bff182e31109b096b97d2911f1b74c3e623f96d9f1a7f4ebbd29c389ef",
+              "width": 472,
+              "height": 472,
+              "caption": "選項 (C)",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-10-opt-d",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-10-opt-d.webp",
+              "sha256": "babaeaa7615fb64317bf7faea4b263989f3db5db9a17983fbbba91232234017c",
+              "width": 445,
+              "height": 446,
+              "caption": "選項 (D)",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 選項 (B) 採用「斜線／對角線構圖」，線條偏離傳統水平垂直軸線並具延伸匯聚感，能在視覺上營造強烈動感、空間深度並聚焦突顯主體。(A) 偏水平、(C) 偏對稱三角、(D) 偏垂直水平格線。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-11",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-4",
+        "living-prof-2:mm-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-d",
+        "生應-實-多媒-C-b"
+      ],
+      "stemMd": "小華利用組織結構變化，將整束纖維綑綁捲繞彩色紗線、錯位排列，最後以垂吊形式，沿著牆面讓纖維累積堆疊到地面，產生具量感的半立體的纖維藝術，如圖(三)此創作屬於下列哪一種型態？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "彩色紗線呈現出點的強大視覺效果，是屬於點立體構成形式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "作品以線的形態在空間中展開，產生了延伸感與深度感，是屬於線立體構成形式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "交疊並排的成束纖維，透過大量穿梭交錯產生半立體浮凸織物，是屬於面立體構成形式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "扎實且堅固的粗線堆疊之後是屬於塊立體構成形式",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 作品將成束纖維沿牆面錯位並排交疊垂掛，形成具厚度與浮凸肌理的連續牆面半立體織物量感，屬於「面立體構成形式」。故選 (C)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-11-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-11-fig1.webp",
+          "sha256": "f3d031945d8cb0df5bd5e8aa05552a9a6763cb95e41405c18124b6ce5b590997",
+          "width": 578,
+          "height": 715,
+          "caption": "圖(三) 垂吊半立體纖維藝術作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-12",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-3",
+      "topicTags": [
+        "living-prof-2:mm-3:kp-1",
+        "living-prof-2:mm-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-C-a",
+        "生應-實-多媒-G-b"
+      ],
+      "stemMd": "法國時裝設計師伊夫．聖羅蘭（Yves Saint Laurent）於 1965 年設計一系列服裝。該系列的一部分如圖(四)，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此作品以三原色和黑白等原色構成幾何形狀，鮮明的色塊與線條表現",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "此為藝術形態融入服裝設計案例，當時形成一波向藝術取經的新風潮",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "伊夫．聖羅蘭（Yves Saint Laurent）透過線條圖案的整合完成服裝整體設計",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "利用水平與垂直分割的排列，看起來有點類似康丁斯基（Kandinsky）的抽象畫",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖(四)為聖羅蘭經典的「蒙德里安裙」（Mondrian dress），靈感來自荷蘭風格派畫家**皮特．蒙德里安**（Piet Mondrian）的紅黃藍與黑白格子新造型主義，而非康丁斯基（Kandinsky）。(A)(B)(C) 皆正確。故選 (D)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-12-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-12-fig1.webp",
+          "sha256": "67df210bd0f2aead6aeecdb6563098d473c4dd88b63c507ba03e7cb18f4cd2ec",
+          "width": 578,
+          "height": 832,
+          "caption": "圖(四) 伊夫．聖羅蘭 1965 年蒙德里安洋裝",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-13",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-3",
+      "topicTags": [
+        "living-prof-2:mm-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-C-a"
+      ],
+      "stemMd": "有關平面設計與構成之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "點具有集中性、凝聚力；若是點分布集中在某一側，在構圖上將產生輕重失衡的視覺效果",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "線分成直線、斜線和曲線。直線具嚴肅剛直和秩序感，曲線具有柔軟溫和感，斜線具工整、冷淡感",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "運用線的分割與編排進行適當的版面佈局，統合焦點在畫面中，增強視覺引導的作用",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "「面」的元素所占據面積大小產生畫面不同張力與變化，與「點」、「線」元素相比更具強烈的視覺效果",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 「斜線」具有動態、傾斜、速度、躍動與不安定感，並非「工整、冷淡感」（工整、嚴肅剛直是直線的特性）。(A)(C)(D) 皆正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-14",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-3",
+      "topicTags": [
+        "living-prof-2:mm-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-C-b"
+      ],
+      "stemMd": "有關立體作品的結構表現技法，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "廢舊電線、鐵絲，以不同角度的卡榫設計組合成鏤空造型，透過線條重複排列，形成有節奏感的立體結構",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銅、不鏽鋼，先以鋼版鉚接成錐狀體，再利用纏繞方式組成大型的雕塑",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "麻繩、棉線，可透過西洋編結技法或交織方式，構成軟性的立體造型",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "竹、藤，具彈性易折彎塑形，較適合以套索銜接組裝的方式成型",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (C) 麻繩、棉線屬軟性線材，非常適合運用編結（如 Macramé 西洋結）或交織技法形成軟性立體造型。(A) 電線鐵絲適合彎折纏繞而非卡榫。(B) 大型銅鋼雕塑多用焊接而非纏繞。(D) 竹藤多以剖篾編織或綁紮固定。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-15",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-4",
+      "topicTags": [
+        "living-prof-2:mm-4:kp-2",
+        "living-prof-2:mm-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-D-b",
+        "生應-實-多媒-B-a"
+      ],
+      "stemMd": "有關平面創作構思表現方式，下列何者有助於平衡畫面、產生協調美感，且凸顯作品設計重點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "水平思考表現方式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "留白表現方式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "垂直思考表現方式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "移情表現方式",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 適度的「留白表現方式」能調節畫面疏密與呼吸感，避免視覺擁擠雜亂，進而平衡畫面、產生協調美感並凸顯主體重點。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-16",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-4",
+      "topicTags": [
+        "living-prof-2:mm-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-D-a"
+      ],
+      "stemMd": "有關多媒材平面創作，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "秉持環保回收再利用的理念，小華將回收的廣告傳單撕碎後，貼出一幅美麗的田園景色畫作，此方法稱為應用重組法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "小文很喜歡秋天楓紅的浪漫，所以將顏料直接塗抹於楓葉上，再覆蓋上一件米白色的 T 恤後壓平，乾燥後取下，即可擁有一件楓葉圖案的 T 恤，此方法稱為轉印法",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "小明平時喜歡蒐集流行資訊，決定直接將流行雜誌內男女服飾造型圖像剪下來，黏貼在剪貼簿上，並完成俊男美女活潑有趣的互動畫面構圖，此方法稱為解構法",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "小智很喜歡畫畫，總喜歡在素色的日常用品上彩繪象徵自己的標誌或圖案，此方法稱為直接彩繪法",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (D) 直接使用顏料與畫筆在基底材或物件表面進行彩繪創作，稱為「直接彩繪法」。(A) 撕碎重貼屬拼貼法。(B) 將顏料塗於楓葉表面再壓印到布上，屬「拓印法」。(C) 剪下雜誌圖像黏貼重組屬「拼貼法／剪貼法」。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-17",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-4",
+      "topicTags": [
+        "living-prof-2:mm-4:kp-3",
+        "living-prof-2:mm-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-D-c",
+        "生應-實-多媒-C-b"
+      ],
+      "stemMd": "有關多媒材平面創作的說明，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "直接裁剪拼貼和彩繪法是平面創作常用且簡單的創作方法",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "木板、陶板、紙板、塑料、瓦片、現成物等都可以作為平面設計的底材",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鉛筆、木炭、粉彩筆、紙、色鉛筆、畫布等皆可應用於多媒材平面創作",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "平面創作是將原本的平面二維空間，向上或向下延伸至三度空間",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 「將原本的平面二維空間向上或向下延伸至三度空間」屬於**半立體或立體創作**（如浮雕、立體書、紙雕建築），而非二維「平面創作」。(A)(B)(C) 皆正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-18",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-4",
+      "topicTags": [
+        "living-prof-2:mm-4:kp-2",
+        "living-prof-2:mm-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-D-b",
+        "生應-實-多媒-B-b"
+      ],
+      "stemMd": "有關平面創作表現方式的說明，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "反覆（repetition）表現方式可以形成統一的形式原則、強化空間感，但是無法產生節奏與韻律感",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "梵谷（Vincent Van Gogh）的作品《柏樹和兩個女人》（Cypresses and Two Women）畫作中的柏樹看起來像是熊熊燃燒的熱情，此乃是移情的表現方式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "隱喻表現方式是透過圖像的視覺效果或色彩的感覺，間接傳達創作者創作的中心思想或主題性",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "安迪沃荷（Andy Warhol）的作品《康寶湯》（Campbell's Soup Cans）和《夢露蓮．夢露雙聯畫》（Marilyn Diptych）是屬於複製再複製的普普藝術",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 反覆（repetition）表現方式藉由相同或相似元素的重複出現，除了形成統一感與強化秩序外，**正能產生節奏與韻律感**，因此 (A) 敘述錯誤。(B)(C)(D) 皆正確。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-19",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-2",
+        "living-prof-2:mm-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-b",
+        "生應-實-多媒-D-a"
+      ],
+      "stemMd": "2024 年初《黃色小鴨》（Rubber Duck）重返高雄愛河灣，參觀民眾趨之若鶩；有關黃色小鴨的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "《黃色小鴨》（Rubber Duck）是裝置藝術作品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "《黃色小鴨》（Rubber Duck）創作靈感來自於美感經驗",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "由荷蘭藝術家弗洛倫泰因．霍夫曼（Florentijn Hofman）所創作設計",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "黃色小鴨充滿童趣的可愛造型療癒人心，此乃屬於隱喻的表現方式",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 《黃色小鴨》是直接放大日常生活中人人熟悉的浴缸玩具黃色小鴨，以鮮明親切的童趣形象傳達和平與歡樂，並非透過間接符號比擬的「隱喻表現方式」。（若依官方學習指引，其屬於直覺可愛的放大日常物件公共裝置藝術。）(A)(B)(C) 皆正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-20",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-3",
+      "topicTags": [
+        "living-prof-2:mm-3:kp-2",
+        "living-prof-2:mm-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-C-b",
+        "生應-實-多媒-A-a"
+      ],
+      "stemMd": "有關平面創作與立體造型的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用油畫顏料與蛋彩、炭筆結合裁剪成大小不一圓形的壁紙黏貼，可創作出立體造型的作品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "決定作品是平面或立體造型的主要原因是創作技巧的純熟度，透過卓越的技術，任何媒材皆可形塑立體結構",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "平面媒材可透過堆疊構成立體結構設計，軟性材質媒材較不適合應用於立體雕塑創作",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "重複的點材可產生節奏律動感，亦可延伸構成空間量感，運用圓點材料創作可構成立體設計",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (D) 重複的點材（如珠飾、球體）除具節奏律動外，也可串聯或堆疊形成三維空間量感與立體設計。(A) 壁紙與顏料平面黏貼仍屬平面／微浮雕創作。(B) 平面或立體取決於維度構成與媒材特性，而非單靠技巧純熟度。(C) 軟性材質（如纖維、布料、氣球）亦廣泛用於軟雕塑。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-21",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-4",
+      "topicTags": [
+        "living-prof-2:mm-4:kp-3",
+        "living-prof-2:mm-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-D-c",
+        "生應-實-多媒-D-b"
+      ],
+      "stemMd": "有關創作構思與設計的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "不同的媒材有不同的表現方式，材料可透過轉化應用，重組成三度空間透視的繪畫作品，為立體結構創作設計",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "創作構思設計出色與否，首重主題的設定與設計彩稿繪製，透過色彩計畫突顯主題特色，媒材的選定對創作影響不大",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "攝影手法可結合數位科技整合應用於平面創作設計，透過創作者的想像力，傳達矛盾衝突又詼諧幽默的超現實虛擬表現",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "隱喻表現是含蓄的中國古代畫家最常運用的方式，以感性的手法、寓情於景，將外在事物賦予特殊的情感表現",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (C) 當代平面創作可結合攝影與數位後製，營造超現實、衝突與幽默的虛擬畫面。(A) 具三度空間透視的「繪畫作品」本質仍為二維平面。(B) 媒材選定對質感、結構與理念傳達影響極大。(D) 「寓情於景、賦予外在事物特殊情感」屬於**移情表現**，非隱喻表現。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-22",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-5",
+      "topicTags": [
+        "living-prof-2:mm-5:kp-1",
+        "living-prof-2:mm-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-E-a",
+        "生應-實-多媒-F-b"
+      ],
+      "stemMd": "有關圖(五)作品的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "幾何式的蝶谷巴特藝術作品（Decoupage Art）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以大眾文化為創作靈感的通俗藝術作品（Popular Art）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "剪紙重組創作的拼貼藝術作品（Collage Art）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "反藝術形式的普普藝術作品（Pop Art）",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 圖(五)為理查．漢彌爾頓經典普普藝術拼貼作品《究竟是什麼使今日家庭如此不同，如此具有魅力？》，取材大眾文化與商業廣告，以雜誌剪報拼貼（Collage Art）完成，**並非**歐洲傳統彩繪裝飾的蝶谷巴特（Decoupage Art）作品。故選 (A)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-22-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-22-fig1.webp",
+          "sha256": "412e90cb973c265f5d8e6933e9b58f403221ce339e0f86b557de4c25b4926609",
+          "width": 754,
+          "height": 785,
+          "caption": "圖(五) 理查．漢彌爾頓普普藝術拼貼作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-23",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-5",
+      "topicTags": [
+        "living-prof-2:mm-5:kp-2",
+        "living-prof-2:mm-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-E-b",
+        "生應-實-多媒-A-b"
+      ],
+      "stemMd": "有關拼貼組合創作構思設計，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "拼貼組合創作多屬於可辨識的具象物件，經解構後重組",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "利用紙張撕碎後拼貼組合創作適用於二維空間創作，較不適合三維空間",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "設計圖的繪製，是拼貼構思設計、作品創意表現成敗最關鍵的部分，遠比天馬行空的主題設定與創作方向更重要",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "選定異材質多媒材組合創作時，主要是表現衝突美感與變化性，無關協調性，媒材黏貼固定後則無須調整或修飾",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 拼貼組合創作（Collage／Assemblage）常將可辨識之既有圖像或具象現成物件拆解後重新組合，產生新的語意與視覺張力。(B) 紙張撕貼亦可包覆應用於立體三維空間。(C) 主題設定與創作方向往往比設計圖繪製更具決定性。(D) 異材質組合仍須兼顧整體協調與後製修飾調整。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-24",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-5",
+      "topicTags": [
+        "living-prof-2:mm-5:kp-1",
+        "living-prof-2:mm-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-E-a",
+        "生應-實-多媒-E-b"
+      ],
+      "stemMd": "下列學生期末作業創作形式的敘述，何者最符合「普普藝術」的創作風格？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用水彩、粉彩、各式紙張，拓印彩繪、黏貼創作不合邏輯與令人感到不悅不適的作品",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "利用廣告紙、雜誌等印刷品，裁剪所需素材後黏貼組合創作成詼諧有趣的作品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "利用廢棄磁磚敲打出不規則形狀，並結合木頭、石頭，黏貼創作百步蛇等圖騰意象的作品",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "購買一個古樸的陶壺，直接簽名後展示",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (B) 運用廣告紙、雜誌等大眾商業印刷品剪貼出詼諧有趣之作品，符合普普藝術（Pop Art）的核心精神。(A) 偏向超現實主義。(C) 偏向文化圖騰／複合媒材工藝。(D) 呼應達達主義杜象之現成物簽名概念。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-25",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-a"
+      ],
+      "stemMd": "有關解構主義（Deconstruction）之風格敘述，下列何者正確？\n①解構主義給人帶來既衝突又有結構穩定感\n②解構主義從邏輯上否定了傳統的設計美學、力學與功能\n③解構主義具有不可預測及不可控制的設計風格\n④解構主義代表反傳統、反裝飾的藝術論點，推翻了古典美學的主流價值觀",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 解構主義挑戰並否定傳統設計美學、力學對稱與機能框架（②正確），反傳統、反既有裝飾規範並推翻古典美學主流價值觀（④正確）。解構主義呈現的是「不安定感」而非結構穩定感（①誤）；③作品仍具創作者之理性構思與控制，非完全不可控制。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-26",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-d"
+      ],
+      "stemMd": "有關三宅一生（Issey Miyake）的敘述，下列何者正確？\n①擅長立體主義設計，服裝多以無結構模式進行設計\n②三宅一生被稱為破壞主義者及布料魔法師\n③善用性別魅力，創造時尚界獨特前衛設計哲學\n④三宅一生常以揉碎、拆解、再組合創造出奇特的構造",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①②④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②③④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 三宅一生擅長幾何摺疊與立體構成（「一塊布」無結構剪裁），並常以揉壓、拆解與再組合技法創造前衛布料結構（①④正確）。「破壞主義者」多用於形容川久保玲或馬丁．馬吉拉；且三宅一生服裝多偏向寬鬆去性別化而非強調「性別魅力」（③誤）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-27",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-d"
+      ],
+      "stemMd": "有關山本耀司（Yoji Yamamoto）的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "透過超大尺寸與跳脫常理的服裝比例創造獨有的服裝哲學思維",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以多元性別及雌雄同體設計風格，打破時尚界的性別界定",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鍾愛於黑色與暗色系，表現服裝上的解構主義",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "被稱為「乞丐裝」的服裝作品為其經典設計，又被譽為黑色魔法師",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 「黑色魔法師」確為山本耀司之稱號，但 1980 年代被西方媒體驚嘆稱為「乞丐裝」（破舊、層疊、孔洞、寬大黑衣）之代表作主要是**川久保玲**與山本耀司共同掀起的日本新浪潮，教材中多將「乞丐裝」特別歸屬於川久保玲代表系列。(A)(B)(C) 敘述皆為山本耀司典型特徵。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-28",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-2",
+        "living-prof-2:mm-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-b",
+        "生應-實-多媒-F-a"
+      ],
+      "stemMd": "有關解構主義的定義，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "解構主義為突破傳統哲學所進行的鬆開、拆解與擾動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以新的結構為基礎，挑戰以往認為可能或不可能的規則與限制，創造出新的視覺效果",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "讓觀賞者有參與對話表達及詮釋自我感受的機會",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "解構主義涵蓋了文化、社會、文學等多面向",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 解構主義係以**既有傳統結構**作為鬆開、拆解與質疑的起點，並非「以新的結構為基礎」去挑戰規則。(A)(C)(D) 皆符合哲學家德希達以降之解構主義定義。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-29",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-b"
+      ],
+      "stemMd": "下列何者最不符合解構重組創意設計表現手法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-29-opt-a",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-29-opt-a.webp",
+              "sha256": "8dd3be96b3050f39ac5c067593055df13ca16d9b57f28f79effdbb8bec29ba96",
+              "width": 475,
+              "height": 451,
+              "caption": "選項 (A)",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-29-opt-b",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-29-opt-b.webp",
+              "sha256": "6884a72ec3b2c9646b64d291c297f34bd97f8186e71047481e5eeac97ff7244e",
+              "width": 330,
+              "height": 483,
+              "caption": "選項 (B)",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-29-opt-c",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-29-opt-c.webp",
+              "sha256": "5db2e32174584a6430f3a5a7bddcc8cae5625a2040a9d1b212864e07188c728c",
+              "width": 478,
+              "height": 512,
+              "caption": "選項 (C)",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-29-opt-d",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-29-opt-d.webp",
+              "sha256": "69fd9783d2f98de3febf616dc2ef06e6c08586bfc2c0ef88db92ee8a622f32c3",
+              "width": 549,
+              "height": 502,
+              "caption": "選項 (D)",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** (A) 多幅運動照片切割重組成頭像、(B) 破壞外框與服裝結構拼貼、(D) 人物與五官元件錯置拆解重組，皆明顯運用解構重組手法。(C) 僅為暗黑風格彩妝肖像攝影，未見明顯的拆解重組與結構破壞手法。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-30",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-d"
+      ],
+      "stemMd": "圖(六)為川久保玲（Rei Kawakubo）時裝作品設計，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "寬鬆立體化",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "非結構式作品設計",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "不對稱、無規則形狀",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "複製、拼貼、重組",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 圖(六)川久保玲作品運用多塊異材質與誇張立體肩廓重新構築服裝量體，具備明確的寬鬆立體結構與造型支撐，**並非**無結構式設計（如垂墜軟布無墊肩構造）。(A)(C)(D) 敘述皆符合作品特色。故選 (B)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-30-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-30-fig1.webp",
+          "sha256": "933a5067442234994167e0a196b4ce7a4b62a5e6310da969a3ff5488a5d822ff",
+          "width": 416,
+          "height": 581,
+          "caption": "圖(六) 川久保玲時裝設計作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-31",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-1",
+        "living-prof-2:mm-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-a",
+        "生應-實-多媒-C-a"
+      ],
+      "stemMd": "下列何者之設計思想重視與人產生連結的實用精神，被廣泛運用在各設計領域當中，對現代設計教育有深遠的影響？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "達文西（Leonardo da Vinci）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "包浩斯（Bauhaus）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "高更（Paul Gauguin）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "洛可可（Rococo）",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 德國「包浩斯（Bauhaus）」設計學院主張藝術與工藝技術結合、重視機能與人類實用需求（形隨機能），建立了現代基礎設計教育體系，影響極為深遠。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-32",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-2",
+        "living-prof-2:mm-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-b",
+        "生應-實-多媒-B-a"
+      ],
+      "stemMd": "下列何者最符合解構重組中以發散型思考方式所設計作品？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-32-opt-a",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-32-opt-a.webp",
+              "sha256": "1d6dd0c92f986a416c9660ea7bf964e19bb1a1672f7622dd674a74db6a01a2d2",
+              "width": 371,
+              "height": 473,
+              "caption": "選項 (A)",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-32-opt-b",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-32-opt-b.webp",
+              "sha256": "ddaaa213bde960deff4ebf519011307fe5c9226576b71637622df69ee072f58f",
+              "width": 458,
+              "height": 463,
+              "caption": "選項 (B)",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-32-opt-c",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-32-opt-c.webp",
+              "sha256": "49181d2759ca5ce704e14214c874f84353076caca3ac4c71536ad022ce3ff7fd",
+              "width": 378,
+              "height": 447,
+              "caption": "選項 (C)",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-32-opt-d",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-32-opt-d.webp",
+              "sha256": "6228bafda664872ae1bc3ba03a69f8ff4b4fbd41f16c000f797efa3721a105d6",
+              "width": 452,
+              "height": 447,
+              "caption": "選項 (D)",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 發散型思考強調從單一中心或定點出發，向外多方位、突破慣性地延伸想像。選項 (A) 以人體與幾何空間之虛實切割重組出超現實延伸感，跳脫一般人像框架；(B)(C)(D) 皆屬於單一傳統正面頭像／裝飾彩妝範圍內之表現。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-33",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-1",
+        "living-prof-2:mm-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-a",
+        "生應-實-多媒-F-c"
+      ],
+      "stemMd": "下列何者最不符合解構重組的設計概念？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以寶特瓶、鐵絲、指甲油製作髮飾",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "以牛仔布、釦子、拉鍊製作成手提包",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "以布尺、別針、皮繩製作項鍊",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以棉紙、藺草、絲瓜棉球等材料製作成服裝",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 解構重組強調跨領域異材質的顛覆性挪用與舊功能拆解轉化（如寶特瓶變髮飾、布尺別針變項鍊、棉紙絲瓜變服裝）；(B) 以牛仔布、釦子、拉鍊製作手提包為常見傳統包款用料，並未顛覆材料原有屬性與功能。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-34",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-2",
+        "living-prof-2:mm-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-b",
+        "生應-實-多媒-B-a"
+      ],
+      "stemMd": "解構重組的創作方法包含下列哪幾種？\n①聯想法　　②仿生法　　③組合法　　④聚斂型思考法",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 解構重組常用之創意思考方法包含「①聯想法」與「③組合法」（以及發散型思考法）；「②仿生法」為自然模仿設計，「④聚斂型思考法」偏向收斂尋找單一解答，不屬解構重組主要發想方法。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-35",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-a"
+      ],
+      "stemMd": "有關塔特林（Vladimir Tatlin，1885～1953）於 1920 年設計的第三國際紀念碑（Monument to the Third International），下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "呈現一個構圖法則和構成思想，最後未建造完成",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "設計概念及模型成為現代藝術運動的精神指標",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "構成概念以螺旋式的結構為主，材料由玻璃和鋼鐵製成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "運用石柱環繞的空間，形成一個立方體的結構特色",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 塔特林的《第三國際紀念碑》為俄國構成主義代表構想，主體由傾斜**鋼鐵螺旋塔架**包覆內部旋轉之**玻璃**立方體、角錐體與圓柱體所組成，並未使用「石柱環繞」。(A)(B)(C) 皆正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-36",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-a"
+      ],
+      "stemMd": "有關馬列維奇（Kazimir Malevich）的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "創作繪畫《黑色方形》（Black Square）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "新藝術運動（Art Nouveau）之先驅",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "創立包浩斯（Bauhaus）學校",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "設計英國曼徹斯特帝國戰爭博物館（Imperial War Museum North）",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 馬列維奇為俄國至上主義（Suprematism）創始人，代表作為極簡幾何抽象畫《黑色方形》（Black Square）。(B) 新藝術先驅如慕夏、高第。(C) 包浩斯創辦人為華特．格羅佩斯。(D) 英國帝國戰爭博物館北館由丹尼爾．里伯斯金設計。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-37",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-a"
+      ],
+      "stemMd": "亞歷山大．米哈伊洛維奇．羅欽可（Alexander M. Rodchenenko，1891～1956）設計的《工人俱樂部》，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用洛可可樣式的華麗造型，創造鏡射虛幻空間",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "空間發揮解構重組的設計概念，融入碎片、無中心的形式",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "搭配標準化製作，構成固定式骨架、具厚重感有機風格家具",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以幾何形式、俐落簡潔、工業化構成的機能設計與風格",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 羅欽可為俄國構成主義大師，其設計之《工人俱樂部》（1925）強調幾何造形、紅黑白配色、可折疊收納之模組化與工業化機能美學。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-38",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-b"
+      ],
+      "stemMd": "有關圖(七)邁克爾．馬普斯（Michael Mapes）作品之創作構成法則，下列敘述何者最適切？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "利用材料的多樣性，以現成物進行再創作；解構、重建繪畫，改變觀看的方式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "製作重複的完整單元跳接成為連續的圖案",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "利用限量而精簡的幾何造形，疊加創造出特殊的立體作品輪廓外觀",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "利用造形組構元素之間懸殊不對等的比例大小，創造視覺上尺度的巨大落差",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 美國當代藝術家邁克爾．馬普斯擅長將古典肖像畫拆解為上百個微觀局部，並以昆蟲標本針、放大鏡、藥膠囊、玻璃瓶等豐富現成物封存排列重構，讓觀者以全新視角觀看繪畫作品。故選 (A)。",
+      "images": [
+        {
+          "id": "living-prof-2-113-38-fig1",
+          "role": "stem",
+          "path": "assets/images/living-prof-2/113/living-prof-2-113-38-fig1.webp",
+          "sha256": "287117e6f316eaa80d84d765bbf26186cd050cff5caf64165c0b99267671e369",
+          "width": 1440,
+          "height": 613,
+          "caption": "圖(七) 邁克爾．馬普斯解構重組肖像作品",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-39",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-2",
+        "living-prof-2:mm-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-b",
+        "生應-實-多媒-F-c"
+      ],
+      "stemMd": "課堂小組創作，同學將紗線自由纏繞、均佈黏著於吹氣氣球，待乾燥後取出戳破的氣球；形成紗線的立體造型，再固定於鋁線做成的細長骨架，完成一個燈飾。下列創作敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "塊材元素併合一束末端梳開的紗線，呈現蓬鬆感流蘇造型",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "錯視構成法則，將紗線視為氣球，打造出立體錯視幻覺",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "使用構成的組合法則，著重紗線疊加的色彩與質感表現",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以分割法則，創造垂直水平的「風格派」構成",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 將紗線纏繞塑形後與鋁線骨架結合，屬於異材質「組合法則」的運用，重點展現紗線交疊透光所產生的色彩層次與肌理質感。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-40",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-3",
+        "living-prof-2:mm-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-c",
+        "生應-實-多媒-A-b"
+      ],
+      "stemMd": "專題實務課程使用回收素材，學生演練多媒材創作的加成、去除及替換法則進行優質的設計改造：將牛仔褲管裁下改造成為膝上短裙，從下襬內側縫合抽褶蕾絲往裙襬外緣延展至覆膝長度，展現層次感；及腰寬鬆棉質上衣改造成鏤空半透明條紋質感、使用墨綠色布料從裡面襯托，再隨機拼貼音符圖案，袖子部分創造褶皺層疊效果。下列敘述何者最適切？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "靈感來源為幾何圖形的現代建築風；展現前衛極簡的機械美學",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "整體服裝呈現輕鬆活潑風格；媒材概念為時尚永續升級再造",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "整體展現復古巴洛克風格的奢華雍容；媒材推翻文藝復興時期的均衡",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "結合異質材料整體造型的龐克風格；使用混合媒材的纏繞與編織創作",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 運用回收牛仔褲與寬鬆上衣透過剪裁、鏤空襯布、蕾絲延伸與音符拼貼賦予全新時尚面貌，符合「時尚永續升級再造」（Upcycling）概念，且整體呈現輕鬆活潑的層次感。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-41",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-3",
+        "living-prof-2:mm-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-c",
+        "生應-實-多媒-G-b"
+      ],
+      "stemMd": "有關服裝造型創作表現的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "太空時代常以太空人的服裝為雛型，加入新元素如光導纖維、木質、陶瓷等不屬於布料的材質來雕塑衣服",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "馬丁．馬吉拉（Martin Margiela）擅長運用無結構式設計，於 1970 年將服裝結構破壞重組，創造一系列前衛、大膽、獨特的服裝作品",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "派屈克．泰（Patrick Tai），使用 3D 列印筆，將塑膠顏料應用在設計上，以重覆疊加的線條，將服裝形塑成有機形式和動物意象",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "川久保玲（Rei Kawakubo），運用放大的塗鴉花樣，搭配擅長的超大輪廓剪裁，正面看似紙娃娃的平面服裝，營造出 2D 的效果",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (D) 川久保玲 2012 秋冬「二維平面系列（2D）」正是以放大卡通／塗鴉花樣結合超大扁平輪廓剪裁，正面宛如紙娃娃般製造出平面 2D 的錯覺。(A) 太空時代多用塑膠、金屬環、PVC 等人造科技材質，而非木質陶瓷。(B) 馬丁．馬吉拉活躍於 1980–1990 年代（1988 年創立個人品牌），非 1970 年。(C) 該項說明與實際創作者技法不符。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-42",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-e"
+      ],
+      "stemMd": "有關立體創作作品的陳列與展示，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "主題性立體創作：以節慶及故事的延伸與聯想作為設計概念，且多採用抽象手法，引導觀者進入作品情境",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "裝飾性立體創作：通常具有跳脫環境及融入環境的特性，形成強烈的裝飾性，作為環境特色的地標",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "陳列性立體創作：配合在地文化特色進行主題式創作，強調風格鮮明的單品，單獨陳列於環境中",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "紀念性立體創作：表彰歷史偉人或紀念重大的歷史事件，皆以雕像作品供後人緬懷",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (B) 裝飾性立體創作常與空間環境互動（融入或跳脫），強化環境美感與辨識度，成為特色地標。(A) 主題性立體創作常結合具象與故事情境，並非多採抽象。(C) 陳列性重視整體空間佈局與商品展售，非僅強調單獨陳列。(D) 紀念性作品未必「皆以雕像」（如紀念碑、光柱等抽象建築亦屬之）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-43",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-a"
+      ],
+      "stemMd": "學生設定了多媒材創作研究之主題，接下來將執行計畫的主要內容，下列何者較符合研究架構之邏輯？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "緒論－含目的、動機與方法等，簡要描述自我想研究內容是什麼",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "創作動機－辨識自我創作成果的質與量並給予具體建議",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "文獻探討－說明自我創作成果內容是什麼，將整個計畫的內容做出總結",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "研究過程－資料探討別人對此主題曾說了什麼，以取得研究執行的可信度",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** (A) 「緒論」通常包含研究動機、目的與研究方法，簡要概述研究全貌。(B) 辨識成果質與量並給建議屬於「結論與建議」。(C) 總結計畫內容屬於「結論」。(D) 探討別人曾說過什麼屬於「文獻探討」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-44",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-b"
+      ],
+      "stemMd": "有關創作過程，設計師運用不同的表現手法，透過線條、質感或色彩，將想法、構思或主觀意念，以抽象或具象的圖像、物件表達出來。下列敘述何者最適切？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "設計師透過完善的創作設計規劃，讓作品完全傳達本身的想法及觀點，不可以有所差異",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "透過設計執行，將創作理念轉化成創作意象的過程；而觀者轉譯的意象，不一定與創作者相同",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將腦海的圖像創作出來，為達到最佳化選擇，多方嘗試替換質感對作品的意象傳達不會有太大影響",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "表達創作理念的過程，適合以平面圖像或立體造型呈現，不適用於空間的裝置藝術",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** (B) 藝術與設計意象的傳達具開放性，每位觀者因生活經驗與文化背景不同，解讀與轉譯出的感受未必與創作者完全一致。(A) 觀者詮釋不必也不可能零差異。(C) 替換材質質感對作品意象影響甚鉅。(D) 空間裝置藝術同樣非常適合傳達創作理念。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-45",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-7",
+      "topicTags": [
+        "living-prof-2:mm-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-G-a"
+      ],
+      "stemMd": "有關埃及古夫金字塔（Pyramid of Khufu）和朱銘的《太極系列－單鞭下勢》的分析，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "朱銘太極系列以純粹的圓形、正方形及三角形等幾何結構",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "埃及古夫金字塔造形具備穿透流動的結構",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "朱銘太極系列以金屬線材彎折、堆疊與扭轉組合而成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "埃及古夫金字塔具備幾何實體量感構成",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** (D) 埃及古夫金字塔為由巨大石塊堆砌而成之四角錐形，屬於典型「幾何實體量感（塊立體）」構成。(A)(C) 朱銘太極系列為具動勢與大刀劈削感之塊立體木雕／翻銅，非純幾何或金屬線材。(B) 金字塔封閉厚重，不具穿透流動結構。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-46-s1",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 46,
+      "groupId": "living-prof-2-113-g46",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-a"
+      ],
+      "stemMd": "多媒材創作設計發想階段是設計流程中的根本基礎，在此時間點要獲取主要需求、共識以及決定後續設計發展方向，同時將最初的想法轉變成基本草案與原型的階段，下列何者不屬於設計初稿草擬繪製階段需考量的必要元素？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "色彩表現",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "設計輪廓",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "製作方法",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "創作意象",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 在設計初稿草擬發想階段，主要考量主題意象、基本設計輪廓與大致色彩方向；而具體細部的「製作方法」與工法步驟屬於後續實驗與執行實作階段的規劃重點。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-47-s2",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 47,
+      "groupId": "living-prof-2-113-g46",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-6",
+      "topicTags": [
+        "living-prof-2:mm-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-F-b"
+      ],
+      "stemMd": "下列作品何者最能展現複合媒材解構創作的特色？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-47-opt-a",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-47-opt-a.webp",
+              "sha256": "e0cc2a666eab9a1ef682b84589d00bbb9365b90654ea7f0f5970e412f961c9e9",
+              "width": 469,
+              "height": 599,
+              "caption": "選項 (A)",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-47-opt-b",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-47-opt-b.webp",
+              "sha256": "f5a986c8237e5f96d15988fd794f532dc24ee501df68182e02ea74b7c626c849",
+              "width": 475,
+              "height": 606,
+              "caption": "選項 (B)",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-47-opt-c",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-47-opt-c.webp",
+              "sha256": "4998477c7cac14c513c430045b1bbcdfab0dcbede24148dacda86da21f9963e2",
+              "width": 469,
+              "height": 677,
+              "caption": "選項 (C)",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "living-prof-2-113-47-opt-d",
+              "role": "option",
+              "path": "assets/images/living-prof-2/113/living-prof-2-113-47-opt-d.webp",
+              "sha256": "d5cdb3d726445bc326f27d2065791f0d38727a2fa0960d6dd827d9c8c10c8188",
+              "width": 472,
+              "height": 678,
+              "caption": "選項 (D)",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 選項 (D) 將誇張「嘴唇」形態與多組「圓形／蜂巢網格」異材質物件超現實並置組裝於頭部，徹底顛覆既有五官與頭飾結構比例，最具複合媒材解構創作特色。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-48-s3",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 48,
+      "groupId": "living-prof-2-113-g46",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-1",
+      "topicTags": [
+        "living-prof-2:mm-1:kp-1",
+        "living-prof-2:mm-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-A-a",
+        "生應-實-多媒-H-d"
+      ],
+      "stemMd": "有關複合媒材創作展示的主要目的，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "平面傳達",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "互動傳達",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "立體傳達",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "視覺傳達",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 無論作品採平面、半立體或立體形式，陳列與展示的核心目的皆在於將創作理念、美感與主題訊息透過眼睛觀看清晰地呈現給觀者，即「視覺傳達」。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-49-s1",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 49,
+      "groupId": "living-prof-2-113-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-d"
+      ],
+      "stemMd": "有關圖(八)陳列的形式，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "平面與立體混合型陳列",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "平面錯位分散排列",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "平面焦點透視排列",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "紀念性立體創作型態",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 圖(八)展覽中同時運用假人模特兒立體展示服裝，並搭配牆面海報文字、展示台圖鑑書籍與懸掛平面物件，屬於「平面與立體混合型陳列」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "living-prof-2-113-50-s2",
+      "subject": "living-prof-2",
+      "year": 113,
+      "questionNumber": 50,
+      "groupId": "living-prof-2-113-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "living-prof-2:mm-8",
+      "topicTags": [
+        "living-prof-2:mm-8:kp-2",
+        "living-prof-2:mm-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "生應-實-多媒-H-b",
+        "生應-實-多媒-E-a"
+      ],
+      "stemMd": "創作意象傳達與展示實務，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "右圖展示的斗篷、拉鍊、對比色的衣領等，創作意象表達民俗節慶",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "從創作內容可以理解設計師帶動了法國洛可可復古新風潮",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "左圖運用新藝術時期的文化元素，顯示設計師的單一思考作風",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "從展覽主題內容得知設計師突破傳統框架，並融入該年代設計的創新表現",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 瑪莉官（Mary Quant）為 1960 年代「搖擺倫敦」與迷你裙革命的代表設計師，將紳士西裝與軍裝剪裁面料轉化為活潑實用的女裝，展現突破傳統框架並融入當代創新設計的精神。(A)(B)(C) 皆與展品時代背景不符。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

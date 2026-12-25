@@ -1,0 +1,2346 @@
+{
+  "schemaVersion": 1,
+  "subject": "childcare-prof-2",
+  "year": 112,
+  "tctePaperCode": "112-4y-12-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "childcare-prof-2-112-g46",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "title": "閱讀下文，回答第 46-48 題",
+      "contextMd": "圓媽懷胎41 週，於COVID-19 疫情期間順利產下一位3900 公克的男嬰天天，天天出生時的兩次亞培格量表(Apgar)評估均為10 分，測量其頭圍為35 公分，身高為50 公分；圓媽調養至天天滿月後，親友紛紛前來祝賀。",
+      "images": [],
+      "questionIds": [
+        "childcare-prof-2-112-46-s1",
+        "childcare-prof-2-112-47-s2",
+        "childcare-prof-2-112-48-s3"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "childcare-prof-2-112-g49",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "title": "閱讀下文，回答第 49-50 題",
+      "contextMd": "大熊非常開心地當上新手爸爸，在小寶的滿月宴上，親戚們紛紛分享自己的育兒經，其中剛考上大學幼保系的大華，更是大家眼中的專家。大熊翻閱兒童健康手冊上好多養育寶寶的資料，疑惑的問：「生長和發展不都是指寶寶長大阿！為什麼還區分為兒童生長曲線圖？兒童發展圖？」「我的小寶長大會有什麼變化呢？」",
+      "images": [],
+      "questionIds": [
+        "childcare-prof-2-112-49-s1",
+        "childcare-prof-2-112-50-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "childcare-prof-2-112-1",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2",
+        "childcare-prof-2:cc-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b",
+        "幼保-實-嬰照-F-a"
+      ],
+      "stemMd": "有關嬰兒睡眠安全環境的敘述，下列何者正確？\n① 注意毛毯、棉被避免蓋住頭部\n② 以包巾將手腳包住較具保護力\n③ 環境室溫控制以 20°C 為宜\n④ 新生兒睡眠以仰睡為宜",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "嬰兒睡眠安全應避免毛毯、棉被蓋住口鼻（①），並以「仰睡」為宜以降低嬰兒猝死症風險（④）。(②) 不建議緊包手腳妨礙呼吸與活動；(③) 室溫以 24~26°C 為宜。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-2",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-d"
+      ],
+      "stemMd": "益智區內，小瑋在玩動力沙，他邊玩邊說「我做了漢堡給爸爸吃」；小如在疊樂高，他說「我在蓋高樓大廈」；小星在玩各種瓶罐的開開關關；小天在玩動物農場，邊操作動物模型邊模仿動物對話。有關幼兒遊戲型態的對應，下列何者最符合？\n① 小瑋：功能遊戲 ② 小如：建構遊戲 ③ 小天：扮演遊戲 ④ 小星：規則遊戲",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "小如疊樂高蓋大樓屬「建構遊戲」（②），小天操作動物模型模仿對話屬「扮演遊戲」（③）。(①) 小瑋做漢堡屬扮演遊戲而非功能遊戲；(④) 小星反覆開關瓶罐屬功能遊戲而非規則遊戲。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-3",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-g"
+      ],
+      "stemMd": "三歲的小葉走進超商，很想喝養樂多，還沒付錢就拿起養樂多坐在椅子上喝完要離開了，六歲的小瓜看到就說：「吼！你喝飲料沒付錢，等一下阿公會叫你去罰站！」依據柯柏格 (Kohlberg) 理論，小瓜的道德發展最符合下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "避罰服從取向",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "相對功利取向",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "尋求認可取向",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "法治觀念取向",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "小瓜說「沒付錢，等一下阿公會叫你去罰站」，是以「避免懲罰」作為判斷是非的依據，符合柯柏格（Kohlberg）道德發展論的「避罰服從取向」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-4",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "有關消化系統口腔中唾液的敘述，下列何者<u>錯誤</u>？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "口腔中的唾液有濕潤食物、保護牙齒與預防蛀牙的功能",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "嬰兒的唾液腺約在 6 個月大時開始發展，在 3 歲時發展成熟",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "民間習俗在嬰兒 4 個月大時舉行收涎儀式，是因其吞嚥能力尚未成熟而大量流口水",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "副食品的添加，可以訓練嬰兒的咀嚼與吞嚥能力，進而適度改善其流口水的狀況",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "嬰兒的唾液腺約在出生 3~4 個月大時開始大量分泌，而非 6 個月，故 (B) 錯誤。(A)(C)(D) 皆正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-5",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b"
+      ],
+      "stemMd": "有關新生兒抱姿的敘述，下列何者正確？\n① 在抱持小於 8 週的新生兒時一定要扶住其頭、頸、腰與臀部\n② 為避免媽媽手，應只使用手腕來支撐新生兒的頭\n③ 新生兒不鼓勵使用直立式抱法，僅用於拍嗝時\n④ 奶瓶哺餵新生兒時採用橄欖球式抱法\n⑤ 洗臉與洗頭時採用搖籃式抱法",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②④⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①③",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "抱持 8 週內新生兒必須扶住頭、頸、腰、臀部（①）；新生兒不鼓勵長期直立抱，直立式僅用於拍嗝時（③）。(②) 不可只用手腕支撐頭部；(④) 橄欖球式適合親餵或洗頭，奶瓶哺餵多用搖籃式；(⑤) 洗臉洗頭宜採橄欖球式。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-6",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2",
+        "childcare-prof-2:cc-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b",
+        "幼保-實-嬰照-F-a"
+      ],
+      "stemMd": "有關嬰幼兒睡眠照護的討論，下列何者最適當？\n大賈：床墊不能鬆軟，不墊枕頭，可以捲毯子圍繞於頭側，保持寶寶呼吸順暢\n大倚：要和寶寶建立親密關係，成人要和寶寶一起睡於大床，抱懷哄睡\n大秉：從出生起就要有固定陪伴的大熊布偶置於頭側，安撫寶寶入睡\n大汀：睡眠可以促進神經系統和腦部發育，約 6 個月大，就可以建立規律的睡眠週期\n大悟：一歲前寶寶不能趴睡，以免窒息，可以在床邊鋪捲厚棉被防護堵住，以免墜落\n大濟：使用被毯蓋裹寶寶時，最多至胸部，露出手臂，避免蓋住口鼻",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "大汀、大濟",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "大秉、大汀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "大汀、大悟、大濟",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "大賈、大倚、大濟",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "約 6 個月大可逐漸建立規律睡眠週期（大汀）；被毯覆蓋最多至胸部並露出手臂，避免蓋住口鼻（大濟）。頭側不可放捲毯子或布偶，成人不宜與嬰兒同床睡，床邊亦不宜堵厚棉被以防窒息。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-7",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-c"
+      ],
+      "stemMd": "四歲的敏敏最近在路上目睹小型車追撞車禍事件而嚇到；之後，容易因為小事發脾氣，當爸爸媽媽出門就會吵鬧、害怕得大哭，晚上也經常做惡夢。下列情緒輔導策略，何者最為適切？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在敏敏發脾氣時，趕緊同意他的要求以平息情緒",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "在敏敏出現害怕情緒時，採用忽略法加以消弱",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "透過故事繪本遊戲，讓敏敏了解車禍處理方式，沖淡恐懼感",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "運用降低敏感方式，爸媽這段時間先減少出門的頻率",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "目睹車禍後產生恐懼與惡夢，透過繪本故事遊戲了解事件與處理方式，有助宣洩情緒、沖淡恐懼感（系統減敏感與遊戲治療原則）。(A) 妥協易強化發脾氣；(B) 忽略恐懼會加劇不安全感；(D) 減少出門反會強化逃避行為。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-8",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-e"
+      ],
+      "stemMd": "下列幼兒依附行為的表現，何者屬於安全型？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "對成人未形成依附，視而不見",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "對成人離開或回來，一直反抗不安",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "與成人重逢時，又愛又恨極為矛盾",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "和成人在一起時，可以安心探索環境",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "安全型依附的幼兒在主要照顧者在場時能以其為安全堡壘，安心探索環境；離開時會不安，重逢時容易被安撫。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-9",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-b"
+      ],
+      "stemMd": "彩虹班的小文今天生日，帶了一盒杯子蛋糕到幼兒園跟同學分享，老師請小文發給小朋友一人 2 個。小強說：「裡面有 4 種顏色，應該有 4 種口味吧！」小玉說：「我全部都要葡萄口味的。」小春說：「小玉，這樣其他口味的杯子蛋糕會好傷心喔！」下列何者最正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "老師請小文做的事情是數的配對",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "小強已初步具有類別的概念",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "小玉已發展出數與量的配對能力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "小春的想法，顯示其認知發展遲緩",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "小強推測「裡面有 4 種顏色，應該有 4 種口味」，顯示已初步具備分類與類別概念。(A) 一人 2 個屬基數與配對分配；(C) 小玉「全部都要葡萄口味」未展現數與量配對；(D) 小春認為其他蛋糕會傷心屬運思預備期的「泛靈論」，並非發展遲緩。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-10",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-b"
+      ],
+      "stemMd": "有關嬰幼兒餵藥的注意事項，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可捏住鼻子，避免呼吸影響而將藥物嗆入氣管內",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "應避免飯後立即餵藥，以免造成嘔吐",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "可與牛奶同時使用，以增進藥物吸收",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若服用鐵劑等刺激性藥物，應在飯前 1 小時服用",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "嬰幼兒餵藥應避免飯後立即餵食，以免引起噁心嘔吐。(A) 捏鼻易嗆入氣管；(C) 不可混入牛奶中；(D) 刺激性藥物（如鐵劑）通常隨餐或飯後服用以減少腸胃刺激。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-11",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-b"
+      ],
+      "stemMd": "照顧者幫二歲的哥哥換完尿布後，沒有洗手又隨即去準備妹妹的副食品，上述行為可能會傳播哪些疾病？\n① B 型肝炎\n② 小兒麻痺症\n③ 日本腦炎\n④ A 型肝炎",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "換尿布未洗手就準備副食品，屬「糞口傳染」，可能傳播小兒麻痺症（②）與 A 型肝炎（④）。(①) B 型肝炎主要經血液與體液傳染；(③) 日本腦炎經由病媒蚊傳染。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-12",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-a"
+      ],
+      "stemMd": "在家提供托育服務的保爸經常要為六個月大左右的收托嬰兒添加副食品，下列保爸所運用的副食品添加原則，何者正確？\n① 讓嬰兒養成先喝奶水再吃副食品的習慣\n② 一次餵食多種新食品，以增加口味的多樣性\n③ 食材需由液狀 → 糊狀 → 泥狀 → 碎丁狀 → 條狀 → 塊狀\n④ 副食品應選擇當季、粗纖維蔬果以幫助胃腸蠕動\n⑤ 副食品製作不用調味品以吃出食物天然原味",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "③⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①②④⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②③④⑤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "副食品質地應循序漸進：液狀→糊狀→泥狀→碎丁狀→條狀→塊狀（③），且不應添加調味品以維持天然原味（⑤）。(①) 應先吃副食品再喝奶；(②) 一次只添加一種新食物以觀察過敏；(④) 宜選細軟易消化蔬果而非粗纖維。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-13",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-a"
+      ],
+      "stemMd": "有關為新生兒清潔口腔與洗澡步驟順序、方向的敘述，下列何者<u>錯誤</u>？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "清潔口腔：上牙床 → 下牙床 → 舌面",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "清潔臉部：額頭 → 眼 → 臉頰 → 鼻子 → 嘴巴 → 下巴 → 耳朵",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "清洗身體正面：頸部 → 胸腹部 → 腋下 → 手 (掌) → 腹股溝 → 腳 (底) → 生殖器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "清洗身體背面：背部 → 臀部 → 肛門區 (由前往後清洗)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "清潔臉部順序應從較乾淨處開始：眼睛→耳朵→臉部（額頭、臉頰、鼻子、嘴巴、下巴），最後再洗其他部位，故 (B) 順序錯誤。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-14",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-b"
+      ],
+      "stemMd": "有關嬰兒動作發展及照護，下列何者最合宜？\n① 3 個月以下嬰兒頭頸部尚未發育完成，應盡量避免抱起\n② 3 到 6 個月的嬰兒清醒時，可放置於軟墊上練習趴臥及翻身\n③ 多讓 4 到 7 個月的嬰兒坐學步車，可強化坐姿的穩定\n④ 8 到 10 個月的嬰兒正練習爬行及扶站，須留意地面安全",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "3~6 個月嬰兒清醒時可在軟墊練習趴臥與翻身（②），8~10 個月練習爬行與扶站須注意地面安全（④）。(①) 只要托好頭頸即可抱起；(③) 不建議使用學步車，易影響骨骼與動作發展且有安全風險。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-15",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-1",
+        "childcare-prof-2:cc-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-a",
+        "幼保-實-嬰照-G-b"
+      ],
+      "stemMd": "佳佳幼兒園以促進幼兒個別化發展為目標，為混齡編班，課程實施以學習區活動為主，且每日實施 30 分鐘大肌肉活動，每週進行戶外探遊。佳佳幼兒園所參考的理論觀點，最符合下列何者？\n① 高爾頓 (Galton) 遺傳決定論 ② 多元智能觀點 ③ 鷹架學習觀點\n④ 班度拉 (Bandura) 社會學習論 ⑤ 洛倫茲 (Lorenz) 銘印現象",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①③⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①④⑤",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "混齡編班、學習區活動、多元活動與戶外探索，符合多元智能觀點（②）、維高斯基鷹架學習觀點（③）及班度拉社會學習論（④，混齡同儕模仿）。與遺傳決定論（①）及銘印現象（⑤）較無關。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-16",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b"
+      ],
+      "stemMd": "有關新生兒穿衣原則的敘述，下列何者最合宜？\n① 採「洋蔥式穿衣法」\n② 選套頭衣物較合適\n③ 比成人多穿一件衣服\n④ 因體溫調節能力不佳，應穿尼龍衣物保暖",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "②④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②③",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "新生兒穿衣宜採「洋蔥式穿衣法」（①）方便依溫度增減，且原則上「比成人多穿一件」（③）。(②) 宜選前開式衣物而非套頭衣；(④) 應選吸汗透氣的純棉衣物，避免尼龍材質。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-17",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-6",
+      "topicTags": [
+        "childcare-prof-2:cc-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-F-b"
+      ],
+      "stemMd": "一歲半的偉偉誤食爺爺的藥物而休克昏迷，媽媽剛受過基本救命術訓練，首先確認現場環境安全，輕拍偉偉的肩膀並無反應，媽媽大聲叫「救命啊！救命啊！」但是周邊沒有其他人，此時，下列處置何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "先做 CPR 共5 個循環，再去撥打 119 求援",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "先找手機撥打 119 求援，盡速取得 AED 進行去顫",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將食指伸入偉偉口中，由上往下呈勾狀將誤食的藥物清除",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "用背擊胸壓法使偉偉咳嗽，並將誤食的藥物排出",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "幼兒無意識且無呼吸、無人在旁時，應立即先施行 CPR 5 個循環（約 2 分鐘）後再撥打 119 求援。(B) 無人在旁應先急救 2 分鐘再求援；(C) 不可盲目伸手掏挖口腔；(D) 昏迷時不採拍背壓胸法。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-18",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-a"
+      ],
+      "stemMd": "有關親餵母乳與後續斷奶的準備，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "親餵完母乳後，不需要為新生兒拍嗝",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "為了不打斷新生兒的睡眠，最好能以多量少餐方式親餵母乳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "嬰兒開始食用副食品並學習使用練習杯喝水，即可為斷奶做循序漸進的準備",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "學習使用杯子的先後順序是：奶瓶 → 奶嘴杯 → 吸管杯 → 鴨嘴杯 → 杯子",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "當嬰兒開始食用副食品並學習使用練習杯喝水時，即可為斷奶做循序漸進的準備。(A) 親餵後仍需視情況拍嗝；(B) 應採少量多餐、按需哺餵；(D) 杯子順序應為奶瓶→鴨嘴杯→吸管杯→敞口杯。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-19",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-a"
+      ],
+      "stemMd": "下列幾位照顧者為嬰兒沖泡配方奶及餵奶的敘述，對孩子的健康成長，何者作法最為適切？\n鈺媽：使用煮沸的蒸餾水為嬰兒泡奶\n馨姨：使用加熱器將自來水加熱至攝氏 70 度即可泡奶\n強叔：依奶粉罐上的說明沖調，使用刮匙，才能精確取用奶粉量\n保爸：為 5 公斤重的嬰兒，每天至少餵食 800 cc 的奶量\n佳嬸：為吸吮能力好的 5 個月嬰兒，選擇十字洞奶嘴",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鈺媽、保爸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "強叔、佳嬸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "馨姨、保爸",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鈺媽、強叔",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依奶粉罐說明並使用刮匙平量才能精確泡奶（強叔）；5 個月嬰兒吸吮力較好，可改用十字洞奶嘴（佳嬸）。(鈺媽) 蒸餾水缺乏礦物質不建議長期泡奶；(馨姨) 須使用「煮沸後降溫至 70°C 以上」之開水而非直接加熱自來水；(保爸) 5 公斤每日約 600~750 c.c.。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-20",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-b"
+      ],
+      "stemMd": "下列哪些疾病是由病毒所引起的？\n① 白喉\n② 百日咳\n③ 德國麻疹\n④ B 型肝炎\n⑤ 日本腦炎",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①③⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④⑤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "德國麻疹（③）、B 型肝炎（④）與日本腦炎（⑤）皆由病毒引起；白喉（①）與百日咳（②）為細菌性疾病。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-21",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-6",
+      "topicTags": [
+        "childcare-prof-2:cc-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-F-b"
+      ],
+      "stemMd": "家長要選購兒童安全座椅，應該參考哪一個商品檢驗合格的標誌？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "childcare-prof-2-112-21-opt-a",
+              "role": "option",
+              "optionKey": "A",
+              "path": "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-a.webp",
+              "sha256": "2a3e3c49bf09c7564f299920e27143f2997c39b5eb24f0e8c99e2fbe0ec838e8",
+              "width": 266,
+              "height": 254,
+              "caption": "選項(A)：Q.C. OK 圓形品管標誌",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "childcare-prof-2-112-21-opt-b",
+              "role": "option",
+              "optionKey": "B",
+              "path": "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-b.webp",
+              "sha256": "f7e86503e4e83408acda2e2af212d156e90e8d21dba95eea94df8a7668d77a79",
+              "width": 476,
+              "height": 254,
+              "caption": "選項(B)：經濟部標準檢驗局商品檢驗標識",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "childcare-prof-2-112-21-opt-c",
+              "role": "option",
+              "optionKey": "C",
+              "path": "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-c.webp",
+              "sha256": "c8d9895e9867afe5c9b296b50ffa7a2e1c32b2b95bfc5d2c36f1be3a84b628ec",
+              "width": 496,
+              "height": 254,
+              "caption": "選項(C)：ST 安全玩具標誌",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "childcare-prof-2-112-21-opt-d",
+              "role": "option",
+              "optionKey": "D",
+              "path": "assets/images/childcare-prof-2/112/childcare-prof-2-112-21-opt-d.webp",
+              "sha256": "e353c8382d0ea15bc1983c105f6aed56937f26a666aef6519f2cf27900d9b628",
+              "width": 258,
+              "height": 254,
+              "caption": "選項(D)：四箭頭回收標誌",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "選購兒童安全座椅應認明經濟部標準檢驗局之「商品檢驗標識」（B）。(A) 為一般品管 QC 標誌；(C) 為 ST 安全玩具標誌；(D) 為資源回收標誌。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-22",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-6",
+      "topicTags": [
+        "childcare-prof-2:cc-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-F-b"
+      ],
+      "stemMd": "十個月大的修修在吃東西的時候，突然不能發聲且沒有咳嗽音，應該如何處理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "立刻鼓勵其咳嗽，直到異物咳出為止",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "立刻實施哈姆立克急救法，直到異物吐出",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "立刻實施背擊胸壓法，直到異物吐出",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "立刻用食指掏挖其咽喉部使其產生嘔吐反射，直到異物吐出",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "10 個月大（小於 1 歲）嬰兒異物哽塞且不能發聲、無咳嗽，屬重度哽塞，應立即實施「背擊胸壓法」直到異物吐出。(A) 無咳嗽無法鼓勵咳嗽；(B) 哈姆立克法用於 1 歲以上；(D) 禁止盲目掏挖咽喉。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-23",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-a"
+      ],
+      "stemMd": "十個月大的妙妙想拿姐姐放在桌上的布丁，爸爸見狀把布丁拿走，並嚴肅對妙妙說「no no，這不是你吃的。」接著，妙妙又伸手想拿桌上的剪刀，此時姐姐對他說「no no ！」妙妙聽了就把手縮回去。有關此情境的敘述，下列何者最為符合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "姐姐透過社會學習，出現自我中心語言",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "妙妙跟姐姐的發音與聽覺器官皆屬正常發展",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "姐姐運用的「no no」，出現過度延伸的現象",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "透過制約作用，妙妙學習到「no no」的語意",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "10 個月大妙妙先經歷「爸爸拿走布丁＋嚴肅說 no no」，再聽到姐姐說「no no !」即縮回手，顯示透過制約作用學習到「no no」的語意。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-24",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-6",
+      "topicTags": [
+        "childcare-prof-2:cc-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-F-a"
+      ],
+      "stemMd": "下列嬰幼兒照護專題報告的內容，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "為了讓幼兒有興趣刷牙，盡量不碰脆弱的牙齦，以刷牙齒面為主",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "讓幼兒指認「亂點立體圖」上的「●▲◆■」四種圖形，以篩檢其視覺立體感",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "須等到 2 歲後，手部精細動作成熟時，再開始練習握湯匙，成功率高才會有信心",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5 歲幼兒活動量大容易餓，10 點半運動結束後，先喝杯奶茶配沙其馬補充熱量，中午12 點再用午餐",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "視覺立體感篩檢常使用「亂點立體圖」，請幼兒指認圖上「●▲◆■」四種圖形以檢測立體視覺。(A) 刷牙應輕刷牙齒與牙齦交界處；(C) 1 歲左右即可開始練習握湯匙；(D) 奶茶含咖啡因與糖分、沙其馬高油高糖，不適合當早點。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-25",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-6",
+      "topicTags": [
+        "childcare-prof-2:cc-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-F-a"
+      ],
+      "stemMd": "受到 COVID - 19 疫情影響，教保機構斷斷續續停課，有些採取遠距教學，幼兒接觸螢幕機會大為增加；下列家長的教保觀念，何者適當？\n賈媽咪：小寶！老師教跳舞，離電視螢幕遠一些，至少 3.5 公尺喔\n苡爸鼻：經常接觸螢幕，煮些南瓜、紅蘿蔔、菠菜等，增加綠色紅色蔬菜，保護視力\n秉爺爺：小咪妹真聰明，才 1 歲半就想和哥哥一起上線上課，來！幫你喬好椅子一起看\n町奶奶：小寶！早上上完遠距課，下午 2 點好天氣，奶奶帶你去公園走走，5 點再回來\n晤公公：小寶！你5 歲啦！要去做第一次視力檢查喔！我們來練習看「C」的缺口\n濟婆婆：小寶！線上課要專心喔，上完 40 分鐘後，才可以起來，讓眼睛休息 5 分鐘",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "賈媽咪、秉爺爺、町奶奶",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "苡爸鼻、秉爺爺、晤公公",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "賈媽咪、苡爸鼻、町奶奶",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "賈媽咪、晤公公、濟婆婆",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "看電視應保持至少 3.5 公尺（螢幕對角線 6~8 倍，賈媽咪）；多攝取富含維生素 A、葉黃素之深綠色與紅黃色蔬果護眼（苡爸鼻）；下午戶外陽光活動有助視力保健（町奶奶）。1 歲半不宜看線上課程（秉爺爺錯）；第一次視力檢查應於 3.5~4 歲（晤公公錯）；用眼 30 分鐘即須休息 10 分鐘（濟婆婆錯）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-26",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b"
+      ],
+      "stemMd": "有關指導新手家長為新生兒換尿布的育兒建議，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "去除或包尿布時應將新生的雙腳抬高約 45 度，以利尿布的更換",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若新生兒罹患有尿布疹，可在清潔後使用爽身粉來保持乾燥和清爽",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "為臍帶尚未脫落的新生兒包尿布時，應將尿布上緣往外反摺以保持乾燥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "為新生兒換上乾淨尿布時，男生尿布後方要留長一點，女生則是前面要留長一些",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "臍帶未脫落的新生兒包尿布時，應將尿布上緣往外反摺露出肚臍以保持乾燥。(A) 不應過度抬高雙腳，以免傷害脊椎與髖關節；(B) 不可使用爽身粉，以免吸入肺部或阻塞毛孔；(D) 應男嬰前面留長、女嬰後面留長。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-27",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b"
+      ],
+      "stemMd": "有關嬰兒睡眠的敘述，下列何者正確？\n① 淺睡期呼吸規律，沒有肢體動作\n② 可以趁熟睡期，幫嬰兒剪指甲\n③ 仰睡讓新生兒較沒有安全感\n④ 假寐期最容易分辨嬰兒的清醒狀態",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "趁熟睡期嬰兒不動時可安全修剪指甲（②）；仰睡時雙手易產生驚嚇反射，讓部分新生兒感覺較無安全感（③）。(①) 淺睡期呼吸不規則且有肢體與眼球動作；(④) 假寐期介於醒睡之間，不易分辨是否清醒。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-28",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-e"
+      ],
+      "stemMd": "有關幼兒期反抗行為與教養的敘述，下列何者正確？\n① 反抗行為是因為不安全依附所造成\n② 幼兒反抗是顯現自我意識的覺知\n③ 成人的專制教養是重要輔導策略\n④ 過度要求順從易造成孩子意志力薄弱",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "幼兒反抗期是自我意識覺知的表現（②）；成人若過度要求順從，容易壓抑自主性並導致意志力薄弱（④）。(①) 反抗是正常發展階段而非不安全依附；(③) 宜採民主誘導而非專制教養。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-29",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-f"
+      ],
+      "stemMd": "三歲的小宣散步時看到隔壁認識的奶奶會開心打招呼，初次看到二歲小凱也會笑瞇瞇，看到菜園裡的白花菜有綠色菜蟲，他蹲下繼續觀察並說：「蟲蟲跟小宣一樣喜歡吃花菜！」接著小宣想去摸蟲蟲，阿公說：「不可以！會癢癢。」小宣就聽阿公的話，手縮了回來。上述表現顯示小宣最有可能具有何種天生氣質？\n① 適應性高\n② 有規律性\n③ 正向情緒\n④ 注意力易分散\n⑤ 堅持度低",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③⑤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①②③",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "初次見陌生人笑瞇瞇顯示「適應性高」（①）與「正向情緒」（③）；聽阿公一句話立刻縮手停止動作顯示「堅持度低」（⑤）。題幹未提及規律性（②）與注意力分散（④）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-30",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-f"
+      ],
+      "stemMd": "小逸今天上學遲到了，老師說：「你怎麼經常遲到呢？」小逸馬上說：「小村還不是天天都遲到！」小逸的表現最有可能是下列何種防衛機轉？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "補償",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "反向",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "援例",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "推諉",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "被責備經常遲到時回答「小村還不是天天都遲到！」，是以他人的相同缺點為自己開脫，屬於防衛機轉中的「援例」（比爛）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-31",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-6",
+      "topicTags": [
+        "childcare-prof-2:cc-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-F-b"
+      ],
+      "stemMd": "大惟正在做一份有關兒童安全教育的報告，從以下網站查到的資料，何者正確？\n安座網：汽車安全椅價格不斐，使用頻率又少，大寶小寶接著用 10 年都沒問題\n安車網：小型車承載體重20 公斤的幼童，應坐於幼童用座椅\n安浴網：要讓孩子有自我照顧的機會，可以讓5 歲幼兒自己洗澡，成人短暫離開\n安遊網：沒有標示注意事項告示牌的兒童遊戲場，就有安全的風險，不宜使用\n安家網：幼兒在家最常發生事故傷害的場所是客廳，一定要注意家中的防跌防撞措施",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "安座網、安浴網、安家網",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "安遊網、安家網",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "安車網、安遊網、安家網",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "安浴網、安遊網",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "沒有標示注意事項告示牌的兒童遊戲場具安全風險，不宜使用（安遊網）；幼兒在家最常發生事故傷害的場所是客廳（安家網）。安全座椅一般使用年限約 5~6 年且有老化風險（安座網錯）；小型車幼童安全座椅規定為 4 歲以下且體重 18 公斤以下（安車網錯）；5 歲幼兒不可獨自洗澡留成人離開（安浴網錯）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-32",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-f"
+      ],
+      "stemMd": "有關馬斯洛 (Maslow) 需求層次論的敘述，下列何者正確？\n① 被讚美支持是匱乏性質的需求\n② 追求真理是自我成長需求\n③ 被關注欣賞是衍生需求\n④ 藝術欣賞是自我成長需求\n⑤ 飲食睡眠是衍生需求",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①③⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①②④",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "被讚美支持（自尊需求）屬於匱乏性需求（①）；追求真理（求知需求，②）與藝術欣賞（審美需求，④）屬於自我成長（存在）需求。(③) 被關注欣賞屬匱乏需求；(⑤) 飲食睡眠屬基本生理（匱乏）需求。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-33",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-d"
+      ],
+      "stemMd": "老師在美勞區準備了各類紙、筆、素材及工具，並鼓勵幼兒自由創作與表達。有關此學習區連結遊戲學說的敘述，下列何者<u>最不符合</u>？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "各種色彩與素材的探索，符合認知發展學理念",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "自由創作有助表達情緒，符合淨化說的理念",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "運用各類素材進行創作，符合行為複演說的理念",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "操作中具備精細動作練習，符合生活準備說的理念",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "行為複演說（Hall）主張遊戲是重演人類進化歷史（如爬樹、狩獵、築巢），與使用紙筆素材進行自由美勞創作最不符合，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-34",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-h"
+      ],
+      "stemMd": "下列提問與活動，何者較能激發幼兒的創造力？\n① 杯子除喝水外，還可以做什麼？\n② 彩虹何時會出現？\n③ 請用大象、貓咪與氣球編一個故事\n④ 牛會吃哪些食物？\n⑤ 假如沒有筷子湯匙，你怎麼吃飯？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②④",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "②③④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "①③⑤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "「杯子除了喝水還能做什麼？」（①）、「用大象、貓咪與氣球編故事」（③）、「假如沒有筷子湯匙怎麼吃飯？」（⑤）皆屬開放性、無單一標準答案的活動，能激發擴散性思考與創造力。(②)(④) 為封閉式事實題。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-35",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-b"
+      ],
+      "stemMd": "爸爸買了兩個一樣的蛋糕，一個給四歲的姊姊，一個在姊姊面前切成 4 塊給 2 歲的弟弟，姊姊看了生氣的說：「不公平，弟弟比較多塊。」接著爸爸把姊姊的蛋糕切成 6 塊，並問姊姊：「這樣公平了嗎？」姊姊滿意地說：「我的比較多。」下列敘述何者最符合姊姊的發展表現？\n①尚未具備可逆性思考 ② 尚無法判斷蛋糕塊數的多少\n③ 已具備競爭行為 ④ 有酸葡萄心態",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "姊姊只看「塊數多寡」而忽略原本蛋糕一樣大，顯示尚未具備守恆與「可逆性思考」（①）；切 6 塊後說「我的比較多」表現出與弟弟比較的「競爭行為」（③）。她能判斷 4 塊比 1 塊多、6 塊比 4 塊多（②錯），且並非酸葡萄心態（④錯）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-36",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "有關嬰幼兒身體發展的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "古人認為「頭大面四方」是福氣象徵，是因為大腦越大越重，越聰明",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "骨骼數量是先增後減的變化，嬰幼兒期軟骨較成人期多，身體柔軟度高，也容易變形",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "粗心的人，常被形容是神經大條，是因為嬰兒出生後，神經纖維才開始髓鞘化",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "嬰幼兒期容易生病、食慾不振或是腹瀉，三個月內生長曲線起伏超過三個曲線區間，仍屬於健康的正常現象",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "嬰幼兒期骨骼數量因骨化融合過程會「先增後減」，且軟骨較多、柔軟度高但容易變形。(A) 腦部重量與智力無絕對正比；(C) 髓鞘化始於胎兒期；(D) 三個月內生長曲線跨越多個區間屬於異常警訊須就醫。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-37",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "有關神經系統發展的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小腦損傷會嚴重影響交感神經發展",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "神經元與神經元的連結，主要是由樹鬚彼此間的連結",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "人腦分為大腦、中腦和小腦，屬於周圍神經系統",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "腦部重量變化不是隨著年齡成等比發育，約6 歲就已達成人腦重的九成",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "人類腦部重量非等比成長，約在 6 歲時已達成人腦重的 90% 左右。(A) 小腦主要掌管動作協調與平衡；(B) 神經元間透過軸突末端與樹突的「突觸」連結；(C) 腦部與脊髓屬於「中樞神經系統」。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-38",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-7",
+      "topicTags": [
+        "childcare-prof-2:cc-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-G-b"
+      ],
+      "stemMd": "下列幼兒表現，何者最符合皮亞傑 (Piaget) 認知發展階段中，運思預備期的思考特徵？\n① 排隊時知道自己是排在第 5 個\n② 看到同量的水倒入瘦長及矮胖杯子，認為瘦長杯的水比較多\n③ 認為月亮是有生命的，而電燈是無生命的\n④ 知道「男生人數 + 女生人數 = 全班人數」，所以「女生人數 = 全班人數 – 男生人數」",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "③④",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "排隊知道自己是第 5 個（序數概念，①）以及看到同量的水倒入瘦長杯就認為較多（尚未具備質量／液體守恆概念，②），皆屬皮亞傑「運思預備期」的典型發展表現。(③) 泛靈論幼兒通常認為會動或發光之物（包括電燈）皆有生命，不會特別區分電燈無生命；(④) 可逆加減運算屬具體運思期。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-39",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "托嬰中心為 6 ～ 12 個月的寶寶進行學習區設計，下列安排何者最符合其發展需求？\n① 圖卡區放置黑白對比圖片促進錐狀細胞發展\n② 自然區魚缸有各類小魚供視覺追視\n③ 以各種無毒香草植物布置嗅覺區拓展嗅覺敏銳\n④ 操作區有各種扭轉瓶蓋促進手部控制\n⑤ 塗鴉區放置各色粗蠟筆以增進美感創造\n⑥ 布置 30 公分高低變化爬行區增強動作協調",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①③⑤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①④⑥",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "②③⑥",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②④⑤",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "6~12 個月寶寶適合視覺追視小魚（②）、透過無毒香草植物探索嗅覺（③）、以及在 30 公分高低變化爬行區練習大肌肉與協調（⑥）。(①) 黑白圖卡主要適用於 0~3 個月且促進桿狀細胞／視覺對比；(④) 扭轉瓶蓋對 6~12 個月過難；(⑤) 蠟筆塗鴉約 1.5~2 歲後較適宜。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-40",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "兒童不是成人的縮影！有關成人和嬰幼兒差異的敘述，下列何者正確？\n甲：嬰幼兒心臟小，心跳較快，每分鐘次數較多；長大成人後，心臟較大，每分鐘心跳次數變少\n乙：嬰幼兒骨骼軟骨較多，容易變形；長大成人後，骨骼中鈣量較高變硬，容易骨折\n丙：嬰幼兒血管占全身比例比較小，打針不容易找到血管；長大成人後血管占全身比例變得比較大，容易找到血管\n丁：嬰幼兒臉色粉嫩，是因為血液量占體重比例高；長大成人後，血液量占體重比例變低，就不再粉嫩\n戊：新生兒肺部小，每分鐘呼吸次數最少、漸漸變多，長大後成人肺部變大，呼吸次數也變最多\n己：剛出生骨骼數量較少，隨著年紀增加，漸漸長高，骨骼數量也變多",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "丙、丁",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "戊、己",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "乙、丁",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "嬰幼兒心臟小、每次搏出量少故心跳較快（甲）；嬰幼兒骨骼軟骨多易變形，成人鈣量高較硬但較易骨折（乙）。(丙) 嬰幼兒血管比例不比成人小，只是皮下脂肪厚不易看到；(丁) 臉色粉嫩係皮膚薄且微血管豐富，成人血量占體重比例約 7~8% 低於嬰兒的 8~10% 但非主因；(戊) 新生兒呼吸次數「最多」，隨年齡變少；(己) 嬰幼兒骨骼數量融合後隨年齡「減少」。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-41",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-a"
+      ],
+      "stemMd": "托嬰中心托育人員為了能讓嬰兒日後能擁有一口健康好牙，健全牙釉質及牙本質的發育，針對不同月齡嬰兒，下列副食品的提供，何者最為適切？\n① 4~6 個月嬰兒，純蘋果汁\n② 4~6 個月嬰兒，木瓜泥\n③ 7~9 個月嬰兒，雞肝泥\n④ 7~9 個月嬰兒，蒸全蛋\n⑤ 10~12 個月嬰兒，蜂蜜優格",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "②③",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①④",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "①③④⑤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②③④⑤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "4~6 個月可提供木瓜泥（②），7~9 個月可提供富含鐵質與營養素的雞肝泥（③）。(①) 1 歲以下不建議純果汁；(④) 7~9 個月蛋白易過敏，通常建議先從蛋黃開始；(⑤) 1 歲以下禁食蜂蜜。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-42",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "有關骨骼及肌肉的發展與照護，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "肌肉發育主要關鍵是營養充足與大量靜態活動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "溜滑梯運用全身肌肉，最有助於鍛鍊平滑肌發展",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "嬰兒骨骼柔軟，過早與過度使用學步車，都有其風險",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "食用含鈉量高食物以及適量陽光照射，有助於嬰幼兒骨骼發育",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "嬰兒骨骼柔軟尚未成熟，過早與過度使用學步車易導致 O 型腿、踮腳尖走路等不良姿勢及跌倒傷害風險。(A) 肌肉發育需搭配「動態活動」；(B) 運動鍛鍊的是「骨骼肌（隨意肌）」而非平滑肌；(D) 高鈉飲食不利鈣質吸收與腎臟健康。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-43",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-4",
+      "topicTags": [
+        "childcare-prof-2:cc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-D-a"
+      ],
+      "stemMd": "有關嬰兒膽道閉鎖的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "因膽道閉鎖，膽汁累積在肝臟，有膽石症的可能",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "新生兒出生後觀察糞便顏色，若呈現黑綠色則有膽道閉鎖可能",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "應接受閉鎖膽道切除手術，最佳時機是出生半年至一年內進行",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若太晚發現或未經手術治療，大多數嬰幼兒在2 歲前會死亡",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "嬰兒膽道閉鎖若延誤發現或未於黃金期（出生 60 天內）接受葛西手術治療，多數會發展成肝硬化，在 2 歲前死亡。(A) 易造成黃疸與肝硬化而非膽石症；(B) 異常糞便為「灰白色／淡黃色」而非黑綠色；(C) 手術最佳時機為出生 60 天內。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-44",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-b"
+      ],
+      "stemMd": "新生兒出院後，新手家長阿義與阿鎂不知該如何為新生兒洗澡，以下親朋好友的建議，何者正確？\n滿姑：最好在餵奶前 1 小時或餵奶後半小時，幫寶寶洗澡\n娓姨：一天溫度較高的時段，約上午 10 點到下午 3 點，洗澡最好\n嬸婆：從除去衣物到洗完澡穿上衣物，寶寶洗澡時間最好不超過 15 分鐘\n強叔：洗澡水溫須調整到高於體溫，約攝氏 45 度，以維持寶寶體溫\n福伯：雖然還沒長牙，每天洗澡時也要用溼紗布巾為寶寶清潔牙床和舌面",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "嬸婆、強叔、福伯",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "滿姑、娓姨、福伯",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "娓姨、嬸婆、福伯",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "滿姑、嬸婆、強叔",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "一天氣溫較高時段（上午 10 點至下午 3 點）適合洗澡（娓姨）；從脫衣到穿衣總時間不宜超過 15 分鐘（嬸婆）；未長牙仍需每天用濕紗布清潔牙床與舌面（福伯）。(滿姑) 宜在餵奶前或餵奶後 1~2 小時；(強叔) 45°C 太燙易燙傷，適當水溫約 37~38°C。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-45",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-2",
+      "topicTags": [
+        "childcare-prof-2:cc-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-B-b"
+      ],
+      "stemMd": "一對新婚夫妻在孕前健康檢查中發現爸爸的 Rh 血型是陽性，而媽媽是 Rh 陰性，有關 Rh因子的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Rh 因子是白血球中的一種抗原",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "國人 99 ％ 以上為 Rh 陰性",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "母子 Rh 血型不合，常是 Rh 陰性的母親懷有 Rh 陽性的胎兒",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "母親體內有 Rh 抗體會破壞 Rh 陽性胎兒肺臟，造成胎兒死亡",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "母子 Rh 血型不合通常發生於「Rh 陰性母親懷有 Rh 陽性胎兒」時。(A) Rh 因子位於「紅血球」表面；(B) 國人 99% 以上為 Rh「陽性」；(D) 抗體破壞胎兒的「紅血球」，導致新生兒溶血症與貧血。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-46-s1",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 46,
+      "groupId": "childcare-prof-2-112-g46",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-a"
+      ],
+      "stemMd": "天天是屬於下列哪一類的新生兒？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "足月兒",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "過熟兒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "低出生體重兒",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "過重兒",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "妊娠 37~41 週出生者屬於「足月兒」（天天 41 週）；體重 3900 公克未達 4000 公克（巨嬰／過重兒）；過熟兒為 42 週以上。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-47-s2",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 47,
+      "groupId": "childcare-prof-2-112-g46",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-3",
+      "topicTags": [
+        "childcare-prof-2:cc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-C-a"
+      ],
+      "stemMd": "根據天天的亞培格量表評估結果，其生理表現最符合下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "呼吸慢、不規則，哭聲微弱",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "軀幹呈粉紅色、四肢呈現青色",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "每分鐘心跳約 110 下",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "給予刺激時只有臉部呈現皺眉反應",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "亞培格量表（Apgar score）總分 10 分代表五項指標各得滿分 2 分：心跳每分鐘超過 100 下（如 110 下）即得 2 分。(A) 呼吸慢、哭聲弱為 1 分；(B) 軀幹粉紅四肢青紫為 1 分；(D) 刺激僅皺眉為 1 分。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-48-s3",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 48,
+      "groupId": "childcare-prof-2-112-g46",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-5",
+      "topicTags": [
+        "childcare-prof-2:cc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-E-b"
+      ],
+      "stemMd": "天天出生 45 天時，爺爺翻開他的兒童健康手冊，哪些是天天最可能已經注射的疫苗？\n① B 型肝炎疫苗第一劑 ② B 型肝炎疫苗第二劑 ③ 卡介苗 ④ 日本腦炎疫苗 ⑤ 流感疫苗",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①②",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "①③",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "③④",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "④⑤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "出生 45 天（約 1 個半月）依我國疫苗接種時程，已完成 B 型肝炎第一劑（出生 24 小時內）及第二劑（出生滿 1 個月）。(③) 卡介苗滿 5~8 個月接種；(④) 日本腦炎滿 15 個月；(⑤) 流感疫苗滿 6 個月。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-49-s1",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 49,
+      "groupId": "childcare-prof-2-112-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-1",
+      "topicTags": [
+        "childcare-prof-2:cc-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-A-a"
+      ],
+      "stemMd": "大華想了想，回答：生長和發展不一樣喔！下列大華的回答，何者正確？\n第一：生長是長高變重，要持續測量生長曲線，是否在標準範圍內\n第二：發展是腦部發育、軀體各部位比例的變化，要對應兒童發展圖，是否有警訊\n第三：語言、情緒或智能發展相較於身高體重，更仰賴數據化測量大小或數量的改變\n第四：寶寶生長和發展都是依照成人的數據等比例變化\n第五：發展也會有舊特徵的消失，例如：換牙、胸腺退化",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "第一、第二、第五",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "第二、第三、第四",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "第一、第四、第五",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "第一、第二、第三",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "生長是指身高、體重等量化改變（第一）；發展包括腦部發育與器官比例變化（第二），也包含舊特徵的消失，如換牙、胸腺退化（第五）。(第三) 身高體重才更仰賴數據化測量，語言情緒智能偏質的改變；(第四) 各部位發展並非等比例放大。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "childcare-prof-2-112-50-s2",
+      "subject": "childcare-prof-2",
+      "year": 112,
+      "questionNumber": 50,
+      "groupId": "childcare-prof-2-112-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "childcare-prof-2:cc-1",
+      "topicTags": [
+        "childcare-prof-2:cc-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "幼保-實-嬰照-A-b"
+      ],
+      "stemMd": "親戚們也發表起自己對寶寶發展原則的看法。下列敘述何者正確？\n大舅：七坐八爬九長牙，每個月齡階段的發展都極為明確，沒有一個孩子例外\n大姨：動作發展有其順序，先控制眼睛，接著控制頭部，再來控制軀幹，早產兒也一樣\n阿公：是阿 ! 發展有一定的方向，寶寶會先看得到近處，再看得到遠處，就是近遠定律\n阿嬤：寶寶為了要對抗病菌，淋巴系統會快速上升，幼兒園階段發展最快，小學畢業後就下降了\n大伯：女孩男孩一樣好！只是發展速率還是有性別的個別差異，不需要擔心喔",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "大姨、阿嬤、大伯",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "大舅、大姨、阿公",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "阿公、阿嬤、大伯",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "大舅、阿公、大伯",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "動作發展具固定順序且早產兒亦循同順序（大姨）；淋巴系統在兒童期快速上升，幼兒園至小學期達高峰，青春期後逐漸下降至成人水準（阿嬤）；發展速率存在性別的個別差異（大伯）。(大舅) 各發展里程碑有個別差異，非「沒有一個孩子例外」；(阿公) 近遠定律指由中心向四肢發展，非看近到看遠。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
