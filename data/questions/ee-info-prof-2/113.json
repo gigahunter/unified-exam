@@ -1,0 +1,2546 @@
+{
+  "schemaVersion": 1,
+  "subject": "ee-info-prof-2",
+  "year": 113,
+  "tctePaperCode": "113-4y-04-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "ee-info-prof-2-113-g33",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "title": "閱讀下文,回答第 33-34 題",
+      "contextMd": "如圖(九)所示電路,輸入 CLK 為時脈訊號,JK 正反器為正緣觸發。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-g33-fig9",
+          "role": "context",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-g33-fig9.webp",
+          "sha256": "7e1cb7bbd3be5dd4c17a3143c9b598cfd683aca18497b6e0a87abb34398f3cb8",
+          "width": 1440,
+          "height": 566,
+          "caption": "圖(九) 3 位元同步上/下數計數器電路",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "ee-info-prof-2-113-33-s1",
+        "ee-info-prof-2-113-34-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-info-prof-2-113-g43",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "title": "閱讀下文,回答第 43-44 題",
+      "contextMd": "C 程式語言中的 `typedef` 關鍵字,可以將複雜的資料型態用簡單的別名來取代。例如下列資料型態宣告與程式片段,以 `id` 來儲存一個學生的學號,`score` 來儲存該學生的成績。假設班上共 N 個學生,第 i 個學生的資料儲存在 `student[i-1]` 裡面。\n\n```c\n1   #include <stdio.h>\n2   #define N 50\n3   void main(){\n4       typedef struct studentScore {\n5           int id;      //學號\n6           float score; //成績\n7       } SCORE;\n8       SCORE student[N], *p;\n9       float sscore;\n10      p = student+28;\n11  ...\n```",
+      "images": [],
+      "questionIds": [
+        "ee-info-prof-2-113-43-s1",
+        "ee-info-prof-2-113-44-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-info-prof-2-113-g45",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "title": "閱讀下文,回答第 45-46 題",
+      "contextMd": "下列程式片段為計算管道內水流量的全域類別,其中 `ToatlFlow()` 為計算流量值的成員函式。\n\n```cpp\n1   enum Item{_FlowRate, _Time };\n2   class Volume {\n3   private:\n4       double FlowRate, Time;\n5       static double Offset;\n6   public:\n7       Volume (){ FlowRate =0.0, Time = 0.0;}\n8       Volume (double In1, double In2)\n9           { FlowRate = In1; Time = In2; }\n10      void SetOffset(double offs) { Offset = offs; }\n11      double GetParameter(Item item)\n12          { return (item == _Time) ? Time : FlowRate ;}\n13      void SetPara(double FR,double T)\n14          { FlowRate =FR; Time = T;}\n15  protected:\n16      double ToatlFlow(){return FlowRate*Time;}\n17  } T1(1.0,2.3), T2;\n18  double Volume :: Offset = 0.0;\n```",
+      "images": [],
+      "questionIds": [
+        "ee-info-prof-2-113-45-s1",
+        "ee-info-prof-2-113-46-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-info-prof-2-113-g47",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "title": "閱讀下文,回答第 47-48 題",
+      "contextMd": "曉華寫了如下的 C 語言程式實現泡沫排序演算法,目的是將 N 個整數進行排序,其中字元 `'a'` 的 ASCII 碼為 97。\n\n```c\n1   #include <stdio.h>\n2   #define N 11\n3   void swap(int a, int b){\n4       int tmp;\n5       tmp=a;\n6       a=b;\n7       b=tmp;\n8   }\n9   void main(void){\n10      int numbers[N]={1,3,5,7,9,2,4,6,8,0,'a'};\n11      int tmp, i, min;\n12      //min=0;\n13      for(min=0; min<N; min++)\n14          for(i=0; i<N; i++){\n15              if(numbers[i]<numbers[min]){\n16                  //swap(numbers+i, numbers+min);\n17                  tmp=numbers[min];\n18                  numbers[min]=numbers[i];\n19                  numbers[i]=tmp;\n20              }\n21          }\n22      for(i=0; i<N; i++){\n23          printf(\"%d \", numbers[i]);\n24      }\n25  }\n```",
+      "images": [],
+      "questionIds": [
+        "ee-info-prof-2-113-47-s1",
+        "ee-info-prof-2-113-48-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-info-prof-2-113-g49",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "title": "閱讀下文,回答第 49-50 題",
+      "contextMd": "小明根據老師提供的流程圖(如圖十所示),利用 C++ 語言程式完成在 `main` 函式中的程式碼片段。\n\n```cpp\n1   const int ArrayLength = 10;  //陣列長度\n2   char StringIn[ArrayLength] = { 0 };\n3   int StringLength = 10;\n4\n5   if(StringLength <= ArrayLength)\n6   {\n7       std::cout << \"請輸入字數: \";\n8       std::cin >> StringLength;\n9   }\n10  while (StringLength > 0)\n11  {\n12      std::cout << \"請輸入英數文字: \";\n13      std::cin >> StringIn[StringLength--];\n14  }\n15  std::cout << StringIn;\n```",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-g49-fig10",
+          "role": "context",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-g49-fig10.webp",
+          "sha256": "265febd071faa279d706f73f320837bcd7a6abbfa1c2904b33e11440f4637fd5",
+          "width": 833,
+          "height": 1257,
+          "caption": "圖(十) 字串倒序輸出流程圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "ee-info-prof-2-113-49-s1",
+        "ee-info-prof-2-113-50-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "ee-info-prof-2-113-1",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-1",
+      "topicTags": [
+        "ee-info-prof-2:microproc-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-A-b"
+      ],
+      "stemMd": "微處理機(Microprocessor)執行指令週期包含提取週期與執行週期,下列何者在提取週期內完成?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "指令提取",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "運算子提取",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "指令有效位址提取",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "存放結果",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 微處理機執行指令週期一般分為提取、解碼與執行。提取週期(Fetch Cycle)負責依程式計數器(PC)指向的位址從記憶體讀取即將執行的指令(指令提取);(B) 整個指令週期僅有運算元提取,無運算子提取;(C) 有效位址提取非提取週期動作;(D) 存放結果屬於執行/寫回階段。故選 (A)。(TCTE 疑義確認維持原答案 A)",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-2",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-8",
+      "topicTags": [
+        "ee-info-prof-2:microproc-8:kp-1",
+        "ee-info-prof-2:microproc-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-H-a",
+        "資電-專-微處-A-a"
+      ],
+      "stemMd": "有關微處理機系統,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "微處理機可連接顯示的介面,包括 VGA、DVI、HDMI 都可傳送數位視訊訊號",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "使用者可以使用 DDR SDRAM 提升微處理機系統的時脈頻率",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "微處理機系統不包含 CPU",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "單晶片微處理機系統整合微處理器、記憶體、輸出入介面在同一晶片",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** (A) VGA 僅傳送類比視訊訊號,不傳送數位訊號;(B) DDR SDRAM 為記憶體,無法用來提升 CPU 的系統時脈頻率;(C) 微處理機系統必然包含 CPU;(D) 單晶片微處理機(MCU/微控制器)將 CPU、記憶體與輸出入介面整合於單一晶片內。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-3",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-2",
+      "topicTags": [
+        "ee-info-prof-2:microproc-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-B-a"
+      ],
+      "stemMd": "有關微處理機中的程式計數器(Program Counter),下列敘述何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "用來控制程式碼執行的次序",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "用來指向將要寫入資料的所在記憶體位址",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "用來指向下個將要執行指令的所在位址",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "程式計數器的內容改為副程式指令的起始位址後,會開始執行副程式",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 程式計數器(PC)存放下一個即將提取執行之指令的記憶體位址,用來控制程式執行順序;呼叫副程式時將 PC 設為副程式起始位址即可跳轉執行。(B) 指向資料讀寫位址的是記憶體位址暫存器(MAR)或資料指標暫存器,而非 PC。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-4",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-2",
+      "topicTags": [
+        "ee-info-prof-2:microproc-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-B-a"
+      ],
+      "stemMd": "有關中央處理單元(CPU)的內部暫存器,下列敘述何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此暫存器是位於中央處理單元內的記憶體",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "指令暫存器(Instruction Register, IR)是用來儲存將要解碼、執行的指令",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "記憶體位址暫存器(Memory Address Register, MAR)的內容指向內部暫存器的位址",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "記憶體資料暫存器(Memory Data Register, MDR)是用來讀寫記憶體資料的暫存區",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 記憶體位址暫存器(MAR)用來存放 CPU 欲讀寫之**主記憶體(或外部裝置)**的位址,而非內部暫存器的位址。(A)(B)(D) 皆正確。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-5",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-3",
+      "topicTags": [
+        "ee-info-prof-2:microproc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-C-a"
+      ],
+      "stemMd": "指令的定址模式為表達運算元所在位置的方法會決定指令執行的速度,採用下列何種定址模式其指令執行速度最快?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "直接定址",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "間接定址",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "暫存器定址",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "堆疊定址",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 暫存器定址(Register Addressing)的運算元直接位於 CPU 內部暫存器中,無須額外存取主記憶體,因此執行速度最快;(A)(B)(D) 皆需存取記憶體(間接定址甚至需多次存取)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-6",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-3",
+      "topicTags": [
+        "ee-info-prof-2:microproc-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-C-a"
+      ],
+      "stemMd": "組合語言中 `PUSH`(推入)與 `POP`(彈出)為常見之堆疊操作指令,若有三個暫存器 A、B、C 存放不同的數值,在執行下列指令後,下列敘述何者正確?\n\n```asm\nPUSH A\nPUSH C\nPUSH B\nPOP  A\nPOP  C\nPOP  B\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 與 C 的內容對調",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "A 與 B 的內容對調",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "B 與 C 的內容對調",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "A 的內容維持不變",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 堆疊為後進先出(LIFO)結構。設初始 `(A, B, C) = (a, b, c)`:\n1. 依序 `PUSH A, C, B` 後,堆疊由底到頂為 `[a, c, b]`。\n2. `POP A` 取出 `b` -> `A = b`。\n3. `POP C` 取出 `c` -> `C = c`(不變)。\n4. `POP B` 取出 `a` -> `B = a`。\n結果為 A 與 B 的內容對調。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-7",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-4",
+      "topicTags": [
+        "ee-info-prof-2:microproc-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-D-a"
+      ],
+      "stemMd": "有關微處理機常見的單位,下列敘述何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Hz 是中央處理單元的時脈單位",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "byte 可作為記憶體容量單位",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Mbytes/s 是資料傳輸速率單位",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "MIPS 是網路傳輸速率單位",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** MIPS(Million Instructions Per Second)為每秒百萬條指令,是衡量 **CPU 執行效能**的單位,而非網路傳輸速率單位(網路傳輸速率通常用 bps / Mbps / Gbps)。(A)(B)(C) 皆正確。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-8",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-2",
+      "topicTags": [
+        "ee-info-prof-2:microproc-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-B-b"
+      ],
+      "stemMd": "有關微處理機的匯流排,下列敘述何者**錯誤**?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8 位元的位址匯流排可定址 256 個記憶體位址",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "32 位元中央處理單元是指位址匯流排有 32 位元",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "16 位元的資料匯流排是指中央處理單元一次最多可以讀寫 16 位元資料",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "對記憶體進行讀或寫是由控制匯流排上的訊號決定",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** (A) \\(2^8 = 256\\),正確;(B) 「32 位元 CPU」通常指其**資料匯流排/暫存器/ALU 字組寬度**為 32 位元,而非指位址匯流排為 32 位元;(C)(D) 皆正確。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-9",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-5",
+      "topicTags": [
+        "ee-info-prof-2:microproc-5:kp-1",
+        "ee-info-prof-2:microproc-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-E-a",
+        "資電-專-微處-E-b"
+      ],
+      "stemMd": "有關中斷流程的順序,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "中斷請求 → 中斷處理 → 中斷認可 → 中斷返回",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "中斷請求 → 中斷認可 → 中斷處理 → 中斷返回",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "中斷認可 → 中斷請求 → 中斷處理 → 中斷返回",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "中斷認可 → 中斷處理 → 中斷請求 → 中斷返回",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 標準硬體中斷處理流程為:周邊提出**中斷請求**(INTR)→ CPU 完成現行指令後發出**中斷認可**(INTA)並保存斷點 → 執行中斷服務程式(**中斷處理**)→ 復原暫存器與位址(**中斷返回**,IRET)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-10",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-4",
+      "topicTags": [
+        "ee-info-prof-2:microproc-4:kp-4",
+        "ee-info-prof-2:microproc-4:kp-2",
+        "ee-info-prof-2:microproc-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-D-d",
+        "資電-專-微處-D-b",
+        "資電-專-微處-D-c"
+      ],
+      "stemMd": "有關微處理機系統的資料傳輸,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "RS-485 為雙工傳輸,RS-422 為單工傳輸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "USB、SPI、\\(\\mathrm{I^2C}\\) 採用非主從架構",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "SPI 介面使用兩線式、\\(\\mathrm{I^2C}\\) 則使用四線式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "採用資料並列傳輸的有 IEEE-488、PCI",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** (A) RS-485 為半雙工,RS-422 為全雙工(差動傳輸);(B) USB、SPI、\\(\\mathrm{I^2C}\\) 皆採用主從架構(Master-Slave);(C) 反了,SPI 為四線式(SCLK、MOSI、MISO、SS),\\(\\mathrm{I^2C}\\) 為兩線式(SCL、SDA);(D) IEEE-488(GPIB)與 PCI 皆為並列傳輸介面。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-11",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-5",
+      "topicTags": [
+        "ee-info-prof-2:microproc-5:kp-2",
+        "ee-info-prof-2:microproc-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-E-b",
+        "資電-專-微處-E-a"
+      ],
+      "stemMd": "有關硬體外部中斷類型的優先權高低,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可遮罩式中斷 > 不可遮罩式中斷 > 重置中斷",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "重置中斷 > 可遮罩式中斷 > 不可遮罩式中斷",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "重置中斷 > 不可遮罩式中斷 > 可遮罩式中斷",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "不可遮罩式中斷 > 可遮罩式中斷 > 重置中斷",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 硬體外部中斷的優先權由高至低依序為:**重置中斷(Reset)** > **不可遮罩式中斷(NMI)** > **可遮罩式中斷(INTR)**。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-12",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-6",
+      "topicTags": [
+        "ee-info-prof-2:microproc-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-F-a"
+      ],
+      "stemMd": "微處理機系統設計者會使用到不同種類的記憶體並規劃合適的容量來儲存各種資料,包括數值、文字及多媒體,這些記憶體組成稱為記憶體階層,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "L1 快取記憶體存取速度比快閃記憶體(Flash Memory)快",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "依可存取容量大小比較,一般為快取記憶體 > 主記憶體 > 磁碟機",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "快閃記憶體是一種揮發式記憶體",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "EPROM 可以記錄與用電氣抹除資料,故可用於隨身碟",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** (A) L1 快取為 SRAM,最接近 CPU,存取速度遠快於快閃記憶體;(B) 容量由大到小應為磁碟機 > 主記憶體 > 快取記憶體;(C) 快閃記憶體為**非揮發性**記憶體;(D) EPROM 需以**紫外線**抹除,以電氣抹除者為 EEPROM/Flash Memory。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-13",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-6",
+      "topicTags": [
+        "ee-info-prof-2:microproc-6:kp-4",
+        "ee-info-prof-2:microproc-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-F-d",
+        "資電-專-微處-F-e"
+      ],
+      "stemMd": "直接記憶體存取(DMA)是常用於大量資料傳輸的技術,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可以減少資料搬移佔用 CPU 時間",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "無法直接用於外部儲存裝置間的資料傳輸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "DMA 只需要使用來源及目的記憶體的起始位址,即可進行資料搬移",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "IC 8255 是常用的 DMA 控制器",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** (A) DMA 由專用控制器接管匯流排直接搬移大量資料,大幅降低 CPU 介入時間;(B) DMA 正是常用於周邊/外部儲存裝置與記憶體間的資料傳輸;(C) 還需要設定**傳輸資料量(位元組計數器)**與傳輸方向等控制參數;(D) IC 8255 為可程式並列介面(PPI),常用 DMA 控制器為 IC 8237。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-14",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-6",
+      "topicTags": [
+        "ee-info-prof-2:microproc-6:kp-3",
+        "ee-info-prof-2:microproc-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-F-c",
+        "資電-專-微處-F-a"
+      ],
+      "stemMd": "有關硬碟機的特性,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5400 rpm 的硬碟機是指磁碟轉速為每秒 180 轉",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "固態硬碟(SSD)使用快閃記憶體儲存資料,並未使用磁片",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "快閃記憶體有 NOR Flash 與 NAND Flash 兩種,NOR Flash 比 NAND Flash 更適合製作大容量的硬碟機",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "SATA、ATA、SAS 與 AGP 是常用的硬碟機介面",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** (A) \\(5400\\text{ rpm} = 5400 / 60 = 90\\) 轉/秒,而非 180 轉/秒;(B) SSD 以快閃記憶體儲存資料,無旋轉磁片與讀寫臂;(C) NAND Flash 密度高、成本低,更適合大容量儲存裝置(SSD);(D) AGP 為顯示卡匯流排介面,不是硬碟機介面。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-15",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-6",
+      "topicTags": [
+        "ee-info-prof-2:microproc-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-F-b"
+      ],
+      "stemMd": "如欲使用 \\(1\\mathrm{M} \\times 1\\,\\text{bit}\\) 的記憶晶片組成 \\(8\\mathrm{M}\\,\\text{bytes}\\) 的主記憶體,則需要多少個記憶晶片?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "16",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "32",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "64",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 總容量為 \\(8\\mathrm{M}\\,\\text{bytes} = 8\\mathrm{M} \\times 8\\,\\text{bits} = 64\\mathrm{M}\\,\\text{bits}\\)。每顆晶片容量為 \\(1\\mathrm{M} \\times 1\\,\\text{bit} = 1\\mathrm{M}\\,\\text{bits}\\),因此所需晶片數為 \\(64\\mathrm{M} / 1\\mathrm{M} = 64\\) 個。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-16",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-7",
+      "topicTags": [
+        "ee-info-prof-2:microproc-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-G-a"
+      ],
+      "stemMd": "費林分類法由 Flynn 教授提出,將微處理機應用於電腦的設計分成四類,下列何者屬於此四類其中之一?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Single Instruction Poly Data",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "Poly Instruction Poly Data",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "Single Instruction Single Data",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "Poly Instruction Single Data",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 費林分類法(Flynn's taxonomy)的四類為:SISD(Single Instruction Single Data)、SIMD(Single Instruction Multiple Data)、MISD(Multiple Instruction Single Data)、MIMD(Multiple Instruction Multiple Data),使用 Multiple 而非 Poly。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-17",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:microproc-7",
+      "topicTags": [
+        "ee-info-prof-2:microproc-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-微處-G-a"
+      ],
+      "stemMd": "有關微處理機系統之處理架構,下列何者**不屬於**平行處理的方式?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "多核心處理器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "資料並列傳輸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "多處理機",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "管線處理",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 平行處理係指同時對不同指令進行提取、解碼、執行或運算,包含多核心處理器、多處理機系統與管線處理(Pipeline)。(B) 資料並列傳輸屬於匯流排或 I/O **資料傳輸方式**,不屬於指令運算層面的平行處理架構。故選 (B)。(TCTE 疑義確認維持原答案 B)",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-18",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-1",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-A-d"
+      ],
+      "stemMd": "有關 TTL IC 的扇出數(Fan Out)定義,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "指其所能推動之不同類型邏輯輸入的數量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "扇出數是由輸出電流 \\(I_{OH}\\) 與 \\(I_{OL}\\) 和下一級輸入電流 \\(I_{IH}\\) 與 \\(I_{IL}\\) 所決定",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "扇出數是由輸出電壓 \\(V_{OH}\\) 與 \\(V_{OL}\\) 和下一級輸入電壓 \\(V_{IH}\\) 與 \\(V_{IL}\\) 所決定",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "指其所能推動之發光 LED 數量",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 扇出數(Fan Out)是指單一邏輯閘輸出端所能穩定驅動**同類型**邏輯閘輸入端的最大數量,其值由輸出電流與輸入電流之比值決定:\\(\\min\\left(\\lfloor I_{OH}/I_{IH}\\rfloor, \\lfloor I_{OL}/I_{IL}\\rfloor\\right)\\)。(C) 電壓參數決定的是雜訊邊限(Noise Margin)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-19",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-3",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-3:kp-3",
+        "ee-info-prof-2:digital-logic-2:kp-2",
+        "ee-info-prof-2:digital-logic-6:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-C-c",
+        "資電-專-數邏-B-b",
+        "資電-專-數邏-F-e"
+      ],
+      "stemMd": "若只用二輸入反及閘(NAND Gate)來實現一個 2 對 1 多工器(MUX)的功能,則最少需要幾個二輸入反及閘?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 2 對 1 多工器的布林式為 \\(Y = \\overline{S}I_0 + SI_1\\)。經兩次取反並套用第摩根定理:\\(Y = \\overline{\\overline{\\overline{S}I_0} \\cdot \\overline{SI_1}}\\)。\n- 1 個 NAND(輸入接在一起)產生 \\(\\overline{S}\\)\n- 1 個 NAND 產生 \\(\\overline{\\overline{S}I_0}\\)\n- 1 個 NAND 產生 \\(\\overline{SI_1}\\)\n- 1 個 NAND 合併兩者輸出 \\(Y\\)\n最少共需 **4** 個二輸入 NAND 閘。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-20",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-5",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-5:kp-4",
+        "ee-info-prof-2:digital-logic-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-E-d",
+        "資電-專-數邏-E-b"
+      ],
+      "stemMd": "溫度控制系統有三個輸入開關進行 8 個刻度的溫度控制,且此三個開關的狀態編碼已是格雷碼,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "格雷碼為權重碼(Weighted Code)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "相鄰兩個刻度的溫度控制只需切換一個開關",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "可使用 3 對 8 解碼器(例如 IC 74138)將三個輸入轉成格雷碼輸出",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "相鄰兩個刻度的溫度控制狀態從 011 切換至 100,則需切換三個開關",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 格雷碼(Gray Code)為**非權重碼**,其最大特性是任意兩個相鄰編碼之間**僅有一個位元改變**,因此在連續變化刻度時只需切換一個開關,可避免暫態誤差。(C) 74138 是將二進位碼解碼為 8 條輸出線,非轉成格雷碼;(D) 格雷碼中不會由 011 直接相鄰切換到 100(011 的相鄰格雷碼為 010 或 111)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-21",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-3",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-3:kp-2",
+        "ee-info-prof-2:digital-logic-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-C-b",
+        "資電-專-數邏-C-a"
+      ],
+      "stemMd": "如圖(一)所示電路,輸出 Q 的最簡邏輯布林代數式為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(A \\oplus B\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(A \\odot B\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 依圖(一)追蹤接線:\n- 上方 OR 閘輸入為 \\(A\\) 與 \\(\\overline{B}\\),輸出為 \\(A + \\overline{B}\\)。\n- 下方 AND 閘輸入為 \\(\\overline{A}\\) 與 \\(B\\),輸出為 \\(\\overline{A}B\\)。\n- 最後經過 OR 閘:\\(Q = (A + \\overline{B}) + \\overline{A}B\\)。\n由第摩根定理 \\(A + \\overline{B} = \\overline{\\overline{A}B}\\),故 \\(Q = \\overline{\\overline{A}B} + \\overline{A}B = 1\\)(恆為 1)。故選 (D)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-21-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-21-fig1.webp",
+          "sha256": "e45d343afeb8df6b65f4ef109e298858442676e5bb39636f920ba65c8f0e6b33",
+          "width": 784,
+          "height": 332,
+          "caption": "圖(一) 組合邏輯電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-22",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-4",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-4:kp-2",
+        "ee-info-prof-2:digital-logic-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-D-b",
+        "資電-專-數邏-C-a"
+      ],
+      "stemMd": "如圖(二)所示卡諾圖,其中 A 為最高位元(MSB),則此卡諾圖**無法**使用下列哪一個布林代數式表示?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(F(A,B,C,D) = \\sum(0,2,8,10)\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(F(A,B,C,D) = \\prod(1,3,4,5,6,7,9,11,12,13,14,15)\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\overline{B}\\,\\overline{D}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(BD\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 由圖(二)卡諾圖可知輸出為 1 的最小項位置為:\n- `ABCD = 0000` (0)\n- `ABCD = 0010` (2)\n- `ABCD = 1000` (8)\n- `ABCD = 1010` (10)\n故可表示為 \\(\\sum(0,2,8,10)\\) 或最大項 \\(\\prod(1,3,4,5,6,7,9,11,12,13,14,15)\\);將四角 4 個 1 化簡得 \\(F = \\overline{B}\\,\\overline{D}\\)。唯獨 (D) \\(BD\\) 對應 \\(\\sum(5,7,13,15)\\),無法表示此卡諾圖。故選 (D)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-22-fig2",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-22-fig2.webp",
+          "sha256": "2d88ff729d996c4c36683481e4a8c72a9c74913dfe8b25e9a354cf095e7fec3d",
+          "width": 623,
+          "height": 618,
+          "caption": "圖(二) 四變數卡諾圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-23",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-2",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-2:kp-2",
+        "ee-info-prof-2:digital-logic-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-B-b",
+        "資電-專-數邏-D-c"
+      ],
+      "stemMd": "如圖(三)所示電路,(A, B, C, D) 任一輸入與輸出 X 只允許 0 或 1 二種狀態,則共有幾種輸入端的狀態會造成輸出 X = 0?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "7",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "15",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 圖(三)為兩個 2 輸入 NAND 閘接到一個 2 輸入 NOR 閘:\n\\[X = \\overline{\\overline{AB} + \\overline{CD}} = \\overline{\\overline{AB}} \\cdot \\overline{\\overline{CD}} = ABCD\\]\n僅當 `ABCD = 1111`(1 種狀態)時 \\(X = 1\\);其餘 \\(2^4 - 1 = 15\\) 種輸入狀態皆使 \\(X = 0\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-23-fig3",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-23-fig3.webp",
+          "sha256": "e9c5a9698ec3631854a6c024c484db3c9c0f77b33d7d3fcaed13491bcfe2b131",
+          "width": 481,
+          "height": 260,
+          "caption": "圖(三) NAND 與 NOR 邏輯電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-24",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-5",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-E-b"
+      ],
+      "stemMd": "將十進位數 \\(685.59375_{(10)}\\) 轉換成二進位數,若最左邊位元為最高位元(MSB),最右邊位元為最低位元(LSB),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1010101011.10101_{(2)}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1010101101.10101_{(2)}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1010110101.10011_{(2)}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1010101101.10011_{(2)}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 整數與小數分開轉換:\n- 整數部分:\\(685 = 512 + 128 + 32 + 8 + 4 + 1 = 1010101101_{(2)}\\)。\n- 小數部分:\\(0.59375 \\times 2 = 1.1875\\)(1)、\\(0.1875 \\times 2 = 0.375\\)(0)、\\(0.375 \\times 2 = 0.75\\)(0)、\\(0.75 \\times 2 = 1.5\\)(1)、\\(0.5 \\times 2 = 1.0\\)(1),得 \\(.10011_{(2)}\\)。\n合併得 \\(1010101101.10011_{(2)}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-25",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-5",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-E-c"
+      ],
+      "stemMd": "在 8 位元系統中,若最左邊位元為 MSB,最右邊位元為 LSB,以 2 補數(2's Complement)表示法做減法運算,下列何者為 \\(11101011_{(2)} - 10001001_{(2)}\\) 運算後之結果?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(01100010_{(2)}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(11100010_{(2)}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(01110010_{(2)}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(11100011_{(2)}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 先求減數 \\(10001001_{(2)}\\) 的 2 補數:\n- 1 補數:`01110110`\n- 加 1 得 2 補數:`01110111`\n再與被減數相加:\n\\[11101011_{(2)} + 01110111_{(2)} = (1)\\,01100010_{(2)}\\]\n捨去溢位進位 bit,得 8 位元結果 \\(01100010_{(2)}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-26",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-6",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-6:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-F-d"
+      ],
+      "stemMd": "如表(一)所示為某數位電路的真值表,其中 \\(Y_0\\) 至 \\(Y_7\\) 為輸入,CBA 為輸出且 C 為 MSB,下列敘述何者正確?\n\n表(一)\n\n| \\(Y_0\\) | \\(Y_1\\) | \\(Y_2\\) | \\(Y_3\\) | \\(Y_4\\) | \\(Y_5\\) | \\(Y_6\\) | \\(Y_7\\) | C | B | A |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |\n| X | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |\n| X | X | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |\n| X | X | X | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |\n| X | X | X | X | 1 | 0 | 0 | 0 | 1 | 0 | 0 |\n| X | X | X | X | X | 1 | 0 | 0 | 1 | 0 | 1 |\n| X | X | X | X | X | X | 1 | 0 | 1 | 1 | 0 |\n| X | X | X | X | X | X | X | 1 | 1 | 1 | 1 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "輸入 \\(Y_0\\) 在此電路具有最高的優先權",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "該電路為一具備優先權的編碼器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(Y_3\\)、\\(Y_5\\)、\\(Y_6\\) 同時輸入 1,CBA 輸出為 011",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當輸入有 2 個或 2 個以上為 1 時,則輸出無法確定為何值",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 表(一)為 8 對 3 **優先權編碼器**(Priority Encoder)真值表,`X` 表示不在乎(Don't Care)。(A) 編號最大的 \\(Y_7\\) 優先權最高,\\(Y_0\\) 最低;(B) 正確;(C) \\(Y_3, Y_5, Y_6\\) 同時為 1 時以最高優先的 \\(Y_6\\) 為準,輸出 `110`;(D) 輸出由最高編號為 1 之輸入確定決定。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-27",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-6",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-6:kp-2",
+        "ee-info-prof-2:digital-logic-6:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-F-b",
+        "資電-專-數邏-F-f"
+      ],
+      "stemMd": "如圖(四)所示之數位電路,使用 4 個全加器(Full Adder)、4 個 XOR 閘與 4 個 AND 閘所組成,其中輸入 \\(A = A_3A_2A_1A_0\\),輸入 \\(B = B_3B_2B_1B_0\\),輸出 \\(S = S_3S_2S_1S_0\\),下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當 M = 0 且 A = B = 1100 時,輸出 S = 1000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "當 M = 0 且 A = B = 0001 時,輸出 S = 0010",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "當 M = 1 時,輸出 S = A - B",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當 M = 1 時,不論輸入 A 與 B 為何,輸出 S = B",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 圖(四)上方 4 個 XOR 閘與 \\(C_0 = M\\) 組成 4 位元加減法器(\\(M=0\\) 做 \\(A+B\\),\\(M=1\\) 做 \\(A-B\\));下方 4 個 AND 閘將全加器之和與進位輸出 \\(C_4\\) 做 AND,因此僅當 \\(C_4 = 1\\) 時才輸出結果,否則 \\(S = 0000\\)。\n- (A) \\(M=0\\),\\(1100 + 1100 = 11000\\),\\(C_4 = 1\\),故輸出 `1000`,正確。\n- (B) \\(M=0\\),\\(0001 + 0001 = 0010\\),\\(C_4 = 0\\),AND 閘使輸出為 `0000`。\n- (C) \\(M=1\\) 時只有當 \\(A \\ge B\\)(即 \\(C_4 = 1\\))才輸出 \\(A-B\\);若 \\(A < B\\) 則 \\(C_4 = 0\\),輸出 `0000`。\n故選 (A)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-27-fig4",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-27-fig4.webp",
+          "sha256": "5b17ac095ec5f95fc4e4f46ae12286490184deef245f267fd3fe10f7199c05aa",
+          "width": 1240,
+          "height": 656,
+          "caption": "圖(四) 4 位元加減法與進位遮蔽電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-28",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-6",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-6:kp-5",
+        "ee-info-prof-2:digital-logic-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-F-e",
+        "資電-專-數邏-D-c"
+      ],
+      "stemMd": "如圖(五)為一個使用 2 輸入多工器實現的循序電路,若 X 的現態為 \\(X_n\\),次態為 \\(X_{n+1}\\),則輸出 X 的布林代數式為下列何者?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(X_{n+1} = \\overline{B}X_n + AB\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(X_{n+1} = BX_n + A\\overline{B}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(X_{n+1} = (\\overline{B} + X_n)(A + B)\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(X_{n+1} = A \\oplus B\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 圖(五)中 2 對 1 多工器的選擇線為 \\(B\\),資料輸入端 `0` 接回輸出 \\(X\\)(現態 \\(X_n\\)),資料輸入端 `1` 接 \\(A\\)。因此次態輸出方程式為 \\(X_{n+1} = \\overline{B}X_n + AB\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-28-fig5",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-28-fig5.webp",
+          "sha256": "f6dbfbe70c1e781d543a67ea4b5dd8c7bd0ebb5c60367bc87b03559f8dd39d2b",
+          "width": 430,
+          "height": 356,
+          "caption": "圖(五) 多工器循序電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-29",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-7",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-G-b"
+      ],
+      "stemMd": "如圖(六)所示電路,若每個反閘(NOT Gate)的傳遞延遲時間(Propagation Delay Time)為 100 ns,三個反閘串接組成環形振盪器(Ring Oscillator)且正常振盪,則輸出 Y 的頻率約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "208 kHz",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "416 kHz",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "624 kHz",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "832 kHz",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 奇數個反閘串接組成環形振盪器,其振盪頻率為:\n\\[f = \\frac{1}{2 n t_{pd}} = \\frac{1}{2 \\times 3 \\times 100\\,\\text{ns}} \\approx 1.667\\,\\text{MHz}\\]\n後方兩個 JK 正反器(\\(J=K=1\\))串接組成除 4 電路,故輸出 Y 頻率為:\n\\[f_Y = \\frac{1.667\\,\\text{MHz}}{4} \\approx 416.7\\,\\text{kHz}\\]\n故選 (B)。(TCTE 疑義確認維持原答案 B)",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-29-fig6",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-29-fig6.webp",
+          "sha256": "b10021afebed556390dc98a18c4299bd08bb65f729fcce0cceb4879e624edcf9",
+          "width": 1255,
+          "height": 387,
+          "caption": "圖(六) 環形振盪器與除四電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-30",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-7",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-7:kp-2",
+        "ee-info-prof-2:digital-logic-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-G-b",
+        "資電-專-數邏-G-c"
+      ],
+      "stemMd": "有關正反器的動作,若正反器的輸出 Q 從現態 \\(Q_n = 0\\) 變為次態 \\(Q_{n+1} = 1\\),下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "RS 正反器,S = 1,R = 1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "RS 正反器,S = 0,R = 0",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "JK 正反器,J = 1,K = 0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "JK 正反器,J = 0,K = 0",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 現態 \\(Q_n = 0 \\to Q_{n+1} = 1\\):\n- (A) RS 正反器 `S=1, R=1` 為不確定/禁止狀態。\n- (B) RS 正反器 `S=0, R=0` 為保持(輸出維持 0)。\n- (C) JK 正反器 `J=1, K=0` 為設定(Set),次態 \\(Q_{n+1} = 1\\),正確。\n- (D) JK 正反器 `J=0, K=0` 為保持(輸出維持 0)。\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-31",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-8",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-H-c"
+      ],
+      "stemMd": "如圖(七)所示電路,輸入 CLK 為時脈訊號,若節點 WXYZ 的現態為 1011、\\(D_{in} = 0\\)、\\(S_0 = 1\\)、\\(S_1 = 1\\),則再經過 3 個時脈週期時,節點 WXYZ 的狀態值為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0001",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1101",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1110",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "0111",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 由圖(七)各多工器接線可知:\n- 當 \\(S_0 = 1\\) 時,最左多工器選擇輸入 `1`,即來自最右端輸出 \\(Z\\) 的迴授信號(忽略 \\(D_{in}\\))。\n- 當 \\(S_1 = 1\\) 時,各級 D 正反器的多工器皆選擇輸入 `1`,構成向右循環移位暫存器(Rotate Right):\n  - 初始狀態:`1011`\n  - 第 1 個 CLK:`1101`\n  - 第 2 個 CLK:`1110`\n  - 第 3 個 CLK:`0111`\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-31-fig7",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-31-fig7.webp",
+          "sha256": "5cbb659f62610ff65169d60cb0ae3b5d8c6f94da3e576ef83ca710d5796925e7",
+          "width": 1440,
+          "height": 548,
+          "caption": "圖(七) 移位暫存器電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-32",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-8",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-H-a"
+      ],
+      "stemMd": "如圖(八)所示電路,其中 NAND 為史密特(Schmitt Trigger)型態之邏輯閘,若電容已充分放完電,且開關 S 沒有彈跳情況發生,當開關 S 壓下之後連接 \\(V_{CC}\\),則輸出 Y 的邏輯波形為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-info-prof-2-113-32-opt-a",
+              "role": "option",
+              "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-opt-a.webp",
+              "sha256": "7f0fecdf7f4e60217c79988eef321e8946b2f53e254a54bc740fa17ef58720f6",
+              "width": 400,
+              "height": 384,
+              "caption": "波形選項 (A)",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-info-prof-2-113-32-opt-b",
+              "role": "option",
+              "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-opt-b.webp",
+              "sha256": "46b26d58db29e4a238f9db867964087dc434be90c1d059cd45c0ee0ec7ea0cbe",
+              "width": 400,
+              "height": 384,
+              "caption": "波形選項 (B)",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-info-prof-2-113-32-opt-c",
+              "role": "option",
+              "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-opt-c.webp",
+              "sha256": "0d7b8bf02f71dde398b6877ac7b67172f775c2c4de6da034a3e6b7b4a811ad26",
+              "width": 400,
+              "height": 382,
+              "caption": "波形選項 (C)",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-info-prof-2-113-32-opt-d",
+              "role": "option",
+              "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-opt-d.webp",
+              "sha256": "7fbc14abf0e98a6126409db8d38a167c381e60eba5afee7ff2b67b93141f6ef0",
+              "width": 400,
+              "height": 380,
+              "caption": "波形選項 (D)",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 兩輸入接在一起的史密特 NAND 閘等效為史密特反相器。初始電容已放完電(\\(V_C = 0\\),低準位),故輸出 \\(Y = 1\\)。當開關 S 壓下接通 \\(+V_{CC}\\) 後,電容透過電阻 R 充電,電壓 \\(V_C\\) 由 0 上升;到達正緣觸發臨界電壓 \\(V_{T+}\\) 前輸出維持 `1`,超過 \\(V_{T+}\\) 後輸出翻轉為 `0` 並保持在 `0`,符合圖 (A)。故選 (A)。",
+      "images": [
+        {
+          "id": "ee-info-prof-2-113-32-fig8",
+          "role": "stem",
+          "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-fig8.webp",
+          "sha256": "744bae6ed1460b6fd60100a95742666d9a6fc568c8ba5ef7590b8d7876392357",
+          "width": 544,
+          "height": 451,
+          "caption": "圖(八) 史密特觸發 RC 充電電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-33-s1",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 33,
+      "groupId": "ee-info-prof-2-113-g33",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-8",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-8:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-H-e"
+      ],
+      "stemMd": "當輸入 S = 1,且現態 \\(Q_2Q_1Q_0 = 011\\) 時,則 \\(Q_2Q_1Q_0\\) 的次態為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "010",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "101",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "110",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 圖(九)為 3 位元同步上/下數計數器。當 \\(S = 1\\) 時,上方 AND 閘路徑導通,下方 AND 閘路徑被關閉,各正反器輸入為:\n- \\(J_0 = K_0 = 1\\)(每次觸發皆反轉)\n- \\(J_1 = K_1 = Q_0 \\cdot S\\)\n- \\(J_2 = K_2 = Q_1 \\cdot Q_0 \\cdot S\\)\n為**上數計數器**。現態 `011` 加 1 後次態為 `100`。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-34-s2",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 34,
+      "groupId": "ee-info-prof-2-113-g33",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:digital-logic-8",
+      "topicTags": [
+        "ee-info-prof-2:digital-logic-8:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "資電-專-數邏-H-e"
+      ],
+      "stemMd": "當輸入 S = 0,且現態 \\(Q_2Q_1Q_0 = 110\\) 時,則經過幾次時脈觸發後,會得到 \\(Q_2Q_1Q_0 = 101\\)?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 當 \\(S = 0\\) 時,\\(\\overline{S} = 1\\),下方 AND 閘路徑導通,各正反器輸入為:\n- \\(J_0 = K_0 = 1\\)\n- \\(J_1 = K_1 = \\overline{Q_0} \\cdot \\overline{S}\\)\n- \\(J_2 = K_2 = \\overline{Q_1} \\cdot \\overline{Q_0} \\cdot \\overline{S}\\)\n為**下數計數器**。現態 `110` 經過 **1** 次時脈觸發後減 1 成為 `101`。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-35",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-7",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-G-a"
+      ],
+      "stemMd": "C++ 程式語言片段如下,小燕想要將 `StepName[9][4]` 內的文字,依燒燙傷急救步驟順序輸出到螢幕,`Select[5]` 內的 `?` 值為下列何者?\n\n```cpp\n1   int TotalSteps = 5;\n2   int Count = 0;\n3   char StepName[9][4] = { \"拖\",\"脫\",\"送\",\"沖\",\"蓋\",\"泡\",\"送\" };\n4   int Select[5] = {?};\n5   for (Count = 0; Count < TotalSteps; Count+=1)\n6   {\n7       std::cout << StepName[Select[Count]];\n8   }\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4,2,5,6,3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4,1,6,5,7",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3,1,5,4,6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3,1,4,5,2",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 燒燙傷急救五步驟口訣為「**沖、脫、泡、蓋、送**」。陣列索引由 0 開始:\n- `0`: 拖\n- `1`: 脫\n- `2`: 送\n- `3`: 沖\n- `4`: 蓋\n- `5`: 泡\n- `6`: 送\n因此依序為 `3, 1, 5, 4, 6`(亦符合選項 C;實機編譯執行輸出「沖脫泡蓋送」)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-36",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-8",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-8:kp-2",
+        "ee-info-prof-2:programming-lab-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-H-b",
+        "資電-實-程式-C-c"
+      ],
+      "stemMd": "針對任意實數二次多項式 \\(f(x) = ax^2 + bx + c\\),曉華想要計算並輸出 \\(f(x)\\) 的函數值,因此寫了下列片段的 C 語言程式,發生程式編譯錯誤,主要原因以及可以採取更正措施為下列何者?\n\n```c\n1   #include <stdio.h>\n2\n3   float f(float x){\n4       return(a*x*x+b*x+c);\n5   }\n6   int main(){\n7       float x, a=1, b=0, c=-1;\n8       for(x=-10; x<=10; x=x+0.1)\n9           printf(\"f(%.1f)=%.1f\\n\", x, f(x));\n10  }\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "變數 `x,a,b,c` 不可以宣告為 `float`,若宣告為 `double` 可以解決此問題",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "變數 `a,b,c` 的初始值是整數,若改為包含小數位數的實數可以解決此問題",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "變數 `a,b,c` 屬於 `main()` 中的區域變數(Local Variable),將變數 `a,b,c` 移到行號 2 宣告可以解決此問題",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "變數 `x,a,b,c` 屬於全域變數(Global Variable),改宣告為在函式 `f()` 中的區域變數(Local Variable)可以解決此問題",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 變數 `a, b, c` 宣告在 `main()` 函式內,屬於區域變數,因此在函式 `f()` 中無法存取(編譯器回報 `'a' undeclared`)。若將 `a, b, c` 移至行號 2 宣告為全域變數,則 `f()` 與 `main()` 皆可存取,即可成功編譯。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-37",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-4",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-4:kp-2",
+        "ee-info-prof-2:programming-lab-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-D-b",
+        "資電-實-程式-E-a"
+      ],
+      "stemMd": "有一個非負整數的集合,每個整數都小於 10,曉華想利用如下的 C 語言程式來計算該集合的平均值且取整數為 `average`,依據 \\(\\text{average} = \\left(\\sum_{i=0}^{9} \\text{score}[i]\\right)/10 = \\sum_{i=0}^{9} (\\text{score}[i]/10)\\) 等式來寫出這個程式,並且使用一個陣列 `score` 來儲存這個整數的集合,可是發現不論 `score` 陣列裡面的數字增加或減少,平均值 `average` 都為 0,下列何者可以解決此問題?\n\n```c\n1   #include <stdio.h>\n2   int main(){\n3       int score[10] = {1, 2, 3, 4, 5, 6, 7, 0, 0, 0};\n4       int i;\n5       double sum = 0;\n6       int average;\n7       for(i=0; i<10; i++){\n8           sum = sum + score[i]/10;\n9       }\n10      average = sum;\n11      printf(\"average=%d\", average);\n12      return 0;\n13  }\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`sum` 和 `average` 均改宣告為 `double`,且行號 11 的 `%d` 改為 `%f`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "行號 5 的 `sum` 改宣告為 `int` 整數型態且行號 10 改為 `average = (int) sum;`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "行號 8 改為 `sum = sum + score[i];` 且行號 10 改為 `average = (int) (sum/10);`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`average` 改宣告為 `double`,且行號 11 的 `%d` 改為 `%f`",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 由於 `score[i]` 與 `10` 皆為整數,且每個元素都小於 10,因此在 C 語言中執行整數除法 `score[i]/10` 的結果恆為 `0`,與 `sum` 的型態無關。改為先累加總和 `sum = sum + score[i];`,再於行號 10 計算 `average = (int) (sum/10);`(實測輸出 `average=2`),即可得到正確整數平均。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-38",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-7",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-7:kp-2",
+        "ee-info-prof-2:programming-lab-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-G-b",
+        "資電-實-程式-G-c"
+      ],
+      "stemMd": "有關宣告陣列與指標的片段程式,下列敘述何者正確?\n\n```c\n1   int  Data[10] = {1,2,3,4,11,12,13,15};\n2   int  *pData = &Data[2];\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`if(pData[1] == 1)` 判斷式結果為真",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`if(*(pData + 3) == Data[5])` 判斷式結果為真",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`if(Data[9] == 0)` 判斷式結果為假",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`if(Data[3] == (pData[5] - *(pData+2)))` 判斷式結果為假",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** `pData` 指向 `&Data[2]`,因此 `pData[k]` 等同 `Data[2+k]`:\n- (A) `pData[1] = Data[3] = 4 != 1`,為假。\n- (B) `*(pData + 3) = Data[5] = 12`,兩者相等,為真。\n- (C) 陣列部分初始化時未列出的元素會自動補 `0`,因此 `Data[9] == 0` 其實為真,敘述稱「為假」錯誤。\n- (D) `pData[5] - *(pData+2) = Data[7] - Data[4] = 15 - 11 = 4 = Data[3]`,判斷式為真,敘述稱「為假」錯誤。\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-39",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-1",
+        "ee-info-prof-2:programming-lab-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-F-a",
+        "資電-實-程式-E-b"
+      ],
+      "stemMd": "如下 C 語言程式,當程式執行完畢後,輸出為何?\n\n```c\n1   #include <stdio.h>\n2\n3   int main(){\n4       unsigned char i=3;\n5       switch ( (i&0x0e) % 5){\n6           case(1):\n7               printf(\"%c\", '0'+i);\n8               break;\n9           case(2):\n10              printf(\"%c\", '0'+i*i);\n11          case(3):\n12              printf(\"%c\", 'a'+i*i);\n13          default:\n14              printf(\"%c\", 'z');\n15      }\n16      return(0);\n17  }\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "9jz",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "927z",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "9270",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "9",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** `i = 3` (二進位 `0011`),`i & 0x0e = 0011 & 1110 = 0010 = 2`,`2 % 5 = 2`,進入 `case(2):`。因 `case(2)`、`case(3)` 皆無 `break`,會持續往下貫穿執行(fall-through):\n- `case(2)`: `'0' + 9 = '9'`\n- `case(3)`: `'a' + 9 = 'j'`\n- `default`: `'z'`\n實機執行輸出 `9jz`。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-40",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-1",
+        "ee-info-prof-2:programming-lab-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-F-a",
+        "資電-實-程式-D-a"
+      ],
+      "stemMd": "C++ 程式語言片段如下,程式由行號 1 執行到行號 9 後,下列敘述何者正確?\n\n```cpp\n1   enum States { Run = 1, Stop, Pause = 3, Exit };\n2   States StateMachine = Pause;\n3   int Command = 0;\n4   std::cin >> Command;\n5   if (Command == 1) StateMachine = Stop;\n6   if (Command == 2 && StateMachine == Pause)\n7       StateMachine = Run;\n8   if (Command == 3 || StateMachine ==Stop)\n9       StateMachine = Exit;\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "當 `Command` 為 1,`StateMachine` 的值為 `Exit`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "當 `Command` 為 2,`StateMachine` 的值為 `Pause`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "當 `Command` 為 3,`StateMachine` 的值為 `Stop`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "當 `Command` 為 4,`StateMachine` 的值為 `Run`",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** `Run=1, Stop=2, Pause=3, Exit=4`,初始 `StateMachine = Pause`:\n- (A) `Command = 1`:行號 5 設 `StateMachine = Stop`,接著行號 8 `StateMachine == Stop` 成立,再被設為 `Exit`,正確。\n- (B) `Command = 2`:行號 6 成立,結果為 `Run`。\n- (C) `Command = 3`:行號 8 成立,結果為 `Exit`。\n- (D) `Command = 4`:所有 `if` 皆不成立,維持 `Pause`。\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-41",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-5",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-5:kp-2",
+        "ee-info-prof-2:programming-lab-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-E-b",
+        "資電-實-程式-E-a"
+      ],
+      "stemMd": "有關運算子的優先順序,假設所有的變數都宣告為整數型態,下列哪一個 C 語言敘述運行的結果都是偶數?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`Result = (A - 5>>2) | 0x4;`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`Result = ((A + 8) * A - 13) & 0x1B;`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`Result = (A - 15) / 2 + 6;`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`Result = ((A + 124) & 2) + 2 % 5;`",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 檢查最低位元(LSB)是否恆為 0:\n- (A) `0x4` 為 `0100`,LSB 取決於 `A - (5>>2) = A - 1`,可能為奇數。\n- (B) `0x1B` 的 LSB 為 `1`,當 `A=0` 時 `(-13) & 0x1B = 19` 為奇數。\n- (C) 當 `A=1` 時 `(1-15)/2 + 6 = -1` 為奇數。\n- (D) `(A + 124) & 2` 的結果必為 `0` 或 `2`(皆為偶數),加上 `2 % 5 = 2`,總結果必為 `2` 或 `4`,恆為偶數。\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-42",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-8",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-8:kp-3",
+        "ee-info-prof-2:programming-lab-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-H-c",
+        "資電-實-程式-F-a"
+      ],
+      "stemMd": "針對任意實數一次多項式 \\(f(x) = ax + b\\),曉華想要計算當 \\(x\\) 落在 \\([m, n]\\) 範圍內時是否存在 \\(f(x) = 0\\),寫了如下的 C 語言程式,若變數 `found` 為 1 表示該範圍內存在 \\(f(x) = 0\\),則行號 11 內的 `if` 判斷式中,`??` 可以為下列何者?\n\n```c\n1   #include <stdio.h>\n2   float a=1, b=0, m=-11, n=12;\n3   float f(float x){\n4       return(a*x+b);\n5   }\n6   int main(){\n7       float x;\n8       unsigned char found=0;\n9       scanf(\"%f\",&a); scanf(\"%f\",&b);\n10      scanf(\"%f\",&m); scanf(\"%f\",&n);\n11      if( ?? <=0 )\n12          found = 1;\n13      printf(\"found=%d\\n\", found);\n14  }\n```",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`f(m) * f(n)`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`f(m) + f(n)`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`f(m) - f(n)`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`f(m) % f(n)`",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 依勘根定理(中間值定理),連續函數 \\(f(x)\\) 在區間 \\([m, n]\\) 內有實根的條件(對線性函數為充要條件)為兩端點函數值異號或至少一端為 0,即 `f(m) * f(n) <= 0`。(D) `%` 運算子不可用於 `float` 浮點數。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-43-s1",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 43,
+      "groupId": "ee-info-prof-2-113-g43",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-9",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-I-a"
+      ],
+      "stemMd": "在行號 10 之後,若要取得學號 28 的學生成績放到變數 `sscore`,下列程式碼何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`sscore = student[27].score;`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`sscore = SCORE[27].student;`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`sscore = student -> score[27];`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`sscore = student -> score[29];`",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 題目說明第 `i` 個學生的資料儲存在 `student[i-1]`,因此學號 28 的學生資料位於 `student[27]`,以結構成員存取運算子 `.` 取得成績為 `student[27].score`。(B) `SCORE` 是型態名稱非變數;(C)(D) `student` 是陣列、`score` 為純量 `float`,不能用 `->` 或陣列下標。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-44-s2",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 44,
+      "groupId": "ee-info-prof-2-113-g43",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-F-c"
+      ],
+      "stemMd": "使用泡沫排序演算法將 `student` 陣列中的成績 `score` 排序時,關於此演算法需經幾次的成績數值比較,可得排序結果?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "50",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1225",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "24550",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "245050",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 程式中 `#define N 50`。標準泡沫排序法對 `N` 筆資料需進行兩兩比較總次數為:\n\\[\\frac{N(N-1)}{2} = \\frac{50 \\times 49}{2} = 1225\\]\n故選 (B)。(TCTE 疑義確認維持原答案 B)",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-45-s1",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 45,
+      "groupId": "ee-info-prof-2-113-g45",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-9",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-9:kp-2",
+        "ee-info-prof-2:programming-lab-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-I-b",
+        "資電-實-程式-I-c"
+      ],
+      "stemMd": "若要在 `main` 主程式內使用 `T1` 或 `T2` 物件來編寫程式,下列程式敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`double Value 1 = T1 -> GetParameter (_Time);`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`T1 -> SetPara (100.5,50);`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`T2.FlowRate = 12.4;`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`T2.SetOffset (-3.2);`",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** `T1`、`T2` 為類別 `Volume` 的**物件**(非指標),必須使用 `.` 運算子而非 `->`,故 (A)(B) 錯誤。(C) `FlowRate` 為 `private` 私有成員,無法在類別外直接存取。(D) `SetOffset` 為 `public` 公開成員函式,透過 `T2.SetOffset(-3.2);` 呼叫完全合法。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-46-s2",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 46,
+      "groupId": "ee-info-prof-2-113-g45",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-9",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-9:kp-3",
+        "ee-info-prof-2:programming-lab-9:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-I-c",
+        "資電-實-程式-I-b"
+      ],
+      "stemMd": "根據 `Volume` 類別的宣告,程式碼都在 `main` 內執行,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "執行 `T2.SetOffset(0.5);` 則 `T1` 內的 `Offset` 也會被同時修改為 0.5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`T1` 與 `T2` 內的 `FlowRate` 預設值都為 0.0",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "執行 `double X = T1.ToatlFlow();` 可以將流量值回傳給 `X`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "執行 `float Y = T2.GetParameter((Item)1);` 可以將 `FlowRate` 值回傳給 `Y`",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** (A) `Offset` 宣告為 `static` 靜態成員,所有 `Volume` 物件共用同一份記憶體,故修改 `T2` 的 `Offset` 會同步反映於 `T1`,正確。(B) `T1(1.0, 2.3)` 的 `FlowRate` 初始為 `1.0`。(C) `ToatlFlow()` 為 `protected`,不可在 `main()` 直接呼叫。(D) `enum Item{_FlowRate, _Time}` 中 `(Item)1` 為 `_Time`,故回傳的是 `Time` 而非 `FlowRate`。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-47-s1",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 47,
+      "groupId": "ee-info-prof-2-113-g47",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-3",
+        "ee-info-prof-2:programming-lab-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-F-c",
+        "資電-實-程式-G-a"
+      ],
+      "stemMd": "程式輸出結果為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`a 9 8 7 6 5 4 3 2 1 0`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`0 1 2 3 4 5 6 7 8 9 a`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`97 9 8 7 6 5 4 3 2 1 0`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`0 1 2 3 4 5 6 7 8 9 97`",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 外層 `min` 從 0 到 `N-1`,內層 `i` 也從 0 到 `N-1`,當 `numbers[i] < numbers[min]` 就交換兩者,結果會將陣列排序為**由大到小**(降冪)。且輸出格式為 `%d `,字元 `'a'` 以 ASCII 整數值 `97` 印出。實機編譯執行輸出 `97 9 8 7 6 5 4 3 2 1 0`。故選 (C)。(TCTE 疑義確認維持原答案 C)",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-48-s2",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 48,
+      "groupId": "ee-info-prof-2-113-g47",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-8",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-8:kp-2",
+        "ee-info-prof-2:programming-lab-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-H-b",
+        "資電-實-程式-G-b"
+      ],
+      "stemMd": "曉華想要把交換整數資料的程式碼寫成副程式,因此把行號 17, 18, 19 的程式改為註解,並且將行號 16 的註解拿掉以便啟用函式呼叫 `swap(.)`,結果發現程式無法執行並出現錯誤訊息 ``expected `int' but argument is of type `int *'``,錯誤原因為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "行號 16 呼叫 `swap()` 時,使用的引數資料型態與副程式不一致",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "行號 16 的 `numbers` 是陣列指標,不能和整數 `i, min` 相加",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "行號 10 的陣列宣告中,字元 `'a'` 和 `swap(.)` 函式中的整數變數 `a` 名稱上有衝突",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "行號 12 註解,導致 `min` 沒有初始值",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 副程式 `swap(int a, int b)` 宣告接收兩個 `int` 整數參數(傳值),但行號 16 呼叫 `swap(numbers+i, numbers+min)` 傳入的是位址(`int *` 指標),導致型態不一致錯誤。(B) 指標可以與整數做位址位移運算;(C) 字元常數 `'a'` 與變數名 `a` 不衝突;(D) 行號 13 `for(min=0; ...)` 已初始化 `min`。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-49-s1",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 49,
+      "groupId": "ee-info-prof-2-113-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-2",
+        "ee-info-prof-2:programming-lab-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-F-b",
+        "資電-實-程式-C-a"
+      ],
+      "stemMd": "小明應如何修改行號 5,可以實現輸入字數部分的流程圖?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`if(StringLength < ArrayLength)`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "`if(StringLength != ArrayLength)`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "`while(StringLength>=ArrayLength)`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "`while(StringLength != ArrayLength)`",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 由圖(十)虛線框「輸入字數」流程圖可知:先判斷「字數是否大於等於陣列長度」,若「是」則重複要求輸入字數並回到判斷條件,若「否」才離開迴圈。因此行號 5 應改為 `while(StringLength>=ArrayLength)`。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-info-prof-2-113-50-s2",
+      "subject": "ee-info-prof-2",
+      "year": 113,
+      "questionNumber": 50,
+      "groupId": "ee-info-prof-2-113-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-info-prof-2:programming-lab-7",
+      "topicTags": [
+        "ee-info-prof-2:programming-lab-7:kp-1",
+        "ee-info-prof-2:programming-lab-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "資電-實-程式-G-a",
+        "資電-實-程式-E-b"
+      ],
+      "stemMd": "小明輸入 6 個英數文字,希望程式執行後可以印出倒序的字串,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "行號 10 改為 `while(StringLength != 0)`",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "行號 10 改為 `while(StringLength < 0)`",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "行號 13 改為 `std::cin >> StringIn[--StringLength];`",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "行號 13 改為 `std::cin >> StringIn[StringLength++];`",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 當輸入 `StringLength = 6` 時,要倒序存入 `StringIn[5]`、`[4]`、`[3]`、`[2]`、`[1]`、`[0]` 並保留 `StringIn[6]` 為 `'\\0'` 字串結尾。原程式 `StringIn[StringLength--]` 為後置遞減,會存入 `StringIn[6]` 並留下 `StringIn[0] = '\\0'` 導致輸出空字串。改為前置遞減 `StringIn[--StringLength]`,即可依序填入索引 5 到 0,實測輸入 `6` 與 `a b c d e f` 輸出 `fedcba`。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
