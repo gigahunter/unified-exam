@@ -1,0 +1,2656 @@
+{
+  "schemaVersion": 1,
+  "subject": "ee-prof-1",
+  "year": 112,
+  "tctePaperCode": "112-4y-04-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "ee-prof-1-112-g22",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "title": "閱讀下文,回答第 22-23 題",
+      "contextMd": "某生購買了一組三相平衡負載設備,已知此三相平衡負載設備為 \\(\\Delta\\) 接方式,且每相阻抗為 \\(3 + j4\\) 歐姆。今將其接至三相平衡電壓源,如圖(十二)所示之 \\(U\\)、\\(V\\)、\\(W\\) 三端子,且線電壓有效值為 \\(100\\text{ V}\\)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-g22-fig1",
+          "role": "context",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-g22-fig1.webp",
+          "sha256": "b46e0f5e819747bf7a76788109b40ce37aa2b6fb115e9eca6efd8ab1f2946735",
+          "width": 716,
+          "height": 239,
+          "caption": "圖(十二) 三相平衡電壓源與負載設備接線圖",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "ee-prof-1-112-22-s1",
+        "ee-prof-1-112-23-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-prof-1-112-g24",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "title": "閱讀下文,回答第 24-25 題",
+      "contextMd": "如圖(十三)所示直流電路,\\(I_S = 60\\text{ A}\\),\\(R_1 = 6\\,\\Omega\\),\\(R_2 = 12\\,\\Omega\\),\\(R_3 = 4\\,\\Omega\\),在不同負載電阻情況,計算流經電阻的電流,並設計負載電阻 \\(R_L\\) 以符合下列情況。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-g24-fig1",
+          "role": "context",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-g24-fig1.webp",
+          "sha256": "56e248d36e3e38ea269e78251d03317853f812cabc97b08672254d1970bcb581",
+          "width": 905,
+          "height": 492,
+          "caption": "圖(十三) 直流網路與負載電阻電路",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "ee-prof-1-112-24-s1",
+        "ee-prof-1-112-25-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-prof-1-112-g43",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "title": "閱讀下文,回答第 43-44 題",
+      "contextMd": "振盪器可以產生週而復始的交流信號輸出,並廣泛地應用於波形產生器、通訊系統,或是手機、電腦的時脈產生等等。",
+      "images": [],
+      "questionIds": [
+        "ee-prof-1-112-43-s1",
+        "ee-prof-1-112-44-s2"
+      ],
+      "revision": 1
+    },
+    {
+      "id": "ee-prof-1-112-g49",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "title": "閱讀下文,回答第 49-50 題",
+      "contextMd": "如圖(二十九)所示之 BJT 串級放大電路,電晶體 \\(Q_1\\) 之 \\(\\beta\\) 為 199,\\(Q_2\\) 之 \\(\\beta\\) 為 99,\\(V_{BE}\\) 均為 \\(0.7\\text{ V}\\),熱電壓 \\(V_T = 26\\text{ mV}\\),\\(R_{E1} = 1.3\\text{ k}\\Omega\\),\\(R_{E2} = 663\\,\\Omega\\),若選擇 \\(R_{C1}\\) 及 \\(R_{C2}\\) 使得兩級放大電路之工作點均操作於負載線的中點。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-g49-fig1",
+          "role": "context",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-g49-fig1.webp",
+          "sha256": "2c1a577f35c5a90200f0f4d56c7660b4d4bc5e834141b9735fea024da46c2bcc",
+          "width": 1188,
+          "height": 627,
+          "caption": "圖(二十九) 兩級 BJT 串級放大電路",
+          "required": true
+        }
+      ],
+      "questionIds": [
+        "ee-prof-1-112-49-s1",
+        "ee-prof-1-112-50-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "ee-prof-1-112-1",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-1",
+      "topicTags": [
+        "ee-prof-1:basic-elec-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-A-e"
+      ],
+      "stemMd": "將 \\(2 \\times 10^{-3}\\) 庫倫的正電荷由 \\(b\\) 點移向 \\(a\\) 點需作功 0.1 焦耳,若 \\(a\\) 點的電位為 \\(60\\text{ V}\\),則 \\(b\\) 點的電位為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(20\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(10\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-10\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-20\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 由電位差定義 \\(W_{ba} = Q(V_a - V_b)\\):\n\\[0.1 = 2 \\times 10^{-3} \\times (60 - V_b)\\]\n\\[V_{ab} = V_a - V_b = \\frac{0.1}{2 \\times 10^{-3}} = 50\\text{ V}\\]\n因此 \\(V_b = V_a - 50 = 60 - 50 = 10\\text{ V}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-2",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-2",
+      "topicTags": [
+        "ee-prof-1:basic-elec-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-B-a"
+      ],
+      "stemMd": "具有相同材質之 \\(a\\) 及 \\(b\\) 兩圓柱形導線,若 \\(a\\) 之截面積為 \\(b\\) 的 4 倍,且 \\(a\\) 的長度為 \\(b\\) 的 2 倍,則 \\(a\\) 導線電阻值 \\(R_a\\) 與 \\(b\\) 導線電阻值 \\(R_b\\) 之比(\\(R_a : R_b\\))為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1 : 2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1 : 4\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2 : 1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4 : 1\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 導線電阻公式為 \\(R = \\rho\\frac{L}{A}\\)。兩導線材質相同(\\(\\rho_a = \\rho_b\\)),且 \\(L_a = 2L_b\\)、\\(A_a = 4A_b\\):\n\\[\\frac{R_a}{R_b} = \\frac{L_a / A_a}{L_b / A_b} = \\frac{2}{4} = \\frac{1}{2}\\]\n故 \\(R_a : R_b = 1 : 2\\),選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-3",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-3",
+      "topicTags": [
+        "ee-prof-1:basic-elec-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-C-c"
+      ],
+      "stemMd": "如圖(一)所示電路,下列有關各節點間電位差之敘述,何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(V_{ac} > V_{ad}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(V_{dn} > V_{cn}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(V_{dn} > V_{ac}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(V_{ad} > V_{ac}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** \\(n\\) 點接地(\\(V_n = 0\\text{ V}\\)),圖中各獨立電壓源均未構成閉合迴路(左、右兩側電阻無電流流經,僅與電壓源串接形成節點電位參考):\n- 由 \\(n\\) 至 \\(b\\) 的 \\(3\\text{ V}\\) 電壓源(下正上負):\\(V_b = -3\\text{ V}\\)\n- 由 \\(b\\) 至 \\(a\\) 的 \\(1\\text{ V}\\) 電壓源(下正上負):\\(V_a = V_b - 1 = -4\\text{ V}\\)\n- 由 \\(b\\) 至 \\(c\\) 的 \\(2\\text{ V}\\) 電壓源(左正右負):\\(V_c = V_b + 2 = -1\\text{ V}\\)\n- 由 \\(b\\) 至 \\(d\\) 的 \\(4\\text{ V}\\) 電壓源(左正右負):\\(V_d = V_b - 4 = -7\\text{ V}\\)\n\n計算各電位差:\n- \\(V_{ac} = V_a - V_c = -4 - (-1) = -3\\text{ V}\\)\n- \\(V_{ad} = V_a - V_d = -4 - (-7) = 3\\text{ V}\\)\n- \\(V_{cn} = V_c - V_n = -1\\text{ V}\\)\n- \\(V_{dn} = V_d - V_n = -7\\text{ V}\\)\n\n僅 (D) \\(V_{ad}\\,(3\\text{ V}) > V_{ac}\\,(-3\\text{ V})\\) 成立。故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-3-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-3-fig1.webp",
+          "sha256": "dc34e11a3fa098601e3b0467e878d05bac0f082410083eef514304fe09f9aa07",
+          "width": 787,
+          "height": 498,
+          "caption": "圖(一) 直流節點電位差電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-4",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-3",
+      "topicTags": [
+        "ee-prof-1:basic-elec-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-C-a"
+      ],
+      "stemMd": "如圖(二)所示電路,若 \\(E\\) 及 \\(R_1\\) 為固定值,且當 \\(R_2 = 2\\,\\Omega\\) 時,\\(V_2 = 10\\text{ V}\\);當 \\(R_2 = 8\\,\\Omega\\) 時,\\(V_2 = 16\\text{ V}\\)。當 \\(R_2 = 18\\,\\Omega\\) 時,則 \\(V_2\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(20\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(19\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(18\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(17\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 由分壓定則 \\(V_2 = E \\cdot \\frac{R_2}{R_1 + R_2}\\):\n1. \\(R_2 = 2\\,\\Omega\\):\\(\\frac{2E}{R_1 + 2} = 10 \\Rightarrow E = 5R_1 + 10\\)\n2. \\(R_2 = 8\\,\\Omega\\):\\(\\frac{8E}{R_1 + 8} = 16 \\Rightarrow E = 2R_1 + 16\\)\n\n聯立解得 \\(3R_1 = 6 \\Rightarrow R_1 = 2\\,\\Omega\\),\\(E = 20\\text{ V}\\)。\n\n當 \\(R_2 = 18\\,\\Omega\\) 時:\n\\[V_2 = 20 \\times \\frac{18}{2 + 18} = 18\\text{ V}\\]\n故選 (C)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-4-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-4-fig1.webp",
+          "sha256": "eed0fc37015f8fa23c2c75ea9869b8bd334c7f757de37114e0a4c31704a841ae",
+          "width": 337,
+          "height": 257,
+          "caption": "圖(二) 分壓電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-5",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-D-a"
+      ],
+      "stemMd": "如圖(三)所示電路,電流 \\(I\\) 約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-2.33\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-1.24\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1.67\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2.33\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 以 \\(4\\text{ V}\\) 電壓源負端(亦即 \\(1\\text{ A}\\) 與 \\(2\\text{ A}\\) 電流源共同節點)為參考地 \\(0\\text{ V}\\),則左側節點電壓 \\(V_L = 4\\text{ V}\\)。設上方節點為 \\(V_T\\)、右側節點為 \\(V_R\\),由 KCL 列式:\n1. 上節點 \\(V_T\\):\n   \\[\\frac{V_T - 4}{2} - 1 + \\frac{V_T - V_R}{2} = 0 \\Rightarrow 2V_T - V_R = 6\\]\n2. 右節點 \\(V_R\\):\n   \\[\\frac{V_R - V_T}{2} - 2 + \\frac{V_R - 4}{2} = 0 \\Rightarrow -V_T + 2V_R = 8\\]\n\n解聯立得 \\(V_T = \\frac{20}{3}\\text{ V}\\),\\(V_R = \\frac{22}{3}\\text{ V}\\)。\n圖中下方 \\(2\\,\\Omega\\) 電阻之電流 \\(I\\) 方向向左(由右向左),故:\n\\[I = \\frac{V_R - V_L}{2} = \\frac{\\frac{22}{3} - 4}{2} = \\frac{10}{6} = \\frac{5}{3} \\approx 1.67\\text{ A}\\]\n故選 (C)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-5-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-5-fig1.webp",
+          "sha256": "ebb2a45ee0fe175f2c45bc0c9c59c8a84afdef8acdde8f15a7acfcf4083419d5",
+          "width": 698,
+          "height": 462,
+          "caption": "圖(三) 直流節點分析電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-6",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-D-a"
+      ],
+      "stemMd": "如圖(四)所示電路,電流 \\(I_a\\) 與 \\(I_b\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(I_a = 1\\text{ A}\\)、\\(I_b = 2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(I_a = 2\\text{ A}\\)、\\(I_b = 1\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(I_a = 0\\text{ A}\\)、\\(I_b = 2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(I_a = 1\\text{ A}\\)、\\(I_b = 0\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 設底部為參考節點 \\(0\\text{ V}\\),左側 \\(2\\,\\Omega\\) 上端電壓 \\(V_a = 2I_a\\),右側 \\(3\\,\\Omega\\) 上端電壓 \\(V_b = 3I_b\\)。\n1. 由超節點 KCL(流出等於流入):\n   \\[I_a + I_b = 1 + 2 = 3\\]\n2. 由中間支路(左向右流經 \\(4\\text{ V}\\) 與 \\(1\\,\\Omega\\) 的電流為 \\(1 - I_a\\)):\n   \\[V_a + 4 - 1(1 - I_a) = V_b \\Rightarrow 2I_a + 4 - 1 + I_a = 3I_b \\Rightarrow 3I_a - 3I_b = -3 \\Rightarrow I_a - I_b = -1\\]\n\n聯立解得 \\(I_a = 1\\text{ A}\\)、\\(I_b = 2\\text{ A}\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-6-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-6-fig1.webp",
+          "sha256": "1cae2af15606940c1994ffa4bfc596d07c290d897de004053cb22f0a8c920825",
+          "width": 907,
+          "height": 386,
+          "caption": "圖(四) 直流超節點電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-7",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-D-a"
+      ],
+      "stemMd": "如圖(五)所示電路,電流 \\(I\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(0\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 設底部為參考地 \\(0\\text{ V}\\),左側節點電壓 \\(V_L = 4\\text{ V}\\),中間節點電壓為 \\(V_M\\),右側節點電壓為 \\(V_R\\)。\n1. 右節點 KCL:\n   \\[\\frac{V_R - V_M}{2} = 4 + 2 = 6 \\Rightarrow V_R - V_M = 12\\]\n2. 中間節點 KCL:\n   \\[\\frac{V_M - 4}{1} + \\frac{V_M}{4} + \\frac{V_M - V_R}{2} = 0\\]\n   將 \\(\\frac{V_M - V_R}{2} = -6\\) 代入:\n   \\[V_M - 4 + \\frac{V_M}{4} - 6 = 0 \\Rightarrow \\frac{5}{4}V_M = 10 \\Rightarrow V_M = 8\\text{ V}\\]\n3. 左節點 KCL(向上流出至 \\(4\\text{ A}\\) 與向右流出至 \\(1\\,\\Omega\\)):\n   \\[I = 4 + \\frac{V_L - V_M}{1} = 4 + \\frac{4 - 8}{1} = 4 - 4 = 0\\text{ A}\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-7-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-7-fig1.webp",
+          "sha256": "1b37e23d9326ccb6d01c4f3239a990e98133366ac7ade59a4820092b89879aa5",
+          "width": 695,
+          "height": 460,
+          "caption": "圖(五) 直流節點分析求電流電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-8",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-5",
+      "topicTags": [
+        "ee-prof-1:basic-elec-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-E-a"
+      ],
+      "stemMd": "如圖(六)所示電路,若直流電壓源 \\(V_S = 120\\text{ V}\\),\\(C_1 = 10\\,\\mu\\text{F}\\)、\\(C_2 = 20\\,\\mu\\text{F}\\)、\\(C_3 = 30\\,\\mu\\text{F}\\),則電壓 \\(V_1\\) 與 \\(V_2\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(V_1 = 20\\text{ V}\\)、\\(V_2 = 100\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(V_1 = 60\\text{ V}\\)、\\(V_2 = 60\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(V_1 = 80\\text{ V}\\)、\\(V_2 = 40\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(V_1 = 100\\text{ V}\\)、\\(V_2 = 20\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** \\(C_2\\) 與 \\(C_3\\) 並聯,等效電容 \\(C_{23} = C_2 + C_3 = 20 + 30 = 50\\,\\mu\\text{F}\\)。\n\\(C_1\\) 與 \\(C_{23}\\) 串聯,依電容串聯分壓公式(與電容量成反比):\n\\[V_1 = V_S \\cdot \\frac{C_{23}}{C_1 + C_{23}} = 120 \\times \\frac{50}{10 + 50} = 100\\text{ V}\\]\n\\[V_2 = V_S \\cdot \\frac{C_1}{C_1 + C_{23}} = 120 \\times \\frac{10}{10 + 50} = 20\\text{ V}\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-8-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-8-fig1.webp",
+          "sha256": "af24936b56f9340c528d3b9a66d607d03e143ae0679815834a4e65eb8507a54c",
+          "width": 720,
+          "height": 368,
+          "caption": "圖(六) 電容串並聯分壓電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-9",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-6",
+      "topicTags": [
+        "ee-prof-1:basic-elec-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-F-a"
+      ],
+      "stemMd": "兩個電感 \\(L_1 = 12\\text{ mH}\\)、\\(L_2 = 8\\text{ mH}\\) 串聯,且兩個電感之間無互感效應,若流過電感的直流電流為 \\(20\\text{ A}\\),則此兩個電感的總儲存能量為多少焦耳?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "5",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 無互感串聯總電感:\n\\[L_T = L_1 + L_2 = 12 + 8 = 20\\text{ mH} = 0.02\\text{ H}\\]\n總儲存能量:\n\\[W = \\frac{1}{2} L_T I^2 = \\frac{1}{2} \\times 0.02 \\times 20^2 = 4\\text{ J}\\]\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-10",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-7",
+      "topicTags": [
+        "ee-prof-1:basic-elec-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-G-a"
+      ],
+      "stemMd": "電阻與電容串聯電路,電阻為 \\(2\\text{ k}\\Omega\\),電容為 \\(25\\,\\mu\\text{F}\\),此電路的時間常數為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(12.5\\text{ ms}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(25\\text{ ms}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(50\\text{ ms}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(100\\text{ ms}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** RC 電路時間常數為:\n\\[\\tau = R C = (2 \\times 10^3) \\times (25 \\times 10^{-6}) = 0.05\\text{ s} = 50\\text{ ms}\\]\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-11",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-8",
+      "topicTags": [
+        "ee-prof-1:basic-elec-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-H-c"
+      ],
+      "stemMd": "兩個電壓時間函數 \\(v_1(t)\\) 與 \\(v_2(t)\\),若 \\(v_1(t)\\) 的相位超前 \\(v_2(t)\\) 為 \\(60^\\circ\\),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(v_1(t) = 20\\sin(314t - 30^\\circ)\\text{ V}\\)、\\(v_2(t) = 20\\cos(314t - 60^\\circ)\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(v_1(t) = 20\\cos(314t - 60^\\circ)\\text{ V}\\)、\\(v_2(t) = 20\\sin(314t - 30^\\circ)\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(v_1(t) = 20\\sin(314t - 30^\\circ)\\text{ V}\\)、\\(v_2(t) = 20\\sin(314t - 60^\\circ)\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(v_1(t) = 20\\cos(314t - 30^\\circ)\\text{ V}\\)、\\(v_2(t) = 20\\sin(314t - 60^\\circ)\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 利用 \\(\\cos(\\theta) = \\sin(\\theta + 90^\\circ)\\) 統一化為正弦函數比較相位:\n- (A) \\(v_2 = 20\\sin(314t + 30^\\circ)\\),\\(v_1\\) 落後 \\(v_2\\) 為 \\(60^\\circ\\)。\n- (B) \\(v_1 = 20\\sin(314t + 30^\\circ)\\),\\(v_2 = 20\\sin(314t - 30^\\circ)\\),相位差 \\(30^\\circ - (-30^\\circ) = +60^\\circ\\),即 \\(v_1\\) 超前 \\(v_2\\) 為 \\(60^\\circ\\)。\n- (C) 相位差 \\(-30^\\circ - (-60^\\circ) = +30^\\circ\\)。\n- (D) \\(v_1 = 20\\sin(314t + 60^\\circ)\\),相位差 \\(60^\\circ - (-60^\\circ) = +120^\\circ\\)。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-12",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-9",
+      "topicTags": [
+        "ee-prof-1:basic-elec-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-I-c"
+      ],
+      "stemMd": "如圖(七)所示之交流穩態電路,若 \\(v(t) = 10\\sqrt{2}\\cos(2t)\\text{ V}\\),則流經 \\(12\\,\\Omega\\) 電阻之電流有效值為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.5\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 電源有效值 \\(V = 10\\text{ V}\\),角頻率 \\(\\omega = 2\\text{ rad/s}\\)。計算各元件電抗:\n- 兩個 \\(2\\text{ H}\\) 電感:\\(X_L = \\omega L = 2 \\times 2 = 4\\,\\Omega\\)(即 \\(j4\\,\\Omega\\))\n- \\(\\frac{1}{8}\\text{ F}\\) 電容:\\(X_C = \\frac{1}{\\omega C} = \\frac{1}{2 \\times \\frac{1}{8}} = 4\\,\\Omega\\)(即 \\(-j4\\,\\Omega\\))\n\n右側串聯支路阻抗:\n\\[Z_R = j4 - j4 + 4 = 4\\,\\Omega\\]\n與 \\(12\\,\\Omega\\) 並聯:\n\\[Z_p = 12 \\parallel 4 = \\frac{12 \\times 4}{12 + 4} = 3\\,\\Omega\\]\n總阻抗:\n\\[Z_T = j4 + 3 = 3 + j4\\,\\Omega \\Rightarrow |Z_T| = 5\\,\\Omega\\]\n總電流有效值 \\(I_T = \\frac{10}{5} = 2\\text{ A}\\)。由分流定則得流經 \\(12\\,\\Omega\\) 的電流有效值:\n\\[I_{12} = I_T \\times \\frac{4}{12 + 4} = 2 \\times \\frac{4}{16} = 0.5\\text{ A}\\]\n故選 (A)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-12-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-12-fig1.webp",
+          "sha256": "a08d90dd154ddbe6881151c3d50bee7606ea79448e88147d25f2a5d79225922f",
+          "width": 851,
+          "height": 629,
+          "caption": "圖(七) 交流穩態串並聯電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-13",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-10",
+      "topicTags": [
+        "ee-prof-1:basic-elec-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-J-a"
+      ],
+      "stemMd": "有一 \\(RLC\\) 串聯電路,接於 \\(v(t) = 100\\sqrt{2}\\sin(377t)\\text{ V}\\) 之交流電源,已知電阻 \\(R = 6\\,\\Omega\\)、電感抗 \\(X_L = 20\\,\\Omega\\)、電容抗 \\(X_C = 12\\,\\Omega\\),則此串聯電路最大瞬間功率為多少瓦特?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1200",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1460",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1600",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1850",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 電源電壓有效值 \\(V = 100\\text{ V}\\)。\n總阻抗:\n\\[Z = 6 + j(20 - 12) = 6 + j8\\,\\Omega \\Rightarrow |Z| = 10\\,\\Omega\\]\n電流有效值 \\(I = \\frac{100}{10} = 10\\text{ A}\\)。\n視在功率 \\(S = VI = 100 \\times 10 = 1000\\text{ VA}\\),平均功率 \\(P = I^2 R = 10^2 \\times 6 = 600\\text{ W}\\)。\n最大瞬間功率為:\n\\[p_{\\max} = P + S = 600 + 1000 = 1600\\text{ W}\\]\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-14",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-10",
+      "topicTags": [
+        "ee-prof-1:basic-elec-10:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-J-b"
+      ],
+      "stemMd": "如圖(八)所示電路,若流經 \\(8\\,\\Omega\\) 電阻之電流有效值為 \\(10\\text{ A}\\),則電源供給之平均功率 \\(P\\) 與虛功率 \\(Q\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(P = 1000\\text{ W}\\)、\\(Q = 2000\\text{ VAR}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(P = 2000\\text{ W}\\)、\\(Q = 1000\\text{ VAR}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(P = 2000\\text{ W}\\)、\\(Q = 2000\\text{ VAR}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(P = 1000\\text{ W}\\)、\\(Q = 1000\\text{ VAR}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:**\n1. 右支路阻抗 \\(Z_2 = 8 - j6\\,\\Omega\\),\\(|Z_2| = 10\\,\\Omega\\)。因電流有效值 \\(I_2 = 10\\text{ A}\\),故電源電壓有效值:\n   \\[V = I_2 |Z_2| = 10 \\times 10 = 100\\text{ V}\\]\n   右支路功率:\\(P_2 = 10^2 \\times 8 = 800\\text{ W}\\),\\(Q_2 = -10^2 \\times 6 = -600\\text{ VAR}\\)(容性)。\n2. 左支路阻抗 \\(Z_1 = 3 + j4\\,\\Omega\\),\\(|Z_1| = 5\\,\\Omega\\),電流有效值 \\(I_1 = \\frac{100}{5} = 20\\text{ A}\\)。\n   左支路功率:\\(P_1 = 20^2 \\times 3 = 1200\\text{ W}\\),\\(Q_1 = +20^2 \\times 4 = +1600\\text{ VAR}\\)(感性)。\n3. 總功率:\n   \\[P = 1200 + 800 = 2000\\text{ W},\\quad Q = 1600 - 600 = 1000\\text{ VAR}\\]\n故選 (B)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-14-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-14-fig1.webp",
+          "sha256": "0c12eedceb317e02265b3b2cbcb16d147bd72a8e8266cf6ddf609a8ddb4a40fb",
+          "width": 904,
+          "height": 555,
+          "caption": "圖(八) 交流並聯功率電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-15",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-9",
+      "topicTags": [
+        "ee-prof-1:basic-elec-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-I-a"
+      ],
+      "stemMd": "有一 \\(RL\\) 串聯電路,\\(R = 6\\,\\Omega\\),\\(L = 6\\text{ mH}\\),接於電壓源 \\(v(t) = 120\\sin(1000t + 60^\\circ)\\text{ V}\\),則此電路之電流 \\(i(t)\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(10\\sqrt{2}\\sin(1000t + 15^\\circ)\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(10\\sin(1000t + 15^\\circ)\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10\\sqrt{2}\\sin(1000t + 60^\\circ)\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\sin(1000t - 45^\\circ)\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 角頻率 \\(\\omega = 1000\\text{ rad/s}\\),電感抗 \\(X_L = \\omega L = 1000 \\times 6 \\times 10^{-3} = 6\\,\\Omega\\)。\n總阻抗:\n\\[Z = 6 + j6 = 6\\sqrt{2}\\angle 45^\\circ\\,\\Omega\\]\n電流最大值與相角:\n\\[I_m = \\frac{120}{6\\sqrt{2}} = 10\\sqrt{2}\\text{ A},\\quad \\theta_i = 60^\\circ - 45^\\circ = 15^\\circ\\]\n故 \\(i(t) = 10\\sqrt{2}\\sin(1000t + 15^\\circ)\\text{ A}\\),選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-16",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-11",
+      "topicTags": [
+        "ee-prof-1:basic-elec-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-K-a"
+      ],
+      "stemMd": "有一 \\(RLC\\) 串聯電路,接於 \\(v(t) = 300\\sin(2000t)\\text{ V}\\) 之電源,已知 \\(R = 500\\,\\Omega\\),\\(L = 20\\text{ mH}\\),當電路電流有效值為最大時,則電容 \\(C\\) 應為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6.5\\,\\mu\\text{F}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(10\\,\\mu\\text{F}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(12.5\\,\\mu\\text{F}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(15.5\\,\\mu\\text{F}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 串聯電路電流有效值最大時即發生串聯諧振(\\(\\omega_0 = 2000\\text{ rad/s}\\),\\(X_L = X_C\\)):\n\\[\\omega_0 = \\frac{1}{\\sqrt{LC}} \\Rightarrow C = \\frac{1}{\\omega_0^2 L} = \\frac{1}{2000^2 \\times 20 \\times 10^{-3}} = 1.25 \\times 10^{-5}\\text{ F} = 12.5\\,\\mu\\text{F}\\]\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-17",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-11",
+      "topicTags": [
+        "ee-prof-1:basic-elec-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-K-b"
+      ],
+      "stemMd": "有關 \\(RLC\\) 並聯諧振電路之敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "諧振時總電流最大",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "諧振時品質因數愈大,頻帶寬度愈寬",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "諧振時總導納最大",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "諧振時電感與電容之虛功率大小相等",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 理想並聯 \\(RLC\\) 諧振時,\\(B_L = B_C\\):\n- (A) 諧振時總阻抗最大,總電流最小。\n- (B) 頻帶寬度 \\(BW = f_0 / Q\\),品質因數愈大,頻帶寬度愈窄。\n- (C) 諧振時總導納最小(僅剩電導 \\(G = 1/R\\))。\n- (D) 諧振時電感與電容支路之虛功率大小相等、符號相反,互相抵消。正確。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-18",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-lab-2",
+      "topicTags": [
+        "ee-prof-1:basic-elec-lab-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-實-基電實-B-b"
+      ],
+      "stemMd": "將一個五環色碼電阻串接直流安培計,再串接於 \\(12.4\\text{ V}\\) 之直流電壓源,安培計讀值為 \\(20\\text{ mA}\\),此色碼電阻的色環依序(第一環至第五環)可能為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "藍紅黑棕棕",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "藍灰黑金棕",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "藍紅黑黑棕",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "藍紫黑銀棕",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 由歐姆定律求電阻值:\n\\[R = \\frac{V}{I} = \\frac{12.4}{20 \\times 10^{-3}} = 620\\,\\Omega\\]\n五環色碼電阻讀法(前三環為有效數字、第四環為倍率、第五環為誤差):\n- (A) 藍(6)紅(2)黑(0)棕(\\(\\times 10^1\\))棕(\\(\\pm 1\\%\\)) = \\(6200\\,\\Omega\\)\n- (B) 藍(6)灰(8)黑(0)金(\\(\\times 10^{-1}\\))棕(\\(\\pm 1\\%\\)) = \\(68\\,\\Omega\\)\n- (C) 藍(6)紅(2)黑(0)黑(\\(\\times 10^0\\))棕(\\(\\pm 1\\%\\)) = \\(620\\,\\Omega\\,\\pm 1\\%\\)\n- (D) 藍(6)紫(7)黑(0)銀(\\(\\times 10^{-2}\\))棕(\\(\\pm 1\\%\\)) = \\(6.7\\,\\Omega\\)\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-19",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-D-a"
+      ],
+      "stemMd": "如圖(九)所示電路,電流 \\(I\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-3\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 圖中兩條對角線交叉處有跳線弧(不相連),因此:\n- 左上端點與右下端點短路為同一節點 \\(A\\)\n- 左下端點與右上端點短路為同一節點 \\(C\\)\n\n設 \\(V_C = 0\\text{ V}\\),則兩節點 \\(A\\)、\\(C\\) 間並聯四條支路:\n1. 左側 \\(2\\,\\Omega\\) 串接 \\(8\\text{ V}\\)(正端接 \\(A\\)、負端接 \\(C\\))\n2. 右側 \\(2\\,\\Omega\\)(電流 \\(I\\) 由右下 \\(A\\) 流向右上 \\(C\\))\n3. 上方 \\(2\\text{ A}\\) 電流源(由 \\(A\\) 流向 \\(C\\))\n4. 下方 \\(4\\text{ A}\\) 電流源(由 \\(C\\) 流向 \\(A\\))\n\n對節點 \\(A\\) 列 KCL:\n\\[\\frac{V_A - 8}{2} + \\frac{V_A}{2} + 2 - 4 = 0 \\Rightarrow V_A - 4 - 2 = 0 \\Rightarrow V_A = 6\\text{ V}\\]\n因此流經右側 \\(2\\,\\Omega\\) 之電流:\n\\[I = \\frac{V_A - V_C}{2} = \\frac{6}{2} = 3\\text{ A}\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-19-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-19-fig1.webp",
+          "sha256": "f012c9657d8a2fb189ecc7fcfbe171db90e8fc5e073d3f25ab8dcc29ab4539ea",
+          "width": 577,
+          "height": 597,
+          "caption": "圖(九) 交叉跳線直流網路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-20",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-7",
+      "topicTags": [
+        "ee-prof-1:basic-elec-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-G-b"
+      ],
+      "stemMd": "如圖(十)所示之暫態電路及電流 \\(i_L(t)\\) 時間響應圖,電流 \\(I_S = 10\\text{ A}\\),時間常數 \\(\\tau\\) 為 0.02 秒。已知電阻 \\(R_S = 2\\,\\Omega\\),且電感在開關 \\(S_1\\) 閉合前無儲存能量,當時間為零時(\\(t = 0\\) 秒)開關 \\(S_1\\) 閉合(導通),則此電路的直流電壓源 \\(E_S\\) 與電感 \\(L_S\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(E_S = 20\\text{ V}\\)、\\(L_S = 40\\text{ mH}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(E_S = 10\\text{ V}\\)、\\(L_S = 30\\text{ mH}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(E_S = 20\\text{ V}\\)、\\(L_S = 20\\text{ mH}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(E_S = 10\\text{ V}\\)、\\(L_S = 10\\text{ mH}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** RL 直流穩態時電感視為短路,故:\n\\[I_S = \\frac{E_S}{R_S} \\Rightarrow E_S = I_S R_S = 10 \\times 2 = 20\\text{ V}\\]\n由時間常數 \\(\\tau = \\frac{L_S}{R_S}\\) 得:\n\\[L_S = \\tau R_S = 0.02 \\times 2 = 0.04\\text{ H} = 40\\text{ mH}\\]\n故選 (A)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-20-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-20-fig1.webp",
+          "sha256": "339a790cb3fd0433d4213106feb8edbb5cd4ac396cd6be4ed7787762b5b397db",
+          "width": 1200,
+          "height": 424,
+          "caption": "圖(十) RL 暫態電路與電流響應圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-21",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-lab-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-lab-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-實-基電實-D-c"
+      ],
+      "stemMd": "用示波器量測弦波電壓信號,其測試棒及示波器端之衰減比設定皆為 \\(1 : 1\\),電壓信號波形如圖(十一)所示,若電壓信號的峰值對峰值為 \\(20\\text{ V}\\),頻率為 \\(500\\text{ Hz}\\),則示波器設定垂直刻度(VOLTS/DIV)與水平刻度(TIME/DIV)分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "垂直刻度為 \\(10\\text{ V/DIV}\\)、水平刻度為 \\(0.5\\text{ ms/DIV}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "垂直刻度為 \\(10\\text{ V/DIV}\\)、水平刻度為 \\(5\\text{ ms/DIV}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "垂直刻度為 \\(5\\text{ V/DIV}\\)、水平刻度為 \\(10\\text{ ms/DIV}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "垂直刻度為 \\(5\\text{ V/DIV}\\)、水平刻度為 \\(0.5\\text{ ms/DIV}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 觀察示波器格線:\n- 垂直方向:波形由負峰(中心線下 2 格)至正峰(中心線上 2 格)共佔 4 格,故:\n  \\[\\text{VOLTS/DIV} = \\frac{20\\text{ V}}{4\\text{ DIV}} = 5\\text{ V/DIV}\\]\n- 水平方向:信號週期 \\(T = \\frac{1}{f} = \\frac{1}{500} = 2\\text{ ms}\\),而一個完整週期佔 4 格,故:\n  \\[\\text{TIME/DIV} = \\frac{2\\text{ ms}}{4\\text{ DIV}} = 0.5\\text{ ms/DIV}\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-21-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-21-fig1.webp",
+          "sha256": "66f0711946b76eb2c4d9844ac6cc283f65fa292b0f4b03e787fec20701f13bad",
+          "width": 684,
+          "height": 566,
+          "caption": "圖(十一) 示波器弦波量測波形",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-22-s1",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": "ee-prof-1-112-g22",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-12",
+      "topicTags": [
+        "ee-prof-1:basic-elec-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-L-b"
+      ],
+      "stemMd": "圖(十二)中負載總消耗功率為多少瓦特?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "600",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1200",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2400",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3600",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 三相平衡 \\(\\Delta\\) 接負載之相電壓等於線電壓:\\(V_P = V_L = 100\\text{ V}\\)。\n每相阻抗大小 \\(|Z_P| = |3 + j4| = 5\\,\\Omega\\),每相電流有效值:\n\\[I_P = \\frac{V_P}{|Z_P|} = \\frac{100}{5} = 20\\text{ A}\\]\n負載總消耗平均功率:\n\\[P_T = 3 I_P^2 R_P = 3 \\times 20^2 \\times 3 = 3600\\text{ W}\\]\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-23-s2",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": "ee-prof-1-112-g22",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-12",
+      "topicTags": [
+        "ee-prof-1:basic-elec-12:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-L-b"
+      ],
+      "stemMd": "當連接至三相平衡電壓源之 \\(V\\) 點端子的導線因脫落發生斷路,則電路負載總消耗功率變為多少瓦特?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1800",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2400",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3600",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 當 \\(V\\) 端子斷路後,\\(\\Delta\\) 接負載形成兩條並聯路徑跨接於線電壓 \\(V_{UW} = 100\\text{ V}\\):\n1. \\(UW\\) 相直接跨接 \\(100\\text{ V}\\):\n   \\[P_{UW} = \\left(\\frac{100}{5}\\right)^2 \\times 3 = 1200\\text{ W}\\]\n2. \\(UV\\) 與 \\(VW\\) 兩相串聯後跨接 \\(100\\text{ V}\\),合成阻抗 \\(Z_{eq} = 2(3 + j4) = 6 + j8\\,\\Omega\\)(\\(|Z_{eq}| = 10\\,\\Omega\\)):\n   \\[I_{UVW} = \\frac{100}{10} = 10\\text{ A},\\quad P_{UVW} = 10^2 \\times (3 + 3) = 600\\text{ W}\\]\n總消耗功率:\n\\[P_T' = 1200 + 600 = 1800\\text{ W}\\]\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-24-s1",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": "ee-prof-1-112-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-3",
+      "topicTags": [
+        "ee-prof-1:basic-elec-3:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-C-d"
+      ],
+      "stemMd": "若負載電阻 \\(R_L\\) 為 \\(2\\,\\Omega\\),則電流 \\(I_1\\) 與 \\(I_2\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(I_1 = 24\\text{ A}\\)、\\(I_2 = 12\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(I_1 = 12\\text{ A}\\)、\\(I_2 = 12\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(I_1 = 24\\text{ A}\\)、\\(I_2 = 24\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(I_1 = 12\\text{ A}\\)、\\(I_2 = 18\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 右側串聯支路電阻為 \\(R_3 + R_L = 4 + 2 = 6\\,\\Omega\\)。\n三條並聯支路之等效電阻:\n\\[R_{eq} = 6 \\parallel 12 \\parallel 6 = \\frac{1}{\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{6}} = \\frac{12}{5} = 2.4\\,\\Omega\\]\n節點電壓:\n\\[V = I_S R_{eq} = 60 \\times 2.4 = 144\\text{ V}\\]\n因此:\n\\[I_1 = \\frac{144}{6} = 24\\text{ A},\\quad I_2 = \\frac{144}{12} = 12\\text{ A}\\]\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-25-s2",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": "ee-prof-1-112-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-4:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-基電-D-d"
+      ],
+      "stemMd": "若設計負載電阻 \\(R_L\\) 以獲得 \\(R_L\\) 的最大功率消耗,則負載電阻 \\(R_L\\) 與其最大功率 \\(P_{\\max}\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(R_L = 4\\,\\Omega\\)、\\(P_{\\max} = 900\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(R_L = 8\\,\\Omega\\)、\\(P_{\\max} = 1800\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(R_L = 8\\,\\Omega\\)、\\(P_{\\max} = 2000\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(R_L = 4\\,\\Omega\\)、\\(P_{\\max} = 2400\\text{ W}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 由 \\(R_L\\) 端向左看求戴維寧等效電路:\n1. 將 \\(I_S\\) 開路,等效電阻:\n   \\[R_{th} = (R_1 \\parallel R_2) + R_3 = (6 \\parallel 12) + 4 = 4 + 4 = 8\\,\\Omega\\]\n2. 將 \\(R_L\\) 開路,開路電壓(無電流流經 \\(R_3\\)):\n   \\[V_{th} = I_S (R_1 \\parallel R_2) = 60 \\times 4 = 240\\text{ V}\\]\n3. 最大功率轉移條件為 \\(R_L = R_{th} = 8\\,\\Omega\\),最大功率為:\n   \\[P_{\\max} = \\frac{V_{th}^2}{4 R_{th}} = \\frac{240^2}{4 \\times 8} = 1800\\text{ W}\\]\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-26",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-1",
+      "topicTags": [
+        "ee-prof-1:electronics-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-A-b"
+      ],
+      "stemMd": "如圖(十四)所示之週期性電壓 \\(v(t)\\),若 \\(V_p = 10\\text{ V}\\)、\\(T = 5\\text{ ms}\\)、\\(t_1 = 3\\text{ ms}\\),則 \\(v(t)\\) 之工作週期 \\(D\\)(duty cycle)與電壓平均值 \\(V_{av}\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(D = 3\\text{ ms}\\)、\\(V_{av} = 6\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(D = 60\\%\\)、\\(V_{av} = 6\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(D = 2\\text{ ms}\\)、\\(V_{av} = 4\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(D = 40\\%\\)、\\(V_{av} = 4\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 工作週期定義為高電位時間與總週期之比值(以百分比表示):\n\\[D = \\frac{t_1}{T} \\times 100\\% = \\frac{3\\text{ ms}}{5\\text{ ms}} \\times 100\\% = 60\\%\\]\n電壓平均值:\n\\[V_{av} = V_p \\cdot D = 10 \\times 0.6 = 6\\text{ V}\\]\n故選 (B)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-26-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-26-fig1.webp",
+          "sha256": "51fffe858321cdd4fb576058c7888138748b9081d6d4db4ce5db6148c4f06fcd",
+          "width": 693,
+          "height": 464,
+          "caption": "圖(十四) 週期性脈波電壓波形",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-27",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-2",
+      "topicTags": [
+        "ee-prof-1:electronics-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-B-a"
+      ],
+      "stemMd": "有關半導體材料,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "半導體因電位差產生載子移動而形成擴散電流",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "外質半導體中電洞與自由電子的載子濃度相同",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "P 型矽半導體是由本質矽半導體摻雜(doping)三價元素而成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "N 型半導體多數載子為自由電子,少數載子為電洞,帶負電位",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:**\n- (A) 因電位差(電場)產生載子移動形成的是「漂移電流」;因濃度差產生者才是擴散電流。\n- (B) 「本質」半導體中電洞與自由電子濃度才相同;外質半導體則分別以電洞或電子為多數載子。\n- (C) 本質矽摻雜三價(受體)元素(如硼、鋁、鎵、銦)即形成 P 型半導體。正確。\n- (D) N 型半導體雖自由電子為多數載子,但整體仍呈「電中性」。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-28",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-2",
+      "topicTags": [
+        "ee-prof-1:electronics-2:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-B-f"
+      ],
+      "stemMd": "如圖(十五)所示電路,稽納二極體(Zener diode)之崩潰電壓 \\(V_Z = 20\\text{ V}\\),最大額定功率 \\(320\\text{ mW}\\),且其逆向最小工作電流(崩潰膝點電流)\\(I_{ZK} = 2\\text{ mA}\\)。若忽略稽納電阻,在 \\(R_L = 2\\text{ k}\\Omega\\) 且正常工作時 \\(V_O\\) 要維持 \\(20\\text{ V}\\),則電壓源 \\(V_S\\) 之最小值及最大值分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(32\\text{ V}\\)、\\(46\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(34\\text{ V}\\)、\\(46\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(32\\text{ V}\\)、\\(50\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(34\\text{ V}\\)、\\(58\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:**\n- 負載電流:\\(I_L = \\frac{V_Z}{R_L} = \\frac{20}{2\\text{ k}\\Omega} = 10\\text{ mA}\\)\n- 稽納最大工作電流:\\(I_{Z(\\max)} = \\frac{P_{Z(\\max)}}{V_Z} = \\frac{320\\text{ mW}}{20\\text{ V}} = 16\\text{ mA}\\)\n- 輸入電壓最小值(\\(I_Z = I_{ZK} = 2\\text{ mA}\\)):\n  \\[V_{S(\\min)} = V_Z + (I_L + I_{ZK}) R = 20 + (10 + 2)\\text{ mA} \\times 1\\text{ k}\\Omega = 32\\text{ V}\\]\n- 輸入電壓最大值(\\(I_Z = I_{Z(\\max)} = 16\\text{ mA}\\)):\n  \\[V_{S(\\max)} = V_Z + (I_L + I_{Z(\\max)}) R = 20 + (10 + 16)\\text{ mA} \\times 1\\text{ k}\\Omega = 46\\text{ V}\\]\n故選 (A)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-28-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-28-fig1.webp",
+          "sha256": "47e2eb4422a2a2b8f2afb94c1949cd71f8225c0343ef135c05ec3ec3ab437f42",
+          "width": 868,
+          "height": 459,
+          "caption": "圖(十五) 稽納二極體穩壓電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-29",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-3",
+      "topicTags": [
+        "ee-prof-1:electronics-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-C-a"
+      ],
+      "stemMd": "有關雙極性接面電晶體(BJT)工作於飽和區之敘述,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "BJT 之集極電流與基極電流成正比",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "BJT 之集-射極間,猶如開關的導通(ON)狀態",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "BJT 之基-射極接面為順向偏壓且基-集極接面是逆向偏壓",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "BJT 之基-射極接面為逆向偏壓且基-集極接面是順向偏壓",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:**\n- (A) 工作於「主動區(放大區)」時,\\(I_C = \\beta I_B\\) 才成正比。\n- (B) 飽和區時 \\(V_{CE(sat)}\\) 極小,集-射極間等同於開關導通(ON)狀態。正確。\n- (C) 基-射順偏且基-集逆偏為「主動區」。\n- (D) 基-射逆偏且基-集順偏為「反向主動區」;飽和區為兩接面皆「順向偏壓」。\n\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-30",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-3",
+      "topicTags": [
+        "ee-prof-1:electronics-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-C-c"
+      ],
+      "stemMd": "如圖(十六)所示電路,\\(V_{EE} = -12\\text{ V}\\),\\(R_B = 200\\text{ k}\\Omega\\),\\(R_C = 1\\text{ k}\\Omega\\),若 BJT 之 \\(\\beta = 100\\),\\(V_{BE} = 0.7\\text{ V}\\),則 \\(V_C\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6.35\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-6.35\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5.65\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-5.65\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 圖中為 NPN 電晶體,由地端經 \\(R_B\\)、基-射極接面至 \\(V_{EE}\\) 列 KVL:\n\\[0 - I_B R_B - V_{BE} - (-12) = 0\\]\n\\[I_B = \\frac{12 - 0.7}{200\\text{ k}\\Omega} = \\frac{11.3}{200\\text{ k}\\Omega} = 0.0565\\text{ mA}\\]\n集極電流:\n\\[I_C = \\beta I_B = 100 \\times 0.0565\\text{ mA} = 5.65\\text{ mA}\\]\n因此集極電壓:\n\\[V_C = 0 - I_C R_C = -5.65\\text{ mA} \\times 1\\text{ k}\\Omega = -5.65\\text{ V}\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-30-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-30-fig1.webp",
+          "sha256": "f7c2e3699b85df739a041ad681744926ea1c2fbb57f3b10cc0486fdda1dc6469",
+          "width": 510,
+          "height": 635,
+          "caption": "圖(十六) BJT 負電源偏壓電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-31",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-4",
+      "topicTags": [
+        "ee-prof-1:electronics-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-D-b"
+      ],
+      "stemMd": "如圖(十七)所示電路,\\(V_{CC} = 18\\text{ V}\\),\\(R_C = 3\\text{ k}\\Omega\\),\\(R_E = 0.82\\text{ k}\\Omega\\),\\(R_{F1} = 238\\text{ k}\\Omega\\),\\(R_{F2} = 42\\text{ k}\\Omega\\),若 BJT 之 \\(\\beta = 100\\),且已知基極交流電阻 \\(r_\\pi = 1\\text{ k}\\Omega\\),則電壓增益 \\(v_o / v_i\\) 約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-100\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-250\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-280\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-300\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 進行交流小信號分析,各電容視為短路:\n- \\(C_4\\) 旁路 \\(R_E\\),射極接地。\n- \\(C_2\\) 將 \\(R_{F1}\\) 與 \\(R_{F2}\\) 交點交流接地,故 \\(R_{F1}\\) 並聯於輸入端(不影響 \\(v_o/v_b\\)),\\(R_{F2}\\) 並聯於集極輸出端與 \\(R_C\\) 並聯。\n- 電晶體轉導 \\(g_m = \\frac{\\beta}{r_\\pi} = \\frac{100}{1\\text{ k}\\Omega} = 100\\text{ mA/V}\\)。\n- 集極交流負載:\\(R_C \\parallel R_{F2} = 3 \\parallel 42 = \\frac{3 \\times 42}{3 + 42} = 2.8\\text{ k}\\Omega\\)。\n\n電壓增益:\n\\[A_v = \\frac{v_o}{v_i} = -g_m (R_C \\parallel R_{F2}) = -100 \\times 2.8 = -280\\]\n故選 (C)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-31-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-31-fig1.webp",
+          "sha256": "2df04619b7e75bbf6f30e5fb7071c84a49af3bd51d6b0abce75bdc029310a03e",
+          "width": 881,
+          "height": 835,
+          "caption": "圖(十七) 分離式集極回授共射極放大電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-32",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-6",
+      "topicTags": [
+        "ee-prof-1:electronics-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-F-a"
+      ],
+      "stemMd": "有關 BJT 與場效電晶體(FET)元件之比較,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "BJT 為電流控制型,FET 為電壓控制型",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "BJT 之輸入阻抗較 FET 高",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "BJT 之熱穩定度較 FET 高",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "BJT 與 FET 皆屬於雙載子元件",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:**\n- (A) BJT 以 \\(I_B\\) 控制 \\(I_C\\)(電流控制型),FET 以 \\(V_{GS}\\) 控制 \\(I_D\\)(電壓控制型)。正確。\n- (B) FET 閘極絕緣或逆偏,輸入阻抗遠高於 BJT。\n- (C) FET 較不易發生熱失控,熱穩定度較 BJT 高。\n- (D) BJT 為雙載子元件,FET 為單極性(單載子)元件。\n\n故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-33",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-6",
+      "topicTags": [
+        "ee-prof-1:electronics-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-F-b"
+      ],
+      "stemMd": "某 N 通道空乏型 MOSFET,夾止(pinch-off)電壓 \\(V_p = -3\\text{ V}\\),\\(I_{DSS} = 10\\text{ mA}\\),於電路中將其偏壓操作於飽和區,且閘-源極間電壓 \\(V_{GS} = -1\\text{ V}\\),則 MOSFET 之轉移電導 \\(g_m\\) 約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.11\\text{ mA/V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2.22\\text{ mA/V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3.33\\text{ mA/V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4.44\\text{ mA/V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 空乏型 MOSFET 之最大轉移電導:\n\\[g_{m0} = \\frac{2 I_{DSS}}{|V_p|} = \\frac{2 \\times 10}{3} = \\frac{20}{3}\\text{ mA/V}\\]\n當 \\(V_{GS} = -1\\text{ V}\\) 時之轉移電導:\n\\[g_m = g_{m0}\\left(1 - \\frac{V_{GS}}{V_p}\\right) = \\frac{20}{3}\\left(1 - \\frac{-1}{-3}\\right) = \\frac{20}{3} \\times \\frac{2}{3} = \\frac{40}{9} \\approx 4.44\\text{ mA/V}\\]\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-34",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-6",
+      "topicTags": [
+        "ee-prof-1:electronics-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-F-c"
+      ],
+      "stemMd": "如圖(十八)所示電路,MOSFET 之臨界電壓(threshold voltage)\\(V_t = 2\\text{ V}\\),參數 \\(K = 0.5\\text{ mA/V}^2\\),\\(R_D = 2.2\\text{ k}\\Omega\\),若已知 \\(V_D = 10.6\\text{ V}\\),則 \\(R_S\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.5\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.9\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1.2\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.5\\text{ k}\\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:**\n1. 閘極分壓(\\(I_G = 0\\)):\n   \\[V_G = 15 \\times \\frac{1\\text{ M}\\Omega}{2\\text{ M}\\Omega + 1\\text{ M}\\Omega} = 5\\text{ V}\\]\n2. 汲極電流:\n   \\[I_D = \\frac{15 - V_D}{R_D} = \\frac{15 - 10.6}{2.2\\text{ k}\\Omega} = 2\\text{ mA}\\]\n3. 由飽和區電流公式 \\(I_D = K(V_{GS} - V_t)^2\\):\n   \\[2 = 0.5 (V_{GS} - 2)^2 \\Rightarrow (V_{GS} - 2)^2 = 4 \\Rightarrow V_{GS} = 4\\text{ V}\\quad (V_{GS} > V_t)\\]\n4. 源極電壓與源極電阻:\n   \\[V_S = V_G - V_{GS} = 5 - 4 = 1\\text{ V},\\quad R_S = \\frac{V_S}{I_D} = \\frac{1}{2\\text{ mA}} = 0.5\\text{ k}\\Omega\\]\n故選 (A)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-34-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-34-fig1.webp",
+          "sha256": "895605edde317eb8dac590c0ac1e86176a535afa86c6791351a2143bb0e40e0a",
+          "width": 509,
+          "height": 594,
+          "caption": "圖(十八) 增強型 MOSFET 分壓偏壓電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-35",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-7",
+      "topicTags": [
+        "ee-prof-1:electronics-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-G-b"
+      ],
+      "stemMd": "如圖(十九)所示 MOSFET 放大電路,\\(R_G = 1.2\\text{ M}\\Omega\\),\\(R_D = 2.2\\text{ k}\\Omega\\),\\(R_S = 1.2\\text{ k}\\Omega\\),\\(R_L = 10\\text{ k}\\Omega\\),汲極交流電阻 \\(r_d\\) 忽略不計,若電晶體操作於飽和區,此 MOSFET 於工作點之轉移電導 \\(g_m = 2.4\\text{ mA/V}\\),則電壓增益 \\(v_o / v_i\\) 約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-8.6\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-6.22\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-5.12\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-4.33\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 旁路電容 \\(C_3\\) 使 \\(R_S\\) 交流短路,為標準共源極(CS)放大電路。輸出等效負載:\n\\[R_D \\parallel R_L = 2.2 \\parallel 10 = \\frac{2.2 \\times 10}{2.2 + 10} \\approx 1.803\\text{ k}\\Omega\\]\n電壓增益:\n\\[A_v = \\frac{v_o}{v_i} = -g_m (R_D \\parallel R_L) = -2.4 \\times 1.803 \\approx -4.33\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-35-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-35-fig1.webp",
+          "sha256": "a57e49126f19f0e3e6f88d1046e5033b8d414a61ab84a731a3bd731fa859b2e1",
+          "width": 780,
+          "height": 599,
+          "caption": "圖(十九) MOSFET 共源極放大電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-36",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-8",
+      "topicTags": [
+        "ee-prof-1:electronics-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-H-a"
+      ],
+      "stemMd": "如圖(二十)所示 MOSFET 疊接放大電路,\\(R_S = 300\\,\\Omega\\),\\(R_D = 2.7\\text{ k}\\Omega\\),\\(R_{G1} = R_{G2} = 3\\text{ M}\\Omega\\),\\(R_{G3} = 4.7\\text{ M}\\Omega\\)。已知 MOSFET 均操作於飽和區且 \\(Q_1\\) 之轉移電導 \\(g_{m1} = 25\\text{ mA/V}\\),\\(Q_2\\) 之轉移電導 \\(g_{m2} = 30\\text{ mA/V}\\),汲極交流電阻 \\(r_d\\) 均忽略不計,則電壓增益 \\(v_o / v_i\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-55\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-67.5\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-74.2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-81\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 疊接放大器(Cascode)為共源極(\\(Q_1\\))串接共閘極(\\(Q_2\\)):\n- \\(C_2\\) 旁路 \\(R_S\\),\\(C_3\\) 將 \\(Q_2\\) 閘極交流接地。\n- 在忽略 \\(r_d\\) 的情況下,\\(Q_2\\) 的輸出電流等於 \\(Q_1\\) 的汲極電流(\\(i_{d2} = i_{d1} = g_{m1} v_i\\))。\n\n因此總電壓增益為:\n\\[A_v = \\frac{v_o}{v_i} = -g_{m1} R_D = -25\\text{ mA/V} \\times 2.7\\text{ k}\\Omega = -67.5\\]\n故選 (B)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-36-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-36-fig1.webp",
+          "sha256": "c058c818cf515c840556dc2ebe6bb99702b4599aa12797166374dcbc9d21c3a8",
+          "width": 738,
+          "height": 762,
+          "caption": "圖(二十) MOSFET 疊接放大電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-37",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-9",
+      "topicTags": [
+        "ee-prof-1:electronics-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-I-c"
+      ],
+      "stemMd": "如圖(二十一)所示 MOSFET 邏輯電路,下列敘述何者__錯誤__?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此電路之功能為反或閘(NOR gate)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若 \\(A\\) 為低電位,\\(B\\) 為高電位,則輸出 \\(Y\\) 為高電位",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若 \\(A\\) 為高電位,\\(B\\) 為低電位,則輸出 \\(Y\\) 為低電位",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "輸入與輸出的布林代數關係為 \\(Y = \\overline{A + B}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 上拉網路為兩顆 PMOS(\\(Q_1\\)、\\(Q_2\\))串聯,下拉網路為兩顆 NMOS(\\(Q_3\\)、\\(Q_4\\))並聯,構成 CMOS 反或閘(NOR gate),布林函數為 \\(Y = \\overline{A + B}\\)。\n- (B) 當 \\(A = 0\\)、\\(B = 1\\) 時,\\(Q_2\\) 截止、\\(Q_4\\) 導通,輸出 \\(Y\\) 被拉至低電位(\\(0\\)),故敘述「輸出 \\(Y\\) 為高電位」錯誤。\n\n故選 (B)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-37-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-37-fig1.webp",
+          "sha256": "b2248f384f15774b30566d10c3c7ac53be1b317b0fff95418c3be4a49da73b58",
+          "width": 828,
+          "height": 712,
+          "caption": "圖(二十一) CMOS 邏輯閘電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-38",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-10",
+      "topicTags": [
+        "ee-prof-1:electronics-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-J-a"
+      ],
+      "stemMd": "如圖(二十二)所示電路,其中 \\(I_O = 1\\text{ mA}\\),BJT 之 \\(\\beta = 99\\),則電壓 \\(V_R\\) 及電阻 \\(R\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(V_R = 7.5\\text{ V}\\)、\\(R = 2.5\\,\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(V_R = 7.5\\text{ V}\\)、\\(R = 10\\,\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(V_R = 10\\text{ V}\\)、\\(R = 50\\,\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(V_R = 10\\text{ V}\\)、\\(R = 100\\,\\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 負回授使理想 OPA 兩輸入端虛短路:\n\\[V_R = V_- = V_+ = +10\\text{ V}\\]\nOPA 輸出電流即為 BJT 基極電流 \\(I_B = I_O = 1\\text{ mA}\\),射極電流:\n\\[I_E = (\\beta + 1) I_B = (99 + 1) \\times 1\\text{ mA} = 100\\text{ mA} = 0.1\\text{ A}\\]\n故電阻:\n\\[R = \\frac{V_R}{I_E} = \\frac{10}{0.1} = 100\\,\\Omega\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-38-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-38-fig1.webp",
+          "sha256": "f8a036d611128374b92d39a620786df6132a3165161d4a502c518acc4ec62c67",
+          "width": 751,
+          "height": 661,
+          "caption": "圖(二十二) 運算放大器結合 BJT 射極隨耦器",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-39",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-10",
+      "topicTags": [
+        "ee-prof-1:electronics-10:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-J-e"
+      ],
+      "stemMd": "如圖(二十三)所示之理想運算放大器電路與波形,若輸入電壓 \\(v_s\\) 為 \\(500\\text{ Hz}\\) 之對稱三角波,則輸出電壓 \\(v_o\\) 之峰對峰值為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(16\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 此電路為理想運算放大器微分器,輸出關係為 \\(v_o = -R C \\frac{dv_s}{dt}\\)。\n已知 \\(f = 500\\text{ Hz}\\),週期 \\(T = \\frac{1}{500} = 2\\text{ ms}\\),半週期為 \\(1\\text{ ms}\\):\n1. \\(t = 0 \\sim 1\\text{ ms}\\),\\(v_s\\) 由 \\(-4\\text{ V}\\) 線性上升至 \\(+4\\text{ V}\\):\n   \\[v_o = -(100\\text{ k}\\Omega)(0.01\\,\\mu\\text{F}) \\cdot \\frac{4 - (-4)}{1\\text{ ms}} = -10^{-3} \\times 8000 = -8\\text{ V}\\]\n2. \\(t = 1 \\sim 2\\text{ ms}\\),\\(v_s\\) 由 \\(+4\\text{ V}\\) 線性下降至 \\(-4\\text{ V}\\):\n   \\[v_o = -(100\\text{ k}\\Omega)(0.01\\,\\mu\\text{F}) \\cdot \\frac{-4 - 4}{1\\text{ ms}} = +8\\text{ V}\\]\n\n因此輸出方波之峰對峰值 \\(V_{o(p-p)} = 8 - (-8) = 16\\text{ V}\\)(官方疑義確認維持原答案 A)。故選 (A)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-39-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-39-fig1.webp",
+          "sha256": "ee634e99dba2e5b6d92f7561c8fad347b57456ad56c0feb8b5d168f2350edcea",
+          "width": 1169,
+          "height": 422,
+          "caption": "圖(二十三) 理想 OPA 微分器與輸入三角波",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-40",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-10",
+      "topicTags": [
+        "ee-prof-1:electronics-10:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-J-a"
+      ],
+      "stemMd": "如圖(二十四)所示之理想運算放大器電路,輸出電壓 \\(V_O\\) 為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 因理想 OPA 輸入電流為零(\\(I_+ = I_- = 0\\))且虛短路:\n1. 非反相端 \\(1\\text{ k}\\Omega\\) 無電流,故 \\(V_+ = 4\\text{ V}\\),從而 \\(V_- = V_+ = 4\\text{ V}\\)。\n2. \\(2\\text{ mA}\\) 電流源之電流全數由左向右流入負回授支路(經過上方 \\(1\\text{ k}\\Omega\\) 與 \\(4\\text{ V}\\) 電池,左負右正)。\n3. 沿回授路徑求輸出電壓:\n   \\[V_O = V_- - (2\\text{ mA} \\times 1\\text{ k}\\Omega) + 4\\text{ V} = 4 - 2 + 4 = 6\\text{ V}\\]\n故選 (B)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-40-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-40-fig1.webp",
+          "sha256": "8ccdc75cd394b6602f66adf80ce8ee0df9b84d18d93e70f49fbd6f4d908f7634",
+          "width": 1074,
+          "height": 637,
+          "caption": "圖(二十四) 理想 OPA 電流源回授電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-41",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-11",
+      "topicTags": [
+        "ee-prof-1:electronics-11:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-K-b"
+      ],
+      "stemMd": "如圖(二十五)所示電路,輸入電壓 \\(v_s = 10\\sin(3000t)\\text{ V}\\),若運算放大器的飽和電壓為 \\(\\pm 10\\text{ V}\\),則電路之上臨界電壓 \\(V_{TH}\\) 及遲滯電壓 \\(V_H\\) 分別為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(V_{TH} = 1.2\\text{ V}\\)、\\(V_H = 2.4\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(V_{TH} = 2\\text{ V}\\)、\\(V_H = 4\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(V_{TH} = 3.6\\text{ V}\\)、\\(V_H = 7.2\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(V_{TH} = 9\\text{ V}\\)、\\(V_H = 18\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 此電路為反相型施密特觸發器,正回授分壓至 \\(V_+\\):\n\\[V_+ = v_o \\cdot \\frac{10\\text{ k}\\Omega}{10\\text{ k}\\Omega + 40\\text{ k}\\Omega} = 0.2\\,v_o\\]\n- 當 \\(v_o = +V_{sat} = +10\\text{ V}\\) 時,上臨界電壓 \\(V_{TH} = 0.2 \\times 10 = +2\\text{ V}\\)。\n- 當 \\(v_o = -V_{sat} = -10\\text{ V}\\) 時,下臨界電壓 \\(V_{TL} = 0.2 \\times (-10) = -2\\text{ V}\\)。\n- 遲滯電壓:\\(V_H = V_{TH} - V_{TL} = 2 - (-2) = 4\\text{ V}\\)。\n\n故選 (B)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-41-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-41-fig1.webp",
+          "sha256": "2f036a8b05f92a73e89d25905a5ac4b6bd41faf699614ba61948c9e308087123",
+          "width": 797,
+          "height": 453,
+          "caption": "圖(二十五) 反相型施密特觸發器",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-42",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-11",
+      "topicTags": [
+        "ee-prof-1:electronics-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-K-a"
+      ],
+      "stemMd": "利用反相放大器及最少 \\(RC\\) 相移電路節數來設計弦波振盪器,若各節 \\(RC\\) 電路之 \\(R\\)、\\(C\\) 值皆相同,則下列敘述何者__錯誤__?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "理論上,放大器電路增益值為 \\(-29\\) 時,會產生弦波輸出",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "回授網路之相移應為 \\(180^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "回授網路可由二節 \\(RC\\) 相移電路所組成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "迴路增益 \\(\\beta A = 1\\angle 0^\\circ\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** RC 相移振盪器需由回授網路提供 \\(180^\\circ\\) 相移,配合反相放大器的 \\(180^\\circ\\) 相移以滿足巴克豪森準則(總相移 \\(360^\\circ\\)、\\(|\\beta A| = 1\\))。\n單節 RC 電路最多僅能提供小於 \\(90^\\circ\\) 之相移,故至少需要**三節** RC 網路(此時衰減率 \\(\\beta = 1/29\\),反相放大器增益需達 \\(-29\\)),二節 RC 網路無法達成 \\(180^\\circ\\) 相移。\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-43-s1",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 43,
+      "groupId": "ee-prof-1-112-g43",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-11",
+      "topicTags": [
+        "ee-prof-1:electronics-11:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-K-d"
+      ],
+      "stemMd": "關於運算放大器組成之波形產生電路,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "方波產生電路中之施密特觸發器(Schmitt trigger)為負回授電路",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "方波產生電路可由施密特觸發器與微分器組成",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "三角波產生電路可由施密特觸發器與積分器組成",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "三角波產生電路僅需由施密特觸發器與電阻器組成",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:**\n- (A) 施密特觸發器採用「正回授」電路。\n- (B) 方波產生器(無穩態多諧振盪器)可由施密特觸發器與 RC 充放電網路組成。\n- (C) 積分器將方波積分成三角波,回授至施密特觸發器即可形成三角波產生電路。正確。\n- (D) 三角波產生電路必須包含積分器(含電容)。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-44-s2",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 44,
+      "groupId": "ee-prof-1-112-g43",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-11",
+      "topicTags": [
+        "ee-prof-1:electronics-11:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-K-a"
+      ],
+      "stemMd": "在各種振盪器中,下列敘述何者__錯誤__?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "弦波振盪條件須滿足巴克豪森準則(Barkhausen criterion)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "晶體振盪電路頻率精準且穩定度佳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "哈特萊振盪器常用來產生方波信號",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "考畢子振盪器使用 2 個電容及 1 個電感構成振盪電路",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 哈特萊振盪器(Hartley oscillator)使用 2 個電感及 1 個電容組成 LC 諧振回授網路,屬於**弦波**振盪器,而非方波產生器。\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-45",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-lab-2",
+      "topicTags": [
+        "ee-prof-1:electronics-lab-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電電-實-電子實-B-b"
+      ],
+      "stemMd": "如圖(二十六)所示之理想二極體整流電路,\\(v_s\\) 為有效值 \\(100\\text{ V}\\)、\\(50\\text{ Hz}\\) 之正弦波電源,若變壓器的電壓規格:一次側 \\(120\\text{ V}\\)、二次側 \\(0\\text{-}12\\text{-}24\\text{ V}\\),輸出電壓 \\(v_o\\) 供給固定電阻負載 \\(R_L\\),則下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(v_o\\) 的平均值為 \\(20/\\pi\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(v_o\\) 的有效值為 \\(12\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(v_o\\) 的漣波頻率為 \\(50\\text{ Hz}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(v_o\\) 的漣波週期為 \\(0.01\\text{ s}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 圖為中心抽頭式全波整流電路。一次側接 \\(100\\text{ V}\\)(額定 \\(120\\text{ V}\\)),二次側半繞組有效值電壓:\n\\[V_{2(\\text{half})} = 12 \\times \\frac{100}{120} = 10\\text{ V},\\quad V_m = 10\\sqrt{2}\\text{ V}\\]\n- (A) 平均值 \\(V_{o(\\text{avg})} = \\frac{2V_m}{\\pi} = \\frac{20\\sqrt{2}}{\\pi}\\text{ V}\\)\n- (B) 理想全波整流輸出有效值 \\(V_{o(\\text{rms})} = 10\\text{ V}\\)\n- (C) 全波整流漣波頻率 \\(f_r = 2f = 2 \\times 50 = 100\\text{ Hz}\\)\n- (D) 漣波週期 \\(T_r = \\frac{1}{f_r} = \\frac{1}{100} = 0.01\\text{ s}\\)。正確。\n\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-45-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-45-fig1.webp",
+          "sha256": "1187a22e8dd077e38d4f8445bd1d3dd7a04aedba7698eed371ed25ec3703c6d5",
+          "width": 438,
+          "height": 466,
+          "caption": "圖(二十六) 中心抽頭式全波整流電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-46",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:basic-elec-lab-4",
+      "topicTags": [
+        "ee-prof-1:basic-elec-lab-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電電-實-基電實-D-c"
+      ],
+      "stemMd": "有關示波器之使用,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用示波器的 EXT 輸入端子,與電路串聯接線,能測量電流信號",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "將示波器輸入耦合設置於 DC,只能測量電路的直流信號",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "將示波器輸入耦合設置於 AC,只能測量電路的交流信號",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "示波器螢幕上的垂直方向刻度,只能測量電路的信號週期",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:**\n- (A) EXT 為外部觸發輸入端子,並非電流測量端子。\n- (B) DC 耦合可同時測量直流與交流合成信號。\n- (C) AC 耦合會隔絕直流成分,只顯示交流信號成分。正確。\n- (D) 垂直刻度測量電壓振幅;水平刻度才用於測量時間與週期。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-47",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-lab-8",
+      "topicTags": [
+        "ee-prof-1:electronics-lab-8:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-實-電子實-H-a"
+      ],
+      "stemMd": "如圖(二十七)(a)之 MOSFET 實驗電路,\\(R_S = 300\\,\\Omega\\),VR 已調整使得放大電路操作於最佳工作點。信號產生器(F.G.)頻率設於 \\(2\\text{ kHz}\\),以示波器 CH1 量測 \\(v_i\\)、CH2 量測 \\(v_o\\) 波形如圖(二十七)(b)與圖(二十七)(c)所示,CH1、CH2 之輸入耦合均設置於 DC,且示波器已完成歸零與調整適當。此電路之電壓增益 \\(v_o / v_i\\) 約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-15\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-29\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 比較示波器兩通道波形:\n- 相位:在 \\(t = 0\\) 秒處,CH1(\\(v_i\\))由 0 往正半週上升,CH2(\\(v_o\\))由 0 往負半週下降,兩者反相(\\(180^\\circ\\) 相位差),故電壓增益為負值。\n- 振幅(依圖中水平虛線標示之峰值刻度):\n  - CH1(\\(50\\text{ mV/DIV}\\)):負峰值約 \\(1.5\\text{ DIV}\\)(精確約 \\(1.48\\text{ DIV}\\)),故 \\(V_{im} \\approx 75\\text{ mV}\\)\n  - CH2(\\(1\\text{ V/DIV}\\)):正峰值約 \\(2.2\\text{ DIV}\\)(精確約 \\(2.23\\text{ DIV}\\)),故 \\(V_{om} \\approx 2.2\\text{ V}\\)\n\n電壓增益:\n\\[A_v = \\frac{v_o}{v_i} \\approx -\\frac{2.2\\text{ V}}{0.075\\text{ V}} \\approx -29.3 \\approx -29\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-47-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-47-fig1.webp",
+          "sha256": "666512b3062b3871ef303db4d1f7881ab4da168fee926deadf8ef903a2e30168",
+          "width": 984,
+          "height": 574,
+          "caption": "圖(二十七)(a) MOSFET 共源極實驗電路",
+          "required": true
+        },
+        {
+          "id": "ee-prof-1-112-47-fig2",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-47-fig2.webp",
+          "sha256": "ecc55e20302353c48f685a93c24c5ca63ce28d858a23519a50f167e8f3cda584",
+          "width": 795,
+          "height": 691,
+          "caption": "圖(二十七)(b) CH1 輸入波形(50 mV/DIV)",
+          "required": true
+        },
+        {
+          "id": "ee-prof-1-112-47-fig3",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-47-fig3.webp",
+          "sha256": "7fa9921642d8f2839ab836279c8255f1c9f4f009c1b9895cce12cf52629b240b",
+          "width": 796,
+          "height": 693,
+          "caption": "圖(二十七)(c) CH2 輸出波形(1 V/DIV)",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-48",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-lab-3",
+      "topicTags": [
+        "ee-prof-1:electronics-lab-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-實-電子實-C-a"
+      ],
+      "stemMd": "如圖(二十八)所示電路,若 \\(V_{BE} = 0.7\\text{ V}\\),量測得 BJT 的 C 極與 E 極之電壓分別為 \\(V_C = 16\\text{ V}\\),\\(V_E = 2.04\\text{ V}\\),則此 BJT 之 \\(\\beta\\) 值為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "120",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "80",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "50",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:**\n1. 集極電流:\n   \\[I_C = \\frac{20 - V_C}{2\\text{ k}\\Omega} = \\frac{20 - 16}{2\\text{ k}\\Omega} = 2\\text{ mA}\\]\n2. 射極電流:\n   \\[I_E = \\frac{V_E}{1\\text{ k}\\Omega} = \\frac{2.04}{1\\text{ k}\\Omega} = 2.04\\text{ mA}\\]\n3. 基極電流(亦可用 \\(V_B = V_E + V_{BE} = 2.74\\text{ V}\\) 交叉驗算 \\(I_B = \\frac{20 - 2.74}{431.5\\text{ k}\\Omega} = 0.04\\text{ mA}\\)):\n   \\[I_B = I_E - I_C = 2.04 - 2 = 0.04\\text{ mA}\\]\n4. 電流增益 \\(\\beta\\):\n   \\[\\beta = \\frac{I_C}{I_B} = \\frac{2}{0.04} = 50\\]\n故選 (D)。",
+      "images": [
+        {
+          "id": "ee-prof-1-112-48-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-prof-1/112/ee-prof-1-112-48-fig1.webp",
+          "sha256": "1a27c410ded01425d51ebcfb317b94c4d80ce1d8c788e8af9e1bc9eaefeb3294",
+          "width": 541,
+          "height": 683,
+          "caption": "圖(二十八) BJT 直流工作點量測電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-49-s1",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 49,
+      "groupId": "ee-prof-1-112-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-5",
+      "topicTags": [
+        "ee-prof-1:electronics-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-E-a"
+      ],
+      "stemMd": "依題幹敘述之條件,則 \\(R_{C2}\\) 之值約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.52\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2.52\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3.12\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5.11\\text{ k}\\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 依官方疑義確認說明,考慮基極分壓負載效應並採用精確解法:\n1. 求 \\(Q_2\\) 基極戴維寧等效電路:\n   \\[V_{th} = 12 \\times \\frac{18}{90 + 18} = 2\\text{ V},\\quad R_{th} = 90 \\parallel 18 = 15\\text{ k}\\Omega\\]\n2. 求直流工作電流(\\(\\beta_2 = 99\\),\\(R_{E2} = 0.663\\text{ k}\\Omega\\)):\n   \\[I_{B2} = \\frac{V_{th} - V_{BE}}{R_{th} + (\\beta_2 + 1) R_{E2}} = \\frac{2 - 0.7}{15 + 100 \\times 0.663} \\approx 0.01599\\text{ mA} \\approx 0.016\\text{ mA}\\]\n   \\[I_{C2} = 99 I_{B2} \\approx 1.58\\text{ mA},\\quad I_{E2} = 100 I_{B2} \\approx 1.60\\text{ mA}\\]\n3. 工作點位於直流負載線中點,即 \\(V_{CEQ2} = \\frac{V_{CC}}{2} = 6\\text{ V}\\):\n   \\[R_{C2} = \\frac{V_{CC} - V_{CEQ2} - I_{E2} R_{E2}}{I_{C2}} = \\frac{6 - 1.60 \\times 0.663}{1.58} \\approx 3.12\\text{ k}\\Omega\\]\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-prof-1-112-50-s2",
+      "subject": "ee-prof-1",
+      "year": 112,
+      "questionNumber": 50,
+      "groupId": "ee-prof-1-112-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-prof-1:electronics-5",
+      "topicTags": [
+        "ee-prof-1:electronics-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電電-專-電子-E-a"
+      ],
+      "stemMd": "承上電路,輸入阻抗 \\(Z_{in}\\) 約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(7.8\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4.02\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2.74\\text{ k}\\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.8\\text{ k}\\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 求第一級 \\(Q_1\\) 之輸入阻抗(\\(\\beta_1 = 199\\),\\(R_{E1} = 1.3\\text{ k}\\Omega\\),且 \\(R_{E1}\\) 被 \\(10\\,\\mu\\text{F}\\) 電容交流旁路):\n1. \\(Q_1\\) 基極分壓戴維寧等效(與 \\(Q_2\\) 相同):\n   \\[V_{th} = 2\\text{ V},\\quad R_{th} = 90 \\parallel 18 = 15\\text{ k}\\Omega\\]\n2. 求 \\(Q_1\\) 直流基極電流:\n   \\[I_{B1} = \\frac{2 - 0.7}{15 + (199 + 1) \\times 1.3} = \\frac{1.3}{275} \\approx 0.004727\\text{ mA}\\]\n3. 求基極交流輸入電阻 \\(r_{\\pi 1}\\):\n   \\[r_{\\pi 1} = \\frac{V_T}{I_{B1}} = \\frac{26\\text{ mV}}{0.004727\\text{ mA}} = 5500\\,\\Omega = 5.5\\text{ k}\\Omega\\]\n4. 總輸入阻抗:\n   \\[Z_{in} = R_{th} \\parallel r_{\\pi 1} = 15 \\parallel 5.5 = \\frac{15 \\times 5.5}{15 + 5.5} \\approx 4.02\\text{ k}\\Omega\\]\n故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
