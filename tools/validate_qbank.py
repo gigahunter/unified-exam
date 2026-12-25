@@ -32,7 +32,7 @@ ALLOWED_GROUP_STATUSES = {"active", "historical"}
 ALLOWED_CURRICULUM_GENERATIONS = {"99", "108", "116"}
 APP_V10_SCHEMA_VERSION = 10
 # 專業科目課綱五段式 learning-content code（如 商管-專-會計-A-b）。
-PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]$")
+PROFESSIONAL_TCTE_CODE_RE = re.compile(r"^[^-\s]+-[^-\s]+-[^-\s]+-[A-Z]-[a-z]{1,2}$")
 
 SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp|md)$")
 MANUAL_INDEX_PATH = "data/manual/index.json"

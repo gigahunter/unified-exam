@@ -1,0 +1,2489 @@
+{
+  "schemaVersion": 1,
+  "subject": "em-prof-1",
+  "year": 112,
+  "tctePaperCode": "112-4y-08-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "em-prof-1-112-1",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-8",
+        "em-prof-1:phy-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-h",
+        "工管-專-物理-D-b"
+      ],
+      "stemMd": "表(一)為購買鹹蛋時，一顆鹹蛋的營養成分及其所含的熱量，熱量將在體內轉換為我們生理活動所需的能量，如果有剩餘的，仍將以熱量的形式儲存於體內。首先訂出熱量與作功間定量關係的科學家是下列哪一位？\n\n| 營養標示 | 每份（每一份量 55 公克，本包裝含 4 份） | 每 100 公克 |\n| :--- | :---: | :---: |\n| 熱量 | 108.6 大卡 | 197.4 大卡 |\n| 蛋白質 | 7.1 公克 | 12.9 公克 |\n| 脂肪 | 8.3 公克 | 15.0 公克 |\n| 　飽和脂肪 | 2.7 公克 | 5.0 公克 |\n| 　反式脂肪 | 0.0 公克 | 0.1 公克 |\n| 碳水化合物 | 1.5 公克 | 2.7 公克 |\n| 　糖 | 0.0 公克 | 0.0 公克 |\n| 鈉 | 1138 毫克 | 2069 毫克 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "焦耳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "波耳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "克普勒",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "法拉第",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 英國物理學家焦耳透過熱功當量實驗，首先訂出熱量與機械功之間的定量關係（\\(1\\text{ cal} \\approx 4.186\\text{ J}\\)）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-2",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-a"
+      ],
+      "stemMd": "政府經常推動人們洗澡時以淋浴代替浴缸泡澡，以達到節約用水的目的；阿明想確實理解浴缸泡一次澡所消耗的水量，於是以尺測量了他家長方體浴缸裝水的體積，長度為 \\(120\\) 公分、寬度 \\(60\\) 公分、水深 \\(35\\) 公分，則此浴缸內裝滿純水的質量約為多少公斤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2.52",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "25.2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "252",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2520",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 水體積 \\(V = 120 \\times 60 \\times 35 = 252000\\text{ cm}^3\\)。純水密度為 \\(1\\text{ g/cm}^3\\)，故質量 \\(m = 252000\\text{ g} = 252\\text{ kg}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-3",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-b"
+      ],
+      "stemMd": "暴風半徑為 \\(200\\) 公里的颱風，中心位置在鵝鑾鼻東偏南 \\(45\\) 度 \\(1000\\) 公里處，並以每小時 \\(25\\) 公里的時速向西偏北 \\(45\\) 度方向移動。依據前面颱風的位置與運動狀態的敘述，下列說明或預測何者正確？(假設颱風運動方向與暴風半徑不隨時間改變)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "文中僅說明颱風移動的速率",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "參考體即是颱風所處的位置",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "颱風中心的軌跡(路徑)會通過鵝鑾鼻正北方 \\(300\\) 公里的小鎮",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若運動狀態不變，颱風外圍(暴風半徑)最快在 \\(32\\) 小時後碰觸鵝鑾鼻",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 文中包含方向「西偏北 \\(45\\) 度」，已給定速度；參考體為鵝鑾鼻；颱風恰朝鵝鑾鼻直行，中心距離 \\(1000\\text{ km}\\)，暴風半徑 \\(200\\text{ km}\\)，外圍碰觸鵝鑾鼻需移動 \\(1000 - 200 = 800\\text{ km}\\)，耗時 \\(\\frac{800}{25} = 32\\) 小時。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-4",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-c"
+      ],
+      "stemMd": "圖(一)為物體作等加速直線運動時速度與時間的關係圖，斜線與時間軸所夾的面積為物體移動的距離；若第 \\(1\\) 秒內(即 \\(0\\) 秒到 \\(1\\) 秒間)所行的距離為 \\(5\\) 公尺，則第 \\(4\\) 秒內(即 \\(3\\) 秒到 \\(4\\) 秒間)所行的距離為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "25",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "35",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 由圖(一)知物體由靜止出發作等加速運動，連續相等時間間隔（每 \\(1\\) 秒）內位移比為 \\(1:3:5:7:\\cdots\\)。第 \\(1\\) 秒位移 \\(5\\text{ m}\\)，故第 \\(4\\) 秒位移為 \\(7 \\times 5 = 35\\text{ m}\\)（或由 \\(\\frac{1}{2}a(1)^2 = 5 \\Rightarrow a = 10\\text{ m/s}^2\\)，\\(\\Delta x_4 = \\frac{1}{2}(10)(4^2 - 3^2) = 35\\text{ m}\\)）。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-4-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-4-fig1.webp",
+          "sha256": "fa10520642296f0e8a3e197839caa8807cbfb379b3776add57281c4f3efcac25",
+          "width": 877,
+          "height": 653,
+          "caption": "圖(一) 等加速直線運動之 v-t 圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-5",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-d"
+      ],
+      "stemMd": "大龍為測量山谷中吊橋高度，右手拿起石頭走到橋邊，當輕放石頭的同時(石頭初速度為 \\(0\\) 公尺/秒)，左手按下手機碼錶啟動計時，石頭碰觸橋下水面瞬間停止計時，下落的時間為 \\(1.60\\) 秒，則橋的高度為多少公尺？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\)，且忽略空氣阻力)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "12.8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "16",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "25.6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "32",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 自由落體高度 \\(h = \\frac{1}{2}gt^2 = \\frac{1}{2} \\times 10 \\times 1.60^2 = 5 \\times 2.56 = 12.8\\text{ m}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-6",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-e"
+      ],
+      "stemMd": "如圖(二)所示，質量 \\(10\\) 公斤物體置於 \\(30\\) 度無摩擦力斜面受力的合成圖，物體所受的力一為鉛直向下的重力，另一為垂直斜面的正向力；關於此圖的敘述，下列何者正確？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\)，\\(\\sin 30^\\circ = 0.5\\)，\\(\\cos 30^\\circ = 0.866\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此物體並無施力於斜面",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "此合成圖是以三角形法繪製",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "物體受到的合力為 \\(186.6\\) 牛頓",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "為阻止物體下滑，至少須沿斜面向上方施力 \\(50\\) 牛頓",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 圖(二)採用平行四邊形法合成重力與正向力；垂直斜面方向合力為零，沿斜面向下之合力（下滑力）為 \\(F_{\\parallel} = mg\\sin 30^\\circ = 10 \\times 10 \\times 0.5 = 50\\text{ N}\\)。故至少須沿斜面向上施力 \\(50\\text{ N}\\) 才能阻止下滑。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-6-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-6-fig1.webp",
+          "sha256": "e0c9b72f12cce69beb320ef204e23ae5b2682fad68c8b8ed242cc1c022ecce69",
+          "width": 541,
+          "height": 642,
+          "caption": "圖(二) 光滑斜面受力合成圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-7",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-g"
+      ],
+      "stemMd": "如圖(三)為一雲霄飛車以等速率通過垂直於水平面之圓形軌道示意圖，若軌道直徑為 \\(20\\) 公尺，雲霄飛車在圓頂速率為多少公尺/秒時，它的向心加速度恰好等於向下的重力加速度？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 軌道半徑 \\(R = \\frac{20}{2} = 10\\text{ m}\\)。由向心加速度 \\(a_c = \\frac{v^2}{R} = g\\) 得 \\(\\frac{v^2}{10} = 10 \\implies v^2 = 100 \\implies v = 10\\text{ m/s}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-7-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-7-fig1.webp",
+          "sha256": "c4cbb740911322d918f4989464a1d89c556dea2b1ac1ee169b804b84234a7b1f",
+          "width": 974,
+          "height": 434,
+          "caption": "圖(三) 雲霄飛車鉛直圓軌道示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-8",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-h"
+      ],
+      "stemMd": "汽車的避震器由一組彈簧系統組成，彈簧的一端固定在軸承支架上，另一端則與車體相接；當路面不平整時，可利用彈簧的伸縮緩衝車體受到的震動，並讓乘客更加舒適。若此避震器的彈簧系統均垂直於水平面，彈簧系統的等效彈性係數為 \\(60000\\) 牛頓/公尺，阿龍和他的四位朋友(質量合計 \\(300\\) 公斤)，進入汽車時，五人質量均勻分布於車內，彈簧系統會被壓縮，則彈簧系統將因乘客的體重而縮短多少公分？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 乘客總重 \\(F = mg = 300 \\times 10 = 3000\\text{ N}\\)。由虎克定律 \\(F = kx\\)，縮短量 \\(x = \\frac{3000}{60000} = 0.05\\text{ m} = 5\\text{ cm}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-9",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i"
+      ],
+      "stemMd": "當我們乘坐汽車或遊覽車時，車輛因意外狀況發生而改變運動狀態，不繫安全帶的乘客則會因維持原有運動狀態而離開座位，受到無法預期的傷害，因此乘車必須繫好安全帶，將自己固定在座位上。前面關於乘客因不繫安全帶維持原有運動狀態的敘述，主要與下列哪一個定律有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "虎克定律",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "萬有引力定律",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "牛頓第一運動定律",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "牛頓第三運動定律",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 物體在不受外力或合力為零時會維持原有靜止或等速度直線運動狀態，即慣性，由牛頓第一運動定律（慣性定律）說明。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-10",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i"
+      ],
+      "stemMd": "如圖(四)，電梯質量 \\(100\\) 公斤，\\(25\\) 公斤的物體置於電梯地板上，當纜繩以張力 \\(T\\) 讓電梯以 \\(1.0\\) 公尺/秒\\(^2\\) 的加速度 \\(a\\) 向上時，纜繩張力 \\(T\\) 與地板對物體的支撐力 \\(F\\)，各為多少牛頓？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "繩上張力 \\(T\\) 為 \\(1125\\) 牛頓，地板對物體的支撐力 \\(F\\) 為 \\(225\\) 牛頓",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "繩上張力 \\(T\\) 為 \\(1250\\) 牛頓，地板對物體的支撐力 \\(F\\) 為 \\(250\\) 牛頓",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "繩上張力 \\(T\\) 為 \\(1250\\) 牛頓，地板對物體的支撐力 \\(F\\) 為 \\(275\\) 牛頓",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "繩上張力 \\(T\\) 為 \\(1375\\) 牛頓，地板對物體的支撐力 \\(F\\) 為 \\(275\\) 牛頓",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 以整體（電梯＋物體）分析：\\(T = (100 + 25)(g + a) = 125 \\times (10 + 1) = 1375\\text{ N}\\)。單獨以物體分析：\\(F = 25(g + a) = 25 \\times 11 = 275\\text{ N}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-10-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-10-fig1.webp",
+          "sha256": "d8a0855f23d37a28efcb93e28c91e8eb75886f49b55924f4c730f3d3253aa2a4",
+          "width": 470,
+          "height": 704,
+          "caption": "圖(四) 電梯加速上升受力示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-11",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9",
+        "em-prof-1:phy-2:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i",
+        "工管-專-物理-B-k"
+      ],
+      "stemMd": "2013 年世界棒球經典賽八強戰，中華隊與日本隊比賽到第三局，在一壘有人的狀況下，王建民丟出一時速 \\(155\\) 公里的直球，日本打者橫著棒，當棒與球接觸時，將棒子稍微向後運動使球與棒接觸時間增加，完成短打。僅以正向碰撞考量短打的過程，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "球給棒的平均作用力大於棒給球的平均作用力",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "球給棒的平均作用力抵消了棒給球的平均作用力",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "棒子向後運動，可使棒給球的平均作用力變小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "棒給球的平均作用力，等於球碰撞前、後動量的差值",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 由衝量與動量關係 \\(\\bar{F}\\Delta t = \\Delta p\\)，棒子後退延長接觸時間 \\(\\Delta t\\)，在相同動量變化下可減小棒給球的平均作用力，使球不飛遠。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-12",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-j"
+      ],
+      "stemMd": "中華職棒富邦悍將中外野手林哲瑄，時常可看到他飛撲接球滑行的美技。2022 年 7 月 23 日富邦與味全龍於某棒球場比賽，林哲瑄因外野場地草皮不平整、碎石粒過多，於是造成撲接飛球滑行距離變短。此摩擦力造成滑行距離變短之主因為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "接觸面積變大",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "飛撲速度變快",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "摩擦係數變大",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "靜摩擦力太大",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 滑行時受動摩擦力 \\(f_k = \\mu_k N\\) 作用（與接觸面積無關）。草皮不平整與碎石粒過多會使接觸面較粗糙，動摩擦係數 \\(\\mu_k\\) 變大，導致減速度增大、滑行距離變短。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-13",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-j"
+      ],
+      "stemMd": "假設地球質量為月球質量的 \\(100\\) 倍，若一衛星恰好位於地球與月球間的連線上，衛星繞地心的軌道半徑為月球質量中心與地心距離的 \\(1/9\\) 倍，如圖(五)所示。則衛星受地球的萬有引力與衛星受月球的萬有引力的比值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "800",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "900",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6400",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8100",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 設地月距離為 \\(d\\)，則衛星距地心 \\(r_E = \\frac{1}{9}d\\)，距月心 \\(r_M = \\frac{8}{9}d\\)。萬有引力比值為：\\[\\frac{F_E}{F_M} = \\frac{M_E / r_E^2}{M_M / r_M^2} = \\frac{M_E}{M_M} \\cdot \\left(\\frac{r_M}{r_E}\\right)^2 = 100 \\times 8^2 = 6400\\]故選 (C)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-13-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-13-fig1.webp",
+          "sha256": "cd037b57b5a21519c9a6301c41bae89742d5e858f9c5a0a7b38a2058ea3422c8",
+          "width": 1440,
+          "height": 199,
+          "caption": "圖(五) 地球、衛星與月球位置示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-14",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-2:kp-5",
+        "em-prof-1:phy-2:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-B-e",
+        "工管-專-物理-B-j"
+      ],
+      "stemMd": "質量為 \\(5\\) 公斤的物體受到仰角為 \\(37^\\circ\\) 的 \\(30\\) 牛頓外力作用，沿動摩擦係數為 \\(0.2\\) 的粗糙水平面拖移 \\(10\\) 公尺的距離。此物體受四力作用(重量為 \\(w\\)、正向力為 \\(N\\)、摩擦力為 \\(f\\) 與外力為 \\(F\\))，如圖(六)所示。下列敘述何者正確？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\)，\\(\\sin 37^\\circ = 0.6\\)，\\(\\cos 37^\\circ = 0.8\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "正向力 \\(N\\) 為 \\(50\\) 牛頓",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "重量作功為 \\(500\\) 焦耳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "外力 \\(F\\) 對物體作功為 \\(180\\) 焦耳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "摩擦力對物體作功為負 \\(64\\) 焦耳",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 鉛直方向平衡：\\(N + F\\sin 37^\\circ = mg \\implies N = 50 - 30(0.6) = 32\\text{ N}\\)。重量垂直位移，作功為 \\(0\\)；外力作功 \\(W_F = (30\\cos 37^\\circ)(10) = 240\\text{ J}\\)；動摩擦力 \\(f = \\mu_k N = 0.2 \\times 32 = 6.4\\text{ N}\\)，作功 \\(W_f = -6.4 \\times 10 = -64\\text{ J}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-14-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-14-fig1.webp",
+          "sha256": "f719c87106bf1dbc40a45499c26049c682e67357bc5c37b91a92593c8157b766",
+          "width": 967,
+          "height": 704,
+          "caption": "圖(六) 物體受斜向上外力作用之受力圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-15",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-B-c"
+      ],
+      "stemMd": "同一人分別從同一高度但傾斜角度不同的三個無摩擦力的滑梯上方，斜面長度各為 \\(2\\) 公尺、\\(3\\) 公尺、\\(4\\) 公尺，如圖(七)所示，由靜止溜至底部，重力對人作用的平均功率最大的斜面為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\) 公尺長",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3\\) 公尺長",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\) 公尺長",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "與斜面長度無關",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 三個光滑滑梯高度相同，故重力作功 \\(W = mgh\\) 皆相同。斜面越短傾角越大，下滑加速度越大且距離越短，滑行時間 \\(t\\) 最短。平均功率 \\(P = \\frac{W}{t}\\)，故 \\(2\\) 公尺長的斜面平均功率最大。故選 (A)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-15-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-15-fig1.webp",
+          "sha256": "4d59316f956ed0aca4eda49ec2c60558a06160e4fda782dbd8adc457af12d1db",
+          "width": 1338,
+          "height": 320,
+          "caption": "圖(七) 不同長度之光滑滑梯示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-16",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-5",
+      "topicTags": [
+        "em-prof-1:phy-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-E-a"
+      ],
+      "stemMd": "臺灣於 2021 年 12 月 18 日舉行了核四公投，討論位於新北市貢寮區的核四廠是否運作。關於臺灣核能發電的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "核燃料為鈾-238",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "量測人體吸收輻射劑量的單位為焦耳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "核衰變產生的 \\(\\gamma\\) 射線不帶電但穿透力強",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "臺灣核能發電是利用兩較輕原子核迎面相撞，聚合時釋放的能量",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 臺灣核能發電採鈾-235 核分裂反應；人體吸收輻射劑量單位為戈雷（Gy）或等效劑量西弗（Sv）；\\(\\gamma\\) 射線為高能電磁波，不帶電且穿透力最強。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-17",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-20",
+        "em-prof-1:phy-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-t",
+        "工管-專-物理-E-a"
+      ],
+      "stemMd": "臺灣目前的核能發電廠是利用核子反應爐運轉發電。假設核三廠 1 號機 111 年發電 \\(100\\) 億度電，若減少的質量能全部轉換成電能，則核燃料質量須減少多少公克？(已知光速 \\(c = 3 \\times 10^8\\) 公尺/秒，\\(1\\) 度電 \\(= 1\\) 千瓦-小時)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "120",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "400",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1200",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4000",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 總電能 \\(E = 10^{10} \\times 3.6 \\times 10^6 = 3.6 \\times 10^{16}\\text{ J}\\)。由質能互換公式 \\(E = mc^2\\) 得：\\[m = \\frac{3.6 \\times 10^{16}}{(3 \\times 10^8)^2} = \\frac{3.6 \\times 10^{16}}{9 \\times 10^{16}} = 0.4\\text{ kg} = 400\\text{ g}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-18",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-2",
+        "em-prof-1:phy-2:kp-9",
+        "em-prof-1:phy-2:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-b",
+        "工管-專-物理-B-i",
+        "工管-專-物理-B-k"
+      ],
+      "stemMd": "在一百米賽跑競賽中，冠軍者的體重為 \\(600\\) 牛頓，最後 \\(2\\) 秒，等速跑了直線位移 \\(22\\) 公尺至終點，則他衝至終點線時的動量約為多少公斤·公尺/秒？(假設重力加速度為 \\(10\\) 公尺/秒\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "660",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1200",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6600",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "13200",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 質量 \\(m = \\frac{600}{10} = 60\\text{ kg}\\)，最後 \\(2\\) 秒等速速率 \\(v = \\frac{22}{2} = 11\\text{ m/s}\\)。動量 \\(p = mv = 60 \\times 11 = 660\\text{ kg}\\cdot\\text{m/s}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-19",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-1",
+        "em-prof-1:phy-2:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-a",
+        "工管-專-物理-B-k"
+      ],
+      "stemMd": "高爾夫球桿的桿頭擊中 \\(50\\) 公克之靜止球，球以 \\(216\\) 公里/小時的速率飛出，設球桿與球的接觸時間為 \\(0.005\\) 秒，則球所受到的平均作用力量值為多少牛頓？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "600",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2160",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "216000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "600000",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 質量 \\(m = 0.05\\text{ kg}\\)，速率 \\(v = \\frac{216}{3.6} = 60\\text{ m/s}\\)。由衝量等於動量變化：\\[\\bar{F} = \\frac{\\Delta p}{\\Delta t} = \\frac{0.05 \\times 60}{0.005} = 600\\text{ N}\\]故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-20",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-16",
+        "em-prof-1:phy-2:kp-14"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-p",
+        "工管-專-物理-B-n"
+      ],
+      "stemMd": "臺灣是一個多山的島嶼，也是全世界高山密度最高的島嶼之一。甲生喜歡登高山後看壯闊山林、雲海翻騰的美景。若海平面上的大氣壓力為 \\(76\\) 公分水銀柱高，登山每增高 \\(100\\) 公尺會因空氣減少，致使大氣壓力約減少 \\(0.8\\) 公分水銀柱高。當甲生登上 \\(3250\\) 公尺的高山時，則此時山頂的大氣壓力約為多少公克重/平方公分？(水銀密度為 \\(13.6\\) 公克/立方公分)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "354",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "680",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "831",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1003.6",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 山頂氣壓減少 \\(\\frac{3250}{100} \\times 0.8 = 26\\text{ cmHg}\\)，剩餘氣壓為 \\(76 - 26 = 50\\text{ cmHg}\\)。換算壓力為 \\(P = hd = 50 \\times 13.6 = 680\\text{ gw/cm}^2\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-21",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-1",
+        "em-prof-1:phy-2:kp-14",
+        "em-prof-1:phy-2:kp-16"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-a",
+        "工管-專-物理-B-n",
+        "工管-專-物理-B-p"
+      ],
+      "stemMd": "托馬斯·塞維利(Thomas Savery)蒸汽機其實是利用壓力差的抽水工具，工作原理如下：\n\n1. 如圖(八)所示，打開蒸氣閥，用 \\(2\\) 大氣壓的水蒸氣把儲水桶中的水擠出，抽水管中有兩具止逆閥，使抽水管中的水只能向上方流動，於是水流過抽水管上段從管口排出。(管口的氣壓為 \\(1\\) 大氣壓)\n2. 接下來關閉蒸氣閥，如圖(九)所示，開啟水龍頭用冷水澆灑儲水桶，於是桶中水蒸氣凝結，使桶中幾乎真空，抽水管下段的水和積水即被大氣壓推入儲水桶。\n3. 重複上述過程而持續抽水。\n\n如圖(十)所示，礦井積水水面距礦井口 \\(15\\) 公尺，則蒸汽機若位在下列答案中之積水水面上方幾公尺的高度，可正常運作將積水抽出礦井口？(\\(1\\) 大氣壓為 \\(1033.6\\) 公克重/公分\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "8",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "15",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 抽水階段係利用 \\(1\\text{ atm}\\) 大氣壓推水進入真空儲水桶，最大吸水高度為 \\(10.336\\text{ m}\\)（低於此值方可吸水）；擠水階段以 \\(2\\text{ atm}\\) 蒸氣壓對抗管口 \\(1\\text{ atm}\\)（壓差 \\(1\\text{ atm}\\)），最大向上排水高度亦為 \\(10.336\\text{ m}\\)。故蒸汽機距水面高度 \\(h\\) 與距井口高度 \\(15 - h\\) 均須小於 \\(10.336\\text{ m}\\)，即 \\(4.664 < h < 10.336\\text{ m}\\)，選項中僅 \\(8\\) 公尺符合。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-21-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-21-fig1.webp",
+          "sha256": "60aad04e03db16a38b618b39dd2245bc287b35876fbfd663c6111548c5f69472",
+          "width": 933,
+          "height": 725,
+          "caption": "圖(八) 蒸汽機擠水階段示意圖",
+          "required": true
+        },
+        {
+          "id": "em-prof-1-112-21-fig2",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-21-fig2.webp",
+          "sha256": "739f1667b098a1584e4ae4bbcb4577d007d08978a9473e2e3957cc21c492b959",
+          "width": 890,
+          "height": 726,
+          "caption": "圖(九) 蒸汽機抽水階段示意圖",
+          "required": true
+        },
+        {
+          "id": "em-prof-1-112-21-fig3",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-21-fig3.webp",
+          "sha256": "705498c808f6eb3977134ffdbcd34d689937a65722fa6103b06574f6bb3da4ca",
+          "width": 676,
+          "height": 796,
+          "caption": "圖(十) 礦井深度與蒸汽機安裝高度示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-22",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-14",
+        "em-prof-1:phy-2:kp-15"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-n",
+        "工管-專-物理-B-o"
+      ],
+      "stemMd": "如圖(十一)所示，兩根彎曲的圓管垂直地面的區段各有一活塞，兩活塞截面積分別為甲 \\(100\\) 平方公分、乙 \\(10\\) 平方公分。有個活塞兩端分別密合兩管下端水平區段，此活塞的左端截面積為丙 \\(15\\) 平方公分、右端截面積為丁 \\(60\\) 平方公分。所有活塞均具有重量，兩管中各自密封液體，忽略所有活塞與管壁間的摩擦力，所有的活塞原先因為力平衡而靜止。如果在乙截面積的活塞上方放置 \\(10\\) 公斤重的物體，若所有活塞都能仍然靜止在原來位置，則甲截面積的活塞上要放多少公斤重的物體？(圖形僅為示意圖，未依實際比例畫出)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "200",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "300",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "400",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 右側液壓系統壓力增量為 \\(\\Delta P_2 = \\frac{10}{10} = 1\\text{ kgw/cm}^2\\)，傳遞至丁面之力增量為 \\(\\Delta F_D = 1 \\times 60 = 60\\text{ kgw}\\)。水平活塞受力平衡，故丙面受力增量 \\(\\Delta F_C = \\Delta F_D = 60\\text{ kgw}\\)，左側壓力增量 \\(\\Delta P_1 = \\frac{60}{15} = 4\\text{ kgw/cm}^2\\)。因此甲面應放置重物 \\(\\Delta F_A = 4 \\times 100 = 400\\text{ kgw}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-22-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-22-fig1.webp",
+          "sha256": "e60f6945908de7485c0e00311e11584aa1872b9e7d6317a15dff3ea991a53667",
+          "width": 1020,
+          "height": 681,
+          "caption": "圖(十一) 連通液壓活塞系統示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-23",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-d"
+      ],
+      "stemMd": "在不與其他物體或環境交換熱量的條件下，甲、乙、丙、丁四物體最終達到熱平衡。甲物體的溫度下降 \\(10.54\\ ^\\circ\\text{C}\\)、乙物體的溫度上升 \\(7.25\\ ^\\circ\\text{C}\\)、丙物體的溫度升高 \\(2.01\\text{ K}\\)、丁物體的溫度下降 \\(11.87\\ ^\\circ\\text{F}\\)，則甲、乙、丙、丁四物體初始溫度之高低順序為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲＞丁＞丙＞乙",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙＞丁＞丙＞甲",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丙＞乙＞丁＞甲",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "丁＞甲＞乙＞丙",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 設熱平衡溫度為 \\(T_b\\)，各溫差換算為攝氏溫差：\\(\\Delta T_{\\text{甲}} = -10.54\\ ^\\circ\\text{C}\\)（初溫 \\(T_b + 10.54\\)）、\\(\\Delta T_{\\text{丁}} = -11.87 \\times \\frac{5}{9} \\approx -6.59\\ ^\\circ\\text{C}\\)（初溫 \\(T_b + 6.59\\)）、\\(\\Delta T_{\\text{丙}} = +2.01\\ ^\\circ\\text{C}\\)（初溫 \\(T_b - 2.01\\)）、\\(\\Delta T_{\\text{乙}} = +7.25\\ ^\\circ\\text{C}\\)（初溫 \\(T_b - 7.25\\)）。故初溫由高到低為甲＞丁＞丙＞乙。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-24",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-1:kp-5",
+        "em-prof-1:phy-1:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-A-e",
+        "工管-專-物理-A-h"
+      ],
+      "stemMd": "在微波爐中，微波以 \\(600\\) 瓦特的功率將能量傳入 \\(200\\) 公克的純水中，則水溫從 \\(20\\ ^\\circ\\text{C}\\) 升高到 \\(70\\ ^\\circ\\text{C}\\)，大約需要幾秒？(\\(1\\text{ 卡} = 4.2\\text{ 焦耳}\\)、水的比熱為 \\(1\\text{ cal/g}\\cdot^\\circ\\text{C}\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "50",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "70",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "90",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 水所需熱量 \\(Q = ms\\Delta T = 200 \\times 1 \\times (70 - 20) = 10000\\text{ cal} = 42000\\text{ J}\\)。所需時間 \\(t = \\frac{Q}{P} = \\frac{42000}{600} = 70\\text{ s}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-25",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-f"
+      ],
+      "stemMd": "蒸籠底部鍋中的水沸騰產生水蒸氣，利用水蒸氣加熱蒸籠中的食物。如果鍋中的水沸騰，使得每秒有 \\(3.2\\) 公克 \\(100\\ ^\\circ\\text{C}\\) 的水蒸氣進入蒸籠，進入蒸籠的水蒸氣每秒有 \\(0.2\\) 公克從蒸籠縫隙逸出，其餘的水蒸氣則在蒸籠中凝結成 \\(100\\ ^\\circ\\text{C}\\) 的水。經 \\(10\\) 秒，則水蒸氣在蒸籠中釋出多少熱量？(水蒸氣的凝結熱為 \\(539\\) 卡/公克)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(8341\\) 卡",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12112\\) 卡",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(16170\\) 卡",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(25232\\) 卡",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 每秒實際凝結的水蒸氣質量為 \\(3.2 - 0.2 = 3.0\\text{ g/s}\\)，\\(10\\) 秒共凝結 \\(30\\text{ g}\\)。釋出總熱量 \\(Q = mL = 30 \\times 539 = 16170\\text{ cal}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-26",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-3",
+        "em-prof-1:phy-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-c",
+        "工管-專-物理-C-e"
+      ],
+      "stemMd": "蘇軾在《蝶戀花·春景》的詞中有「牆裡鞦韆牆外道，牆外行人，牆裡佳人笑。笑漸不聞聲漸悄。多情卻被無情惱。」的描述。詞中的聲音與可見光都被不能穿透的高牆擋著，行人看不到佳人，卻能聽到佳人的笑聲，其主要原因為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "因為牆內笑聲繞射到牆外行人的耳中",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "因為牆造成笑聲的回音，回音傳到行人的耳中",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "因為牆內的笑聲被空氣折射到牆外行人的耳中",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "只要牆內佳人笑得夠大聲，笑聲就能傳到牆外行人的耳中",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 聲波波長遠大於可見光，與牆頂或障礙物尺寸量級較接近，故能發生明顯的繞射現象而繞過高牆傳入行人耳中。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-27",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-a"
+      ],
+      "stemMd": "某均勻介質中的週期波，其波速可以用公式 \\(v = \\lambda / T = \\lambda f\\) 表示，其中 \\(\\lambda\\) 為波長、\\(T\\) 為週期、\\(f\\) 為頻率，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若頻率 \\(f\\) 增加，則波速 \\(v\\) 增加",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "若頻率 \\(f\\) 增加，則波長 \\(\\lambda\\) 變短",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若週期 \\(T\\) 變大，則波速 \\(v\\) 減小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "若頻率 \\(f\\) 增加，則週期 \\(T\\) 增加",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 在同一均勻介質中，波速 \\(v\\) 為定值（不隨頻率或週期改變）。由 \\(v = \\lambda f\\) 可知頻率 \\(f\\) 與波長 \\(\\lambda\\) 成反比，故 \\(f\\) 增加時 \\(\\lambda\\) 變短。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-28",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-a"
+      ],
+      "stemMd": "水波是日常生活中最常見的波動現象之一，下列關於水波的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "水波行進時，水面附近的水分子也跟隨著波形一起向前運動，所以才能夠向著波前進的方向傳遞能量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "水波是一種縱波，水波行進時，水面附近的水分子會在原位置上下運動，於是波形即向前移動",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "水波是一種力學波，以水為傳播的介質，波峰和波谷的高低差越大，波速就越大，傳遞的能量也就越多",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "水波行進時，水面附近各個位置的水分子會在原位置附近振動，藉由水分子與水分子之間作功而傳遞能量",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 波動傳遞能量而不傳遞介質，水分子只在原位置附近振動，藉由相鄰分子間的交互作用作功來傳遞能量。水波波速與振幅（波峰與波谷高低差）無關。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-29",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-b"
+      ],
+      "stemMd": "甲繩和乙繩的端點相連結形成一繩，以一定的張力拉緊此繩，一脈衝波從甲繩透射到乙繩後振動的幅度變大，另有一週期波從甲繩透射到乙繩之後，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "頻率變小，波長變長，波速減小，單位時間內傳遞的能量不變",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "頻率不變，波長變長，波速增加，單位時間內傳遞的能量變小",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "頻率不變，波長變短，波速減小，單位時間內傳遞的能量變小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "頻率不變，波長不變，波速增加，單位時間內傳遞的能量不變",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 透射後振幅變大代表波從重繩（慢）進入輕繩（快），波速增加。跨介質時頻率不變，由 \\(v = \\lambda f\\) 得波長變長；因部分能量被反射，透射波單位時間傳遞的能量變小。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-30",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-f"
+      ],
+      "stemMd": "從物體上某點 \\(P\\) 發出的光線，其中一條光線①平行主軸，另外一條光線②通過焦點，這兩條光線經凹面鏡反射後的行進方向交會於 \\(A\\) 點，如圖(十二)所示，圖中 \\(O\\)、\\(F\\)、\\(C\\) 則分別為凹面鏡的鏡頂、焦點及曲率中心。則從同一 \\(P\\) 點發出的另一條光線③，經凹面鏡反射後，會射向哪一點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(P\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(C\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(A\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(F\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 由物體上同一點 \\(P\\) 發出的所有近軸光線，經凹面鏡反射後皆會聚於同一像點 \\(A\\)。故光線③反射後亦會射向 \\(A\\) 點。故選 (C)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-30-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-30-fig1.webp",
+          "sha256": "4c4c4b857142ed978a840d056211aed5b6ae0e63b1c72f57a73842ffa6d366aa",
+          "width": 755,
+          "height": 559,
+          "caption": "圖(十二) 凹面鏡成像光路圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-31",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-g"
+      ],
+      "stemMd": "一道光線射入兩個厚度相同但折射率不同的介質層，從空氣端進入介質的四道光線，其軌跡分別為圖(十三)中之 I、II、III 及 IV。根據司乃耳定律，判斷 I、II、III、IV 中兩個介質層的折射率 \\(n_1\\) 及 \\(n_2\\) 的大小關係，依序分別屬於甲：\\(n_1 > n_2\\)、乙：\\(n_1 < n_2\\)、丙：\\(n_1 = n_2\\) 中何種關係？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "乙、丙、甲、丙",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲、丙、乙、乙",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲、丙、乙、丙",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "乙、丙、甲、甲",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 光由折射率小進入折射率大時偏向法線，反之偏離法線。I：進入 \\(n_2\\) 時偏向法線 \\(\\Rightarrow n_1 < n_2\\)（乙）；II：未偏折 \\(\\Rightarrow n_1 = n_2\\)（丙）；III：進入 \\(n_2\\) 時偏離法線 \\(\\Rightarrow n_1 > n_2\\)（甲）；IV：在界面發生全反射，必由密入疏 \\(\\Rightarrow n_1 > n_2\\)（甲）。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-31-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-31-fig1.webp",
+          "sha256": "aabbf10b8ab494f9a408a953960b5efc375bb6c9f7733cd4f51a501220e0cb6d",
+          "width": 1440,
+          "height": 265,
+          "caption": "圖(十三) 光線通過雙層介質軌跡圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-32",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-h"
+      ],
+      "stemMd": "光具有波動性，光波重疊產生相消或是相長的現象為干涉，下列生活中常見的光學現象，其主要成因何者與光的干涉無關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "一道白光斜向入射三稜鏡，出來的光呈現不同色彩",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "機車行地上常有一些油墨及積水，水上的油膜顯現七彩紋路",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "肥皂泡泡在太陽光下，因為泡泡膜厚度不斷改變而產生不同色彩",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "陽光下彩蝶翼上因微結構差異而顯現七彩顏色",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 白光經過三稜鏡分光是因為不同色光折射率不同，屬於光的折射與色散現象，與干涉無關；(B)、(C)、(D) 皆為薄膜干涉或微結構干涉。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-33",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-h"
+      ],
+      "stemMd": "雙狹縫干涉實驗時，在屏幕產生亮、暗條紋的必要條件，與下列何者無關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "入射光的波長",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "雙狹縫的間距",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "入射光的強度",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "狹縫與觀測屏幕的距離",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 雙狹縫干涉條紋位置與間距公式為 \\(\\Delta y = \\frac{L\\lambda}{d}\\)，與波長 \\(\\lambda\\)、狹縫間距 \\(d\\) 及縫屏距離 \\(L\\) 有關，與入射光強度無關。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-34",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-k"
+      ],
+      "stemMd": "如圖(十四)所示，一維空間中有三個帶電粒子，其中兩個粒子 \\(K\\) 及 \\(L\\) 之空間位置已被限制，相隔距離為 \\(d\\) 公尺且電量分別是 \\(+8\\) 庫侖及 \\(-2\\) 庫侖，\\(+1\\) 庫侖 \\(M\\) 粒子可在 \\(K\\)、\\(L\\) 兩粒子連線上自由移動。關於 \\(M\\) 粒子達靜電力平衡時位置的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "不論位於甲、乙、丙區皆可達到靜電力平衡",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "位於乙區時，若要達靜電力平衡需較靠近 \\(K\\) 粒子",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "位於甲區時，與 \\(K\\) 粒子距離為 \\(d\\) 公尺恰可達靜電力平衡",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "位於丙區時，與 \\(L\\) 粒子距離為 \\(d\\) 公尺恰可達靜電力平衡",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** \\(K\\)（\\(+8\\text{ C}\\)）與 \\(L\\)（\\(-2\\text{ C}\\)）異性電，平衡點必在電量較小的 \\(L\\) 外側（丙區）。設 \\(M\\) 距 \\(L\\) 為 \\(x\\)，則距 \\(K\\) 為 \\(d + x\\)，由靜電力大小相等：\\[\\frac{8}{(d + x)^2} = \\frac{2}{x^2} \\implies \\frac{d + x}{x} = 2 \\implies x = d\\]故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-34-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-34-fig1.webp",
+          "sha256": "7238b1527d4e37b00d94bd6e0dbc39bc68ffca7ebf091a3be107c106f1e9d148",
+          "width": 1033,
+          "height": 279,
+          "caption": "圖(十四) 三點電荷一維排列示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-35",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-12",
+        "em-prof-1:phy-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-l",
+        "工管-專-物理-D-b"
+      ],
+      "stemMd": "1909 年科學家密立根以油滴實驗發現了電荷不連續，以及測定電子電量，最後獲頒諾貝爾獎。實驗利用了噴入兩個平行電板間的微小帶電油滴同時受到重力、浮力、電場力、空氣阻力等影響，力圖如圖(十五)中左方所示，為了探討帶電油滴能夠被電場力所控制，並達成垂直方向的靜力平衡。噴嘴口噴出油滴，假設噴嘴口受到摩擦而帶正電，則關於帶電油滴粒子與實驗裝置中平行板的帶電狀況，圖(十五)中右方之甲、乙、丙、丁，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丙",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "丁",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 噴嘴口帶正電，故噴出的油滴帶負電（排除甲、丙）。欲使油滴受到向上的電場力來平衡重力，上板應帶正電、下板應帶負電以吸引負電油滴（或產生向下電場），對應圖乙。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-35-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-35-fig1.webp",
+          "sha256": "e2afcb5c7f2b549cc9ff65ccc319893647b3cd9dca9fa6610d60b3f2a172b91e",
+          "width": 1211,
+          "height": 1038,
+          "caption": "圖(十五) 密立根油滴實驗受力與平行板極性圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-36",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-14"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-n"
+      ],
+      "stemMd": "將一個 \\(5\\) 庫侖的正電荷置於間距 \\(5\\) 公分、電位差為 \\(500\\) 伏特的平行板中，則要如何移動此電荷才能使其電位能增加？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "從高電位移往低電位",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "從低電位移往高電位",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "放置於兩板間直接放開",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電荷垂直電場運動",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 電位能 \\(U = qV\\)。對正電荷（\\(q > 0\\)）而言，欲使電位能增加，須移向電位較高處（逆電場方向作正功）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-37",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-19",
+        "em-prof-1:phy-3:kp-20"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-s",
+        "工管-專-物理-C-t"
+      ],
+      "stemMd": "我國使用的標準交流電壓為 \\(110\\) 伏特，一般的家用延長線插座，其標準上限承載功率為 \\(1650\\) 瓦特，若每個插座上限電流為 \\(3\\) 安培，表示此插座數量之設計最多不得超過幾個才能符合安全標準？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 延長線總上限電流為 \\(I_{\\max} = \\frac{P}{V} = \\frac{1650}{110} = 15\\text{ A}\\)。每個插座上限 \\(3\\text{ A}\\)，故最多可設 \\(\\frac{15}{3} = 5\\) 個插座。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-38",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-17"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-q"
+      ],
+      "stemMd": "可變電阻的設計是利用活動電極接觸在線性電阻不同位置上，使得電阻量值與長度成正比，例如最大電阻為 \\(R\\) 活動端調至一半時電阻即為 \\(R/2\\)，圖(十六)為示意圖，最大電阻值為 \\(R\\) 的可變電阻與電壓為 \\(V\\) 之直流電源串聯可得通過最小電流為 \\(I\\)。若電源電壓 \\(V\\) 輸出不變，取最大電阻為 \\(R\\) 的兩個可變電阻，設計成可得到 \\(4I\\) 電流值的電路，則下列連結方式何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩個可變電阻分別調整至 \\(R/4\\)，以串聯方式進行連結",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩個可變電阻分別調整至 \\(R/2\\)，以並聯方式進行連結",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "一個可變電阻為 \\(R\\)、另一個可變電阻調整至 \\(R/3\\)，以串聯方式進行連結",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "一個可變電阻調整至 \\(R/12\\)、另一個可變電阻調整至 \\(R/6\\)，以並聯方式進行連結",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 已知 \\(I = \\frac{V}{R}\\)，欲得 \\(4I\\) 則等效電阻須為 \\(\\frac{R}{4}\\)。兩個 \\(\\frac{R}{2}\\) 並聯的等效電阻為 \\(\\frac{R/2}{2} = \\frac{R}{4}\\)，符合要求。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-38-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-38-fig1.webp",
+          "sha256": "16888c860e66a6250524f88916415f59784febe0b85e75c9c23e5ff2b697a39b",
+          "width": 1390,
+          "height": 495,
+          "caption": "圖(十六) 線性可變電阻示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-39",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-1",
+        "em-prof-1:phy-3:kp-17"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-a",
+        "工管-專-物理-C-q"
+      ],
+      "stemMd": "日常生活所需的手機行動電源標示 \\(10000\\text{ mAh}\\)，其中 \\(\\text{mAh}\\) 是指下列哪一種物理量的單位？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電量",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電流",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電壓",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電功率",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** \\(\\text{mAh}\\)（毫安培小時）為電流乘以時間（\\(Q = It\\)），屬於電量（電荷量）的單位。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-40",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-21"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-u"
+      ],
+      "stemMd": "通電流的導線，周圍會產生磁場，則下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "稱之為電流磁效應",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "由法拉第發現此效應",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "長直導線周圍磁場之大小與距導線之垂直距離成反比",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "科學家安培以右手定則來說明載流導線與磁場方向的關係",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 電流磁效應由丹麥物理學家厄斯特於 1820 年發現；法拉第發現的是電磁感應定律，故 (B) 錯誤。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-41",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-22"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-v"
+      ],
+      "stemMd": "甲、乙兩位同學為了研究電磁鐵產生之磁場強度，分別將兩條線徑、長度相同之漆包線均勻地繞於管上，甲的螺線管長 \\(10\\) 公分繞了 \\(1000\\) 匝，乙的螺線管長 \\(20\\) 公分繞了 \\(1500\\) 匝。若將相同的電流通入兩螺線管中，則兩螺線管中心處的均勻磁場 \\(B_{\\text{甲}}\\)、\\(B_{\\text{乙}}\\) 大小關係為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(B_{\\text{甲}} = B_{\\text{乙}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4B_{\\text{甲}} = 3B_{\\text{乙}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3B_{\\text{甲}} = 4B_{\\text{乙}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2B_{\\text{甲}} = 3B_{\\text{乙}}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 螺線管內磁場 \\(B = \\mu_0 n I = \\mu_0 \\frac{N}{L} I\\)，電流相同時 \\(B \\propto \\frac{N}{L}\\)。甲：\\(\\frac{1000}{10} = 100\\)；乙：\\(\\frac{1500}{20} = 75\\)。故 \\(\\frac{B_{\\text{甲}}}{B_{\\text{乙}}} = \\frac{100}{75} = \\frac{4}{3} \\implies 3B_{\\text{甲}} = 4B_{\\text{乙}}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-42",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-23"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-w"
+      ],
+      "stemMd": "空間中兩組載有電流之平行導線，有相同的長度，如圖(十七)所示，甲組導線相距 \\(d\\)，載有同向電流 \\(I\\)；乙組導線相距 \\(2d\\)，載有反向電流 \\(2I\\)。平行導線間因電磁作用而產生的作用力分別為 \\(F_{\\text{甲}}\\) 與 \\(F_{\\text{乙}}\\)，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩力大小之關係為 \\(F_{\\text{甲}} = F_{\\text{乙}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩力大小之關係為 \\(F_{\\text{甲}} > F_{\\text{乙}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "兩力大小之關係為 \\(F_{\\text{甲}} < F_{\\text{乙}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(F_{\\text{甲}}\\)、\\(F_{\\text{乙}}\\) 兩力皆為吸引力",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 平行載流導線間磁力量值 \\(F = \\frac{\\mu_0 I_1 I_2 L}{2\\pi d} \\propto \\frac{I_1 I_2}{d}\\)。故 \\(F_{\\text{甲}} : F_{\\text{乙}} = \\frac{I^2}{d} : \\frac{(2I)^2}{2d} = 1 : 2\\)，即 \\(F_{\\text{甲}} < F_{\\text{乙}}\\)。且甲同向吸引、乙反向排斥。故選 (C)。",
+      "images": [
+        {
+          "id": "em-prof-1-112-42-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/112/em-prof-1-112-42-fig1.webp",
+          "sha256": "9ec85257a74fc9d7ea7f57b1ad9490e6b9e97bb786d613a3702d3a793f3b3130",
+          "width": 977,
+          "height": 483,
+          "caption": "圖(十七) 兩組平行載流導線示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-43",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-25"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-y"
+      ],
+      "stemMd": "智慧型手機是現今社會中非常重要的個人通訊設備，具有取得或傳播資訊、知識與娛樂等功能。手機由許多零組件所構成，下列哪一模組的功用不是利用電與磁之交互作用？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "無線充電模組",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "喇叭模組",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "振動回饋模組",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "螢幕模組",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 無線充電利用電磁感應，喇叭與振動回饋（線性馬達）利用電流在磁場中受力；螢幕模組（OLED／LCD）主要利用半導體發光或液晶光電效應，非電磁交互作用。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-44",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-26"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-z"
+      ],
+      "stemMd": "日本與臺灣家用電器所使用的電壓不同，分別為 \\(100\\) 與 \\(110\\) 伏特交流電。一工程師為確保日本電器可以在臺灣使用，於是設計一款變壓器將臺灣 \\(110\\) 伏特電壓轉換為 \\(100\\) 伏特。此變壓器的輸入端與輸出端線圈匝數分別為 \\(330\\) 匝與 \\(300\\) 匝，輸入端最大電流為 \\(10\\) 安培，則輸出端之最大電流為多少安培？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "11",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "33",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 理想變壓器功率守恆 \\(I_1 N_1 = I_2 N_2\\)：\\[I_2 = I_1 \\frac{N_1}{N_2} = 10 \\times \\frac{330}{300} = 11\\text{ A}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-45",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-28"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ab"
+      ],
+      "stemMd": "電磁波是電場和磁場振盪產生的波，常被用於各種領域的應用中。將下列不同波段但具有相同能量的電磁波照射於物體上，何者具有最佳之熱效應，因此常用於加熱各種物體？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紫外線",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "紅外線",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "可見光",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "無線電波",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 紅外線的頻率與物質分子熱振動頻率相近，容易被物體吸收轉化為熱能，熱效應最佳，常用於加熱與保溫。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-46",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-29",
+        "em-prof-1:phy-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ac",
+        "工管-專-物理-D-b"
+      ],
+      "stemMd": "2022 年諾貝爾物理獎由三位研究量子力學的美、法、奧學者共獲殊榮，他們發現量子糾纏並打下了量子電腦、量子密鑰系統的基礎，確立了可違反貝爾不等式，為量子資通開創先河。下列哪位科學家首先提出了有關量子的理論？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "牛頓",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "普朗克",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "馬克斯威",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "愛因斯坦",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 普朗克於 1900 年解釋黑體輻射時，首先提出能量不連續（量子化）的假設，開啟量子論與量子力學的發展。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-47",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-30"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ad"
+      ],
+      "stemMd": "以四種不同之 LED 燈作為光電效應實驗之光源，並探討光電子脫離金屬表面後之動能，各光源之功率與顏色分別為甲：\\(1\\) 瓦特之紅外光、乙：\\(3\\) 瓦特之紅光、丙：\\(3\\) 瓦特之綠光、丁：\\(1\\) 瓦特之藍光。且甲、乙光源採用透鏡聚焦於金屬表面上；丙、丁未經其他光學元件處理，其光束發散角為 \\(10\\) 度。何者光源產生的光電子具有較大之動能？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "丙",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "丁",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 依愛因斯坦光電方程式 \\(K_{\\max} = hf - W\\)，光電子最大動能取決於入射光頻率 \\(f\\)（與功率或聚焦與否無關）。四種光頻率大小為：藍光＞綠光＞紅光＞紅外光，故藍光（丁）產生的光電子最大動能最大。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-48",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-33"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ag"
+      ],
+      "stemMd": "電子是最早發現的基本粒子，描述其部分物理現象時會產生所謂波粒二象性的困擾，只能依其物理現象以粒子性或波動性解釋。下列何種現象適合用波動性說明？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電子通過晶體產生的繞射圖形",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "因電場影響而產生加速度運動",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "於陰極射線管中，撞擊螢光幕而產生發光",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "金屬之自由電子受光照射而脫離金屬表面",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 繞射與干涉是波的典型特徵，電子通過晶體產生繞射圖形直接證明電子的物質波性質（波動性）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-49",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-4",
+      "topicTags": [
+        "em-prof-1:phy-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-D-a"
+      ],
+      "stemMd": "關於基礎科學中物理與化學的關係，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "元素週期表的發明是化學重大的成就，故與物理無關",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "化學方程式只要遵守原子不變，可以不用考慮物理的電荷守恆基本定律",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "化學是一門研究化學物質分佈、結構、性質和變化的科學，與物理無關",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電池是現今電動車中最重要的元件之一，而電化學提供了相關的理論基礎，同時也需滿足物理的電學原理",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 物理與化學密不可分，原子結構、週期律與化學鍵皆源自量子物理，電池運作也同時遵守電化學反應與物理電學定律。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-112-50",
+      "subject": "em-prof-1",
+      "year": 112,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-4",
+      "topicTags": [
+        "em-prof-1:phy-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-D-c"
+      ],
+      "stemMd": "雷射是「透過受激輻射產生的光放大」的縮寫，此技術常用於各種領域中。下列對於雷射技術的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "是優質的單色光源，同調性高，所以可用於光通訊技術中",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "不易發生光的繞射或干涉現象，故可用於光碟等光學記錄技術",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "光強度可以很集中，一般不可用眼睛直視，故不適合用於眼科的治療",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "於日光燈照明之教室中，可以看見簡報筆之雷射光點，是因為雷射的功率高於日光燈所致",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 雷射具有高單色性、高同調性與高指向性，廣泛應用於光纖通訊與精密量測。雷射仍會發生繞射與干涉；在控制劑量下廣泛用於眼科治療；簡報筆功率遠低於日光燈但能量高度集中。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}

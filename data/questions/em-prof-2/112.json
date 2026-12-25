@@ -1,0 +1,2023 @@
+{
+  "schemaVersion": 1,
+  "subject": "em-prof-2",
+  "year": 112,
+  "tctePaperCode": "112-4y-08-2",
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "groups": [
+    {
+      "id": "em-prof-2-112-g39",
+      "subject": "em-prof-2",
+      "year": 112,
+      "title": "第 39-40 題（1 到 n 累加和之 C 語言實作）",
+      "contextMd": "▲ 閱讀下文，回答第 39-40 題\n\n擬計算 1 到正整數 \\(n\\) 之累加和，即 \\(sum = 1 + 2 + 3 + \\dots + (n - 2) + (n - 1) + n, n > 1\\)，使用 C 語言分別以下列二種不同方式實現之。",
+      "questionIds": [
+        "em-prof-2-112-39-s1",
+        "em-prof-2-112-40-s2"
+      ]
+    },
+    {
+      "id": "em-prof-2-112-g41",
+      "subject": "em-prof-2",
+      "year": 112,
+      "title": "第 41-42 題（公園入園人數統計程式與流程圖）",
+      "contextMd": "▲ 閱讀下文，回答第 41-42 題\n\n小華放假參加校外工讀，負責在公園入口計算入園民眾人數的工作，民眾成群結隊進入公園，小華想要設計電腦程式來提升工作效率與統計的正確性，因此先規劃如圖(六)所示的程式流程圖，依此流程圖回答後續程式設計相關的問題。\n\n圖(六)",
+      "questionIds": [
+        "em-prof-2-112-41-s1",
+        "em-prof-2-112-42-s2"
+      ],
+      "images": [
+        {
+          "id": "em-prof-2-112-g41-fig1",
+          "role": "context",
+          "path": "assets/images/em-prof-2/112/em-prof-2-112-g41-fig1.webp",
+          "sha256": "3b3fe2bc616c0d10d809f5b6e45ada7337def3c0103d38b2c8a84f36b666957c",
+          "width": 414,
+          "height": 1223
+        }
+      ]
+    },
+    {
+      "id": "em-prof-2-112-g43",
+      "subject": "em-prof-2",
+      "year": 112,
+      "title": "第 43-44 題（Python 解題時間排序程式）",
+      "contextMd": "▲ 閱讀下文，回答第 43-44 題\n\n綠色永續大學舉辦程式設計競賽，需要依據各參賽團隊的完成時間長短，將正確解題時間從快到慢顯示在大會成績計分板上面。小蓁使用 Python 程式語言設計一個排序程式，宣告一數列 `unsortData` 代表 5 組參賽隊伍解題花費的時間，並運用排序演算法進行排序，依據圖(七)的程式片段完成本題組相關問題。\n\n```python\n1  unsortData = [75, 51, 83, 25, 81]  #代表5 個參賽團隊的解題時間(分鐘)\n2\n3  def sort(List):                    #建立sort 函數進行排序\n4      for j in range([空格]):\n5          flag = True\n6          for k in range(0, j):\n7              if List[k] > List[k+1]: #相鄰兩數比大小，判斷是否List[k]>List[k+1]\n8                  flag = False\n9                  List[k], List[k+1] = List[k+1], List[k]  #兩數交換\n10         if flag:\n11             return List\n12     return List\n13\n14 print('Original:', unsortData)\n15 sortData = sort(unsortData)        #sortData 為sort 函數排序後的結果\n16 print('Sorted:', sortData)\n```\n\n圖(七)",
+      "questionIds": [
+        "em-prof-2-112-43-s1",
+        "em-prof-2-112-44-s2"
+      ]
+    },
+    {
+      "id": "em-prof-2-112-g45",
+      "subject": "em-prof-2",
+      "year": 112,
+      "title": "第 45-46 題（PDCA 循環式品質管理軟體開發）",
+      "contextMd": "▲ 閱讀下文，回答第 45-46 題\n\nPDCA 循環式品質管理是企業界普遍運用的一套「目標管理」流程，透過規劃 (Plan)、執行 (Do)、查核 (Check)、行動 (Act) 等四階段的循環式管理流程，來確保專案可以達成預設的目標。小旭受託為某企業開發一套 PDCA 管理軟體，但是在開發的過程中碰到下列程式編寫問題，請您協助小旭解決。",
+      "questionIds": [
+        "em-prof-2-112-45-s1",
+        "em-prof-2-112-46-s2"
+      ]
+    },
+    {
+      "id": "em-prof-2-112-g47",
+      "subject": "em-prof-2",
+      "year": 112,
+      "title": "第 47-48 題（Python 串列奇偶判斷與成員函式）",
+      "contextMd": "▲ 閱讀下文，回答第 47-48 題\n\n使用 Python 語言進行 `[11, 3, 4, 35, 2, 8, 7, 3, 6, 9]` 串列的奇偶數字判斷，如圖(八)所示，其中串列物件的成員函數 `append(x)` 會將參數 `x` 加入串列的尾端，串列物件的成員函數 `count(g)` 會回傳參數 `g` 在串列中出現的次數，串列物件的成員函數 `remove(k)` 則會移除串列中由左邊起始第一次出現的參數 `k`，回答下列問題。\n\n```python\n1  numbers = [11, 3, 4, 35, 2, 8, 7, 3, 6, 9]\n2  result = []\n3  for num_list in numbers:\n4      if (num_list % 2 != 0):  #判斷num_list 是為奇數或為偶數\n5      #%為取整數除法餘數之運算子；!=為判斷不相等之運算子\n6          result.append(num_list)\n7  print(result)\n8\n9  n = result.count(4)  #回傳數字4 在串列中出現的次數\n10 print(n)\n11\n12 result.remove(3)     #將數字3 在串列中移除一次\n13 print(result)\n```\n\n圖(八)",
+      "questionIds": [
+        "em-prof-2-112-47-s1",
+        "em-prof-2-112-48-s2"
+      ]
+    },
+    {
+      "id": "em-prof-2-112-g49",
+      "subject": "em-prof-2",
+      "year": 112,
+      "title": "第 49-50 題（C 語言密碼鎖程式）",
+      "contextMd": "▲ 閱讀下文，回答第 49-50 題\n\n小明打算使用 C 語言實作一個密碼鎖程式，讓使用者必須正確地輸入所設定的 4 個密碼數字，才能開啟該密碼鎖。根據 C 語言的程式設計規則，依序完成本題組相關問題。",
+      "questionIds": [
+        "em-prof-2-112-49-s1",
+        "em-prof-2-112-50-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "em-prof-2-112-1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-a"
+      ],
+      "stemMd": "對一個容量為 10 筆資料且內容為空的字串堆疊 (Stack) 資料結構，操作 Push 為加入、Pop 為取出，若依序執行下列操作：Push \"1\" → Pop → Push \"2\" → Push \"3\" → Pop → Pop，下列輸出結果何者為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(\"1\", \"3\", \"2\")"
+        },
+        {
+          "key": "B",
+          "textMd": "(\"1\", \"2\", \"3\")"
+        },
+        {
+          "key": "C",
+          "textMd": "(\"2\", \"3\", \"1\")"
+        },
+        {
+          "key": "D",
+          "textMd": "(\"3\", \"2\", \"1\")"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "堆疊採後進先出（LIFO）：Push \"1\" 後 Pop 輸出 \"1\"；再 Push \"2\"、Push \"3\"，依序 Pop 先出 \"3\" 再出 \"2\"，結果為 (\"1\", \"3\", \"2\")。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-a"
+      ],
+      "stemMd": "關於試算表軟體的說明，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Microsoft 所推出的 OneDrive 系統不可匯出試算表檔案"
+        },
+        {
+          "key": "B",
+          "textMd": "LibreOffice Calc 軟體預設的儲存試算表檔案的副檔名為 ODS"
+        },
+        {
+          "key": "C",
+          "textMd": "Microsoft Excel 無法支援 ODF 開放文件格式 (Open Document Format)"
+        },
+        {
+          "key": "D",
+          "textMd": "CSV (Comma-Separated Values) 格式內的每筆紀錄之間使用逗號隔開，每個欄位之間使用換行來隔開"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "LibreOffice Calc 屬於開放文件格式（ODF）辦公軟體，預設試算表副檔名為 .ods；CSV 則是欄位以逗號隔開、紀錄以換行隔開。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-3",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1",
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a",
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "你正在使用個人電腦測試一個用 C 語言撰寫的程式專案，當電腦正執行此程式時，若電腦要完成程式中「`printf(\"Hello World!\\n\");`」敘述的執行結果，下列何者是此敘述必須使用到的設備？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "鍵盤"
+        },
+        {
+          "key": "B",
+          "textMd": "滑鼠"
+        },
+        {
+          "key": "C",
+          "textMd": "螢幕"
+        },
+        {
+          "key": "D",
+          "textMd": "麥克風"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "`printf()` 為標準輸出函式，預設會將文字輸出顯示於螢幕上。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-4",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-5",
+      "topicTags": [
+        "em-prof-2:it-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-E-a"
+      ],
+      "stemMd": "關於專案管理 (Project Management) 的概念說明，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "專案執行有預算限制"
+        },
+        {
+          "key": "B",
+          "textMd": "專案的工作項目與內容要有清楚規範"
+        },
+        {
+          "key": "C",
+          "textMd": "由於專案為反覆進行，因此沒有明確的結束時間"
+        },
+        {
+          "key": "D",
+          "textMd": "通常需要滾動調整與修訂，來達成專案所設定之目標"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "專案具有「暫時性」（有明確的起迄時間）與「獨特性」的特徵，並非無限期反覆進行。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-5",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "林生家裡有上網使用網際網路的需求，經洽詢網際網路服務提供者 (ISP) 後，決定採用非對稱數位用戶迴路 (ADSL)，讓家裡的電腦可以透過電話線路存取網際網路，安裝完成後林生發現家裡電話機旁邊多一部裝置，服務人員稱呼該裝置為數據機，下列何者是該裝置的必要功能？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "將電話機語音訊號加密處理"
+        },
+        {
+          "key": "B",
+          "textMd": "提供家裡電話來電顯示功能"
+        },
+        {
+          "key": "C",
+          "textMd": "提供電話機語音費用計算功能"
+        },
+        {
+          "key": "D",
+          "textMd": "將數位訊號與類比訊號雙向轉換"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "數據機（Modem，調變解調器）的核心功能是在電腦的數位訊號與電話線路的類比訊號之間進行雙向轉換。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-6",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-a"
+      ],
+      "stemMd": "一棵樹高為 6 層 (Level) 的二元搜尋樹 (Binary Search Tree)，樹中每個節點 (Node) 的資料為數值，搜尋時最少比較幾次就能夠找到所要搜尋的數值？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0"
+        },
+        {
+          "key": "B",
+          "textMd": "1"
+        },
+        {
+          "key": "C",
+          "textMd": "4"
+        },
+        {
+          "key": "D",
+          "textMd": "6"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "二元搜尋樹搜尋由樹根開始，若要找的數值恰好位於樹根節點，只需比較 1 次即可找到（最佳情況）。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-7",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-a"
+      ],
+      "stemMd": "完全有向圖 (Complete Directed Graph) 是一個有向圖 (Directed Graph)，其中每一頂點 (Vertex) 均有一個單向的邊 (Edge) 連接至所有其他頂點，所以有 4 個頂點的完全有向圖會有幾個單向的邊？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4"
+        },
+        {
+          "key": "B",
+          "textMd": "8"
+        },
+        {
+          "key": "C",
+          "textMd": "12"
+        },
+        {
+          "key": "D",
+          "textMd": "16"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "\\(n\\) 個頂點的完全有向圖，每個頂點各有 \\(n-1\\) 條連向其他頂點的有向邊，總邊數為 \\(n(n-1) = 4 \\times 3 = 12\\)。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-8",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-a"
+      ],
+      "stemMd": "所有節點都向左子樹或右子樹歪斜稱為歪斜樹 (Skewed Tree)，阿信將 6 個節點畫成歪斜樹，其最多層的層數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "3"
+        },
+        {
+          "key": "B",
+          "textMd": "4"
+        },
+        {
+          "key": "C",
+          "textMd": "6"
+        },
+        {
+          "key": "D",
+          "textMd": "8"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "歪斜樹的每一層僅有 1 個節點，形同線性串列，故 6 個節點的歪斜樹最多有 6 層。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-9",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-b"
+      ],
+      "stemMd": "關於監督式學習 (Supervised Learning) 與非監督式學習 (Unsupervised Learning) 的說明，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "決策樹 (Decision Tree) 無法用於監督式學習中"
+        },
+        {
+          "key": "B",
+          "textMd": "K-Means 分群演算法不能用於非監督式學習中"
+        },
+        {
+          "key": "C",
+          "textMd": "在監督式學習中，被拿來訓練的資料不需要先進行標籤化處理"
+        },
+        {
+          "key": "D",
+          "textMd": "在非監督式學習中，被拿來訓練的資料不需要先進行標籤化處理"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "監督式學習需要已標記（Labeled）的訓練資料（如決策樹）；非監督式學習（如 K-Means 分群）則是從未標記的資料中探索結構與群集。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-10",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "網際網路通訊協定的 TCP/IP 分層架構中，下列何者是屬於應用層的通訊協定？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "IP"
+        },
+        {
+          "key": "B",
+          "textMd": "TCP"
+        },
+        {
+          "key": "C",
+          "textMd": "UDP"
+        },
+        {
+          "key": "D",
+          "textMd": "HTTP"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "HTTP 屬於應用層協定；TCP 與 UDP 屬於傳輸層；IP 屬於網際網路層。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-11",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-5",
+      "topicTags": [
+        "em-prof-2:it-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-E-a"
+      ],
+      "stemMd": "雲端文書編輯軟體是一種雲端應用程式，可方便專案成員遠距離即時協同完成文件編輯，下列何者不是雲端文書編輯軟體？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Office 365"
+        },
+        {
+          "key": "B",
+          "textMd": "Google 表單"
+        },
+        {
+          "key": "C",
+          "textMd": "Google 文件"
+        },
+        {
+          "key": "D",
+          "textMd": "Microsoft Word 2013"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "Microsoft Word 2013 為單機安裝版本桌面文書軟體，本身非雲端即時協作編輯應用程式。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-12",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-5",
+      "topicTags": [
+        "em-prof-2:it-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-E-a"
+      ],
+      "stemMd": "甘特圖是軟體開發專案經常會使用的工具，下列何者是其主要的管理功能？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "工作排程"
+        },
+        {
+          "key": "B",
+          "textMd": "美工設計"
+        },
+        {
+          "key": "C",
+          "textMd": "資源整合"
+        },
+        {
+          "key": "D",
+          "textMd": "版本控制"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "甘特圖以橫條圖呈現各項任務的時間區間與先後順序，主要用於專案的工作排程與進度追蹤。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-13",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-b"
+      ],
+      "stemMd": "阿宏和小君畢業後共同合作創業設立公司，但是公司草創初期，沒有足夠的經費購置伺服器設備，也沒有人力維護管理網路硬體設備。兩人打算創業第一年先專注在研發的工作上，以租賃的方式向雲端供應商租用公司所需的伺服器、儲存空間及運算資源。基於以上敘述，阿宏和小君所租賃的方案屬於何種雲端運算服務類型？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "平台即服務 (Platform as a Service, PaaS)"
+        },
+        {
+          "key": "B",
+          "textMd": "軟體即服務 (Software as a Service, SaaS)"
+        },
+        {
+          "key": "C",
+          "textMd": "通訊即服務 (Communications as a Service, CaaS)"
+        },
+        {
+          "key": "D",
+          "textMd": "基礎架構即服務 (Infrastructure as a Service, IaaS)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "租用虛擬伺服器、儲存空間與網路運算資源屬於基礎架構即服務（IaaS）。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-14",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-b"
+      ],
+      "stemMd": "小君在一個月前登入購物網站，並在購物車加入 5 樣商品，今日登入該購物網站仍可看到購物車中的待購商品記錄，操作瀏覽器時，點擊特定按鈕、登入資料歷史都有被記錄下來，上述所指可為何種技術的應用？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "ftp"
+        },
+        {
+          "key": "B",
+          "textMd": "SSL"
+        },
+        {
+          "key": "C",
+          "textMd": "streaming"
+        },
+        {
+          "key": "D",
+          "textMd": "cookie"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "Cookie 用於在用戶端瀏覽器儲存網站識別、登入狀態與購物車等追蹤資訊。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-15",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-c"
+      ],
+      "stemMd": "謝生熱愛大自然，透過網路加入蝴蝶調查的保育志工行列，到棲地進行蝴蝶調查、記錄、拍照工作，有助於社區環境教育的規劃上，得以運用和掌握更精確細緻的資料。上述情境中，透過群眾的共同參與進行資料搜集的活動，應屬於下列何種案例？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "公民科學"
+        },
+        {
+          "key": "B",
+          "textMd": "開放資料"
+        },
+        {
+          "key": "C",
+          "textMd": "共享經濟"
+        },
+        {
+          "key": "D",
+          "textMd": "群眾募資"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由一般大眾志工透過觀察、紀錄與回傳數據協助科學調查與環境研究，稱為公民科學（Citizen Science）。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-16",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-5",
+      "topicTags": [
+        "em-prof-2:it-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-E-a"
+      ],
+      "stemMd": "關於 Coggle 線上心智圖軟體的說明，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "最初是為人類心理學的臨床應用所開發"
+        },
+        {
+          "key": "B",
+          "textMd": "主要應用於圖像、影像編輯"
+        },
+        {
+          "key": "C",
+          "textMd": "Coggle 支援 Markdown 語法，但目前尚未允許多人協作共創"
+        },
+        {
+          "key": "D",
+          "textMd": "心智圖內所有資訊皆以輻射線形方式連貫在一起，幫助專案的成員有邏輯地專注於某一項主題"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "Coggle 是支援多人即時協作與 Markdown 語法的線上心智圖工具，透過由中心向外輻射的分支結構呈現概念關聯。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-17",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-a"
+      ],
+      "stemMd": "某些軟體基於推廣使用，開放提供部分或完整功能，若有一套軟體依據通用公共授權條款 (General Public License) 開放其原始碼，使用者亦可以重製、修改及散布，此軟體歸類為下列哪一項授權類型？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "自由軟體"
+        },
+        {
+          "key": "B",
+          "textMd": "共享軟體"
+        },
+        {
+          "key": "C",
+          "textMd": "免費軟體"
+        },
+        {
+          "key": "D",
+          "textMd": "公用軟體"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "GNU GPL（通用公共授權條款）為代表性的自由軟體（Free Software）授權條款，保障使用者使用、研究、修改與散布的自由。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-18",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-a"
+      ],
+      "stemMd": "陳生是藝術設計系的學生，設計了一系列精美的畫作，並決定把這些作品公開在網路上，採用創用 CC 釋出，希望利用人可以依指定的方式表彰姓名，用於非商業性用途及以相同方式分享。陳生應標示何種創用 CC 核心授權條款？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "em-prof-2-112-18-opt-a",
+              "role": "option",
+              "path": "assets/images/em-prof-2/112/em-prof-2-112-18-opt-a.webp",
+              "sha256": "b856e0e5c63808bc93ad5f2697530ef7b20f1ee30cb000f43ac44e1196251fce",
+              "width": 420,
+              "height": 169,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "em-prof-2-112-18-opt-b",
+              "role": "option",
+              "path": "assets/images/em-prof-2/112/em-prof-2-112-18-opt-b.webp",
+              "sha256": "e70561191c9c3d31a3f972efd8e08d2cee29cd7def7989558043199ea8d6ce0d",
+              "width": 421,
+              "height": 169,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "em-prof-2-112-18-opt-c",
+              "role": "option",
+              "path": "assets/images/em-prof-2/112/em-prof-2-112-18-opt-c.webp",
+              "sha256": "2747e898a484a335bd13bcc30dc841ba49e58703496c715a29319cba7aa75bf5",
+              "width": 419,
+              "height": 169,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "em-prof-2-112-18-opt-d",
+              "role": "option",
+              "path": "assets/images/em-prof-2/112/em-prof-2-112-18-opt-d.webp",
+              "sha256": "df7ed8ac3a88629953cff1e8d265c6b1f53d0819b21e82043931e159bfa907c8",
+              "width": 423,
+              "height": 170,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "姓名標示（BY）、非商業性（NC）、相同方式分享（SA）對應標章為 CC BY-NC-SA，即選項 (A)；(B) 為 BY-SA、(C) 為 BY-NC、(D) 為 BY-NC-ND。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-19",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-b"
+      ],
+      "stemMd": "小方收到好友大宏傳來的訊息，說明因帳號重新登入需要朋友的電話號碼與密碼幫忙驗證，小方好心提供資料之後卻發現兩人帳號均被盜用，此情況是屬於下列哪一類的資安攻擊手法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "間諜軟體 (Spyware)"
+        },
+        {
+          "key": "B",
+          "textMd": "社交工程 (Social Engineering)"
+        },
+        {
+          "key": "C",
+          "textMd": "零時差攻擊 (Zero Day Attack)"
+        },
+        {
+          "key": "D",
+          "textMd": "分散式阻斷服務 (Distributed Denial of Service, DDoS)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "攻擊者利用人性的信任與善意（假冒好友求助）誘騙受害者交出敏感資訊，屬於社交工程攻擊。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-20",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-2",
+        "em-prof-2:it-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-b",
+        "工管-專-資科-D-b"
+      ],
+      "stemMd": "某一陣列內容為 `[4, 3, 1, 2, 5]`，擬以氣泡排序法 (Bubble Sort) 由小到大進行排序，總共會有四個回合從左至右的操作過程，每個操作涉及數次資料大小比較與交換的動作，下列何者為第一回合後的結果？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`[3, 4, 1, 2, 5]`"
+        },
+        {
+          "key": "B",
+          "textMd": "`[3, 1, 2, 4, 5]`"
+        },
+        {
+          "key": "C",
+          "textMd": "`[4, 3, 1, 5, 2]`"
+        },
+        {
+          "key": "D",
+          "textMd": "`[1, 2, 3, 4, 5]`"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第一回合由左至右相鄰比較交換：(4,3) 交換 → `[3,4,1,2,5]`；(4,1) 交換 → `[3,1,4,2,5]`；(4,2) 交換 → `[3,1,2,4,5]`；(4,5) 不交換，結果為 `[3, 1, 2, 4, 5]`。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-21",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-5",
+      "topicTags": [
+        "em-prof-2:it-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-E-a"
+      ],
+      "stemMd": "小明參與課程期末小組專案，並擔任組長負責推動專案工作的執行，距離專案結案尚有 6 天時，有多位成員同時感染 COVID-19 病毒，雖症狀輕微但依當時規定須居家隔離 7 天，為了專案能持續進行並準時結案，下列何者是小明的最佳因應方案？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "尋求小組外其它同學的幫助"
+        },
+        {
+          "key": "B",
+          "textMd": "由組長承接染疫成員的工作"
+        },
+        {
+          "key": "C",
+          "textMd": "等待染疫成員到校再持續工作"
+        },
+        {
+          "key": "D",
+          "textMd": "導入視訊會議軟體做遠距溝通"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "隔離成員症狀輕微，導入視訊會議等數位協作工具進行遠距溝通與分工合作，既兼顧防疫也能如期推動專案完成。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-22",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-b"
+      ],
+      "stemMd": "下列何種決策和大數據分析最沒有關係？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "設定警察夜間巡邏的路線"
+        },
+        {
+          "key": "B",
+          "textMd": "輔助醫生診斷患者的病症"
+        },
+        {
+          "key": "C",
+          "textMd": "決定線上購物平台的販賣商品種類"
+        },
+        {
+          "key": "D",
+          "textMd": "分配國立故宮博物院國寶類藏品的登錄編號"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "文物登錄編號屬固定規則之行政編碼，無需透過大數據分析預測或決策。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-23",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-a"
+      ],
+      "stemMd": "關於關聯式資料庫的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "SQL 語言可以用於關聯式資料庫操作"
+        },
+        {
+          "key": "B",
+          "textMd": "無法節省資料重複輸入的時間與儲存空間"
+        },
+        {
+          "key": "C",
+          "textMd": "可確保異動資料 (新增、修改、刪除) 後的一致性及完整性"
+        },
+        {
+          "key": "D",
+          "textMd": "關聯式資料庫由兩個或是兩個以上的資料表 (Table) 所組成"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "關聯式資料庫透過正規化與資料表關聯，能有效減少資料冗餘，節省重複輸入的時間與儲存空間，故 (B) 錯誤。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-24",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "子元在學校負責管理實驗室的電腦網路，實驗室目前有 10 台電腦都需要連上網路，擬採動態方式配置 IP，於是子元建置 DHCP (Dynamic Host Configuration Protocol) 伺服器，用以提供實驗室的電腦自動取得 IP 設定，關於 DHCP 動態主機設定協定之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "DHCP 用戶端無須傳送 IP 請求訊息，DHCP 伺服器會主動配發 IP 位址"
+        },
+        {
+          "key": "B",
+          "textMd": "DHCP 用戶端取得 IP 位址之後，仍需要定期向 DHCP 伺服器更新租約"
+        },
+        {
+          "key": "C",
+          "textMd": "DHCP 用戶端的租約到期之後，不可以再繼續要求使用同一個 IP 位址"
+        },
+        {
+          "key": "D",
+          "textMd": "DHCP 用戶端可以分配私有 (Private) IP 位址給內部子網路的所有電腦"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "DHCP 採租約機制，用戶端需先廣播請求 IP，取得後仍需在租約到期前定期向 DHCP 伺服器續約。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-25",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-b"
+      ],
+      "stemMd": "在《用數據看臺灣》的網站中，有一項為使用政府資料開放平台彙整的全臺各縣市即時雨量資料，為了方便呈現臺灣不同區域的降雨量情況，小美將該資料中的縣市地點簡化為北部、中部、南部、東部等 4 個區域，此項資料處理方法稱為？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "資料清洗 (Data Cleaning)"
+        },
+        {
+          "key": "B",
+          "textMd": "資料轉換 (Data Transformation)"
+        },
+        {
+          "key": "C",
+          "textMd": "資料探勘 (Data Mining)"
+        },
+        {
+          "key": "D",
+          "textMd": "資料視覺化 (Data Visualization)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "將原本的縣市粒度彙整轉換為北、中、南、東四大區域類別，屬於資料轉換（Data Transformation）的泛化／彙總處理。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-26",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-3",
+        "em-prof-2:it-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-c",
+        "工管-專-資科-A-b"
+      ],
+      "stemMd": "下列何者不是資訊系統、網路系統的發展趨勢？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "數據巨量成長"
+        },
+        {
+          "key": "B",
+          "textMd": "計算能力越來越強"
+        },
+        {
+          "key": "C",
+          "textMd": "資訊安全威脅越來越少"
+        },
+        {
+          "key": "D",
+          "textMd": "連網的設備越來越多元"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "隨著網路與連網設備普及，資訊安全攻擊手法日益複雜且威脅越來越多，而非越來越少。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-27",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "小胖負責公司辦公區的網路管理工作，目前辦公區所有的電腦皆連接在同一個乙太網路交換器上，某天業務經理提出應該讓同仁的智慧型手機也可以透過 Wi-Fi 訊號連接辦公區的網路，請小胖在最少變動條件下擴充網路，下列何者是小胖必要增加的設備？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "防火牆"
+        },
+        {
+          "key": "B",
+          "textMd": "5G 基地台"
+        },
+        {
+          "key": "C",
+          "textMd": "Wi-Fi 訊號掃描器"
+        },
+        {
+          "key": "D",
+          "textMd": "無線網路基地台 (Access Point, AP)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "只需在既有交換器上增加無線網路基地台（AP），即可讓 Wi-Fi 裝置接入既有區域網路。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-28",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-a"
+      ],
+      "stemMd": "老師將班上同學的學期成績輸入到電腦試算表中處理，同時依據這些處理後的成績產生該班同學成績分佈的直方圖，並將此圖儲存成副檔名為 png 的圖檔，下列何者不是分析此圖檔資訊的優點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "容易分析成績分佈的趨勢"
+        },
+        {
+          "key": "B",
+          "textMd": "容易還原個別同學的原始成績"
+        },
+        {
+          "key": "C",
+          "textMd": "容易理解此課程的難易度"
+        },
+        {
+          "key": "D",
+          "textMd": "容易記憶這班同學的學習成效"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "直方圖係依分數區間彙整人數分布，無法還原個別學生的原始分數明細。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-29",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-a"
+      ],
+      "stemMd": "運算式樹 (Expression Tree) 是一種二元樹 (Binary Tree)，其任一子樹之根節點為運算子，左、右子樹為運算元，例如圖(一)所對應的運算式為 `((a)/(b))`。使用中序走訪圖(二)二元樹，會得出一個四則運算式，下列何者為該運算式的計算結果？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-5\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "3"
+        },
+        {
+          "key": "D",
+          "textMd": "7"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "中序走訪圖(二)（依子樹括號優先順序）可得運算式 \\(3 \\times (4 - 5) = 3 \\times (-1) = -3\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "em-prof-2-112-29-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-2/112/em-prof-2-112-29-fig1.webp",
+          "sha256": "fb6537d007c10f4b0918a29373eeaaec5f9182c6a4018a0170e4a4644e90eb4f",
+          "width": 1380,
+          "height": 525
+        }
+      ]
+    },
+    {
+      "id": "em-prof-2-112-30",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "小文懷疑公司電腦設備被植入木馬程式，想要查看目前 Windows 電腦所有 TCP/UDP Port 使用的即時狀態，確認目前連線運作中的內容，可以透過哪一個指令查看目前所使用的電腦與遠端連線狀況？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`ping`"
+        },
+        {
+          "key": "B",
+          "textMd": "`nslookup`"
+        },
+        {
+          "key": "C",
+          "textMd": "`ipconfig /all`"
+        },
+        {
+          "key": "D",
+          "textMd": "`netstat -na`"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "`netstat -na` 可顯示本機所有使用中的網路連線、聆聽埠號（TCP/UDP Port）及其數值位址與狀態。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-31",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-b"
+      ],
+      "stemMd": "假設有 \\(n\\) 筆可排序的資料，下列關於循序搜尋 (Sequential Search) 與二元搜尋 (Binary Search) 的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "循序搜尋資料須先排序"
+        },
+        {
+          "key": "B",
+          "textMd": "二元搜尋資料須先排序"
+        },
+        {
+          "key": "C",
+          "textMd": "兩者均須得知資料動態範圍"
+        },
+        {
+          "key": "D",
+          "textMd": "二元搜尋須比對全部 \\(n\\) 筆資料方能確認所尋資料不存在"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "二元搜尋法要求資料必須先經過排序，最多只需比對約 \\(\\log_2 n\\) 次即可判斷資料是否存在；循序搜尋則不要求排序。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-32",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-2",
+      "topicTags": [
+        "em-prof-2:it-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-B-a"
+      ],
+      "stemMd": "風間上電腦課時要使用電腦處理資料，為了避免 “垃圾進、垃圾出” (Garbage In Garbage Out, GIGO) 問題的發生，他必須做什麼動作才能避免資料所發生的 GIGO 問題？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用雲端運算"
+        },
+        {
+          "key": "B",
+          "textMd": "安裝防毒軟體"
+        },
+        {
+          "key": "C",
+          "textMd": "輸入資料預處理"
+        },
+        {
+          "key": "D",
+          "textMd": "提高電腦的運算能力"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "GIGO 指若輸入資料品質不佳或有錯誤，再強的運算也只會得到錯誤輸出，故應先進行輸入資料的檢查與預處理。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-33",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-a"
+      ],
+      "stemMd": "考量旅遊時最少成本路徑規劃問題，其模型如圖(三)的圖 (Graph) 資料結構所示，邊 (Edge) 所標數值為其成本 (Cost)，節點 1 到節點 6 間最少成本路徑之總成本為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8"
+        },
+        {
+          "key": "B",
+          "textMd": "10"
+        },
+        {
+          "key": "C",
+          "textMd": "11"
+        },
+        {
+          "key": "D",
+          "textMd": "18"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "以最短路徑演算法計算：\\(1 \\to 3\\)（成本 4）\\(\\to 4\\)（+2=6）\\(\\to 5\\)（+1=7）\\(\\to 6\\)（+3=10），總成本最少為 10。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-2-112-33-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-2/112/em-prof-2-112-33-fig1.webp",
+          "sha256": "f1e09037ab771c1e6a3e7f8991048c64f9b2b27d60225e0b43535ec1c1e33406",
+          "width": 752,
+          "height": 382
+        }
+      ]
+    },
+    {
+      "id": "em-prof-2-112-34",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-6",
+      "topicTags": [
+        "em-prof-2:it-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-F-a"
+      ],
+      "stemMd": "著作權法對權利人的作品及資料庫，提供著作權保護。「公眾領域貢獻宣告」 (CC0) 開放大眾使用，釋出公眾領域，讓其他人可以任何目的自由地以該著作為基礎，從事創作、提升或再使用等行為，下列關於 CC0 之敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "CC0 是一種「不保留權利」的授權選擇，任何人都可以使用該作品"
+        },
+        {
+          "key": "B",
+          "textMd": "CC0 能讓權利人選擇不受著作權以及資料庫相關法律保護的方式"
+        },
+        {
+          "key": "C",
+          "textMd": "改作 CC0 釋出作品時，必須標示姓名，授權要素與 CC 條款皆相同"
+        },
+        {
+          "key": "D",
+          "textMd": "CC0 是不可以撤回的，意即授權後，事後不得對該作品再主張權利"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "CC0 是「不保留權利」的公眾領域貢獻宣告，使用者可自由利用與改作而無須標示姓名（BY），亦不須受限於相同方式分享等條件。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-35",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "學校旁邊的市立圖書館提供學生回饋社區及社會的生活體驗，實施公共服務課程。熱心服務的阿寶申請了學生公共服務，平日工作排程編號、服務內容、服務時間及優先權如表(一)，每項服務內容必須完成後，才能執行下一項服務內容，若以最短工作優先排程 (Shortest-Job-First Scheduling) 演算法計算，則各項服務內容被服務前的平均等待時間為多少分鐘？\n\n表(一)\n\n| 排程編號 | 服務內容 | 服務時間(分鐘) | 優先權 |\n| :---: | :---: | :---: | :---: |\n| P1 | 閱覽區整理 | 20 | 3 |\n| P2 | 圖書資料加工 | 100 | 2 |\n| P3 | 圖書資料上架 | 80 | 1 |\n| P4 | 文宣品整理 | 40 | 4 |\n| P5 | 活動支援 | 50 | 5 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "58"
+        },
+        {
+          "key": "B",
+          "textMd": "76"
+        },
+        {
+          "key": "C",
+          "textMd": "116"
+        },
+        {
+          "key": "D",
+          "textMd": "140"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "SJF 依服務時間由短到長排序為 P1(20) → P4(40) → P5(50) → P3(80) → P2(100)。等待時間分別為 0、20、60、110、190，平均為 \\((0 + 20 + 60 + 110 + 190) / 5 = 380 / 5 = 76\\) 分鐘。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-36",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-5",
+      "topicTags": [
+        "em-prof-2:it-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-E-a"
+      ],
+      "stemMd": "關於版本控管軟體的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Microsoft Office 365 尚未支援版本控制功能"
+        },
+        {
+          "key": "B",
+          "textMd": "GitHub 內的 Master 分支主要是存放未穩定之測試版本"
+        },
+        {
+          "key": "C",
+          "textMd": "GitHub 是透過 Git 進行版本控制的軟體原始碼代管服務"
+        },
+        {
+          "key": "D",
+          "textMd": "Google 雲端硬碟僅能執行 Google Docs 檔案的版本控制，目前無法針對上傳至 Google 雲端硬碟的 Microsoft Office 檔案進行版本控制"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "GitHub 是以分散式版本控制系統 Git 為基礎的原始碼代管與協作平台。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-37",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-1",
+      "topicTags": [
+        "em-prof-2:it-1:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-A-a"
+      ],
+      "stemMd": "開放系統連結 (Open System Interconnection, OSI) 通訊協定當中的每一層，均有特定的處理作業，並與其上下層進行通訊，關於 OSI 通訊協定七層架構中，各層處理資料之說明，下列何者敘述正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "資料連結層 (Data Link Layer) 在區段資料中加入 IP 位址形成封包 (Package)，並選取傳輸的最佳路徑"
+        },
+        {
+          "key": "B",
+          "textMd": "網路層 (Network Layer) 會在封包資料中加入目的位址 (MAC) 形成資料框 (Frame)，再加上錯誤檢查碼"
+        },
+        {
+          "key": "C",
+          "textMd": "傳輸層 (Transport Layer) 將訊息切割成區段 (Segment)，該層會監控網路流量及處理資料遺失時重送"
+        },
+        {
+          "key": "D",
+          "textMd": "表達層 (Presentation Layer) 主要確認雙方的通訊模式，以及傳輸工作的偵錯、復原和結束連線方式等"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "傳輸層（Transport Layer）負責將資料切割為區段（Segment）、進行流量控制及錯誤重送；(A) 為網路層工作、(B) 為資料連結層工作、(D) 為會議層工作。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-38",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-3",
+      "topicTags": [
+        "em-prof-2:it-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-C-b"
+      ],
+      "stemMd": "哲哲是一位程式設計高手，最近要從臺北車站出發搭乘臺灣高鐵南下到高雄探望阿嬤，因為臺灣高鐵有各種班次停靠不同的站點，為了方便記憶各班次的停靠站，哲哲撰寫一程式並使用「鏈結串列 (Linked List)」來儲存高鐵班次停靠站，List[0] 首節點開始進行鏈結，若一個鏈結節點無後續節點，則將該節點的 Next 欄位標示為 \\(-1\\)，如表(二)所示。如果哲哲選擇搭乘臺灣高鐵北高直達車，該班次停靠臺北、板橋、臺中和左營等站，表(二)中鏈結串列 Next 欄位的甲 → 乙 → 丙 → 丁串列值順序為何？\n\n表(二)\n\n| 索引 | Data | Next |\n| :---: | :---: | :---: |\n| List[0] | 臺北 | 甲 |\n| List[1] | 苗栗 | \\(-1\\) |\n| List[2] | 新竹 | \\(-1\\) |\n| List[3] | 南港 | \\(-1\\) |\n| List[4] | 嘉義 | \\(-1\\) |\n| List[5] | 板橋 | 乙 |\n| List[6] | 宜蘭(規劃中) | \\(-1\\) |\n| List[7] | 彰化 | \\(-1\\) |\n| List[8] | 臺中 | 丙 |\n| List[9] | 左營 | 丁 |\n| List[10] | 雲林 | \\(-1\\) |\n| List[11] | 桃園 | \\(-1\\) |\n| List[12] | 臺南 | \\(-1\\) |\n| List[13] | 屏東(規劃中) | \\(-1\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5 → 8 → 9 → −1"
+        },
+        {
+          "key": "B",
+          "textMd": "0 → 5 → 8 → −1"
+        },
+        {
+          "key": "C",
+          "textMd": "−1 → 5 → 8 → 9"
+        },
+        {
+          "key": "D",
+          "textMd": "0 → 8 → 9 → −1"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "停靠順序為 臺北(0) → 板橋(5) → 臺中(8) → 左營(9) → 結束(-1)，故各節點的 Next 欄位分別為 甲=5、乙=8、丙=9、丁=-1。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-39-s1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 39,
+      "groupId": "em-prof-2-112-g39",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "實作方式一的程式片段如圖(四)所示，[空格] 部分應填入的程式碼為下列何者？\n\n```c\n1  #include <stdio.h>\n2  int main()\n3  {\n4      int n,sum;\n5      scanf(\"%d\",&n);\n6      sum = [空格];\n7      printf(\"%d\",sum);\n8      return 0;\n9  }\n```\n\n圖(四)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`(1+n)*n/2`"
+        },
+        {
+          "key": "B",
+          "textMd": "`n*n/2`"
+        },
+        {
+          "key": "C",
+          "textMd": "`n/2`"
+        },
+        {
+          "key": "D",
+          "textMd": "`1+…+n`"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "等差級數 \\(1 + 2 + \\dots + n\\) 的求和公式為 \\(\\frac{(1 + n) \\times n}{2}\\)，對應 C 語言運算式 `(1+n)*n/2`。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-40-s2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 40,
+      "groupId": "em-prof-2-112-g39",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "實作方式二的程式片段如圖(五)所示，[空格] 部分應填入的程式碼為下列何者？\n\n```c\n1  #include <stdio.h>\n2  int main()\n3  {\n4      int n,sum,i;\n5      scanf(\"%d\",&n);\n6      sum = 0;\n7      for(i=1;i<=n;i++)\n8          sum = [空格];\n9      printf(\"%d\",sum);\n10     return 0;\n11 }\n```\n\n圖(五)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`1+…+n`"
+        },
+        {
+          "key": "B",
+          "textMd": "`sum+n`"
+        },
+        {
+          "key": "C",
+          "textMd": "`sum+i`"
+        },
+        {
+          "key": "D",
+          "textMd": "`sum+1`"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "迴圈變數 `i` 從 `1` 遞增至 `n`，每次將目前的 `i` 累加進 `sum`，故應填入 `sum+i`。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-41-s1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 41,
+      "groupId": "em-prof-2-112-g41",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "使用 C 程式語言來撰寫此電腦程式，若宣告一整數變數 `S` 來儲存累計的入園人數，同時宣告另一整數變數 `K` 來暫存每次輸入的入園人數，下列哪一個變數初始化敘述，是可以確保程式正確統計入園人數？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`K = 0;`"
+        },
+        {
+          "key": "B",
+          "textMd": "`S = 0;`"
+        },
+        {
+          "key": "C",
+          "textMd": "`S = K + 1;`"
+        },
+        {
+          "key": "D",
+          "textMd": "`K = S - 1;`"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "累加變數 `S` 在進行迴圈統計前必須初始化為 `0`，否則可能包含記憶體垃圾值導致累計結果錯誤。故選 (B)。"
+    },
+    {
+      "id": "em-prof-2-112-42-s2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 42,
+      "groupId": "em-prof-2-112-g41",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "承前題的結果，有關輸入人數及人數統計的程式敘述，可以使用下列哪一組來完成？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`scanf(\"%d\", K); S = S + 1;`"
+        },
+        {
+          "key": "B",
+          "textMd": "`scanf(\"%d\", &K); S = S + 1;`"
+        },
+        {
+          "key": "C",
+          "textMd": "`scanf(\"%d\", K); S = S + K;`"
+        },
+        {
+          "key": "D",
+          "textMd": "`scanf(\"%d\", &K); S += K;`"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "C 語言 `scanf()` 讀取整數時變數前必須加取址運算子 `&K`；統計入園總人數應將每次輸入的群組人數 `K` 累加到 `S`，即 `S += K;`。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-43-s1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 43,
+      "groupId": "em-prof-2-112-g43",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-b"
+      ],
+      "stemMd": "圖(七)標示 [空格] 的程式碼應該要填入下列哪一個參數組合，才能夠正確地將數列的數字由小到大進行排序？`range` 函式用來產生指定範圍內的整數數字序列，例如 `range(x, y, z)`：`x` 代表起始值、`y` 代表終止值、`z` 代表間隔值，`z` 值若為 1 時可省略。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`4, 0, -1`"
+        },
+        {
+          "key": "B",
+          "textMd": "`4, 0, 1`"
+        },
+        {
+          "key": "C",
+          "textMd": "`4, -1, 1`"
+        },
+        {
+          "key": "D",
+          "textMd": "`4, 1, 1`"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "數列長度為 5（索引 0～4），內層迴圈 `for k in range(0, j)` 會比較 `List[k]` 與 `List[k+1]`。故外層 `j` 應由 4 遞減至 1，產生 `[4, 3, 2, 1]`，即 `range(4, 0, -1)`。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-44-s2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 44,
+      "groupId": "em-prof-2-112-g43",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-b"
+      ],
+      "stemMd": "此題程式之演算法應屬何種排序法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "選擇排序法"
+        },
+        {
+          "key": "B",
+          "textMd": "插入排序法"
+        },
+        {
+          "key": "C",
+          "textMd": "氣泡排序法"
+        },
+        {
+          "key": "D",
+          "textMd": "合併排序法"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "程式反覆比較相鄰兩元素 `List[k]` 與 `List[k+1]`，若順序錯誤即進行交換，屬於氣泡排序法（Bubble Sort，並加上提前結束旗標 `flag` 最佳化）。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-45-s1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 45,
+      "groupId": "em-prof-2-112-g45",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1",
+        "em-prof-2:it-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a",
+        "工管-專-資科-D-c"
+      ],
+      "stemMd": "小旭被要求使用結構化程式設計 (Structured Programming) 來開發該套 PDCA 的循環式管理程式，關於結構化程式設計的說明，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "每個模組 (Module) 允許有多個入口及多個出口"
+        },
+        {
+          "key": "B",
+          "textMd": "選擇 (Selection) 與重複 (Iteration) 結構中均有使用條件判斷式"
+        },
+        {
+          "key": "C",
+          "textMd": "PDCA 中的規劃、執行、查核、與行動等四個階段可分為四個個別模組 (Module) 進行開發"
+        },
+        {
+          "key": "D",
+          "textMd": "結構化程式設計包含循序 (Sequence) 結構、選擇 (Selection) 結構、重複 (Iteration) 結構等三個子結構"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "結構化程式設計強調每個模組應維持「單一入口、單一出口」原則，以提升程式可讀性與可維護性。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-46-s2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 46,
+      "groupId": "em-prof-2-112-g45",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "小旭決定使用 Python 語言進行本項專案的程式開發，關於 Python 程式設計的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "程式碼應重視排版，並最好加上註解"
+        },
+        {
+          "key": "B",
+          "textMd": "變數的命名最好符合專案所規範的規則"
+        },
+        {
+          "key": "C",
+          "textMd": "有獨立邏輯且很多地方都要執行的程式片段最好寫成函式 (Function)"
+        },
+        {
+          "key": "D",
+          "textMd": "為提高程式的可讀性，盡量將多個邏輯判斷敘述寫在同一行程式碼"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "將多個邏輯判斷硬塞在同一行會大幅降低程式可讀性與除錯便利性，與 Python 強調簡潔易讀的排版原則相違背。故選 (D)。"
+    },
+    {
+      "id": "em-prof-2-112-47-s1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 47,
+      "groupId": "em-prof-2-112-g47",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "當程式執行到行號第 10 行程式碼完成時，螢幕新增的輸出結果為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0"
+        },
+        {
+          "key": "B",
+          "textMd": "1"
+        },
+        {
+          "key": "C",
+          "textMd": "2"
+        },
+        {
+          "key": "D",
+          "textMd": "3"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "`result` 僅蒐集 `numbers` 中的奇數，為 `[11, 3, 35, 7, 3, 9]`；其中不含偶數 `4`，故 `result.count(4)` 回傳 `0`。故選 (A)。"
+    },
+    {
+      "id": "em-prof-2-112-48-s2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 48,
+      "groupId": "em-prof-2-112-g47",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "當程式執行到行號第 13 行程式碼完成時，螢幕新增的輸出結果為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`[4, 2, 8, 6]`"
+        },
+        {
+          "key": "B",
+          "textMd": "`[11, 35, 7, 9]`"
+        },
+        {
+          "key": "C",
+          "textMd": "`[11, 35, 7, 3, 9]`"
+        },
+        {
+          "key": "D",
+          "textMd": "`[11, 4, 35, 2, 8, 7, 3, 6, 9]`"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "`result.remove(3)` 只會移除由左起第一次出現的 `3`，故 `[11, 3, 35, 7, 3, 9]` 變為 `[11, 35, 7, 3, 9]`。故選 (C)。"
+    },
+    {
+      "id": "em-prof-2-112-49-s1",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 49,
+      "groupId": "em-prof-2-112-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "小明預計使用迴圈結構讓使用者可以至少輸入密碼一次，若使用者輸入密碼錯誤，則程式可讓使用者重新輸入密碼，圖(九)為對應的操作流程圖，該流程圖屬於哪一種迴圈結構？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "`do … while`"
+        },
+        {
+          "key": "B",
+          "textMd": "`for`"
+        },
+        {
+          "key": "C",
+          "textMd": "`foreach`"
+        },
+        {
+          "key": "D",
+          "textMd": "`while`"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "流程圖先執行「輸入密碼」再進行「密碼檢查」，屬於後測式迴圈，至少會執行一次迴圈主體，對應 `do … while` 結構。故選 (A)。",
+      "images": [
+        {
+          "id": "em-prof-2-112-49-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-2/112/em-prof-2-112-49-fig1.webp",
+          "sha256": "86748ca53ded603390e62aa3b1c56290de8142bcb88c574b2ded0724b74b598c",
+          "width": 1051,
+          "height": 1145
+        }
+      ]
+    },
+    {
+      "id": "em-prof-2-112-50-s2",
+      "subject": "em-prof-2",
+      "year": 112,
+      "questionNumber": 50,
+      "groupId": "em-prof-2-112-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-2:it-4",
+      "topicTags": [
+        "em-prof-2:it-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-資科-D-a"
+      ],
+      "stemMd": "根據圖(十)的密碼鎖設定程式碼，密碼鎖所設定的密碼為何？\n\n```c\n1  #include <stdio.h>\n2  #include <stdlib.h>\n3  int main(void)\n4  {\n5      int num_1=1, num_2=5, num_3=7, num_4=3;\n6      int pad_num[3][3] = {{1,2,3},{4,5,6},{7,8,9}};\n7\n8      num_1 = pad_num[1][0];\n9      num_2 = pad_num[2][1];\n10     num_3 = pad_num[0][1];\n11     num_4 = pad_num[1][2];\n12     printf(\"\\n 密碼設定為 %d %d %d %d \\n\", num_1, num_2, num_3, num_4);\n13     system(\"PAUSE\");\n14     return 0;\n15 }\n```\n\n圖(十)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4 8 2 6"
+        },
+        {
+          "key": "B",
+          "textMd": "1 5 7 3"
+        },
+        {
+          "key": "C",
+          "textMd": "2 6 4 8"
+        },
+        {
+          "key": "D",
+          "textMd": "3 7 5 1"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依二維陣列索引：`pad_num[1][0] = 4`、`pad_num[2][1] = 8`、`pad_num[0][1] = 2`、`pad_num[1][2] = 6`，故密碼設定為 `4 8 2 6`。故選 (A)。"
+    }
+  ]
+}

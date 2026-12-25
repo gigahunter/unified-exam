@@ -1,0 +1,2472 @@
+{
+  "schemaVersion": 1,
+  "subject": "em-prof-1",
+  "year": 111,
+  "tctePaperCode": "111-4y-08-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "em-prof-1-111-g21",
+      "subject": "em-prof-1",
+      "year": 111,
+      "title": "閱讀下文，回答第 21 - 22 題",
+      "contextMd": "金屬比熱的測定實驗是利用不同溫度的物質進行混合，最後測量系統達成熱平衡時的溫度來計算及測定，回答下列問題：",
+      "images": [],
+      "questionIds": [
+        "em-prof-1-111-21-s1",
+        "em-prof-1-111-22-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "em-prof-1-111-1",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-29"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ac"
+      ],
+      "stemMd": "量子電腦與量子通訊是新型的資通科技，也是近年來最熱門的討論題材。它的原理是以量子力學為基礎，下列關於量子力學的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "屬於古典物理",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "普朗克提出量子論",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "討論的能量是呈現連續分布的形式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "研究對象如棒球大小，為巨觀世界的物質",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 量子力學屬於近代物理，研究微觀世界（如原子、電子）的行為，且能量是不連續（量子化）的，由普朗克於 1900 年提出量子論。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-2",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-a"
+      ],
+      "stemMd": "甲同學身高 173 公分、體重 80 公斤重，利用加熱器，通以 1 安培的電流，將水加熱，水溫最後升至 \\(50\\ ^\\circ\\text{C}\\)。則此敘述中之單位，何者屬於國際單位系統(SI)制？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "公分",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "公斤重",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "安培",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(^\\circ\\text{C}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 國際單位制（SI）的基本單位包含公尺（m）、公斤（kg）、秒（s）、安培（A）、克耳文（K）、莫耳（mol）、燭光（cd）。公分、公斤重與攝氏溫度 \\(^\\circ\\text{C}\\) 皆非 SI 基本單位，安培屬於 SI 基本單位。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-3",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-b"
+      ],
+      "stemMd": "一質點作直線運動的位置-時間(\\(x\\text{-}t\\))關係如圖(一)所示，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "質點在 \\(0 \\sim 10\\) 秒的平均速率為 \\(0\\) 公尺/秒",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "質點在 \\(1.5\\) 秒的瞬時速率為 \\(5\\) 公尺/秒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "質點在 \\(3\\) 秒的瞬時速率為 \\(10\\) 公尺/秒",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "質點在 \\(0 \\sim 10\\) 秒的平均速度為 \\(2.8\\) 公尺/秒",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由圖(一)可知 \\(0 \\sim 10\\) 秒位移為 \\(0 - 0 = 0\\) m，平均速度為 \\(0\\) m/s；總路程為 \\(10 + 4 + 14 = 28\\) m，平均速率為 \\(2.8\\) m/s。\\(0 \\sim 2\\) 秒為等速度直線運動，斜率為 \\(\\frac{10 - 0}{2 - 0} = 5\\) m/s，故 \\(1.5\\) 秒瞬時速率為 \\(5\\) m/s；\\(2 \\sim 4\\) 秒靜止，瞬時速率為 \\(0\\) m/s。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-3-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-3-fig1.webp",
+          "sha256": "85734a6a125493f8b97e0246dcb1abe75b33492855539ed86d147674d8edf4e0",
+          "width": 747,
+          "height": 442,
+          "caption": "圖(一) 質點直線運動之 x-t 關係圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-4",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-c"
+      ],
+      "stemMd": "某知名車商強調即將上市的電動汽車以等加速度作直線運動，由靜止加速到 \\(108\\) 公里/小時，僅花 \\(2\\) 秒。則電動汽車在此加速過程中之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "加速度為 \\(20\\) 公尺/秒\\(^2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "加速度為 \\(54\\) 公尺/秒\\(^2\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "位移為 \\(30\\) 公尺",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "位移為 \\(108\\) 公尺",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 末速度 \\(v = 108\\text{ km/h} = \\frac{108}{3.6} = 30\\text{ m/s}\\)。加速度 \\(a = \\frac{v - v_0}{t} = \\frac{30 - 0}{2} = 15\\text{ m/s}^2\\)。位移 \\(x = \\frac{v_0 + v}{2}t = \\frac{0 + 30}{2} \\times 2 = 30\\text{ m}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-5",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-2",
+        "em-prof-1:phy-2:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-b",
+        "工管-專-物理-B-d"
+      ],
+      "stemMd": "A、B 兩球質量分別為 \\(M_A = 300\\) 公克、\\(M_B = 100\\) 公克，兩球同時自高樓 \\(10\\) 公尺處，由靜止開始自由落下。若不考慮空氣阻力，當著地時，關於 A、B 兩球物理量之相關比例的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "加速度比為 \\(3:1\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "自高樓落下至著地之時間比為 \\(1:3\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "落地速度比為 \\(3:1\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "動能比為 \\(3:1\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 自由落體不計空氣阻力時，兩球加速度皆為 \\(g\\)（比 \\(1:1\\)），下落時間 \\(t = \\sqrt{\\frac{2h}{g}}\\) 相同（比 \\(1:1\\)），著地速率 \\(v = \\sqrt{2gh}\\) 相同（比 \\(1:1\\)）。著地動能 \\(K = \\frac{1}{2}mv^2 = mgh\\) 正比於質量，故 \\(K_A : K_B = 300 : 100 = 3 : 1\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-6",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-e"
+      ],
+      "stemMd": "兩力 \\(\\overrightarrow{AB}\\) 與 \\(\\overrightarrow{AC}\\) 之力圖如圖(二)所示，每一正方格的邊長代表 \\(5\\) 牛頓的力，則此兩力之合力大小為多少牛頓？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "25",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "35",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由方格讀取位移向量：\\(\\overrightarrow{AB} = (-2, 5)\\) 格，\\(\\overrightarrow{AC} = (-1, -1)\\) 格。合力向量為 \\(\\overrightarrow{AB} + \\overrightarrow{AC} = (-3, 4)\\) 格，大小為 \\(\\sqrt{(-3)^2 + 4^2} = 5\\) 格。每格代表 \\(5\\text{ N}\\)，故合力大小為 \\(5 \\times 5 = 25\\text{ N}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-6-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-6-fig1.webp",
+          "sha256": "f238b9344bc6d1944fc92f6a7d29681abb85bfbda962504314951df64eb3da4d",
+          "width": 346,
+          "height": 492,
+          "caption": "圖(二) 兩力向量方格圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-7",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-7",
+        "em-prof-1:phy-2:kp-9",
+        "em-prof-1:phy-3:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-g",
+        "工管-專-物理-B-i",
+        "工管-專-物理-C-j"
+      ],
+      "stemMd": "關於作等速率圓周運動的物體，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "物體的運動不是等速度運動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "向心力是改變物體速度的原因",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "繞地球運轉的衛星，其向心力是由衛星與地球間的萬有引力所提供",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "此物體作等加速度運動",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 等速率圓周運動的向心加速度量值固定，但方向時刻指向圓心（不斷改變），因此不是等加速度運動，(D) 錯誤。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-8",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-h"
+      ],
+      "stemMd": "將一彈簧垂直懸掛且上端固定，另一端掛鐵塊，此時全長為 \\(13\\) 公分；若再加掛鋁塊，則全長為 \\(15\\) 公分；假如此時只拿走鐵塊，則全長為 \\(10\\) 公分，此過程皆在彈簧的彈性限度內，則鐵塊重量與鋁塊重量比為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1:2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2:1\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5:2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6:1\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 設彈簧原長為 \\(L_0\\)，由虎克定律 \\(W = k\\Delta L\\)：加掛鋁塊時全長由 \\(13\\) 增至 \\(15\\) 公分，故鋁塊造成的伸長量 \\(\\Delta L_{\\text{鋁}} = 15 - 13 = 2\\text{ cm}\\)。只掛鋁塊全長為 \\(10\\) 公分，故原長 \\(L_0 = 10 - 2 = 8\\text{ cm}\\)，鐵塊造成的伸長量 \\(\\Delta L_{\\text{鐵}} = 13 - 8 = 5\\text{ cm}\\)。重量比等於伸長量比，即 \\(5:2\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-9",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i"
+      ],
+      "stemMd": "在重力加速度為 \\(10\\) 公尺/秒\\(^2\\) 的狀況下，若忽略空氣阻力，有一火箭的重量為 \\(10000\\) 牛頓，垂直地面發射瞬間的向上加速度為 \\(2\\) 公尺/秒\\(^2\\)，則此時火箭所受的向上推力為多少牛頓？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "10000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "12000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20000",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 火箭質量 \\(m = \\frac{W}{g} = \\frac{10000}{10} = 1000\\text{ kg}\\)。由牛頓第二定律 \\(F - W = ma\\)，得推力 \\(F = 10000 + 1000 \\times 2 = 12000\\text{ N}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-10",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i"
+      ],
+      "stemMd": "一工人停在戶外 3 樓做玻璃清潔工作。工人體重為 \\(60\\) 公斤重，靜止站在質量均勻的板子上，板子重量為 \\(20\\) 公斤重、長 \\(6\\) 公尺，兩端由繩鉛直吊起，如圖(三)所示，工人之重心位於板子中心點左方 \\(1\\) 公尺，左端繩子張力為 \\(T_1\\)，右端繩子張力為 \\(T_2\\)，以公斤重為單位，則下列繩子張力敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(T_1 = 50\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(T_1 = 60\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(T_2 = 20\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(T_2 = 40\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 工人距右端 \\(4\\) 公尺、板子重心距右端 \\(3\\) 公尺。以右端為支點取力矩平衡：\\[T_1 \\times 6 = 60 \\times 4 + 20 \\times 3 = 300 \\implies T_1 = 50\\text{ kgw}\\]再由鉛直力平衡 \\(T_1 + T_2 = 60 + 20 = 80\\text{ kgw}\\)，得 \\(T_2 = 30\\text{ kgw}\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-10-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-10-fig1.webp",
+          "sha256": "510658593c329bf00f5c04de149b83e18da69b0774c6b151d312f423e1b18fa7",
+          "width": 594,
+          "height": 293,
+          "caption": "圖(三) 工人站立於吊板示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-11",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-B-c"
+      ],
+      "stemMd": "甲、乙兩物體在某行星表面附近垂直落下，不考慮此行星的大氣阻力，甲物體下降 \\(2\\) 公尺，速度從 \\(4\\) 公尺/秒變成 \\(6\\) 公尺/秒。乙物體要下降多少公尺，它的速度才會從 \\(3\\) 公尺/秒變成為 \\(7\\) 公尺/秒？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "8",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由等加速度公式 \\(v^2 = v_0^2 + 2as\\)，甲物體：\\(6^2 - 4^2 = 2a(2) \\implies a = 5\\text{ m/s}^2\\)。乙物體：\\(7^2 - 3^2 = 2(5)s \\implies 40 = 10s \\implies s = 4\\text{ m}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-12",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-B-i"
+      ],
+      "stemMd": "有位名叫 Luke 的人，體重 \\(70\\) 公斤重，他沒用降落傘，從 \\(25000\\) 呎高空躍下，一段時間後瞬時速率達到 \\(60\\) 公尺/秒，以等速度垂直下降，則此時空氣阻力對他作功的瞬時功率量值為多少瓦特？(假設重力加速度 \\(g = 10\\) 公尺/秒\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "42000",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "60000",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "70000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "72000",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 等速度下降時合力為零，故空氣阻力大小等於重力：\\(f = mg = 70 \\times 10 = 700\\text{ N}\\)。空氣阻力瞬時功率量值為 \\(P = fv = 700 \\times 60 = 42000\\text{ W}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-13",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-2:kp-9"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-B-i"
+      ],
+      "stemMd": "海角塘鵝(鳥名)能從空中直接鑽進海水中抓魚吃。有隻重 \\(2.5\\) 公斤重的海角塘鵝，先在海平面上方高度 \\(30\\) 公尺的空中盤旋，抓準時機迅即翻身加速俯衝，以 \\(25\\) 公尺/秒的速度穿過波浪起伏的海面，一直衝到海平面下方 \\(15\\) 公尺深的海水中叼到魚。在這整個過程中，重力對塘鵝所作的功約為多少焦耳？(假設重力加速度 \\(g = 10\\) 公尺/秒\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1125",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1215",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1525",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2125",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 重力作功只與鉛直高度差有關，總下降高度 \\(h = 30 + 15 = 45\\text{ m}\\)，故 \\(W_g = mgh = 2.5 \\times 10 \\times 45 = 1125\\text{ J}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-14",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-12"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-l"
+      ],
+      "stemMd": "在光滑的水平表面上有一質量 \\(0.6\\) 公斤的靜止木塊，一質量為 \\(10\\) 公克的子彈，以 \\(250\\) 公尺/秒的水平速度射穿此木塊後，子彈速度變為 \\(130\\) 公尺/秒，且方向不變，則木塊速度變成多少公尺/秒？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "4",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 水平方向外力為零，動量守恆。子彈質量 \\(m = 0.01\\text{ kg}\\)：\\[0.01 \\times 250 + 0 = 0.01 \\times 130 + 0.6 v\\]\\[2.5 - 1.3 = 0.6 v \\implies v = 2\\text{ m/s}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-15",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-1",
+        "em-prof-1:phy-2:kp-3",
+        "em-prof-1:phy-2:kp-9",
+        "em-prof-1:phy-2:kp-10"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-a",
+        "工管-專-物理-B-c",
+        "工管-專-物理-B-i",
+        "工管-專-物理-B-j"
+      ],
+      "stemMd": "一輛質量為 \\(2000\\) 公斤的全新四輪驅動汽車，在水平路面上直行，從靜止經 \\(20\\) 秒等加速到速度為 \\(10\\) 公尺/秒，假設四個輪胎未打滑，則下列關於輪胎受到的摩擦力之敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "總和為 \\(1000\\) 牛頓，它所作的功為 \\(100000\\) 焦耳",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "總和為 \\(1000\\) 牛頓，它所作的功為零",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "總和為 \\(2000\\) 牛頓，它所作的功為零",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "總和為 \\(2000\\) 牛頓，它所作的功為 \\(100000\\) 焦耳",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 加速度 \\(a = \\frac{10 - 0}{20} = 0.5\\text{ m/s}^2\\)。推動汽車的外力即地面對四輪的靜摩擦力總和：\\(f = ma = 2000 \\times 0.5 = 1000\\text{ N}\\)。因輪胎未打滑，接觸點瞬時速度為零，無相對位移，故靜摩擦力作功為零。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-16",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9",
+        "em-prof-1:phy-2:kp-11",
+        "em-prof-1:phy-2:kp-12",
+        "em-prof-1:phy-2:kp-13"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i",
+        "工管-專-物理-B-k",
+        "工管-專-物理-B-l",
+        "工管-專-物理-B-m"
+      ],
+      "stemMd": "兩物體發生碰撞的過程中總動量守恆，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩物體之間的作用力作用的時間極短，衝量太小，所以動量變化量可以忽略",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩物體之間的作用力與反作用力相互抵銷，所以兩物體各別的動量始終不變",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "除了兩物體之間的作用力之外，系統不受其它外力，或系統受到的外力總和為零",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "兩物體都必須是很硬的物體，否則總動量就無法守恆",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 動量守恆定律成立的條件為系統所受合力（外力總和）為零；兩物體間的內力互為作用力與反作用力，不會改變系統總動量（但各別物體動量仍會改變）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-17",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-14",
+        "em-prof-1:phy-2:kp-16"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-n",
+        "工管-專-物理-B-p"
+      ],
+      "stemMd": "1960 年雅克·皮卡德(J. Piccard)與同伴乘坐德里亞斯特(Trieste)深水潛艇，潛入馬里亞納海溝水深近 \\(11\\) 公里處。該潛艇由上方的浮力艙、下方的載人艙與可拋棄的鐵質重物所構成，提供主要浮力的浮力艙中裝滿密度小於水的油，而非裝滿空氣，示意圖如圖(四)所示。只要拋掉鐵質重物，潛艇即能上浮，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(11000\\) 公尺深的海水壓力約等於 \\(2200\\) 倍的大氣壓",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "該浮力艙裝滿油時所受的浮力，小於該浮力艙裝滿空氣時所受的浮力，以便增加下沉的速度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "如果浮力艙被海水壓力擠壓，因為艙內油的體積不會被明顯壓縮，所以所受的浮力不會明顯變小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "因為油的密度比空氣的密度大，浮力艙中裝滿油時，可以調整潛艇的水平質心位置，以便潛艇在海水中保持平衡，不致於翻覆",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 每約 \\(10\\text{ m}\\) 海水深增加 \\(1\\text{ atm}\\)，\\(11000\\text{ m}\\) 約為 \\(1100\\text{ atm}\\)，故 (A) 錯。浮力取決於排開液體的體積，與艙內填充物密度無關，(B) 錯。油幾乎不可壓縮，在深海高壓下能維持體積不變，故浮力不會明顯變小，(C) 正確。故選 (C)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-17-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-17-fig1.webp",
+          "sha256": "7bad5d50a4cfb5aa72c107421a6e1ab92a2f65a2fa29fbfa7c980302dd3f9085",
+          "width": 780,
+          "height": 431,
+          "caption": "圖(四) 深水潛艇結構示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-18",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-8",
+        "em-prof-1:phy-2:kp-14"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-h",
+        "工管-專-物理-B-n"
+      ],
+      "stemMd": "如圖(五)所示，將 \\(2000\\) 立方公分的純水倒入磅秤上的錐形瓶中，瓶底面積為 \\(300\\) 平方公分，錐形瓶中的水面與瓶底的高度差為 \\(20\\) 公分，假設錐形瓶的質量為 \\(400\\) 公克，則水施加在瓶底的總力與磅秤上顯示的重量分別為多少公克重？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "6000、6400",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2000、2400",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2000、6400",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "6000、2400",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 瓶底水壓 \\(P = hd = 20 \\times 1 = 20\\text{ gw/cm}^2\\)，故水施加於瓶底的總力 \\(F = PA = 20 \\times 300 = 6000\\text{ gw}\\)。磅秤顯示總重量為水重加瓶重：\\(W = 2000 + 400 = 2400\\text{ gw}\\)。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-18-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-18-fig1.webp",
+          "sha256": "00fc9eddda5527f8bebefd88412be33c172de1f98aa7848ab6e22c14e4100470",
+          "width": 728,
+          "height": 656,
+          "caption": "圖(五) 錐形瓶置於磅秤上示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-19",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-14"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-n"
+      ],
+      "stemMd": "如圖(六)所示，面積 \\(10\\) 平方公分的活塞與圓管及其他連通的部分形成封閉容器，其中充滿不可壓縮的液體，設活塞在垂直圓管中滑動不受摩擦力作用。活塞上置一物體，由壓力計測得容器中某點壓力為 \\(30\\) 公克重/平方公分；當拿走活塞上的物體時，該點的壓力變成 \\(20\\) 公克重/平方公分，則物體的質量為多少公克？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "80",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "120",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "140",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由帕斯卡原理，拿走物體所減少的壓力等於物體施加在活塞上的壓力：\\[\\Delta P = 30 - 20 = 10\\text{ gw/cm}^2\\]故物重 \\(W = \\Delta P \\times A = 10 \\times 10 = 100\\text{ gw}\\)，質量為 \\(100\\) 公克。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-19-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-19-fig1.webp",
+          "sha256": "ce9b64f4e8a409b48800eb6ec9cc140433ba72504ad16f9ebb4f39f10f9399ab",
+          "width": 777,
+          "height": 352,
+          "caption": "圖(六) 帕斯卡原理連通容器示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-20",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-4",
+        "em-prof-1:phy-1:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-d",
+        "工管-專-物理-A-f"
+      ],
+      "stemMd": "某高山學校的學生在學校實驗室對冰塊加熱，得一量測溫度對加熱時間的關係圖，如圖(七)左側所示，依照右側水的三相圖，判斷此實驗可能是在多少大氣壓力(單位：atm)下所進行的？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.006",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.775",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1.000",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2.125",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 由左側加熱曲線可知水的沸點為 \\(92.9\\ ^\\circ\\text{C}\\)（低於 \\(100\\ ^\\circ\\text{C}\\)）。對照右側三相圖，沸點介於 \\(0.01\\ ^\\circ\\text{C}\\) 與 \\(100\\ ^\\circ\\text{C}\\) 之間時，對應壓力介於 \\(0.006\\text{ atm}\\) 與 \\(1.000\\text{ atm}\\) 之間，符合的選項為 \\(0.775\\text{ atm}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-20-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-20-fig1.webp",
+          "sha256": "42a8cf58f275188c2ef67082ed44b789e672e668820b2b724a5e061379c81b91",
+          "width": 1440,
+          "height": 448,
+          "caption": "圖(七) 冰塊加熱曲線與水的三相圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-21-s1",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": "em-prof-1-111-g21",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-4",
+        "em-prof-1:phy-1:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-d",
+        "工管-專-物理-A-e"
+      ],
+      "stemMd": "本題先求出量熱器的熱容量，再求出金屬比熱。依照下述對應號碼，排列合理的實驗過程順序，並且得到較正確的實驗結果。\n\n① 將溫度為 \\(T_h\\) 的高溫熱水倒入量熱器\n\n② 量熱器加入低溫冷水，溫度為 \\(T_c\\)\n\n③ 待測金屬塊從冷水中平衡後(溫度為 \\(T_1\\))取出立即放入量熱器\n\n④ 待測金屬塊在熱水中平衡後(溫度為 \\(T_2\\))取出立即放入量熱器\n\n⑤ 量測平衡時的水溫 \\(T_b\\)\n\n⑥ 量測冷水質量 \\(M_c\\)\n\n⑦ 量測熱水質量 \\(M_h\\)\n\n⑧ 量測金屬塊質量 \\(M_m\\)\n\n⑨ 從數據表進行計算",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "⑥→②→⑦→①→⑤→⑨ 及 ⑥→②→⑧→④→⑤→⑨",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "⑦→①→⑧→③→⑤→⑨ 及 ②→④→⑥→⑦→⑧→⑨",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "⑦→①→⑥→②→⑤→⑨ 及 ⑦→①→⑧→④→⑤→⑨",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "②→⑥→⑦→①→⑤→⑨ 及 ②→④→⑧→⑦→⑤→⑨",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 測定量熱器熱容量時，應先加入冷水（量測質量⑥並倒入②）以免熱水先倒入造成量熱器較多熱散失，再加入熱水（⑦→①），量測平衡溫度⑤並計算⑨。測金屬比熱時，先放冷水（⑥→②）與秤乾燥金屬質量⑧，再將熱水中平衡之金屬塊迅速放入④，量測平衡溫度⑤並計算⑨。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-22-s2",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": "em-prof-1-111-g21",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-d"
+      ],
+      "stemMd": "實驗中應留意之操作細節，下列敘述何者為正確的觀念？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "金屬塊在熱水中達到溫度平衡後，應迅速夾起、放入量熱器內、並蓋上蓋子，避免熱量散失產生量測誤差",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "操作時應仔細留意、時間足夠應慢慢來，如此可減少熱在傳遞過程中之損失",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "為了快速得到熱平衡，建議可將量熱器拿起來快速搖晃，讓內部水溫快一點穩定",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "量熱器上的溫度計紀錄溫度時，應該不用等到變化穩定之後，直接讀取當下觀察之溫度",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 實驗需盡量維持絕熱以減少誤差，金屬塊達熱平衡後應迅速移入量熱器並加蓋（(A) 正確）。慢慢來會增加熱散失；快速搖晃可能使熱量散逸或水濺出；讀數應待溫度穩定時記錄。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-23",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-2",
+      "topicTags": [
+        "em-prof-1:phy-2:kp-9",
+        "em-prof-1:phy-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-B-i",
+        "工管-專-物理-C-b"
+      ],
+      "stemMd": "一條固定在牆上的繩子，被一名學生用力甩出一個波往牆的方向前進，形狀為彎弓向上的波，如圖(八)所示。從繩子的側邊觀察，發現反射波的形狀變成彎弓向下，針對上述波形變化的部份，則利用下列何種定律來說明較為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "牛頓第一運動定律",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "牛頓第二運動定律",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "牛頓第三運動定律",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "虎克定律",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 固定端反射時，繩波抵達牆壁給牆壁一個向上的力，依據牛頓第三運動定律（作用力與反作用力），牆壁對繩子施以向下的反作用力，使反射波反相變成彎弓向下。故選 (C)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-23-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-23-fig1.webp",
+          "sha256": "4f1053aadb5d7057119a9eb6139e69ec370d847ac139c1e949d001d8d7abf5f1",
+          "width": 895,
+          "height": 312,
+          "caption": "圖(八) 固定端繩波入射示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-24",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-e"
+      ],
+      "stemMd": "環境中的噪音時常影響了生活品質，一般會影響睡眠的噪音約為 \\(40\\) 分貝，交通部規定馬路上行駛車輛的喇叭音量上限為 \\(110\\) 分貝，兩者之聲音強度相差了多少倍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "2.75",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "70",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10^7\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10^{11}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 分貝定義 \\(\\beta = 10\\log_{10}(I/I_0)\\)，兩者相差 \\(\\Delta\\beta = 110 - 40 = 70\\text{ dB}\\)，故聲音強度倍數為 \\(10^{70/10} = 10^7\\) 倍。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-25",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-8"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-h"
+      ],
+      "stemMd": "關於雙狹縫干涉現象中，下列敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "此現象充分顯示出光的波動性",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "利用疊加原理，進行兩個週期波的重疊",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "形成亮紋的條件之一是通過兩狹縫光程差等於光波長的整數倍",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "改變入射光的頻率可以改變屏幕上干涉條紋的光強度",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 改變入射光的頻率會改變波長，進而改變屏幕上干涉條紋的間距（\\(\\Delta y = \\frac{L\\lambda}{d}\\)），並不會直接決定條紋的光強度（強度主要由光源亮度/振幅決定），故 (D) 錯誤。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-26",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-1",
+        "em-prof-1:phy-3:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-a",
+        "工管-專-物理-C-e"
+      ],
+      "stemMd": "部份設置在馬路上的測速器是應用都卜勒效應所設計，常見的有兩種，一種是偵測車尾、另一種是偵測車頭的反射超音波，根據其發射與接收到的超音波頻率變化，推算車體行駛之速率。針對測速器運作過程之敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "對準車尾的測速器接收之超音波波長變長",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "對準車尾的測速器接收之超音波頻率變低",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "對準車頭的測速器接收之超音波波長變短",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "對準車頭的測速器接收之超音波頻率變低",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 對準車頭代表車輛正接近測速器，依都卜勒效應，接收到的反射波波長變短、頻率變高，而非變低，故 (D) 錯誤。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-27",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-6"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-f"
+      ],
+      "stemMd": "一名身高 \\(170\\) 公分的學生，上學前會站在一面長為 \\(1\\) 公尺的鏡子前整理儀容，此時他距離鏡子為 \\(1\\) 公尺，可由鏡中從頭看到腳。學生站立時的眼睛到腳底最短距離為 \\(160\\) 公分，恰好在鏡子的上緣看到自己的頭頂，這面鏡子的下緣離地面之高度應為幾公分？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "35",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "50",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "65",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "80",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 眼睛高度 \\(160\\text{ cm}\\)，頭頂高度 \\(170\\text{ cm}\\)，由反射定律，恰好看到頭頂時鏡子上緣高度為 \\(\\frac{160 + 170}{2} = 165\\text{ cm}\\)。因鏡子長度為 \\(1\\text{ m} = 100\\text{ cm}\\)，故鏡子下緣離地高度為 \\(165 - 100 = 65\\text{ cm}\\)（且 \\(65 < \\frac{160}{2} = 80\\text{ cm}\\)，確實看得到腳）。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-28",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-6",
+        "em-prof-1:phy-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-f",
+        "工管-專-物理-C-g"
+      ],
+      "stemMd": "一般來說，虹與霓都具有七彩色光是因為太陽光照射在水珠上的色散現象，而霓比虹多了一次下列何種光學過程？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "反射",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "折射",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "漫射",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "透射",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 虹是陽光進入水滴經「兩次折射、一次內反射」形成；霓是經「兩次折射、兩次內反射」形成，故霓比虹多了一次反射。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-29",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-g"
+      ],
+      "stemMd": "光纖的結構為傳遞光訊號的纖芯與包覆在外面的纖衣，兩者具有不同的折射率，利用光在纖芯與纖衣間的全反射，光訊號能一直保持在纖芯內部傳遞到遠端，此發現影響了全世界通訊方式。如圖(九)所示，左側有一道光從空氣射入纖芯截面，入射角為 \\(60\\) 度，若纖芯的折射率為 \\(\\sqrt{3}\\)，則纖衣的折射率應為多少恰可在此界面發生全反射現象？(\\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\)，假設空氣的折射率為 \\(1.000\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.577",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.500",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1.590",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.732",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 在空氣與纖芯界面由司乃耳定律：\\(1 \\cdot \\sin 60^\\circ = \\sqrt{3}\\sin\\theta_r \\implies \\sin\\theta_r = \\frac{1}{2} \\implies \\theta_r = 30^\\circ\\)。光在纖芯與纖衣界面之入射角為 \\(90^\\circ - 30^\\circ = 60^\\circ\\)，恰好全反射時：\\(\\sqrt{3}\\sin 60^\\circ = n_{\\text{纖衣}}\\sin 90^\\circ \\implies n_{\\text{纖衣}} = \\sqrt{3} \\times \\frac{\\sqrt{3}}{2} = 1.500\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-29-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-29-fig1.webp",
+          "sha256": "9c0262aa843f39e20cdef9877ff5c628833a464c9448f71f36f3b9ef0d9a1a68",
+          "width": 757,
+          "height": 440,
+          "caption": "圖(九) 光纖側面透視圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-30",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-6",
+        "em-prof-1:phy-3:kp-7"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-f",
+        "工管-專-物理-C-g"
+      ],
+      "stemMd": "兩根相同的蠟燭分別位於凹透鏡及凹面鏡前 \\(1.5\\) 倍焦距的位置，判斷下列成像敘述何者為正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "前者為放大虛像、後者為縮小實像",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "前者為放大實像、後者為縮小虛像",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "前者為縮小虛像、後者為放大實像",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "前者為縮小實像、後者為放大虛像",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 凹透鏡對任意實物皆成正立縮小虛像。凹面鏡物距位於 \\(f < p < 2f\\)（\\(1.5f\\)）之間時，成倒立放大實像。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-31",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-k"
+      ],
+      "stemMd": "一個乾燥寒冷但陽光普照的日子，阿龍穿了一件棉製短袖內衣，接著穿上耐龍纖維(塑膠成分)製成的長袖制服，再套上一件羊毛料的毛線衣上學去。走了十幾分鐘的路，進教室前，手握門的金屬把手，被把手突然電擊而感到吃驚。關於此電擊的過程中，感應起電發生在何種物體？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "金屬把手",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "短袖內衣",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "毛線衣",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "長袖制服",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 感應起電發生在「導體」接近帶電體時。棉製內衣、羊毛衣與耐龍制服皆為絕緣體（透過摩擦起電帶電），金屬把手為導體，靠近帶電的手時發生感應起電而放電。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-32",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-11"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-k"
+      ],
+      "stemMd": "一個電量為 \\(10^{-5}\\) 庫侖與另一電量為 \\(4 \\times 10^{-4}\\) 庫侖的點電荷，當它們由相距 \\(5\\) 公尺的地方移至相距 \\(1\\) 公尺的地方，它們之間的作用力變為原來的幾倍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "20",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "25",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 由庫侖定律 \\(F = \\frac{kQq}{r^2}\\)，靜電力與距離平方成反比。距離變為原來的 \\(\\frac{1}{5}\\)，故作用力變為原來的 \\(5^2 = 25\\) 倍。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-33",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-3",
+        "em-prof-1:phy-3:kp-14"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-c",
+        "工管-專-物理-C-n"
+      ],
+      "stemMd": "有一個固定的點電荷，帶電量為 \\(10^{-4}\\) 庫侖，距離此點電荷 \\(1\\) 公尺處有另一個可移動的點電荷帶電量為 \\(10^{-5}\\) 庫侖，當此可移動的點電荷因兩者相互的斥力而移至 \\(3\\) 公尺處時，假設電位能變化完全轉換為動能，則移動的點電荷所增加的動能為多少焦耳？(庫侖常數 \\(k = 9 \\times 10^9\\) 牛頓·公尺\\(^2\\)/庫侖\\(^2\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "9",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "6",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 增加的動能等於減少的電位能：\\[\\Delta K = U_1 - U_2 = kQq\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right) = (9 \\times 10^9)(10^{-4})(10^{-5})\\left(1 - \\frac{1}{3}\\right) = 9 \\times \\frac{2}{3} = 6\\text{ J}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-34",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-16"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-p"
+      ],
+      "stemMd": "我們在打手機電玩時，螢幕所顯示快速變動且流暢的影像畫素訊號，會暫時存放在動態記憶體內，而記憶體的每個記憶單元是以平行板構成的電容器儲存畫素訊號，電容器規格為 \\(1.2 \\times 10^{-15}\\) 法拉。當電壓為 \\(0.8\\) 伏特時，該電容器儲存的電量為多少庫侖？(提示：電壓為 \\(1\\) 伏特時，\\(1\\) 法拉的電容器可儲存 \\(1\\) 庫侖的電量)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2.5 \\times 10^{-13}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1.6 \\times 10^{-14}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1.5 \\times 10^{-15}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(9.6 \\times 10^{-16}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 由電容定義 \\(Q = CV\\)，得 \\(Q = (1.2 \\times 10^{-15}) \\times 0.8 = 9.6 \\times 10^{-16}\\text{ C}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-35",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-19"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-s"
+      ],
+      "stemMd": "一支 LED 燈管由 \\(120\\) 顆 LED 晶珠組成，供給每顆晶珠的電壓為 \\(3.2\\) 伏特、電流為 \\(30\\) 毫安培，則此燈管中的 LED 總耗電功率為多少瓦特？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "36",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "11.52",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "3.6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.152",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 單顆 LED 功率 \\(P_1 = IV = 0.03 \\times 3.2 = 0.096\\text{ W}\\)。\\(120\\) 顆總功率為 \\(P = 120 \\times 0.096 = 11.52\\text{ W}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-36",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-19",
+        "em-prof-1:phy-3:kp-20"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-s",
+        "工管-專-物理-C-t"
+      ],
+      "stemMd": "我國一般使用電壓為 \\(110\\) 伏特的交流電，若有電器為 \\(1000\\) 瓦特的微波爐、\\(900\\) 瓦特的電烤箱、\\(800\\) 瓦特的電子鍋、\\(700\\) 瓦特的電熱壺連接於一條額定值 \\(15\\) 安培的延長線上，則下列哪一種用法可得到最大使用功率又不致發生危險？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電烤箱與電熱壺",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "微波爐與電熱壺",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電熱壺與電子鍋",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電烤箱與微波爐",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 延長線最大安全功率為 \\(P_{\\max} = 110 \\times 15 = 1650\\text{ W}\\)。各選項總功率：(A) \\(900+700=1600\\text{ W}\\)；(B) \\(1000+700=1700\\text{ W}\\)（超載）；(C) \\(700+800=1500\\text{ W}\\)；(D) \\(900+1000=1900\\text{ W}\\)（超載）。安全下最大功率為 (A)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-37",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-19",
+        "em-prof-1:phy-3:kp-20"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-s",
+        "工管-專-物理-C-t"
+      ],
+      "stemMd": "手機的充電變壓器輸出電壓為 \\(5\\) 伏特，平均每天需以 \\(1.5\\) 安培的充電電流為手機充電 \\(2\\) 小時以滿足第二天的使用需求。若每度電費為 \\(4\\) 元，且不考慮變壓器的轉換效率，則一個月(\\(30\\) 天)手機充電所需的電費為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1.8",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "18",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "180",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1800",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 功率 \\(P = IV = 1.5 \\times 5 = 7.5\\text{ W}\\)。\\(30\\) 天總電能為 \\(E = 7.5 \\times 2 \\times 30 = 450\\text{ Wh} = 0.45\\text{ 度}\\)。電費為 \\(0.45 \\times 4 = 1.8\\text{ 元}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-38",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-17"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-q"
+      ],
+      "stemMd": "如圖(十)所示，電路中的電阻皆為 \\(4\\) 歐姆，電池之端電壓為 \\(9\\) 伏特，則電路中流經電池的電流為多少安培？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.75",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1.5",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2.25",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "36",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 右側兩個 \\(4\\ \\Omega\\) 電阻並聯得等效電阻 \\(\\frac{4 \\times 4}{4 + 4} = 2\\ \\Omega\\)，再與左側 \\(4\\ \\Omega\\) 電阻串聯得總電阻 \\(R_{\\text{eq}} = 4 + 2 = 6\\ \\Omega\\)。由歐姆定律 \\(I = \\frac{V}{R_{\\text{eq}}} = \\frac{9}{6} = 1.5\\text{ A}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-38-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-38-fig1.webp",
+          "sha256": "78307d50d54521456d521378bdcb79b691d9b1866f0e98f5503b61c3516f78b9",
+          "width": 473,
+          "height": 405,
+          "caption": "圖(十) 串並聯電阻電路圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-39",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-23"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-w"
+      ],
+      "stemMd": "如圖(十一)所示，有一卷載有電流 \\(I\\) 之導線放於地面上，此處具有指向北方的均勻地球磁場 \\(B\\)，則此卷導線所受電磁力為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "淨力向北",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "淨力向上",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "淨力向東",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "淨力為零",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 均勻磁場中，任何封閉載流迴路所受的淨磁力必為零（各段導線受力大小對稱、方向相反相互抵消，但可能產生力矩）。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-39-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-39-fig1.webp",
+          "sha256": "30daa70c3d60fa5d3ea6393a0d45a7930f383c8a98b9f9ae4ca43e21ad5b2fec",
+          "width": 377,
+          "height": 317,
+          "caption": "圖(十一) 載流圓形線圈置於均勻磁場示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-40",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-22"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-v"
+      ],
+      "stemMd": "將一條漆包線剪成等長的兩段，再分別繞成甲、乙兩圓形線圈，甲線圈的半徑為乙線圈的兩倍，若將相同的電流通入兩線圈中，則兩線圈中心處的磁場量值關係為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲為乙的四倍",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲為乙的兩倍",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "相同",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "乙為甲的四倍",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 漆包線長度 \\(L = N(2\\pi R)\\) 相同，故匝數 \\(N \\propto \\frac{1}{R}\\)。圓形線圈中心磁場 \\(B = \\frac{\\mu_0 NI}{2R} \\propto \\frac{1}{R^2}\\)。甲半徑為乙的 \\(2\\) 倍，故 \\(B_{\\text{甲}} : B_{\\text{乙}} = 1 : 4\\)，即乙為甲的四倍。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-41",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-22",
+        "em-prof-1:phy-3:kp-23"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-v",
+        "工管-專-物理-C-w"
+      ],
+      "stemMd": "有一圈數為 \\(1000\\) 匝、長度為 \\(10\\) 公分的螺線管，其上通有 \\(5\\) 安培的電流，於螺線管內產生一均勻的磁場。另一通有 \\(10\\) 安培電流的長直導線通過螺線管的中心軸線，則此長直導線所受之磁力為多少牛頓？(磁導率為 \\(4\\pi \\times 10^{-7}\\) 特斯拉·公尺/安培)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2 \\times 10^{-2}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\pi \\times 10^{-2}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\pi \\times 10^{-2}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 螺線管內部的均勻磁場方向沿中心軸線，長直導線亦沿中心軸線放置，電流方向與磁場方向平行（夾角 \\(0^\\circ\\) 或 \\(180^\\circ\\)），由 \\(F = ILB\\sin\\theta = 0\\) 得磁力為 \\(0\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-42",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-21"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-u"
+      ],
+      "stemMd": "關於電流磁效應的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "由安培最先發現提出",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "載有固定電流導線附近的不同位置，磁場量值是固定的",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "載流導線附近的磁針一定會發生偏轉",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "載流導線附近的磁場方向與電流的方向有關",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 電流磁效應由厄斯特最先發現；磁場量值隨距導線距離反比遞減；若磁針原本即沿磁場方向排列則不偏轉；磁場方向可由安培右手定則判斷，與電流方向有關。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-43",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-3",
+        "em-prof-1:phy-3:kp-25",
+        "em-prof-1:phy-3:kp-26"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-c",
+        "工管-專-物理-C-y",
+        "工管-專-物理-C-z"
+      ],
+      "stemMd": "有一理想變壓器，其主線圈為 \\(500\\) 匝，副線圈為 \\(100\\) 匝。當主線圈接於 \\(110\\) 伏特之家用電，副線圈連接阻抗為 \\(11\\) 歐姆的負載，則下列關於變壓器的敘述何者錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "利用電磁感應原理製作",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "負載消耗的最大電功率為 \\(44\\) 瓦特",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "此變壓器為升壓變壓器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "遵守能量守恆定律",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 副線圈匝數（\\(100\\)）小於主線圈匝數（\\(500\\)），故為降壓變壓器，輸出電壓 \\(V_2 = 110 \\times \\frac{100}{500} = 22\\text{ V}\\)，負載功率 \\(P = \\frac{22^2}{11} = 44\\text{ W}\\)。故 (C) 錯誤。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-44",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-28"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ab"
+      ],
+      "stemMd": "某廣播電台之天線發出電磁波而傳遞訊息，下列關於此電磁波傳遞之敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "電場與磁場方向永遠平行",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電場與磁場方向永遠垂直",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電場與磁場方向時而平行、時而垂直，依傳播地點之氣溫而定",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "利用天線中的電子加速度運動產生電磁波，故只有電場而無磁場",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 電磁波為橫波，由相互垂直且同時垂直於傳播方向的時變電場與磁場組成。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-45",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-1",
+      "topicTags": [
+        "em-prof-1:phy-1:kp-3",
+        "em-prof-1:phy-3:kp-25",
+        "em-prof-1:phy-3:kp-27"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-A-c",
+        "工管-專-物理-C-y",
+        "工管-專-物理-C-aa"
+      ],
+      "stemMd": "如圖(十二)所示，有一擺之擺錘為一封閉路徑之銅線圈，若擺錘於均勻磁場 \\(B\\) 中來回擺盪，且線圈平面與磁場不平行，擺盪的過程中忽略空氣阻力與摩擦力，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "擺盪的過程符合力學能守恆",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "銅不受磁力吸引，故擺盪一個週期後可回到原來的高度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "線圈擺幅會逐漸變小，且會產生直流電流",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "線圈擺幅會逐漸變小，且會產生交流電流",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 銅線圈來回擺盪時，通過封閉迴路的磁通量方向與大小週期性增減變化，依冷次定律會產生方向交替改變的感應交流電流，將部分力學能轉為電熱能，故擺幅逐漸變小。故選 (D)。",
+      "images": [
+        {
+          "id": "em-prof-1-111-45-fig1",
+          "role": "stem",
+          "path": "assets/images/em-prof-1/111/em-prof-1-111-45-fig1.webp",
+          "sha256": "881b29f6e2229bdeffc41f55f6b4e77799cb1352c198e91040e21163ada8cd5e",
+          "width": 476,
+          "height": 547,
+          "caption": "圖(十二) 銅線圈單擺於均勻磁場中擺盪",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-46",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-19"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-s"
+      ],
+      "stemMd": "輸電電線會因電阻而消耗電能，電力公司為了減少在長途輸送過程中電能的損耗，通常採取何種方式輸送電力？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "降低電壓，增加電流",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "降低電壓，減少電流",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "升高電壓，減少電流",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "升高電壓，增加電流",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 輸送總功率 \\(P = IV\\) 固定時，升高電壓可減少電流；線路熱損耗 \\(P_{\\text{損}} = I^2R\\) 與電流平方成正比，故採用高電壓、小電流輸送可大幅減少損耗。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-47",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-29",
+        "em-prof-1:phy-3:kp-30",
+        "em-prof-1:phy-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ac",
+        "工管-專-物理-C-ad",
+        "工管-專-物理-D-b"
+      ],
+      "stemMd": "下列哪一位科學家發現光能量量子化的概念，並提出光子的能量正比於它的頻率？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "普朗克",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "特斯拉",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "波耳",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "愛因斯坦",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 普朗克提出黑體輻射的能量量子論；愛因斯坦於 1905 年進一步提出「光量子論」（光子概念），說明光能量由光子組成，且單顆光子能量 \\(E = hf\\) 正比於頻率，並成功解釋光電效應。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-48",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-34"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ah"
+      ],
+      "stemMd": "正子攝影是醫學上藉以觀察腫瘤細胞是否轉移與治療成效的利器，主要原理是以放射性核種氟-18 標記在葡萄糖分子，再注射入體內，新陳代謝快的腫瘤細胞將迅速吸收葡萄糖分子，氟-18 原子核內的質子在此過程裡會蛻變為中子，並放出一個 \\(\\beta\\) 正電子，\\(\\beta\\) 正電子會與周遭的電子結合後放出兩個 \\(\\gamma\\) 射線而被儀器所感測。前面敘述過程中，質子蛻變為中子放出一個 \\(\\beta\\) 正電子，或中子蛻變為質子放出一個 \\(\\beta\\) 電子的過程，是哪一種基本作用力扮演關鍵的角色？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "弱作用力",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電磁力",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "重力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "強作用力",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 原子核發生 \\(\\beta\\) 衰變（質子與中子互相轉變並放出電子或正電子）係由四種基本交互作用中的「弱作用力」所主導。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-49",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 49,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-3",
+      "topicTags": [
+        "em-prof-1:phy-3:kp-28",
+        "em-prof-1:phy-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-C-ab",
+        "工管-專-物理-D-c"
+      ],
+      "stemMd": "新冠肺炎(COVID-19) PCR 的檢測，是藉由對病毒 RNA(核醣核酸)結構的定序去理解被檢測者是否感染；同樣的，以毛髮 DNA(去氧核醣核酸)結構的比對也可證明毛髮的擁有者，或毛髮擁有者與其他人的親子關係。前述關於遺傳機制的兩種重要因子 DNA 與 RNA 結構的發現是應用何種電磁波？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紅外光",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "可見光",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "紫外線",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "X 光",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 1953 年華生與克里克解析 DNA 雙螺旋結構係依據富蘭克林拍攝的「X 光繞射圖譜」，因 X 光波長與原子間距相近，可產生清晰的晶體繞射圖形。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "em-prof-1-111-50",
+      "subject": "em-prof-1",
+      "year": 111,
+      "questionNumber": 50,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "em-prof-1:phy-4",
+      "topicTags": [
+        "em-prof-1:phy-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "工管-專-物理-D-c"
+      ],
+      "stemMd": "手機與電視的彩色顯示器，每一個顯示畫素(pixel)是以三個不同顏色的光點組成(光的三原色)，調整各光點的強度，會讓視覺產生不一樣的顏色表現，下列哪個不是這三個光點的顏色？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紅",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "黃",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "綠",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "藍",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 光的三原色為紅（R）、綠（G）、藍（B），黃色是由紅光與綠光混合而成，非三原色之一。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
