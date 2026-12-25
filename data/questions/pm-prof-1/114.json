@@ -1,0 +1,2008 @@
+{
+  "schemaVersion": 1,
+  "subject": "pm-prof-1",
+  "year": 114,
+  "tctePaperCode": "114-4y-02-1",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "pm-prof-1-114-1",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-2",
+      "topicTags": [
+        "pm-prof-1:mech-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-B-e"
+      ],
+      "stemMd": "如圖(一)所示，於三角形頂點 A、B 及 C 沿三邊線方向分別施加 \\(200\\,\\text{N}\\) 之力，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "合力為 0，對 A 點合力矩為 0",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "合力不為 0，對 A 點合力矩為 0",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "合力為 0，對 A 點合力矩不為 0",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "合力不為 0，對 A 點合力矩不為 0",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 三個大小皆為 \\(200\\,\\text{N}\\) 之力沿正三角形（邊長 \\(3\\,\\text{m}\\)）三邊首尾相接構成閉合三角形，故向量合力 \\(\\vec{R} = 0\\)。然而三力構成一逆時針旋轉之純力偶，對 A 點（以及平面上任一點）之力矩皆等於 \\(200 \\times (3\\sin 60^\\circ) = 300\\sqrt{3}\\,\\text{N-m} \\ne 0\\)。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-1-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-1-fig1.webp",
+          "sha256": "bd3faff335e493b2858fa88b62a91f5788c34322bbe924989dac6abc6cc70785",
+          "width": 587,
+          "height": 527,
+          "caption": "圖(一) 正三角形三邊施力示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-2",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-2",
+      "topicTags": [
+        "pm-prof-1:mech-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-B-a"
+      ],
+      "stemMd": "A、B 二人合力用繩索拉一拋錨車輛，車質量 \\(800\\,\\text{kg}\\)，若二人同時皆沿水平面方向對繩索施力，其所拉的繩索與車直線前進方向夾角分別為 \\(30^\\circ\\) 及 \\(60^\\circ\\)，如圖(二)所示。假設繩索不伸長並忽略繩索質量，當 A 以 \\(300\\,\\text{N}\\) 力拉車時，車輛朝車正前方直行且無偏移，此時 B 的拉力為多少 \\(\\text{N}\\)？（不計車輪與地面間摩擦力）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "100",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(100\\sqrt{3}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "300",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(300\\sqrt{3}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 車輛朝正前方直行且無側向偏移，表示側向分力平衡：\\(F_A \\sin 30^\\circ = F_B \\sin 60^\\circ\\)。代入 \\(F_A = 300\\,\\text{N}\\)：\\(300 \\times \\frac{1}{2} = F_B \\times \\frac{\\sqrt{3}}{2}\\)，解得 \\(F_B = \\frac{300}{\\sqrt{3}} = 100\\sqrt{3}\\,\\text{N}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-2-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-2-fig1.webp",
+          "sha256": "8c276a5fd25266995ec6b9f99c98da08ad2b33674ba12b8c7e158604ff6ae2f1",
+          "width": 759,
+          "height": 477,
+          "caption": "圖(二) 二人合力拉車示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-3",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-2",
+      "topicTags": [
+        "pm-prof-1:mech-2:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-B-e"
+      ],
+      "stemMd": "有一水平均勻桿重 \\(5.2\\,\\text{N}\\)，A 點為銷釘，繩繞過滑輪 D，連接於 B、C 點處，如圖(三)所示，若系統處於平衡狀態，則 A 點水平方向的支撐力為多少 \\(\\text{N}\\)？（\\(\\sqrt{2} = 1.414\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1.5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "2.0",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "2.6",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "3.2",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 桿總長 \\(4\\,\\text{m}\\)，自重 \\(5.2\\,\\text{N}\\) 作用於中點（距 A 點 \\(2\\,\\text{m}\\)）。同一繩繞過滑輪 D 張力皆為 \\(T\\)：段 BD 之水平/垂直比為 \\(3:4:5\\)（作用於 \\(x = 3\\,\\text{m}\\)），段 CD 夾角 \\(45^\\circ\\)（作用於 \\(x = 4\\,\\text{m}\\)）。對 A 點取力矩平衡：\\(T\\left(\\frac{4}{5}\\right)(3) + T\\left(\\frac{1}{\\sqrt{2}}\\right)(4) = 5.2 \\times 2 = 10.4 \\Rightarrow T(2.4 + 2\\sqrt{2}) = 10.4 \\Rightarrow T \\approx 1.989\\,\\text{N}\\)。由水平力平衡得 A 點水平支撐力：\\(A_x = T\\left(\\frac{3}{5} + \\frac{1}{\\sqrt{2}}\\right) = 1.989 \\times (0.6 + 0.707) \\approx 2.6\\,\\text{N}\\)。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-3-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-3-fig1.webp",
+          "sha256": "2aaefafedefe29169803a6c50405b9019fadc7c21de34d1282226db9261ddc2f",
+          "width": 702,
+          "height": 643,
+          "caption": "圖(三) 水平均勻桿繩索滑輪平衡示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-4",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-5",
+      "topicTags": [
+        "pm-prof-1:mech-5:kp-1",
+        "pm-prof-1:mech-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-E-a",
+        "動機-專-力學-E-b"
+      ],
+      "stemMd": "一引擎水箱電動冷卻風扇之葉片外緣距軸心 \\(30\\,\\text{cm}\\)，風扇經起動後在 5 秒內由靜止等加速至 \\(1200\\,\\text{rpm}\\)，在第 5 秒末時關於風扇葉片之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "角加速度為 \\(10\\pi\\,\\text{rad/s}^2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "外緣之切線加速度為 \\(3\\pi\\,\\text{m/s}^2\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "外緣之法線加速度為 \\(480\\pi\\,\\text{rad/s}^2\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "在這 5 秒內風扇葉片共轉了 50 轉",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 末角速度 \\(\\omega = \\frac{2\\pi \\times 1200}{60} = 40\\pi\\,\\text{rad/s}\\)。由等角加速度運動公式：\n- 角加速度 \\(\\alpha = \\frac{40\\pi - 0}{5} = 8\\pi\\,\\text{rad/s}^2\\)\n- 外緣切線加速度 \\(a_t = r\\alpha = 0.3 \\times 8\\pi = 2.4\\pi\\,\\text{m/s}^2\\)\n- 外緣法線加速度 \\(a_n = r\\omega^2 = 0.3 \\times (40\\pi)^2 = 480\\pi^2\\,\\text{m/s}^2\\)\n- 總角位移 \\(\\theta = \\frac{0 + 40\\pi}{2} \\times 5 = 100\\pi\\,\\text{rad} = \\frac{100\\pi}{2\\pi} = 50\\) 轉。\n\n故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-5",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-4",
+      "topicTags": [
+        "pm-prof-1:mech-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-D-c"
+      ],
+      "stemMd": "一人自懸崖頂以 \\(V_0\\) 之初速度鉛直上拋一石塊，已知該石塊在第 2 秒內與第 3 秒內位移之大小相等，則 \\(V_0\\) 為多少 \\(\\text{m/s}\\)？（設重力加速度 \\(g = 10\\,\\text{m/s}^2\\)，不計空氣阻力）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "10",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "15",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "20",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 鉛直上拋運動對稱於最高點。若第 2 秒內（\\(1\\sim 2\\,\\text{s}\\)）與第 3 秒內（\\(2\\sim 3\\,\\text{s}\\)）位移大小相等（一向上一向下），代表石塊恰好於 \\(t = 2\\,\\text{s}\\) 到達最高點（速度為 0）。由 \\(0 = V_0 - gt\\) 得 \\(V_0 = 10 \\times 2 = 20\\,\\text{m/s}\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-6",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-3",
+      "topicTags": [
+        "pm-prof-1:mech-3:kp-2",
+        "pm-prof-1:chassis-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-C-b",
+        "動機-專-底盤-B-a"
+      ],
+      "stemMd": "圖(四)為一單片雙面乾式離合器，離合器片的平均有效直徑 \\(d\\) 為 \\(0.4\\,\\text{m}\\)，壓板作用在離合器片之力為 \\(2000\\,\\text{N}\\)，假設離合器片與飛輪及壓板間之靜摩擦係數 \\(\\mu_s\\) 皆相同，當傳遞扭力為 \\(200\\,\\text{N-m}\\) 時離合器片即將打滑，則 \\(\\mu_s\\) 為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.125",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.25",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.0",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 單片雙面（\\(n = 2\\) 個摩擦面）離合器最大傳遞扭矩為 \\(T = n \\cdot \\mu_s \\cdot F \\cdot \\frac{d}{2} = 2 \\mu_s F \\frac{d}{2} = \\mu_s F d\\)。代入數據：\\(200 = \\mu_s \\times 2000 \\times 0.4\\)，解得 \\(\\mu_s = 0.25\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-6-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-6-fig1.webp",
+          "sha256": "daa4b3d3f9120c2b54810903b1f2dadd84e3b2607312aedc561c6f5ab264bd1c",
+          "width": 791,
+          "height": 568,
+          "caption": "圖(四) 單片雙面乾式離合器構造示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-7",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-3",
+      "topicTags": [
+        "pm-prof-1:mech-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-C-a"
+      ],
+      "stemMd": "某甲 \\(30\\,\\text{kg}\\) 重，將一長 \\(5\\,\\text{m}\\)、質量 \\(10\\,\\text{kg}\\) 之均質梯子，依靠光滑垂直牆面，梯與牆面間的夾角為 \\(\\theta\\)，如圖(五)所示。若梯子與地面間之靜摩擦係數 \\(\\mu_s\\) 為 \\(0.375\\)，當甲站立於梯子中點處且梯子不會滑動，則 \\(\\tan\\theta\\) 最大為多少？（設重力加速度 \\(g = 10\\,\\text{m/s}^2\\)，\\(\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "0.6",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "0.75",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "0.9",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "1.33",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 人與梯子總重 \\(W = (30 + 10) \\times 10 = 400\\,\\text{N}\\)，合力作用於梯子中點。地面正向力 \\(N_A = W = 400\\,\\text{N}\\)，臨界最大靜摩擦力 \\(f_A = \\mu_s N_A = 0.375 \\times 400 = 150\\,\\text{N}\\)。光滑牆面僅提供水平正向力 \\(N_B = f_A = 150\\,\\text{N}\\)。對地面接觸點取力矩平衡：\\(N_B (L\\cos\\theta) = W\\left(\\frac{L}{2}\\sin\\theta\\right) \\Rightarrow \\tan\\theta = \\frac{2N_B}{W} = 2\\mu_s = 2 \\times 0.375 = 0.75\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-7-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-7-fig1.webp",
+          "sha256": "eb9e78188a2157320f50566b8f6acbd8810444f58f9c9097adc053536200db61",
+          "width": 537,
+          "height": 616,
+          "caption": "圖(五) 梯子靠光滑牆面靜平衡示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-8",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-6",
+      "topicTags": [
+        "pm-prof-1:mech-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-F-b"
+      ],
+      "stemMd": "如圖(六)所示，A 與 B 質量分別為 \\(10\\,\\text{kg}\\) 與 \\(30\\,\\text{kg}\\)，下列敘述何者正確？（設重力加速度 \\(g = 10\\,\\text{m/s}^2\\)，忽略滑輪與繩索之摩擦及質量）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 之加速度大小為 \\(3.75\\,\\text{m/s}^2\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "A 之加速度大小為 \\(5\\,\\text{m/s}^2\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "繩子張力為 \\(50\\,\\text{N}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "繩子張力為 \\(100\\,\\text{N}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 系統加速度 \\(a = \\frac{(m_B - m_A)g}{m_A + m_B} = \\frac{(30 - 10) \\times 10}{10 + 30} = \\frac{200}{40} = 5\\,\\text{m/s}^2\\)。繩張力 \\(T = m_A(g + a) = 10 \\times (10 + 5) = 150\\,\\text{N}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-8-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-8-fig1.webp",
+          "sha256": "73d0b51cb094162554ae5cfd3decae9317d80901b4db21f3a345681d6fa0ff2e",
+          "width": 469,
+          "height": 697,
+          "caption": "圖(六) 定滑輪懸掛 A、B 兩物體示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-9",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-5",
+      "topicTags": [
+        "pm-prof-1:mech-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-E-c"
+      ],
+      "stemMd": "一砲車在水平地面上，以仰角為 \\(60^\\circ\\) 及 \\(30^\\circ\\) 分別發射甲、乙砲彈，兩砲彈初速度大小皆為 \\(300\\,\\text{m/s}\\)，則下列敘述何者錯誤？（設重力加速度 \\(g = 10\\,\\text{m/s}^2\\)，不計空氣阻力）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "砲彈甲之最大高度為 \\(3375\\,\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "砲彈乙之最大高度為 \\(1125\\,\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "砲彈甲、乙之水平射程皆為 \\(4500\\,\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "砲彈乙之飛行時間為 \\(30\\,\\text{s}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 計算各項：\n- 甲最大高度 \\(H_{\\text{甲}} = \\frac{(300\\sin 60^\\circ)^2}{2 \\times 10} = \\frac{67500}{20} = 3375\\,\\text{m}\\)（正確）\n- 乙最大高度 \\(H_{\\text{乙}} = \\frac{(300\\sin 30^\\circ)^2}{2 \\times 10} = \\frac{22500}{20} = 1125\\,\\text{m}\\)（正確）\n- 水平射程 \\(R = \\frac{300^2 \\sin 120^\\circ}{10} = 4500\\sqrt{3} \\approx 7794\\,\\text{m} \\ne 4500\\,\\text{m}\\)（**錯誤**）\n- 乙飛行時間 \\(t = \\frac{2 \\times 300\\sin 30^\\circ}{10} = 30\\,\\text{s}\\)（正確）。\n\n故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-10",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-7",
+      "topicTags": [
+        "pm-prof-1:mech-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-G-c"
+      ],
+      "stemMd": "一車輛以 \\(90\\,\\text{km/h}\\) 等速行駛，此時之車輪驅動力為 \\(3000\\,\\text{N}\\)，該車輛之輸出功率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "75 kW",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "75 HP",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "50 kW",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "50 HP",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 換算車速 \\(v = \\frac{90}{3.6} = 25\\,\\text{m/s}\\)。輸出功率 \\(P = F \\cdot v = 3000 \\times 25 = 75000\\,\\text{W} = 75\\,\\text{kW}\\)。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-11",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-7",
+      "topicTags": [
+        "pm-prof-1:mech-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-G-b"
+      ],
+      "stemMd": "有一靜止引擎之飛輪，半徑為 \\(30\\,\\text{cm}\\)，質量為 \\(20\\,\\text{kg}\\)，若起動馬達小齒輪沿飛輪之外緣切線方向施加之力為 \\(30\\,\\text{N}\\)，讓飛輪產生 \\(10\\,\\text{rad/s}^2\\) 之角加速度。不計曲軸與活塞連桿各機件之摩擦力矩，若該力持續對飛輪作用 5 秒，則作功量為多少焦耳？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "562.5",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "1125",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "1687.5",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "2250",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 5 秒內飛輪轉動角位移 \\(\\theta = \\frac{1}{2}\\alpha t^2 = \\frac{1}{2} \\times 10 \\times 5^2 = 125\\,\\text{rad}\\)。施加扭矩 \\(\\tau = F \\cdot r = 30 \\times 0.3 = 9\\,\\text{N-m}\\)，故作功 \\(W = \\tau \\cdot \\theta = 9 \\times 125 = 1125\\,\\text{J}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-12",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:mech-6",
+      "topicTags": [
+        "pm-prof-1:mech-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-力學-F-a"
+      ],
+      "stemMd": "如圖(七)所示，作用力 \\(F = 300\\,\\text{N}\\)，A 與 B 之質量分別為 \\(30\\,\\text{kg}\\) 與 \\(50\\,\\text{kg}\\)，與地面間之動摩擦係數皆為 \\(\\mu\\)，當 A 與 B 速度不為 0 的情況下，下列敘述何者正確？（設重力加速度 \\(g = 10\\,\\text{m/s}^2\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 作用於 B 之力大小與 \\(\\mu\\) 值無關",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "A 與 B 之加速度大小與 \\(\\mu\\) 值無關",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\mu = 0.25\\) 時 A 作用於 B 之力大小為 \\(125\\,\\text{N}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\mu = 0.25\\) 時 A 與 B 之加速度大小皆為 \\(2.5\\,\\text{m/s}^2\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 系統加速度 \\(a = \\frac{F - \\mu(m_A + m_B)g}{m_A + m_B} = \\frac{F}{m_A + m_B} - \\mu g\\)（與 \\(\\mu\\) 有關；\\(\\mu=0.25\\) 時 \\(a = 3.75 - 2.5 = 1.25\\,\\text{m/s}^2\\)）。隔離物體 B：\\(N_{AB} - \\mu m_B g = m_B a \\Rightarrow N_{AB} = m_B(a + \\mu g) = \\frac{m_B}{m_A + m_B}F = \\frac{50}{80} \\times 300 = 187.5\\,\\text{N}\\)，**與動摩擦係數 \\(\\mu\\) 無關**。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-12-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-12-fig1.webp",
+          "sha256": "b6ab46942f8e97ca6e30b1bf97ec49ee9c7b70f2a05bb34222c4a5f5c90104f1",
+          "width": 819,
+          "height": 302,
+          "caption": "圖(七) 雙木塊受水平推力滑動示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-13",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-1",
+      "topicTags": [
+        "pm-prof-1:engine-1:kp-4",
+        "pm-prof-1:engine-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-A-d",
+        "動機-專-引擎-G-c"
+      ],
+      "stemMd": "圖(八)為車輛引擎在不同轉速時進氣作動角（進氣行程曲軸轉角）與引擎扭力之關係圖，有關進氣作動角與引擎性能之敘述，\n\n甲：「當進氣作動角較小時，引擎在低轉速時有較大扭力輸出」；\n\n乙：「當進氣作動角較大時，引擎在高轉速 \\(10000\\,\\text{rpm}\\) 時有較大馬力輸出」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 由圖(八)曲線可知，在低轉速（如 2000～4000 rpm）時，較小的進氣作動角（\\(200^\\circ\\) 實心圓曲線）扭力最高（甲正確）；而在高轉速 \\(10000\\,\\text{rpm}\\) 時，較大的進氣作動角（\\(260^\\circ\\) 方形曲線）扭力最高，因 \\(P = T\\omega\\)，同轉速下扭力大則輸出馬力亦較大（乙正確）。故選 (A)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-13-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-13-fig1.webp",
+          "sha256": "a792f46858de966991b2798d86abc2e3a9d8b1cc01c69e08e7a48dcf4c114ec5",
+          "width": 928,
+          "height": 712,
+          "caption": "圖(八) 進氣作動角與引擎扭力轉速關係圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-14",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-2",
+      "topicTags": [
+        "pm-prof-1:engine-2:kp-3",
+        "pm-prof-1:engine-7:kp-2",
+        "pm-prof-1:engine-7:kp-3",
+        "pm-prof-1:engine-7:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-B-c",
+        "動機-專-引擎-G-b",
+        "動機-專-引擎-G-c",
+        "動機-專-引擎-G-e"
+      ],
+      "stemMd": "某引擎安裝了一個錯誤規格的曲軸，此曲軸臂長度較短，其對引擎的影響，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "活塞行程變大",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "引擎扭力變大",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "引擎壓縮比變大",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "燃燒室容積變大",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 曲軸臂長度（曲軸半徑 \\(r\\)）變短後，活塞行程 \\(S = 2r\\) **變小**、力臂縮短使扭力變小；同時上死點下降（無法到達原先最高點），使**燃燒室容積變大**、壓縮比變小。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-15",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-6",
+      "topicTags": [
+        "pm-prof-1:engine-6:kp-1",
+        "pm-prof-1:engine-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-F-a",
+        "動機-專-引擎-B-c"
+      ],
+      "stemMd": "有關往復活塞引擎工作原理與各機件之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4 缸四行程引擎的點火順序較常為 1 → 4 → 3 → 2",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "缸數愈多的引擎，其動力重疊角度大，應配置重量較重的飛輪",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "曲軸旋轉一圈時，活塞上下移動的總距離為曲軸臂長度的 4 倍",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "平衡軸轉速為曲軸的 1/2 其主要功用為減少引擎於低速運轉時的振動與噪音",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 曲軸旋轉一圈（\\(360^\\circ\\)），活塞由上死點至下死點再返回上死點，共移動 \\(2\\) 個行程 \\(= 2 \\times (2r) = 4r\\)（曲軸臂長度的 4 倍），故 (C) 正確。常見四缸點火順序為 `1-3-4-2` 或 `1-2-4-3`；缸數愈多動力重疊愈大、運轉愈平穩，所需飛輪愈輕；平衡軸轉速多為曲軸的 **2 倍**以平衡二階慣性力。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-16",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-3",
+      "topicTags": [
+        "pm-prof-1:engine-3:kp-1",
+        "pm-prof-1:engine-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-C-a",
+        "動機-專-引擎-H-c"
+      ],
+      "stemMd": "車輛產業因應 2050 淨零碳排目標，研發氫氣引擎以降低交通運具二氧化碳排放量，假設氫氣燃料跟空氣的化學反應式為 \\(2\\text{H}_2 + \\text{O}_2 + 3.76\\text{N}_2 \\to 2\\text{H}_2\\text{O} + 3.76\\text{N}_2\\)，則該引擎的理論空燃比為多少？（H、O、N 原子量分別為 1、16、14）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "15.1",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "25.1",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "34.3",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "43.3",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 燃料質量 \\(m_f = 2 \\times (2 \\times 1) = 4\\)；所需空氣質量 \\(m_a = 1 \\times (2 \\times 16) + 3.76 \\times (2 \\times 14) = 32 + 105.28 = 137.28\\)。理論空燃比 \\(\\text{AFR} = \\frac{137.28}{4} = 34.32 \\approx 34.3\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-17",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-3",
+      "topicTags": [
+        "pm-prof-1:engine-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-C-a"
+      ],
+      "stemMd": "有關汽油引擎燃料性質的敘述，\n\n甲：「氣溫低的地區應該選用雷氏蒸氣壓大的汽油，冷車引擎較易啟動」；\n\n乙：「汽油辛烷值愈高，熱值愈大，引擎愈省油」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 雷氏蒸氣壓愈大代表汽油揮發性愈強，在低溫地區較易氣化，利於冷車啟動（甲正確）；辛烷值代表抗爆性，與熱值大小無直接正比關係，高辛烷值並不代表熱值較大或較省油（乙錯誤）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-18",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-4",
+      "topicTags": [
+        "pm-prof-1:engine-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-D-c"
+      ],
+      "stemMd": "若在設計引擎潤滑系統時，考慮到未來機件老化影響，一般會將機油泵的出油量約設為需求量的二倍，因此需設置壓力調整閥避免引擎油壓過高，據上述原則，在下列何種條件下機油泵供油壓力最高？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "高轉速、機油溫度高",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "低轉速、機油溫度低",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "高轉速、機油溫度低",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "低轉速、機油溫度高",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 機油泵由引擎曲軸帶動，**轉速愈高**泵油量愈大；而**機油溫度愈低**時機油黏度愈高、流動阻力愈大，兩者疊加下機油泵供油壓力最高。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-19",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-5",
+      "topicTags": [
+        "pm-prof-1:engine-5:kp-1",
+        "pm-prof-1:engine-5:kp-2",
+        "pm-prof-1:engine-5:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-E-a",
+        "動機-專-引擎-E-b",
+        "動機-專-引擎-E-d"
+      ],
+      "stemMd": "關於引擎冷卻系統的敘述，\n\n甲：「冷卻水工作溫度一般控制在 \\(80\\sim 90^\\circ\\text{C}\\)」；\n\n乙：「水道表面結垢時，易造成散熱不良」；\n\n丙：「水箱蓋標示 \\(0.8\\,\\text{bar}\\) 是指水箱蓋真空閥的開啟壓力」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲正確，乙錯誤，丙正確",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 引擎正常冷卻水工作溫度約為 \\(80\\sim 90^\\circ\\text{C}\\)（甲正確）；水垢導熱性極差會阻礙散熱（乙正確）；水箱蓋上的壓力標示（如 \\(0.8\\,\\text{bar}\\)）指的是**壓力閥（正壓洩壓閥）**的開啟壓力，而非真空閥（丙錯誤）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-20",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-6",
+      "topicTags": [
+        "pm-prof-1:engine-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-F-a"
+      ],
+      "stemMd": "某一汽油引擎以 \\(1200\\,\\text{rpm}\\) 運轉，假設點燃混合氣燃燒需 \\(3.0\\,\\text{ms}\\)，則在此燃燒期間曲軸轉動約為多少度？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "16",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "19",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "22",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "25",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 曲軸轉速為 \\(\\frac{1200}{60} = 20\\,\\text{rev/s} = 20 \\times 360^\\circ = 7200^\\circ/\\text{s}\\)。燃燒期間 \\(3.0\\,\\text{ms} = 0.003\\,\\text{s}\\)，故曲軸轉角為 \\(7200 \\times 0.003 = 21.6^\\circ \\approx 22^\\circ\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-21",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-6",
+      "topicTags": [
+        "pm-prof-1:engine-6:kp-1",
+        "pm-prof-1:engine-6:kp-2",
+        "pm-prof-1:engine-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-F-a",
+        "動機-專-引擎-F-b",
+        "動機-專-引擎-F-c"
+      ],
+      "stemMd": "有關汽油引擎點火系統之敘述，\n\n甲：「引擎若經常在輕負荷下工作，若使用熱式火星塞，中央電極溫度較高」；\n\n乙：「為防止對通訊設備或收音機的干擾，應採用電阻 \\(1\\sim 10\\,\\Omega\\) 的低電阻式高壓線」；\n\n丙：「為使引擎產生最大動力，汽缸內的最大壓力應在 ATDC \\(10\\sim 20^\\circ\\) 發生」；\n\n丁：「霍爾式信號產生器輸出類比訊號的頻率愈高即代表引擎轉速愈快」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確、丙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙正確、丙正確",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確、丁正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "乙正確、丁錯誤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 熱式火星塞散熱路徑較長、易維持高溫避免積碳（甲正確）；防電磁干擾應使用**高電阻**（\\(\\text{k}\\Omega\\) 級）矽膠碳芯高壓線（乙錯誤）；最大燃燒壓力發生在 **ATDC \\(10\\sim 20^\\circ\\)** 可獲得最佳熱效率與動力輸出（丙正確）；霍爾式感知器輸出為**數位方波**訊號而非類比訊號（丁錯誤）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-22",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-7",
+      "topicTags": [
+        "pm-prof-1:engine-7:kp-5",
+        "pm-prof-1:engine-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-G-e",
+        "動機-專-引擎-G-b"
+      ],
+      "stemMd": "若引擎的缸徑為 \\(B\\)，行程為 \\(S\\)，安全運轉的最高轉速為 \\(N\\)，引擎的活塞平均速度為 \\(2S \\times N / 60\\)，考量引擎耐用性，活塞的平均速度需小於一定值，據此原則決定了轉速 \\(N\\)，當相同排氣量引擎之敘述，\n\n甲：「\\(B\\) 愈大，\\(S\\) 愈大」；\n\n乙：「在同一轉速下，\\(B/S\\) 愈大時，活塞平均速度愈小」；\n\n丙：「\\(B/S\\) 愈大時，最高轉速可以愈高」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙錯誤，丙正確",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 相同排氣量 \\(V_d = \\frac{\\pi}{4}B^2 S = \\text{常數}\\)，故 \\(B\\) 愈大則 \\(S\\) 愈小（甲錯誤）；同時 \\(B/S\\) 愈大（短衝程設計）代表 \\(S\\) 愈小，因此在同一轉速下活塞平均速度 \\(V_p = \\frac{2SN}{60}\\) 愈小（乙正確），且在相同安全活塞平均速度限制下可允許更高的最高轉速（丙正確）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-23",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-2",
+      "topicTags": [
+        "pm-prof-1:engine-2:kp-3",
+        "pm-prof-1:engine-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-B-c",
+        "動機-專-引擎-G-b"
+      ],
+      "stemMd": "某 4 缸往復式活塞引擎總排氣量為 \\(1800\\,\\text{cc}\\)，若壓縮比 \\(10.0\\)，曲軸臂長度 \\(4.5\\,\\text{cm}\\)，\n\n甲：「燃燒室容積（CCV）為 \\(50\\,\\text{cm}^3\\)」；\n\n乙：「汽缸截面積為 \\(50\\,\\text{cm}^2\\)」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲錯誤，乙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲正確，乙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 單缸排氣量 \\(V_d = \\frac{1800}{4} = 450\\,\\text{cm}^3\\)。由壓縮比 \\(r = 1 + \\frac{V_d}{V_c} = 10\\) 得燃燒室容積 \\(V_c = \\frac{450}{9} = 50\\,\\text{cm}^3\\)（甲正確）。活塞行程 \\(S = 2 \\times 4.5 = 9\\,\\text{cm}\\)，故汽缸截面積 \\(A = \\frac{V_d}{S} = \\frac{450}{9} = 50\\,\\text{cm}^2\\)（乙正確）。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-24",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-8",
+      "topicTags": [
+        "pm-prof-1:engine-8:kp-1",
+        "pm-prof-1:engine-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-H-a",
+        "動機-專-引擎-H-b"
+      ],
+      "stemMd": "有關引擎排放污染防治裝置之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "增加汽門重疊角度可降低混合氣燃燒溫度並減少 \\(\\text{NO}_x\\) 的產生",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "活性碳罐主要用於吸附排放廢氣中的 HC 後再導入排氣管中燃燒",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "三元觸媒轉換器是將 \\(\\text{NO}_x\\) 氧化成 \\(\\text{N}_2\\) 與 \\(\\text{O}_2\\)，CO 與 HC 還原成 \\(\\text{CO}_2\\) 及 \\(\\text{H}_2\\text{O}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "廢氣再循環（EGR）系統可降低燃燒室溫度，減少 \\(\\text{NO}_x\\) 的生成，進而增加引擎輸出功率",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 適當增加汽門重疊角度可利用殘留廢氣稀釋混合氣（內部 EGR 效應），降低最高燃燒溫度以減少 \\(\\text{NO}_x\\) 生成，故 (A) 正確。活性碳罐係吸附**油箱蒸發之 HC** 再導入**進氣歧管**燃燒；三元觸媒係將 \\(\\text{NO}_x\\) **還原**、CO 與 HC **氧化**；EGR 會使輸出功率略降。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-25",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-9",
+      "topicTags": [
+        "pm-prof-1:engine-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-I-a"
+      ],
+      "stemMd": "有關柴油引擎之敘述，\n\n甲：「同排氣量的汽油引擎與柴油引擎，柴油引擎的最小燃料消耗率會高於汽油引擎」；\n\n乙：「選擇性觸媒還原系統（SCR）使用尿素溶液將 \\(\\text{NO}_x\\) 還原」；\n\n丙：「共軌噴射式柴油引擎，其共軌常時壓力為 \\(100\\sim 200\\,\\text{bar}\\)」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙錯誤，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲錯誤，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確，丙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** 柴油引擎壓縮比與熱效率較高，最小燃料消耗率**低於**汽油引擎（甲錯誤）；SCR 系統利用車用尿素溶液（AdBlue）將 \\(\\text{NO}_x\\) 還原為 \\(\\text{N}_2\\) 與 \\(\\text{H}_2\\text{O}\\)（乙正確）；現代共軌柴油壓力常達 \\(1600\\sim 2000\\,\\text{bar}\\) 以上（丙錯誤）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-26",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-9",
+      "topicTags": [
+        "pm-prof-1:engine-9:kp-2",
+        "pm-prof-1:engine-9:kp-3",
+        "pm-prof-1:engine-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-I-b",
+        "動機-專-引擎-I-c",
+        "動機-專-引擎-I-d"
+      ],
+      "stemMd": "有關下列各型式引擎之敘述，\n\n甲：「渦輪噴射引擎（Turbojet Engine）中，負責將流體的動能轉換成旋轉機械能的是渦輪機」；\n\n乙：「液化瓦斯引擎（LPG Engine），其燃料為混合原油精煉所析出的甲烷與乙烷而生成」；\n\n丙：「迴轉活塞式引擎配備有 2 個火星塞，其三角活塞轉 2 圈共會產生 3 次的動力」，\n\n下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲正確，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲正確，乙錯誤，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙錯誤，丙正確",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 渦輪噴射引擎由渦輪機將高溫高壓燃氣動能轉換為軸旋轉機械能以帶動壓縮機（甲正確）；LPG 主要成分為**丙烷與丁烷**（乙錯誤）；迴轉活塞式引擎三角轉子每轉 **1 圈**產生 3 次動力，故轉 2 圈會產生 **6 次**動力（丙錯誤）。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-27",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:engine-7",
+      "topicTags": [
+        "pm-prof-1:engine-7:kp-2",
+        "pm-prof-1:engine-7:kp-3",
+        "pm-prof-1:chassis-2:kp-2",
+        "pm-prof-1:chassis-5:kp-2",
+        "pm-prof-1:chassis-6:kp-2",
+        "pm-prof-1:chassis-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-引擎-G-b",
+        "動機-專-引擎-G-c",
+        "動機-專-底盤-B-b",
+        "動機-專-底盤-E-b",
+        "動機-專-底盤-F-b",
+        "動機-專-底盤-G-c"
+      ],
+      "stemMd": "一車輛規格如表(一)，下列答案選項中的哪一項皆是與底盤系統有關的規格敘述？\n\n表(一)\n\n| 項目 | 規格 |\n| :---: | :--- |\n| 甲 | 最大扭力：24.8 kg-m @ 4500 rpm |\n| 乙 | 變速箱型式：無段變速 CVT |\n| 丙 | 壓縮比：11.0 : 1 |\n| 丁 | 輔助氣囊：6 個 |\n| 戊 | 煞車型式：前輪碟煞 / 後輪碟煞 |\n| 己 | 倒車顯影系統：有 |\n| 庚 | 輪胎尺寸：235/60 R18 |\n| 辛 | 安全科技：ESP 電子式車身穩定系統 |\n| 壬 | 便利科技：ACC 主動式車距調節巡航系統 |\n| 癸 | 轉向系統：EPAS 電子式動力輔助轉向系統 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙、丁、戊、癸",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "乙、戊、庚、辛、癸",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "乙、丙、己、庚、辛",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲、丙、丁、己、辛",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 底盤系統包含傳動（乙 CVT）、煞車（戊 碟煞）、車輪（庚 輪胎）、底盤電控（辛 ESP）與轉向（癸 EPAS）。甲與丙屬引擎性能規格；丁屬被動安全；己屬輔助影音/電子配備。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-28",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-2",
+      "topicTags": [
+        "pm-prof-1:chassis-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-B-b"
+      ],
+      "stemMd": "有關超速傳動（Over Drive, OD）檔位之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "只有 AT 車輛具有超速傳動",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "AT 車輛於 OD 檔位時，車輛具較大之加速性能",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "減速比小於 1，高速穩定行駛時可節省燃料消耗",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "變速箱輸出軸轉速低於輸入軸轉速，以增加輸出扭力",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 超速傳動（OD）檔之減速比**小於 1**（輸出軸轉速高於輸入軸轉速），可在高速巡航時降低引擎轉速以減少噪音、磨耗與燃料消耗，故 (C) 正確。MT 與 CVT 同樣具有減速比小於 1 之超速傳動範圍。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-29",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-2",
+      "topicTags": [
+        "pm-prof-1:chassis-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-B-c"
+      ],
+      "stemMd": "已知一 FR 車輛傳動軸轉速為 \\(800\\,\\text{rpm}\\)，差速器之角尺齒輪為 20 齒，盆形齒輪為 80 齒，當左後輪轉速為 \\(180\\,\\text{rpm}\\) 時，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "盆形齒輪轉速為 \\(320\\,\\text{rpm}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "該車輛正在左轉行駛",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "左右後輪轉速總和為 \\(640\\,\\text{rpm}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "盆形齒輪轉速大於右後輪轉速",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 盆形齒輪轉速 \\(N_0 = 800 \\times \\frac{20}{80} = 200\\,\\text{rpm}\\)。左右後輪轉速總和 \\(L + R = 2N_0 = 400\\,\\text{rpm}\\)。已知左輪 \\(L = 180\\,\\text{rpm}\\)，則右輪 \\(R = 400 - 180 = 220\\,\\text{rpm}\\)。因左輪轉速小於右輪轉速（\\(L < R\\)），表示車輛正**左轉**行駛。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-30",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-2",
+      "topicTags": [
+        "pm-prof-1:chassis-2:kp-1",
+        "pm-prof-1:chassis-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-B-a",
+        "動機-專-底盤-B-b"
+      ],
+      "stemMd": "有關汽車變速箱之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "自動手排（自手排）變速箱一般搭配扭力轉換器",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "手動自排（手自排）變速箱一般搭配膜片彈簧式離合器",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "雙離合器變速箱改變減速比時，其鋼帶長度會隨之變動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "無段變速箱（CVT）高速巡航時其主動帶盤有效直徑大於被動帶盤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** CVT 於高速巡航（超速/高齒比）時，**主動帶盤有效直徑大於被動帶盤有效直徑**，以提高輸出轉速並節省油耗，故 (D) 正確。自手排（AMT）多搭配膜片彈簧乾式離合器；手自排（傳統 AT 附手動換檔模式）多搭配扭力轉換器；雙離合器（DCT）以齒輪傳動，無鋼帶。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-31",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-3",
+      "topicTags": [
+        "pm-prof-1:chassis-3:kp-1",
+        "pm-prof-1:chassis-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-C-a",
+        "動機-專-底盤-C-b"
+      ],
+      "stemMd": "有關懸吊彈簧之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小客車懸吊通常配置片狀彈簧",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "大客車懸吊通常配置空氣彈簧",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "片狀彈簧由多片鋼片組成，其吊耳係配置於短的鋼片上",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "車輛負載變動時，空氣彈簧比其它形式彈簧較難保持一定的車身高度",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 大客車為兼顧乘坐舒適性與負載變化下之車高水平控制，通常配置**空氣彈簧**，故 (B) 正確。小客車多用圈狀彈簧；片狀彈簧吊耳位於**最長的主片**上；空氣彈簧配合車高感知器可自動調整氣壓維持固定車高。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-32",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-3",
+      "topicTags": [
+        "pm-prof-1:chassis-3:kp-1",
+        "pm-prof-1:chassis-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-C-a",
+        "動機-專-底盤-C-b"
+      ],
+      "stemMd": "有關懸吊系統避震器之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可用來吸收地面傳遞至車身的衝擊",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "安裝於車軸與車架間，用來支撐車體重量",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "僅在伸張時有減振作用者，稱為單筒式避震器",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "提高避震器阻尼值，可以於靜態下支撐較大的車體重量",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析：** 避震器藉由液壓阻尼將彈簧振動能量轉化為熱能，以抑制彈跳並吸收地面傳遞之衝擊感，故 (A) 正確。支撐靜態車體重量的是**懸吊彈簧**而非避震器；僅伸張時有阻尼作用者稱為**單作用式**避震器。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-33",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-4",
+      "topicTags": [
+        "pm-prof-1:chassis-4:kp-2",
+        "pm-prof-1:chassis-4:kp-3",
+        "pm-prof-1:chassis-7:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-D-b",
+        "動機-專-底盤-D-c",
+        "動機-專-底盤-G-b"
+      ],
+      "stemMd": "有關小型汽車常用齒條與小齒輪式（RP）轉向系統之敘述，下列哪一項正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "轉向時機構傳遞順序為方向盤 → 轉向柱 → 轉向機 → 轉向節 → 橫拉桿 → 車輪",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "機械液壓動力輔助轉向藉轉向柱左、右轉動，控制動力缸內液壓油流動方向",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "一般電子控制馬達式動力輔助轉向其電動馬達總成直接安裝在方向盤上，以減輕轉動時的阻力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電子液壓動力輔助轉向係以引擎驅動液壓泵產生液壓，轉向時，由電腦（轉向 ECU）控制動力缸內活塞移動",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 機械液壓輔助轉向（HPS）透過轉向柱末端扭力桿與旋轉控制閥，隨方向盤左右轉動分配液壓油進入動力缸左腔或右腔，故 (B) 正確。機構傳遞順序應為轉向機 → **橫拉桿** → **轉向節** → 車輪；EPS 馬達安裝於轉向柱、小齒輪或齒條上，非方向盤上；EHPS 係由**電動馬達**驅動液壓泵。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-34",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-3",
+      "topicTags": [
+        "pm-prof-1:chassis-3:kp-2",
+        "pm-prof-1:chassis-4:kp-5"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-C-b",
+        "動機-專-底盤-D-e"
+      ],
+      "stemMd": "如圖(九)所示為汽車懸吊與車輪定位角度（①、②）示意圖，下列哪一項敘述錯誤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "① 的功能可使車輛轉向後能自動回復正前方向",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "① 與 ② 角度之和，其功能可使轉向操作省力",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "懸吊系統為雞胸骨式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "圖中的 Camber 定位角度為正值",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 圖(九)所示之避震支柱直接支撐上端、下端搭配單一下控制臂之構造為**麥花臣支柱式（MacPherson Strut）懸吊**，而非雙 A 臂（雞胸骨式）懸吊，故 (C) 錯誤。圖中①為內傾角（KPI/SAI）、②為正外傾角（Camber）。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-34-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-34-fig1.webp",
+          "sha256": "8707d03d3baad185098774ad0a7b9c127b099abf08e8a861fa81b851ce84d5f3",
+          "width": 436,
+          "height": 707,
+          "caption": "圖(九) 懸吊與車輪定位角度示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-35",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-5",
+      "topicTags": [
+        "pm-prof-1:chassis-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-E-b"
+      ],
+      "stemMd": "有一輪胎規格標示如圖(十)所示，則其輪胎外（直）徑約為多少 \\(\\text{mm}\\)？（1 吋 = \\(25.4\\,\\text{mm}\\)）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "480",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "551",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "627",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "720",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 由圖(十)規格 `205/60 R15` 得：胎寬 \\(205\\,\\text{mm}\\)、扁平比 \\(60\\%\\)、輪圈直徑 \\(15\\) 吋。輪胎總外徑 \\(D = 15 \\times 25.4 + 2 \\times (205 \\times 0.6) = 381 + 246 = 627\\,\\text{mm}\\)。故選 (C)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-35-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-35-fig1.webp",
+          "sha256": "fa760a7545786e14544e278365d6d3efd54d6188a7cbf4f46a7d0f0d6364bd0d",
+          "width": 649,
+          "height": 495,
+          "caption": "圖(十) 輪胎規格標示圖（205/60 R15）",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-36",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-8",
+      "topicTags": [
+        "pm-prof-1:chassis-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-H-c"
+      ],
+      "stemMd": "有關軌道車輛底盤系統之敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "轉向機是轉向架的一部份",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "轉向架之初級懸吊通常採用扭桿彈簧",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "一般城際列車（如臺鐵、高鐵）之機械煞車大多採用氣壓煞車系統",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "渦電流煞車的作用是將驅動馬達轉換為發電機以提供列車煞車阻力",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析：** 臺鐵、高鐵等一般城際軌道列車之機械煞車普遍採用**氣壓煞車（空氣軔機）系統**，故 (C) 正確。軌道車輛靠鋼軌與錐形輪緣導向，無汽車式轉向機；初級懸吊常採鋼圈彈簧或橡膠彈簧；將驅動馬達轉為發電機者稱為**再生／電阻煞車**，非渦電流煞車。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-37",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-6",
+      "topicTags": [
+        "pm-prof-1:chassis-6:kp-1",
+        "pm-prof-1:chassis-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-F-a",
+        "動機-專-底盤-F-b"
+      ],
+      "stemMd": "如圖(十一)所示，① 為真空浮懸式煞車輔助增壓器，若將 ② 單向閥移除，僅用軟管連結至進氣歧管，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "引擎靜止時，煞車輔助增壓器會自行產生作用，造成煞車咬死",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "引擎發動後，煞車輔助增壓器會自行產生作用，造成煞車拖曳",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "引擎停止運轉後，煞車輔助增壓器仍然可以提供多次輔助推力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "於正常行駛踩煞車時，煞車輔助增壓器仍然可以提供輔助推力",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** ② 單向閥的功能是在引擎熄火或歧管真空度降低時，將負壓保留於增壓器內部以提供數次備用煞車輔助。若移除單向閥僅以軟管直連歧管，引擎正常運轉踩煞車時歧管仍提供負壓，故**仍可提供輔助推力**，但熄火後即立刻喪失真空、無法再提供多次輔助推力。故選 (D)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-37-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-37-fig1.webp",
+          "sha256": "c7563d36fae7304fa13f05ccef872afb30218b3e01f8e66cf3a4881e95e56bbf",
+          "width": 746,
+          "height": 524,
+          "caption": "圖(十一) 煞車總泵與真空輔助增壓器示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-38",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-6",
+      "topicTags": [
+        "pm-prof-1:chassis-6:kp-1",
+        "pm-prof-1:chassis-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-F-a",
+        "動機-專-底盤-F-b"
+      ],
+      "stemMd": "如圖(十二)所示之小型汽車煞車系統，總泵活塞直徑為 \\(15/16\\) 吋，煞車分泵活塞直徑為 \\(15/32\\) 吋，若煞車踏板產生之總泵推桿推力為 \\(160\\,\\text{kgf}\\) 如圖(十二)所示，則分泵活塞輸出力為多少 \\(\\text{kgf}\\)？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "30",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "40",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "50",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "60",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析：** 依巴斯噶原理 \\(\\frac{F_2}{F_1} = \\frac{A_2}{A_1} = \\left(\\frac{d_2}{d_1}\\right)^2\\)。代入 \\(d_1 = 15/16\\)、\\(d_2 = 15/32 = d_1/2\\)，故 \\(F_2 = 160 \\times \\left(\\frac{1}{2}\\right)^2 = 160 \\times \\frac{1}{4} = 40\\,\\text{kgf}\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "pm-prof-1-114-38-fig1",
+          "role": "stem",
+          "path": "assets/images/pm-prof-1/114/pm-prof-1-114-38-fig1.webp",
+          "sha256": "fba3d3dced861837ce89f949cecbd3b83d93d82950074a26d915de2461a549bb",
+          "width": 873,
+          "height": 645,
+          "caption": "圖(十二) 液壓煞車總泵與分泵尺寸示意圖",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-39",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-7",
+      "topicTags": [
+        "pm-prof-1:chassis-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-G-c"
+      ],
+      "stemMd": "有關循跡控制系統（TCS）功用之敘述，\n\n甲：「汽車行駛於濕滑地面時可防止車輪產生打滑，能提高行駛穩定性」；\n\n乙：「汽車加速瞬間可防止車輪產生打滑，能提高行駛穩定性」；\n\n丙：「汽車煞車時可防止車輪產生打滑，減少輪胎磨耗」，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲錯誤，乙正確，丙正確",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "甲錯誤，乙正確，丙錯誤",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤，丙正確",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "甲正確，乙正確，丙錯誤",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** TCS 主要防止車輛於濕滑路面起步或急加速時驅動輪空轉打滑（甲正確、乙正確）；煞車時防止車輪鎖死打滑係 **ABS（防鎖死煞車系統）**之功用（丙錯誤）。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "pm-prof-1-114-40",
+      "subject": "pm-prof-1",
+      "year": 114,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "pm-prof-1:chassis-7",
+      "topicTags": [
+        "pm-prof-1:chassis-7:kp-1",
+        "pm-prof-1:chassis-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "動機-專-底盤-G-a",
+        "動機-專-底盤-G-c"
+      ],
+      "stemMd": "汽車在行進中踩下煞車，汽車重心會往前輪移動，容易讓後車輪鎖死而產生甩尾現象，下列哪一系統可在 ABS 煞車系統作用前作動以避免車輪鎖死？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "BAS（Brake Assist System）",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "BOS（Brake Override System）",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "TCS（Traction Control System）",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "EBD（Electronic Brake-Force Distribution）",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析：** **EBD（電子煞車力分配系統）**可在 ABS 介入前，依四輪即時滑差與荷重轉移情形自動調整前後輪煞車油壓分配比例，防止後輪先鎖死造成甩尾。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
