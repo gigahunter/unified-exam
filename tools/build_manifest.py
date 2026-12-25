@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 import sys
+import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -28,13 +29,93 @@ REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "d
 
 
 TEXT_EXTENSIONS = {".json", ".md"}
+CONTENT_BUNDLE_NAME = "qbank-content.zip"
+IMAGES_BUNDLE_NAME = "qbank-images.zip"
+FIXED_ZIP_TIMESTAMP = (1980, 1, 1, 0, 0, 0)
 
 
-def sha256_file(path: Path) -> tuple[str, int]:
+def _read_normalized_bytes(path: Path) -> bytes:
     raw = path.read_bytes()
     if path.suffix.lower() in TEXT_EXTENSIONS:
         raw = raw.replace(b"\r\n", b"\n")
+    return raw
+
+
+def sha256_file(path: Path) -> tuple[str, int]:
+    raw = _read_normalized_bytes(path)
     return hashlib.sha256(raw).hexdigest(), len(raw)
+
+
+def _write_zip_entry(zf: zipfile.ZipFile, rel_path: str, raw: bytes) -> None:
+    info = zipfile.ZipInfo(filename=rel_path, date_time=FIXED_ZIP_TIMESTAMP)
+    info.compress_type = zf.compression
+    info.external_attr = 0o100644 << 16
+    zf.writestr(info, raw)
+
+
+def build_bundles(
+    repo_root: Path,
+    *,
+    manifest: dict[str, Any],
+    out_dir: Path,
+) -> dict[str, Any]:
+    root = repo_root.resolve()
+    out_dir.mkdir(parents=True, exist_ok=True)
+    content_path = out_dir / CONTENT_BUNDLE_NAME
+    images_path = out_dir / IMAGES_BUNDLE_NAME
+
+    content_count = 0
+    images_count = 0
+    with (
+        zipfile.ZipFile(
+            content_path,
+            "w",
+            compression=zipfile.ZIP_DEFLATED,
+            compresslevel=6,
+        ) as content_zf,
+        zipfile.ZipFile(
+            images_path,
+            "w",
+            compression=zipfile.ZIP_STORED,
+        ) as images_zf,
+    ):
+        for rel, entry in sorted(manifest.get("files", {}).items()):
+            classify_file(rel)
+            file_path = (root / rel).resolve()
+            if root not in file_path.parents or not file_path.is_file():
+                raise FileNotFoundError(f"Bundle source missing or out of root: {rel}")
+            raw = _read_normalized_bytes(file_path)
+            digest = hashlib.sha256(raw).hexdigest()
+            if len(raw) != entry["bytes"] or digest != entry["sha256"]:
+                raise ValueError(
+                    f"Manifest mismatch for {rel}: "
+                    f"expected ({entry['bytes']}, {entry['sha256']}), "
+                    f"got ({len(raw)}, {digest})"
+                )
+            if entry["kind"] == "image":
+                _write_zip_entry(images_zf, rel, raw)
+                images_count += 1
+            else:
+                _write_zip_entry(content_zf, rel, raw)
+                content_count += 1
+
+    content_sha, content_bytes = sha256_file(content_path)
+    images_sha, images_bytes = sha256_file(images_path)
+    return {
+        "bundleVersion": manifest["bundleVersion"],
+        "content": {
+            "file": CONTENT_BUNDLE_NAME,
+            "sha256": content_sha,
+            "bytes": content_bytes,
+            "count": content_count,
+        },
+        "images": {
+            "file": IMAGES_BUNDLE_NAME,
+            "sha256": images_sha,
+            "bytes": images_bytes,
+            "count": images_count,
+        },
+    }
 
 
 def classify_file(rel_path: str) -> dict[str, Any]:
@@ -237,7 +318,24 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="依最新聚合結果回寫更新 data/subjects.json 之 availableYears 與 questionCount",
     )
+    parser.add_argument(
+        "--package-bundles-dir",
+        type=Path,
+        default=None,
+        help="依既有 manifest.json 打包 qbank-content.zip 與 qbank-images.zip 至指定目錄",
+    )
     args = parser.parse_args(argv)
+
+    if args.package_bundles_dir is not None:
+        manifest_path = args.out or (args.root / "manifest.json")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        summary = build_bundles(
+            args.root,
+            manifest=manifest,
+            out_dir=args.package_bundles_dir,
+        )
+        print(json.dumps(summary, ensure_ascii=False))
+        return 0
 
     manifest = build_manifest(
         args.root,

@@ -30,3 +30,35 @@ jobs:
 
       - name: Generate coverage report
         run: python tools/validate_qbank.py --strict --coverage-report
+
+  publish-bundles:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Package content and image bundles
+        run: python tools/build_manifest.py --package-bundles-dir dist-bundles
+
+      - name: Publish bundles to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BUNDLE_VERSION=$(python -c "import json; print(json.load(open('manifest.json', encoding='utf-8'))['bundleVersion'])")
+          TAG="bundle-${BUNDLE_VERSION}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-bundles/qbank-content.zip dist-bundles/qbank-images.zip --clobber
+          else
+            gh release create "$TAG" dist-bundles/qbank-content.zip dist-bundles/qbank-images.zip \
+              --title "題庫打包檔 ${BUNDLE_VERSION}" \
+              --notes "由 CI 自動依據 manifest.json 打包產生，供 App 單次下載更新（qbank-content.zip、qbank-images.zip）。"
+          fi
