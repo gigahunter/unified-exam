@@ -2,20 +2,72 @@
   "schemaVersion": 1,
   "groups": [
     {
-      "slug": "business-management",
-      "tcteCode": "09",
-      "nameZh": "商業與管理群",
-      "shortNameZh": "商管群",
-      "sortOrder": 9,
+      "slug": "machinery",
+      "tcteCode": "01",
+      "nameZh": "機械群",
+      "shortNameZh": "機械群",
+      "sortOrder": 1,
       "isCrossCategory": false,
       "status": "active",
-      "mathSlug": "math-b",
+      "mathSlug": "math-c",
       "subjectSlugs": [
         "chinese",
         "english",
-        "math-b",
-        "ba-prof-1",
-        "ba-prof-2"
+        "math-c",
+        "mach-prof-1",
+        "mach-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "electrical-engineering",
+      "tcteCode": "03",
+      "nameZh": "電機與電子群電機類",
+      "shortNameZh": "電機類",
+      "sortOrder": 3,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "ee-prof-1",
+        "ee-elec-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "electronic-info",
+      "tcteCode": "04",
+      "nameZh": "電機與電子群資電類",
+      "shortNameZh": "資電類",
+      "sortOrder": 4,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "ee-prof-1",
+        "ee-info-prof-2"
       ],
       "curriculumGeneration": "108",
       "appliesToYears": [
@@ -54,6 +106,32 @@
       "historicalNote": null
     },
     {
+      "slug": "business-management",
+      "tcteCode": "09",
+      "nameZh": "商業與管理群",
+      "shortNameZh": "商管群",
+      "sortOrder": 9,
+      "isCrossCategory": false,
+      "status": "active",
+      "mathSlug": "math-b",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-b",
+        "ba-prof-1",
+        "ba-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
       "slug": "hospitality",
       "tcteCode": "17",
       "nameZh": "餐旅群",
@@ -77,6 +155,33 @@
         114
       ],
       "crossCategoryNote": null,
+      "historicalNote": null
+    },
+    {
+      "slug": "ee-cross",
+      "tcteCode": "51",
+      "nameZh": "電機與電子群（跨考）",
+      "shortNameZh": "電電跨考",
+      "sortOrder": 51,
+      "isCrossCategory": true,
+      "status": "active",
+      "mathSlug": "math-c",
+      "subjectSlugs": [
+        "chinese",
+        "english",
+        "math-c",
+        "ee-prof-1",
+        "ee-elec-prof-2",
+        "ee-info-prof-2"
+      ],
+      "curriculumGeneration": "108",
+      "appliesToYears": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "crossCategoryNote": "跨考電機類與資電類：共用專業科目(一) ee-prof-1（111–114 同卷 4-04-1，單一事實來源零複製），並同時含電機類專二 ee-elec-prof-2 與資電類專二 ee-info-prof-2。",
       "historicalNote": null
     }
   ]
