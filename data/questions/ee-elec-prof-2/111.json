@@ -1,0 +1,2473 @@
+{
+  "schemaVersion": 1,
+  "subject": "ee-elec-prof-2",
+  "year": 111,
+  "tctePaperCode": "111-4y-03-2",
+  "provenance": {
+    "sourceUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/",
+    "retrievedAt": "2026-12-25"
+  },
+  "curriculumGeneration": "108",
+  "groups": [
+    {
+      "id": "ee-elec-prof-2-111-g49",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "title": "閱讀下文,回答第 49-50 題",
+      "contextMd": "一台 2 極三相同步發電機,短節距分佈電樞繞組,電樞槽數 \\(S\\) 為 12 槽,相鄰兩槽間的電機角度以 \\(\\alpha\\) 表示、任一線圈的兩線圈邊相隔 5 槽,其電機角度以 \\(\\beta\\pi\\) 表示,節距因數以 \\(K_p\\) 表示,分佈因數以 \\(K_d\\) 表示,繞組因數以 \\(K_w\\) 表示,每相感應電勢有效值以 \\(E_{rms}\\) 表示。",
+      "images": [],
+      "questionIds": [
+        "ee-elec-prof-2-111-49-s1",
+        "ee-elec-prof-2-111-50-s2"
+      ],
+      "revision": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "ee-elec-prof-2-111-1",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-a"
+      ],
+      "stemMd": "一台 \\(5\\text{ kVA}\\)、\\(220\\text{ V}/110\\text{ V}\\) 之單相變壓器,若一次側之激磁電流為 \\(1\\text{ A}\\) 及鐵損電流為 \\(0.6\\text{ A}\\),則此變壓器之磁化電流為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.6\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.8\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1.2\\text{ A}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.6\\text{ A}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 激磁電流 \\(I_0\\) 為鐵損電流 \\(I_c\\) 與磁化電流 \\(I_m\\) 之向量和:\\[I_0 = \\sqrt{I_c^2 + I_m^2}\\]代入 \\(I_0 = 1\\text{ A}\\)、\\(I_c = 0.6\\text{ A}\\):\\[I_m = \\sqrt{I_0^2 - I_c^2} = \\sqrt{1^2 - 0.6^2} = \\sqrt{0.64} = 0.8\\text{ A}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-2",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-c"
+      ],
+      "stemMd": "有關直流發電機鐵心之渦流損失,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "因為發電機輸出是直流電,所以沒有鐵心渦流損失",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "鐵心會因渦流損失之存在而發熱",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "鐵心渦流損失與轉速無關",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "鐵心渦流損失與負載電流平方成正比",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 直流發電機之電樞鐵心在磁場中旋轉時,通過鐵心之磁通方向交變,會產生渦流並造成發熱損失。渦流損失公式為 \\(P_e = k_e f^2 B_{\\max}^2 t^2 V\\),與轉速(頻率 \\(f\\))平方及磁通密度平方成正比,與負載電流無直接平方關係。(A) 錯誤:電樞內部為交流磁化仍有渦流損;(C) 錯誤:與轉速平方成正比;(D) 錯誤:與負載電流平方成正比者為銅損。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-3",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-b"
+      ],
+      "stemMd": "有關直流發電機之外部特性曲線,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "轉速固定之下,描述電樞感應電勢與磁場電流之關係曲線",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "負載固定之下,描述端電壓與轉速之關係曲線",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "負載與磁場電流固定之下,描述電樞感應電勢與轉速之關係曲線",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "轉速與磁場電流固定之下,描述端電壓與負載電流之關係曲線",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 直流發電機外部特性曲線(外特性曲線)是指在額定轉速與磁場電流(或激磁條件)固定下,端電壓 \\(V_t\\) 隨負載電流 \\(I_L\\) 變化之關係曲線。(A) 所述為無載飽和曲線(磁化曲線)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-4",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-1",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-A-b"
+      ],
+      "stemMd": "如圖(一)所示之鐵心磁滯迴線,其中垂直軸代表磁通密度(\\(B\\)),水平軸代表磁場強度(\\(H\\)),下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a\\) 點代表最大剩磁",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(b\\) 點代表鐵心工作所需最小磁通密度",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(c\\) 點代表矯頑磁力",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(abcdefa\\) 各點所圍成的面積愈大代表磁滯損失愈小",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 觀察圖(一)之磁滯迴線:(A) \\(a\\) 點代表飽和磁通密度(最大磁通密度);(B) \\(b\\) 點為 \\(H = 0\\) 時之殘留磁通密度(剩磁);(C) \\(c\\) 點(與 \\(f\\) 點)為使 \\(B = 0\\) 所需施加之反向磁場強度,即矯頑磁力(抗磁力),正確;(D) 磁滯迴線所圍面積愈大,代表每週期磁滯損失愈大。故選 (C)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-4-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-4-fig1.webp",
+          "sha256": "9a9baf8b76acd15d537728e572c0fa5423f43c2d33dafea3e2e7a5979614db90",
+          "width": 453,
+          "height": 567,
+          "caption": "圖(一) 鐵心磁滯迴線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-5",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-8",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-8:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-H-c"
+      ],
+      "stemMd": "有關幾種電動機之起動法:(甲)分激式直流電動機之起動電阻起動、(乙)三相鼠籠式感應電動機之 \\(Y\\text{-}\\Delta\\) 起動、(丙)單相感應電動機之電容起動、(丁)三相同步電動機之阻尼繞組起動,下列敘述何者錯誤?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(甲)、(乙)兩種起動法係用以降低起動電流",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "(丙)、(丁)兩種起動法係因單繞組單相感應電動機與三相同步電動機無法自行起動",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "(丁)種起動法在起動過程中,電樞繞組應加入直流電源",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "(乙)種之 \\(Y\\text{-}\\Delta\\) 起動法亦可改用串聯電抗起動",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** (A) 正確:分激式直流電動機起動電阻起動與三相鼠籠式感應電動機 \\(Y\\text{-}\\Delta\\) 起動皆屬降壓/限流起動法,目的在降低起動電流。(B) 正確:單繞組單相感應電動機與三相同步電動機皆無自行起動轉矩。(C) 錯誤:三相同步電動機採用阻尼繞組起動法時,起動過程中定子(電樞)繞組應加入三相交流電源,並非直流電源;轉子激磁繞組則於接近同步轉速時才投入直流電源激磁。(D) 正確:三相鼠籠式感應電動機降壓起動方式包含 \\(Y\\text{-}\\Delta\\) 起動、串聯電阻(電抗)起動及補償器起動。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-6",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-9",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-I-c"
+      ],
+      "stemMd": "有關直流無刷電動機運轉,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以電刷與換向片執行機械式換向",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "運轉時電刷與換向片間會有磨耗、火花及電氣雜訊等問題",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "直接利用直流電源加到電樞繞組驅動",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "可以使用霍爾元件作為轉子磁極位置的檢測",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 直流無刷電動機(BLDC)取消電刷與換向片,改以電子換向電路配合轉子位置感測器(常用霍爾元件)偵測轉子磁極位置後,控制功率開關依序導通三相定子繞組。因此無電刷磨耗、火花與換向雜訊問題,亦不可直接以直流電源接到電樞繞組驅動。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-7",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-9",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-9:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-I-a"
+      ],
+      "stemMd": "步進角度為 \\(1.8^\\circ\\) 之步進電動機,若以每秒 2000 步之速度旋轉,則其角速度約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(31.4\\text{ rad/s}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(62.8\\text{ rad/s}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(200\\text{ rad/s}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3600\\text{ rad/s}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 每轉所需步數為:\\[N_s = \\frac{360^\\circ}{1.8^\\circ} = 200\\text{ 步/轉}\\]每秒轉速 \\(n = \\frac{2000}{200} = 10\\text{ rps}\\),故角速度為:\\[\\omega = 2\\pi n = 2\\pi \\times 10 = 20\\pi \\approx 62.8\\text{ rad/s}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-8",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-a"
+      ],
+      "stemMd": "非晶質鐵心變壓器(Amorphous Metal Transformer,AMT)採用非晶質合金材料,關於其鐵心材料與傳統矽鋼片材料之比較,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "非晶質鐵心材料厚度較矽鋼厚",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "非晶質鐵心材料硬度較矽鋼低",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "非晶質鐵心材料抗拉力強度較矽鋼小",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "非晶質鐵心材料可大幅降低無載損失",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 非晶質合金鐵心帶材極薄(約 \\(0.025\\text{ mm}\\),較傳統矽鋼片薄),硬度高、抗拉強度高、電阻率高且矯頑磁力小,可大幅降低磁滯損失與渦流損失,即大幅降低變壓器無載損失(鐵損)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-9",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-3",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-C-b"
+      ],
+      "stemMd": "一台 \\(200\\text{ V}\\) 直流串激式電動機,額定轉速為 \\(1000\\text{ rpm}\\),電樞電阻為 \\(0.5\\ \\Omega\\),串激場電阻為 \\(0.5\\ \\Omega\\),滿載時電源電流為 \\(10\\text{ A}\\),若電刷壓降與電樞反應皆忽略不計,則在外加額定電壓且滿載時之電樞反電勢為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(185\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(190\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(195\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(200\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 直流串激式電動機之電樞電流等於電源電流 \\(I_a = I_L = 10\\text{ A}\\),且電樞與串激場繞組串聯,故反電勢為:\\[E_b = V_t - I_a(R_a + R_s) = 200 - 10 \\times (0.5 + 0.5) = 190\\text{ V}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-10",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-9",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-9:kp-4"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-I-d"
+      ],
+      "stemMd": "一台定子 12 極、構造全長為 \\(3.6\\text{ m}\\) 的線性感應電動機,加上 \\(6\\text{ Hz}\\) 電源時,若轉差率為 \\(0.1\\),則動子之移動速率為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.32\\text{ m/s}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3.24\\text{ m/s}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(21.63\\text{ m/s}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(43.25\\text{ m/s}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 極距 \\(\\tau\\) 為:\\[\\tau = \\frac{L}{P} = \\frac{3.6}{12} = 0.3\\text{ m}\\]同步移動速度 \\(v_s\\) 為:\\[v_s = 2\\tau f = 2 \\times 0.3 \\times 6 = 3.6\\text{ m/s}\\]考慮轉差率 \\(S = 0.1\\),動子實際移動速率為:\\[v_r = v_s(1 - S) = 3.6 \\times (1 - 0.1) = 3.24\\text{ m/s}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-11",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 11,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-3",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-3:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-C-c"
+      ],
+      "stemMd": "一台 \\(200\\text{ V}\\) 之他(外)激式直流電動機,電樞電阻為 \\(0.5\\ \\Omega\\)。此電動機於滿載時電樞電流為 \\(10\\text{ A}\\) 及轉速為 \\(1000\\text{ rpm}\\),在固定激磁下,若電刷壓降與電樞反應皆忽略不計,則在外加額定電壓且滿載時電樞電磁功率(內生機械功率)為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1500\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1650\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1950\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2000\\text{ W}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 電樞反電勢為:\\[E_b = V_t - I_a R_a = 200 - 10 \\times 0.5 = 195\\text{ V}\\]電樞電磁功率(內生機械功率)為:\\[P_m = E_b I_a = 195 \\times 10 = 1950\\text{ W}\\]故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-12",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 12,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-b"
+      ],
+      "stemMd": "大雄任職於某一製造廠,負責一台分激式直流發電機之運轉與維護,已知該發電機之感應電勢為 \\(250\\text{ V}\\),電樞電阻為 \\(0.03\\ \\Omega\\)。因為業務擴展之需,公司需要增購一台同型式之發電機與既有發電機進行並聯運轉,共同承擔 \\(500\\text{ A}\\) 之負載電流。大雄已從市場找到感應電勢為 \\(260\\text{ V}\\) 之發電機,若分激場電流、電刷壓降與電樞反應皆忽略不計,大雄規劃兩台發電機可以平分負載電流,則新購發電機之電樞電阻,下列何者可以合乎需求?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.03\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.05\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0.07\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(0.09\\ \\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 兩台發電機平分負載電流,故每台分擔 \\(I_1 = I_2 = \\frac{500}{2} = 250\\text{ A}\\)。並聯運轉時兩機端電壓相等:\\[V_t = E_1 - I_1 R_{a1} = 250 - 250 \\times 0.03 = 242.5\\text{ V}\\]因此新購發電機之電樞電阻為:\\[R_{a2} = \\frac{E_2 - V_t}{I_2} = \\frac{260 - 242.5}{250} = \\frac{17.5}{250} = 0.07\\ \\Omega\\]故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-13",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 13,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-b"
+      ],
+      "stemMd": "一台串激式直流發電機,已知電樞電阻為 \\(0.25\\ \\Omega\\),串激場繞組電阻為 \\(0.3\\ \\Omega\\)。此發電機於運轉中外接一電阻為 \\(6.0\\ \\Omega\\) 之負載,測得串激場繞組銅損為 \\(750\\text{ W}\\),若電刷壓降與電樞反應皆忽略不計,則發電機之電樞感應電勢為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(327.5\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(318.5\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(309.5\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(300.0\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 串激式發電機中 \\(I_a = I_s = I_L = I\\)。由串激場繞組銅損求電流:\\[P_s = I^2 R_s \\Rightarrow I = \\sqrt{\\frac{750}{0.3}} = \\sqrt{2500} = 50\\text{ A}\\]電樞感應電勢為:\\[E_a = I(R_a + R_s + R_L) = 50 \\times (0.25 + 0.3 + 6.0) = 50 \\times 6.55 = 327.5\\text{ V}\\]故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-14",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 14,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-1",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-A-b"
+      ],
+      "stemMd": "有一鐵心磁路上繞有線圈 \\(N\\) 為 200 匝,如圖(二)所示,\\(\\phi\\) 為均勻分布於磁路之磁通,磁路中有一氣隙,其長度 \\(l_g\\) 為 \\(2.0\\text{ mm}\\)。假設鐵心磁路之導磁特性為理想,線圈無漏磁,並忽略氣隙之邊緣效應,且空氣之導磁係數為 \\(1.25 \\times 10^{-6}\\text{ H/m}\\)。若外加之線圈電流 \\(I\\) 為 \\(5\\text{ A}\\),則磁路之磁通密度為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.325\\text{ T}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.625\\text{ T}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(0.925\\text{ T}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.225\\text{ T}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 鐵心導磁率為理想(\\(\\mu_r \\to \\infty\\)),故磁動勢全部降落於氣隙上:\\[NI = H_g l_g = \\frac{B}{\\mu_0} l_g\\]代入數值:\\[B = \\frac{\\mu_0 N I}{l_g} = \\frac{1.25 \\times 10^{-6} \\times 200 \\times 5}{2.0 \\times 10^{-3}} = 0.625\\text{ T}\\]故選 (B)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-14-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-14-fig1.webp",
+          "sha256": "caa23bdad3bdb1d78fe6593cbbe85ac2066ef29f3aad8aa0918fc3d139c06625",
+          "width": 791,
+          "height": 396,
+          "caption": "圖(二) 含氣隙之鐵心磁路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-15",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 15,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-E-a"
+      ],
+      "stemMd": "有關三相感應電動機以定子為參考之定子旋轉磁場轉速與轉子旋轉磁場轉速,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩者不相等,隨電源頻率而變",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "兩者相等,隨電源頻率而變",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "兩者不相等,隨負載而變",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "兩者相等,隨負載而變",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 三相感應電動機以定子為參考時,定子旋轉磁場轉速為同步轉速 \\(n_s = \\frac{120f}{P}\\);轉子旋轉磁場相對於轉子之轉速為 \\(S n_s\\),而轉子本身機械轉速為 \\((1 - S)n_s\\),故轉子磁場相對於定子之轉速為 \\((1 - S)n_s + S n_s = n_s\\)。因此兩者相等,且均隨電源頻率 \\(f\\) 而變。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-16",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 16,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-6",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-F-a"
+      ],
+      "stemMd": "分相式單相感應電動機,當轉子靜止時,僅主繞組通入單相交流電源,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "定子產生單旋轉磁場,轉子靜止",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "定子產生單旋轉磁場,轉子起動運轉",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "定子產生雙旋轉磁場,轉子靜止",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "定子產生雙旋轉磁場,轉子起動運轉",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 依雙旋轉磁場理論,單相脈動磁場可分解為兩個大小相等、轉速相同但方向相反之旋轉磁場(順轉與逆轉磁場)。當轉子靜止(\\(S = 1\\))時,兩磁場產生之轉矩大小相等、方向相反,合成淨起動轉矩為零,故轉子靜止無法自行起動。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-17",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 17,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-E-b"
+      ],
+      "stemMd": "一台 6 極、\\(277\\sqrt{3}\\text{ V}\\)、\\(60\\text{ Hz}\\)、\\(50\\text{ hp}\\) 三相感應電動機,在滿載及功率因數為 \\(0.85\\) 的情況下,定子線電流為 \\(60\\text{ A}\\),其效率約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(88.0\\%\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(86.5\\%\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(85.1\\%\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(82.5\\%\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 輸出功率:\\[P_{\\text{out}} = 50 \\times 746 = 37300\\text{ W}\\]輸入功率:\\[P_{\\text{in}} = \\sqrt{3} V_L I_L \\cos\\theta = \\sqrt{3} \\times 277\\sqrt{3} \\times 60 \\times 0.85 = 42381\\text{ W}\\]效率為:\\[\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} \\times 100\\% = \\frac{37300}{42381} \\times 100\\% \\approx 88.0\\%\\]故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-18",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 18,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-E-b"
+      ],
+      "stemMd": "一台 6 極、\\(220\\text{ V}\\)、\\(60\\text{ Hz}\\)、\\(15\\text{ hp}\\) 三相感應電動機,滿載轉差率 \\(S\\) 為 \\(5\\%\\),若同步角速度為 \\(\\omega_s\\)、滿載轉速為 \\(n_r\\),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\omega_s = 120\\pi\\text{ rad/s}\\)、\\(n_r = 1200\\text{ rpm}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\omega_s = 120\\pi\\text{ rad/s}\\)、\\(n_r = 1140\\text{ rpm}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\omega_s = 40\\pi\\text{ rad/s}\\)、\\(n_r = 1200\\text{ rpm}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\omega_s = 40\\pi\\text{ rad/s}\\)、\\(n_r = 1140\\text{ rpm}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 同步轉速為:\\[n_s = \\frac{120f}{P} = \\frac{120 \\times 60}{6} = 1200\\text{ rpm}\\]同步角速度為:\\[\\omega_s = \\frac{2\\pi n_s}{60} = \\frac{2\\pi \\times 1200}{60} = 40\\pi\\text{ rad/s}\\]滿載轉速為:\\[n_r = n_s(1 - S) = 1200 \\times (1 - 0.05) = 1140\\text{ rpm}\\]故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-19",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 19,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-E-b"
+      ],
+      "stemMd": "一台 \\(Y\\) 接 \\(220\\text{ V}\\)、\\(60\\text{ Hz}\\)、\\(10\\text{ hp}\\) 三相感應電動機,滿載轉速為 \\(1710\\text{ rpm}\\),若極數為 \\(P\\)、滿載轉差率為 \\(S\\),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(P = 6\\)、\\(S = 5\\%\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(P = 6\\)、\\(S = 4\\%\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(P = 4\\)、\\(S = 5\\%\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(P = 4\\)、\\(S = 4\\%\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** \\(60\\text{ Hz}\\) 感應電動機常見同步轉速為 \\(3600\\) (2極)、\\(1800\\) (4極)、\\(1200\\) (6極) \\(\\text{rpm}\\)。滿載轉速 \\(1710\\text{ rpm}\\) 略低於 \\(1800\\text{ rpm}\\),故極數 \\(P = 4\\),同步轉速 \\(n_s = 1800\\text{ rpm}\\)。滿載轉差率:\\[S = \\frac{n_s - n_r}{n_s} \\times 100\\% = \\frac{1800 - 1710}{1800} \\times 100\\% = 5\\%\\]故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-20",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 20,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-8",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-H-b"
+      ],
+      "stemMd": "一台 4 極、\\(240\\text{ V}\\)、\\(60\\text{ Hz}\\) 三相同步電動機,在額定狀態下運轉,電動機的輸入線電流為 \\(75\\text{ A}\\),功率因數為 \\(0.88\\) 滯後,若效率為 \\(0.9\\),則其輸出轉矩約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(75.7\\text{ N}\\cdot\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(131.1\\text{ N}\\cdot\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(188.4\\text{ N}\\cdot\\text{m}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(24692\\text{ N}\\cdot\\text{m}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 輸出功率為:\\[P_{\\text{out}} = \\sqrt{3} V_L I_L \\cos\\theta \\cdot \\eta = \\sqrt{3} \\times 240 \\times 75 \\times 0.88 \\times 0.9 \\approx 24692.1\\text{ W}\\]同步轉速:\\[n_s = \\frac{120 \\times 60}{4} = 1800\\text{ rpm}\\]角速度 \\(\\omega_s = \\frac{2\\pi \\times 1800}{60} = 60\\pi\\text{ rad/s}\\),輸出轉矩為:\\[T = \\frac{P_{\\text{out}}}{\\omega_s} = \\frac{24692.1}{60\\pi} \\approx 131.0\\text{ N}\\cdot\\text{m}\\]最接近選項 (B) \\(131.1\\text{ N}\\cdot\\text{m}\\)。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-21",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 21,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-6",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-F-c"
+      ],
+      "stemMd": "單相電源串接三極交流開關 TRIAC(Tri-electrode Alternating Current Switch,TRIAC)電路之後,再供電給小型單相感應電動機,可使電動機無段變速操作,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "TRIAC 的觸發角越大,輸出頻率越高,電動機轉速越快",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "TRIAC 的觸發角越小,輸出頻率越高,電動機轉速越快",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "TRIAC 的觸發角越大,輸出電壓有效值越高,電動機轉速越快",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "TRIAC 的觸發角越小,輸出電壓有效值越高,電動機轉速越快",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** TRIAC 屬於交流相位控制調壓元件,不改變電源頻率。觸發角(點火角)越小,導通角越大,輸出電壓有效值越高,電動機轉矩增大而轉速越快。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-22",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 22,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-a"
+      ],
+      "stemMd": "一台 \\(100\\text{ kVA}\\)、\\(2000\\text{ V}/200\\text{ V}\\) 之單相變壓器,若變壓器以其額定作為基準值之等效阻抗標么值為 \\(0.02\\),則此變壓器一次側等效阻抗為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(0.4\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(0.8\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4.0\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(8.0\\ \\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 一次側基準阻抗為:\\[Z_{B1} = \\frac{V_{1}^2}{S_B} = \\frac{2000^2}{100 \\times 10^3} = 40\\ \\Omega\\]一次側等效阻抗實際值為:\\[Z_{e1} = Z_{pu} \\times Z_{B1} = 0.02 \\times 40 = 0.8\\ \\Omega\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-23",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 23,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-b"
+      ],
+      "stemMd": "一部三相變壓器由三台減極性之單相變壓器組成,且於此三相變壓器的一次側外接正相序三相電源,若三相變壓器一次側線電壓之相位角落後二次側線電壓之相位角 \\(30^\\circ\\),則下列接法何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(Y\\text{-}Y\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(Y\\text{-}\\Delta\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\Delta\\text{-}\\Delta\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\Delta\\text{-}Y\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** \\(Y\\text{-}Y\\) 與 \\(\\Delta\\text{-}\\Delta\\) 接法之一、二次側線電壓相位差為 \\(0^\\circ\\)(或 \\(180^\\circ\\))。在正相序電源與減極性接線下,\\(\\Delta\\text{-}Y\\) 接法之二次側線電壓 \\(\\vec{V}_{ab} = \\vec{V}_{an} - \\vec{V}_{bn}\\) 超前一次側線電壓 \\(\\vec{V}_{AB}\\) 共 \\(30^\\circ\\)(即一次側線電壓落後二次側線電壓 \\(30^\\circ\\));而 \\(Y\\text{-}\\Delta\\) 接法則是二次側線電壓落後一次側 \\(30^\\circ\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-24",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 24,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-6",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-F-b"
+      ],
+      "stemMd": "一台 \\(3/4\\text{ hp}\\)、\\(110\\text{ V}\\)、\\(60\\text{ Hz}\\) 單相電容起動式感應電動機,主繞組的阻抗為 \\((3.3 + j4.4)\\ \\Omega\\),輔助繞組的阻抗為 \\((8 + j3)\\ \\Omega\\),欲使主繞組電流與輔助繞組電流相差 \\(90^\\circ\\) 相位角,則起動電容器之容量應為何?(\\(\\tan^{-1}\\frac{4}{3} \\approx 53^\\circ\\),\\(\\tan^{-1}\\frac{3}{4} \\approx 37^\\circ\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{1}{980\\pi}\\text{ F}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{1}{1080\\pi}\\text{ F}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{1}{1180\\pi}\\text{ F}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{1}{1280\\pi}\\text{ F}\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 主繞組阻抗角:\\[\\theta_m = \\tan^{-1}\\frac{4.4}{3.3} = \\tan^{-1}\\frac{4}{3} \\approx 53^\\circ\\]即主繞組電流落後電源電壓 \\(53^\\circ\\)。欲使輔助繞組電流與主繞組電流相差 \\(90^\\circ\\),則輔助繞組(含串聯電容)電流須超前電源電壓 \\(90^\\circ - 53^\\circ = 37^\\circ\\),即阻抗角為 \\(-37^\\circ\\):\\[\\frac{X_a - X_C}{R_a} = -\\tan 37^\\circ \\approx -\\frac{3}{4}\\]代入 \\(R_a = 8\\ \\Omega\\)、\\(X_a = 3\\ \\Omega\\):\\[3 - X_C = -8 \\times \\frac{3}{4} = -6 \\Rightarrow X_C = 9\\ \\Omega\\]故起動電容器容量為:\\[C = \\frac{1}{2\\pi f X_C} = \\frac{1}{2\\pi \\times 60 \\times 9} = \\frac{1}{1080\\pi}\\text{ F}\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-25",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 25,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-b"
+      ],
+      "stemMd": "一台短並聯複激式直流發電機,其電樞電阻為 \\(0.2\\ \\Omega\\),串激場電阻為 \\(0.02\\ \\Omega\\),分激場電阻為 \\(50\\ \\Omega\\)。當發電機外接負載運轉時,已知其電樞感應電勢為 \\(261\\text{ V}\\),分激場電壓為 \\(250\\text{ V}\\),若電刷壓降與電樞反應皆忽略不計,則負載消耗之功率為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(12.45\\text{ kW}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12.05\\text{ kW}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(11.65\\text{ kW}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(11.25\\text{ kW}\\)",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 短並聯複激式發電機中,電樞電流為:\\[I_a = \\frac{E_a - V_f}{R_a} = \\frac{261 - 250}{0.2} = 55\\text{ A}\\]分激場電流為:\\[I_f = \\frac{V_f}{R_f} = \\frac{250}{50} = 5\\text{ A}\\]負載電流為:\\[I_L = I_a - I_f = 55 - 5 = 50\\text{ A}\\]端電壓為:\\[V_t = V_f - I_L R_s = 250 - 50 \\times 0.02 = 249\\text{ V}\\]負載消耗功率為:\\[P_L = V_t I_L = 249 \\times 50 = 12450\\text{ W} = 12.45\\text{ kW}\\]故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-26",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 26,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-b"
+      ],
+      "stemMd": "一台 12 極他(外)激式直流發電機,其電樞繞組為單分疊繞,共有 600 根導體,且已知發電機之每極磁通為 \\(0.021\\text{ Wb}\\)。當發電機工作於每秒轉速為 25 轉,外接 \\(15\\ \\Omega\\) 之負載,並消耗 \\(6\\text{ kW}\\) 之功率,此時發電機之電壓調整率為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(11\\%\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(9\\%\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7\\%\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\%\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 單分疊繞之並聯路徑數 \\(a = P = 12\\),故無載感應電勢(每分鐘轉速 \\(n = 25 \\times 60 = 1500\\text{ rpm}\\))為:\\[E = \\frac{PZ\\phi n}{60a} = \\frac{12 \\times 600 \\times 0.021 \\times 25}{12} = 315\\text{ V}\\]負載消耗 \\(6\\text{ kW}\\) 且 \\(R_L = 15\\ \\Omega\\),故滿載端電壓為:\\[V_{FL} = \\sqrt{P_L R_L} = \\sqrt{6000 \\times 15} = \\sqrt{90000} = 300\\text{ V}\\]電壓調整率為:\\[VR = \\frac{E - V_{FL}}{V_{FL}} \\times 100\\% = \\frac{315 - 300}{300} \\times 100\\% = 5\\%\\]故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-27",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 27,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-7",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-7:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-G-c"
+      ],
+      "stemMd": "甲、乙兩台三相同步發電機,容量皆為 \\(1000\\text{ kVA}\\),其轉速-負載關係皆為下垂直線,甲機單獨使用時,無載時頻率為 \\(60\\text{ Hz}\\),滿載時降為 \\(59\\text{ Hz}\\);乙機單獨使用時,無載時頻率為 \\(60\\text{ Hz}\\),滿載時降為 \\(59.5\\text{ Hz}\\)。若兩機並聯運用,供應 \\(1200\\text{ kW}\\) 功率因數為 1 的負載,則系統的頻率為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(59.2\\text{ Hz}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(59.4\\text{ Hz}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(59.6\\text{ Hz}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(59.8\\text{ Hz}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 兩機之頻率-功率斜率分別為:\\[s_1 = \\frac{1000\\text{ kW}}{60 - 59} = 1000\\text{ kW/Hz},\\quad s_2 = \\frac{1000\\text{ kW}}{60 - 59.5} = 2000\\text{ kW/Hz}\\]並聯後系統頻率下降 \\(\\Delta f\\) 滿足:\\[P_1 + P_2 = (s_1 + s_2)\\Delta f = 1200 \\Rightarrow (1000 + 2000)\\Delta f = 1200 \\Rightarrow \\Delta f = 0.4\\text{ Hz}\\]故系統頻率為 \\(f = 60 - 0.4 = 59.6\\text{ Hz}\\)。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-28",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 28,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-a"
+      ],
+      "stemMd": "一台 \\(10\\text{ kVA}\\)、\\(400\\text{ V}/200\\text{ V}\\) 之變壓器,換算於二次側之等效電阻為 \\(0.08\\ \\Omega\\) 及等效電抗為 \\(0.08\\ \\Omega\\),當滿載且負載功率因數為 \\(0.8\\) 滯後時,其電壓調整率約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1\\%\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1.8\\%\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\%\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2.8\\%\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 二次側滿載額定電流為:\\[I_2 = \\frac{10000}{200} = 50\\text{ A}\\]電阻與電抗之百分壓降分別為:\\[p = \\frac{I_2 R_{e2}}{V_2} = \\frac{50 \\times 0.08}{200} = 0.02 = 2\\%,\\quad q = \\frac{I_2 X_{e2}}{V_2} = \\frac{50 \\times 0.08}{200} = 0.02 = 2\\%\\]滯後功率因數 \\(\\cos\\theta = 0.8\\),則 \\(\\sin\\theta = 0.6\\),電壓調整率近似為:\\[VR \\approx p\\cos\\theta + q\\sin\\theta = 2\\% \\times 0.8 + 2\\% \\times 0.6 = 2.8\\%\\]故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-29",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 29,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-E-b"
+      ],
+      "stemMd": "如圖(三)所示之三相感應電動機每相近似等效電路,若最大電磁轉矩產生時的轉差率為 \\(S_{T\\max}\\),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(S_{T\\max} = \\frac{R_1}{\\sqrt{R_1^2 + (X_1 + X_2')^2}}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(S_{T\\max} = \\frac{R_1}{\\sqrt{(R_1 + R_2')^2 + (X_1 + X_2')^2}}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(S_{T\\max} = \\frac{R_2'}{\\sqrt{R_1^2 + (X_1 + X_2')^2}}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(S_{T\\max} = \\frac{R_2'}{\\sqrt{(R_1 + R_2')^2 + (X_1 + X_2')^2}}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 由三相感應電動機每相近似等效電路(激磁支路移至輸入端),依最大功率轉移定理,當轉子等效電阻 \\(\\frac{R_2'}{S}\\) 等於其戴維寧等效阻抗大小時,產生最大電磁轉矩:\\[\\frac{R_2'}{S_{T\\max}} = \\sqrt{R_1^2 + (X_1 + X_2')^2} \\Rightarrow S_{T\\max} = \\frac{R_2'}{\\sqrt{R_1^2 + (X_1 + X_2')^2}}\\]故選 (C)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-29-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-29-fig1.webp",
+          "sha256": "9fcd74d56fd5e463ad250022e83c9b031cc964ff8b560dda0f067bbae3c73c30",
+          "width": 928,
+          "height": 405,
+          "caption": "圖(三) 三相感應電動機每相近似等效電路",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-30",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 30,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-3",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-C-b"
+      ],
+      "stemMd": "一台 \\(200\\text{ V}\\) 直流分(並)激式電動機,電樞電阻為 \\(0.5\\ \\Omega\\),分激場電阻為 \\(100\\ \\Omega\\),額定轉速為 \\(2000\\text{ rpm}\\),額定電流為 \\(30\\text{ A}\\),電刷壓降與電樞反應皆忽略不計,若要維持電動機的輸出轉矩不變,並利用電樞電阻控速法將轉速控制為額定轉速之 \\(2/3\\) 倍,則於額定電壓與電流時,電樞繞組應串聯之電阻約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.1\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2.2\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3.3\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4.4\\ \\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 分激場電流 \\(I_f = \\frac{200}{100} = 2\\text{ A}\\),額定電樞電流 \\(I_a = 30 - 2 = 28\\text{ A}\\)。因磁通 \\(\\phi\\) 與轉矩 \\(T \\propto \\phi I_a\\) 皆維持不變,故 \\(I_a\\) 仍為 \\(28\\text{ A}\\)。原本反電勢為:\\[E_{b1} = V_t - I_a R_a = 200 - 28 \\times 0.5 = 186\\text{ V}\\]轉速降為原來的 \\(\\frac{2}{3}\\) 倍時,反電勢為:\\[E_{b2} = \\frac{2}{3} E_{b1} = \\frac{2}{3} \\times 186 = 124\\text{ V}\\]由 \\(E_{b2} = V_t - I_a(R_a + R_{\\text{ext}})\\) 得串聯電阻:\\[R_{\\text{ext}} = \\frac{200 - 124}{28} - 0.5 = \\frac{76}{28} - 0.5 \\approx 2.21\\ \\Omega \\approx 2.2\\ \\Omega\\]故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-31",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 31,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-a"
+      ],
+      "stemMd": "一台 \\(500\\text{ kVA}\\)、\\(22.8\\text{ kV}/11.4\\text{ kV}\\) 之單相變壓器,已知一次側繞組之電阻為 \\(4\\ \\Omega\\) 及漏磁電抗為 \\(8\\ \\Omega\\),二次側繞組之電阻為 \\(1\\ \\Omega\\) 及漏磁電抗為 \\(2\\ \\Omega\\),若忽略變壓器之激磁迴路,則此變壓器一次側之等效阻抗約為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(8.2\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(16.5\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(17.9\\ \\Omega\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(24.3\\ \\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 匝數比 \\(a = \\frac{22.8}{11.4} = 2\\)。換算至一次側之等效電阻與漏磁電抗為:\\[R_{e1} = R_1 + a^2 R_2 = 4 + 2^2 \\times 1 = 8\\ \\Omega\\]\\[X_{e1} = X_1 + a^2 X_2 = 8 + 2^2 \\times 2 = 16\\ \\Omega\\]故一次側等效阻抗大小為:\\[Z_{e1} = \\sqrt{R_{e1}^2 + X_{e1}^2} = \\sqrt{8^2 + 16^2} = \\sqrt{320} \\approx 17.9\\ \\Omega\\]故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-32",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 32,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-5:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-E-c"
+      ],
+      "stemMd": "如圖(四)所示之 \\(110\\text{ V}/220\\text{ V}\\) 電容起動式單相感應電動機極性測試接線,\\(M_1\\)、\\(M_2\\) 與 \\(M_3\\)、\\(M_4\\) 分別為兩個行駛(主)繞組之端子,\\(S_1\\)、\\(S_2\\) 為起動繞組之端子,起動繞組與行駛繞組空間上彼此互隔 \\(90^\\circ\\) 電機角,\\(SW\\) 為離心開關,\\(C\\) 為起動電容,\\(V_1\\) 與 \\(V_2\\) 為指針式直流電壓表,則於按下按鈕開關(\\(PB\\))後,觀察導通瞬間之電壓表指針變動,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(V_1\\) 順時針偏轉一下後回到 \\(0\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(V_1\\) 順時針偏轉至 \\(3\\text{ V}\\) 之後靜止",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(V_1\\) 逆時針偏轉一下後回到 \\(0\\text{ V}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(V_1\\) 不偏轉",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 由圖(四)可見,按下 \\(PB\\) 導通瞬間,\\(3\\text{ V}\\) 直流電源正極接至主繞組 \\(M_1\\)(打點端)、負極接至 \\(M_2\\),電流由打點端流入使磁通瞬間增加。依互感應打點極性規則,同軸耦合之另一主繞組 \\(M_3\\)(打點端)相對於 \\(M_4\\) 瞬間感應正電壓。因直流電壓表 \\(V_1\\) 之正端接 \\(M_3\\)、負端接 \\(M_4\\),故指針會順時針偏轉一下;待電流進入穩態(\\(\\frac{di}{dt} = 0\\))後感應電勢歸零,指針回到 \\(0\\text{ V}\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-32-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-32-fig1.webp",
+          "sha256": "66a26954049c61dc996614801211e6c930d9fe6464db233eb8c9d913a5759d89",
+          "width": 1404,
+          "height": 746,
+          "caption": "圖(四) 單相電容起動式感應電動機極性測試接線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-33",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 33,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-4:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-D-a"
+      ],
+      "stemMd": "單相變壓器以交流法做極性測試時,AC 電源接於高壓側,下列接線何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-33-opt-a",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-33-opt-a.webp",
+              "sha256": "a9a224ba6abd8060463ea294fd98dfe4123c828aba7ecfef0f531de5fc400a26",
+              "width": 681,
+              "height": 450,
+              "caption": "選項 (A) 接線圖",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-33-opt-b",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-33-opt-b.webp",
+              "sha256": "c00635435eeaffbe4b6b21a5e2774b1934dd7764d20d074cc0f94739348e2fd7",
+              "width": 823,
+              "height": 373,
+              "caption": "選項 (B) 接線圖",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-33-opt-c",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-33-opt-c.webp",
+              "sha256": "2809ce36d838d0817333535da8883ac7fe123fc27b030cad6d3c137ed7a63097",
+              "width": 801,
+              "height": 342,
+              "caption": "選項 (C) 接線圖",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-33-opt-d",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-33-opt-d.webp",
+              "sha256": "a9b366793692eee8dd63965d636b5a53b6d2ff3dbc9c39694e227c238208fab1",
+              "width": 699,
+              "height": 426,
+              "caption": "選項 (D) 接線圖",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 單相變壓器交流極性測試法之標準接線為:AC 電源接於高壓側(\\(H_1\\)、\\(H_2\\))並並聯電壓表 \\(V_1\\) 量測一次側電壓;將高、低壓側相鄰端子之一對(如 \\(H_2\\) 與 \\(X_2\\))短接;再於另一對端子(\\(H_1\\) 與 \\(X_1\\))間跨接電壓表 \\(V_2\\),比較 \\(V_2\\) 與 \\(V_1\\) 大小以判定減極性(\\(V_2 < V_1\\))或加極性(\\(V_2 > V_1\\))。(B)、(C) 未短接高、低壓側端子,僅量測二次側電壓;(D) 未短接 \\(H_1\\) 與 \\(X_1\\),\\(V_2\\) 無法形成有效判斷迴路。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-34",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 34,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-8",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-8:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-H-b"
+      ],
+      "stemMd": "三相同步電動機於正常操作範圍下,若輸入電壓與輸出功率固定時,則下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "激磁電流由最小量增加時,電樞電流先增加後減少",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "激磁電流由最小量增加時,功率因數先減少後增加",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "激磁電流不足時,電樞電流相位越前輸入電壓",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電樞反電勢相位總是滯後輸入電壓",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 三相同步電動機在輸入電壓與輸出功率固定下:(A) 由 V 形曲線可知,激磁電流由小增大時,電樞電流先減少後增加;(B) 由倒 V 形曲線可知,功率因數先增加(滯後→1)後減少(1→超前);(C) 欠激(激磁電流不足)時,電樞電流滯後輸入電壓;(D) 電動機運轉時須自電源吸收實功率,電樞反電勢 \\(\\vec{E}_a\\) 相位恆滯後輸入電壓 \\(\\vec{V}\\) 一負載角 \\(\\delta\\)。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-35",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 35,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-5:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-E-a"
+      ],
+      "stemMd": "一台 2 極、12 槽三相感應電動機之定子採雙層分佈繞線,線圈節距為 \\(5/6\\),若 A 相第 1 個線圈之兩邊分別標示為 1 與 101,第 2 個線圈之兩邊分別標示為 2 與 102,1 在第 1 槽上層,2 在第 2 槽上層,以此類推其他各線圈之標示及位置,則下列何者錯誤?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 相之第 3 個與第 4 個線圈分別位於第 7 槽與第 8 槽上層",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "B 相之第 1 個與第 2 個線圈分別位於第 5 槽與第 6 槽上層",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "C 相之第 1 個與第 2 個線圈分別位於第 9 槽與第 10 槽上層",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "A 相之 101 與 102 線圈邊分別位於第 7 槽與第 8 槽下層",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 極距 \\(Y_p = \\frac{S}{P} = \\frac{12}{2} = 6\\) 槽。因採 \\(5/6\\) 短節距繞線,線圈節距 \\(Y_s = 6 \\times \\frac{5}{6} = 5\\) 槽。每極每相槽數 \\(m = \\frac{12}{3 \\times 2} = 2\\) 槽,相帶分布依序為:A+(1,2)、C−(3,4)、B+(5,6)、A−(7,8)、C+(9,10)、B−(11,12)。因此:(A)、(B)、(C) 皆正確;(D) 1 在第 1 槽上層,故其另一邊 101 位於第 \\(1 + 5 = 6\\) 槽下層;2 在第 2 槽上層,故 102 位於第 \\(2 + 5 = 7\\) 槽下層,而非第 7、8 槽下層。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-36",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 36,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-3",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-C-b"
+      ],
+      "stemMd": "直流分(並)激式發電機實驗時,若不慎將發電機之兩輸出端子持續短路,則下列現象何者較為可能發生?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "發生巨大短路電流而把電樞繞組燒毀",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "輸出之短路電流會把磁場繞組燒毀",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "若不靠實驗機台之回授電流使原動機停止,則會造成電樞繞組燒毀",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "輸出電壓、電流立即減少,自動形成短路保護功能",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 直流分(並)激式發電機之分激場繞組與輸出端並聯。當輸出端子發生短路時,端電壓急劇下降為接近零,導致分激場電流與磁通迅速消失,感應電勢大幅下降,輸出電壓與電流隨即減少(僅剩剩磁所產生之小電流),具有自動短路保護特性。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-37",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 37,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-6",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-6:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-F-c"
+      ],
+      "stemMd": "如圖(五)所示同步電動機之凸極轉子具有激磁繞組(\\(F_1\\)、\\(F_2\\) 為激磁繞組之端子)與阻尼繞組,\\(PF\\) 為功率因數表,當同步電動機做負載特性實驗時,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "起動同步電動機時須按下按鈕開關(\\(PB\\)),以避免阻尼繞組感應電壓過高",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "當轉速達 \\(75\\%\\) 的同步轉速時,放開按鈕開關(\\(PB\\)),轉子激磁繞組由直流電源(\\(DC\\))激磁",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "改變激磁電流,記錄電樞電流與功率因數之變化",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "將同步電動機之磁粉制動器設為定轉矩模式",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 同步電動機負載特性實驗係固定電源電壓與轉子激磁電流,逐步改變負載轉矩(將磁粉制動器設為定轉矩模式),記錄電樞電流與功率因數等變化。(A) 起動時應閉合放電/保護電阻迴路而非短路激磁繞組,防止的是「激磁繞組」感應高壓;(B) 通常於轉速達 \\(95\\%\\) 以上接近同步轉速時才投入直流激磁;(C) 所述為「V 形曲線(無載/定負載激磁特性)實驗」而非負載特性實驗。故選 (D)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-37-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-37-fig1.webp",
+          "sha256": "564e481d262335d15d5b4c85f53dbfd9e108866ede688260ae6c86c9ff721c2f",
+          "width": 1154,
+          "height": 648,
+          "caption": "圖(五) 三相同步電動機負載特性實驗接線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-38",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 38,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-6",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-6:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-F-b"
+      ],
+      "stemMd": "如圖(六)所示做交流同步發電機 \\(SG_2\\) 與 \\(SG_1\\) 並聯前之同步檢測,若 \\(L_1\\)、\\(L_2\\)、\\(L_3\\) 三個燈泡皆熄滅,表示兩發電機為:",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "相序相同,頻率相同,電壓大小相同,相位相同",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "相序相同,頻率稍異,電壓大小稍異,相位稍異",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "相序不同,頻率相同,電壓大小相同,相位相同",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "相序不同,頻率稍異,電壓大小稍異,相位稍異",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 仔細檢視圖(六)之接線:第一相(\\(R\\))接 \\(L_1\\) 上端、\\(SG_2\\) 第一相接 \\(L_1\\) 下端(同相相接);第二相(\\(S\\))接 \\(L_2\\) 上端、而 \\(SG_2\\) 第三相接 \\(L_2\\) 下端(交叉);第三相(\\(T\\))接 \\(L_3\\) 上端、\\(SG_2\\) 第二相接 \\(L_3\\) 下端(交叉)。此為「兩明一暗法」接線,但注意開關 \\(SW\\) 之三極亦是對應同相 \\(R\\text{-}1\\)、\\(S\\text{-}2\\)、\\(T\\text{-}3\\);當三個燈泡 \\(L_1\\)、\\(L_2\\)、\\(L_3\\) 跨接於 \\((R, SG_2\\text{第1相})\\)、\\((S, SG_2\\text{第3相})\\)、\\((T, SG_2\\text{第2相})\\) 且**三燈同時皆熄滅**時,代表 \\(SG_2\\) 第 1、3、2 相分別與 \\(R\\)、\\(S\\)、\\(T\\) 電壓大小、頻率、相位皆相同,即兩機相序**不同**,必須對調兩條線才能並聯。故選 (C)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-38-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-38-fig1.webp",
+          "sha256": "d96e1302a2bfa25553089221130f10bdc7971040da03dc8a8055f7ffed3d4f48",
+          "width": 677,
+          "height": 772,
+          "caption": "圖(六) 交流同步發電機並聯前同步檢測接線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-39",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 39,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-3",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-3:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-C-b"
+      ],
+      "stemMd": "有關他(外)激式直流電動機轉速控制,單獨控制電樞電壓或磁場電流時,下列敘述何者錯誤?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以電樞電壓控制法控制速度,常作為低於額定轉速(基準轉速)之控制",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電樞電壓速度控制法可得定轉矩之控制特性",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "磁場速度控制法可得定功率之控制特性",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "以磁場控制法控制速度,當場電流變大時轉速增加",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 他激式直流電動機轉速公式為 \\(n = \\frac{V_t - I_a R_a}{K\\phi}\\)。(A)、(B) 正確:電樞電壓控制法固定磁通 \\(\\phi\\) 與電樞電阻 \\(R_a\\),調整端電壓於額定值以下,可獲得額定轉速以下之定轉矩控制特性。(C) 正確:磁場控制法固定電樞電壓於額定值,弱磁調高轉速,可得高於額定轉速之定功率控制特性。(D) 錯誤:場電流變大時磁通 \\(\\phi\\) 增加,轉速應**降低**而非增加。故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-40",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 40,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-2",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-2:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-B-a"
+      ],
+      "stemMd": "一台 4 極、21 槽之直流電機,每槽置放 2 個線圈邊,線圈採單分、雙層、前進疊繞、短節距方式繞製,下列敘述何者錯誤?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "前節距 \\(Y_f = 5\\) 槽",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "換向片距 \\(Y_c = 1\\) 槽(片)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "後節距 \\(Y_b = 5\\) 槽",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "線圈節距 \\(Y_s \\approx 171.4^\\circ\\) 電機角",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** 極距 \\(Y_p = \\frac{S}{P} = \\frac{21}{4} = 5.25\\) 槽。採短節距繞製取最大整數後節距 \\(Y_b = 5\\) 槽;單分前進疊繞換向片距 \\(Y_c = +m = +1\\)。由 \\(Y_c = Y_b - Y_f\\) 得前節距:\\[Y_f = Y_b - Y_c = 5 - 1 = 4\\text{ 槽}\\]線圈節距電機角為:\\[Y_s = \\frac{Y_b}{Y_p} \\times 180^\\circ = \\frac{5}{5.25} \\times 180^\\circ \\approx 171.4^\\circ\\]故 (A) 敘述 \\(Y_f = 5\\) 槽錯誤。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-41",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 41,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-3",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-3:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-C-a"
+      ],
+      "stemMd": "有關直流電機,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "直流電動機之電刷與換向片功能為提供電樞 AC 電流",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "電樞鐵心採絕緣薄鋼片疊置而成,可減少磁滯損失",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電動機之機殼不可通過磁通,以防干擾",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "電樞鐵心矽鋼片含矽之目的為減少渦流損失",
+          "images": []
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "**解析:** (A) 正確:直流電動機中,外部直流電源經電刷與換向片變換後,供給旋轉中之電樞繞組交變電流(AC),以產生單方向電磁轉矩。(B) 錯誤:薄鋼片疊置絕緣目的在於減少渦流損失(磁滯損失須靠材料選用如含矽降低)。(C) 錯誤:直流電機機殼(磁軛)亦作為磁通閉合路徑。(D) 錯誤:矽鋼片含矽之主要目的在於減少磁滯損失。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-42",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 42,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-c"
+      ],
+      "stemMd": "有關變壓器短路試驗,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可量測變壓器之激磁導納",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "一般於變壓器之高壓側短路,低壓側加入額定電壓",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "一般於變壓器之低壓側短路,高壓側加入額定電流",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "可量測變壓器之磁滯損失與渦流損失",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 變壓器短路試驗目的在量測等效阻抗(等效電阻、漏磁電抗)及額定銅損。基於儀表量測便利與安全,一般將低壓側短路,並在高壓側施加低電壓使輸入達到額定電流。(A)、(D) 為開路試驗目的。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-43",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 43,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-E-b"
+      ],
+      "stemMd": "如圖(七)所示之三相感應電動機以 Y 接做堵住實驗,若電壓表顯示 \\(30\\text{ V}\\),電流表顯示 \\(15\\text{ A}\\),瓦特表 \\(W_1\\) 顯示 \\(390\\text{ W}\\),\\(W_2\\) 顯示 \\(0\\text{ W}\\),則下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "磁粉制動器為定轉速模式",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "額定電流為 \\(15\\text{ A}\\),鐵損為 \\(390\\text{ W}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "堵住時之功率因數約為 \\(0.5\\) 滯後",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "每相之短路阻抗約為 \\(2\\ \\Omega\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 堵住試驗總輸入功率為 \\(P = W_1 + W_2 = 390 + 0 = 390\\text{ W}\\),視在功率為:\\[S = \\sqrt{3} V_L I_L = \\sqrt{3} \\times 30 \\times 15 \\approx 779.4\\text{ VA}\\]功率因數為:\\[\\cos\\theta = \\frac{P}{S} = \\frac{390}{779.4} \\approx 0.5\\text{ (滯後)}\\]亦可由二瓦特表法驗證:當 \\(W_2 = 0\\) 時功率因數角 \\(\\theta = 60^\\circ\\),\\(\\cos 60^\\circ = 0.5\\)。(A) 堵住試驗轉子固定不動;(B) 堵住試驗測得者為銅損而非鐵損;(D) 每相短路阻抗 \\(Z_{sc} = \\frac{30/\\sqrt{3}}{15} \\approx 1.15\\ \\Omega\\)。故選 (C)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-43-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-43-fig1.webp",
+          "sha256": "380f53f5bd757288ab4911ca9f502fa41f5e1a564de5f09d7ce244494e60b02f",
+          "width": 1354,
+          "height": 511,
+          "caption": "圖(七) 三相感應電動機 Y 接堵住實驗接線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-44",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 44,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-1",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-1:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-A-b"
+      ],
+      "stemMd": "有關預防感電事故發生之作法,下列敘述何者錯誤?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在分路裝設漏電斷路器(ELCB)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "用電設備非帶電體之金屬外殼不需接地",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "電線走火時不可用泡沫滅火器滅火",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "預防跨步電壓觸電應遠離電線掉落之落電處或導線接地點",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 用電設備非帶電體之金屬外殼應確實施行設備接地,以避免絕緣劣化漏電時造成人員感電事故。(A)、(C)、(D) 均為正確之電氣與消防安全作法。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-45",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 45,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-5",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-5:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-E-b"
+      ],
+      "stemMd": "如圖(八)所示三相感應電動機定子繞組為 Y 接,電源相序為 \\(A\\text{-}B\\text{-}C\\),若此接線使電動機反轉,則下列何種接線使電動機正轉?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-45-opt-a",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-45-opt-a.webp",
+              "sha256": "b082cb1ef88701a71b3f7f6a19d2a4a50bf6aea728d7f968f13ba0170ec9d28f",
+              "width": 504,
+              "height": 467,
+              "caption": "選項 (A) 接線圖",
+              "required": true,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-45-opt-b",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-45-opt-b.webp",
+              "sha256": "ed14cd766c902c9add75e6bfbf63e8ecf3fcf775eed0ee2d4d334db4eee6ee5b",
+              "width": 498,
+              "height": 448,
+              "caption": "選項 (B) 接線圖",
+              "required": true,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-45-opt-c",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-45-opt-c.webp",
+              "sha256": "ab80caf68be185d2a5ee2e0321889607c67d24c362a573ce5cc6ed49b62ae75c",
+              "width": 518,
+              "height": 458,
+              "caption": "選項 (C) 接線圖",
+              "required": true,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "ee-elec-prof-2-111-45-opt-d",
+              "role": "option",
+              "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-45-opt-d.webp",
+              "sha256": "8d92ce4782b30d45fb40bba881fc430216e1aa6f57a88ea0682442b9c723b809",
+              "width": 519,
+              "height": 458,
+              "caption": "選項 (D) 接線圖",
+              "required": true,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 圖(八)原接線為 \\(A \\to U_1\\text{-}U_2\\)、\\(B \\to V_1\\text{-}V_2\\)、\\(C \\to W_1\\text{-}W_2\\),即電源相序 \\(A\\text{-}B\\text{-}C\\) 依序對應 \\(U\\text{-}V\\text{-}W\\)(反轉)。欲使電動機反轉改為正轉,須對調三相電源中之任意兩相,使其相序反轉。檢視各選項 \\(\\Delta\\) 接繞組方向:(A) \\(U_1\\text{-}U_2\\) 接 \\(A\\text{-}B\\)、\\(V_1\\text{-}V_2\\) 接 \\(B\\text{-}C\\)、\\(W_1\\text{-}W_2\\) 接 \\(C\\text{-}A\\),仍為正序 \\(U\\text{-}V\\text{-}W\\)(反轉);(B) \\(U_1\\text{-}U_2\\) 接 \\(A\\text{-}B\\)、\\(W_1\\text{-}W_2\\) 接 \\(B\\text{-}C\\)、\\(V_1\\text{-}V_2\\) 接 \\(C\\text{-}A\\),對應 \\(U\\text{-}W\\text{-}V\\)(對調 V、W 相),使旋轉磁場反向成為正轉;(C) 為 (A) 之循環輪移,仍反轉;(D) 三相繞組極性全部反置(\\(180^\\circ\\)),旋轉方向不變,仍反轉。故選 (B)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-45-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-45-fig1.webp",
+          "sha256": "fb790db362fa2242552045cc9464446177014b96df0c61b82ec79a9a3d525738",
+          "width": 656,
+          "height": 490,
+          "caption": "圖(八) 三相感應電動機 Y 接定子繞組",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-46",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 46,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-lab-6",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-lab-6:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-實-電工實-F-a"
+      ],
+      "stemMd": "如圖(九)所示,其中 \\(F_1\\)、\\(F_2\\) 為激磁繞組之端子。進行三相同步發電機之開路與短路測試,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "起動發電機前,將 \\(R_1\\) 調至最小值,\\(SW_1\\) 不可閉合",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "起動發電機前,將電阻 \\(R_2\\) 調至最小值",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "作短路測試時,\\(SW_2\\) 短路,將磁粉制動器設為定轉矩模式",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "作開路測試時,\\(SW_2\\) 開路,開路特性曲線近似一直線",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** 圖(九)中 \\(DCM\\) 為帶動三相同步發電機之直流分激式原動機,\\(R_2\\) 為其分激場變阻器,\\(R_1\\) 為同步發電機激磁變阻器。(B) 正確:起動直流分激式電動機(原動機)前,應將場變阻器 \\(R_2\\) 調至最小值(磁場最強),以獲得最大起動轉矩並避免超速危險。(A) 錯誤:起動前應將 \\(R_1\\) 調至最大值(激磁最小);(C) 錯誤:測試時須維持原動機定轉速(同步轉速),而非定轉矩模式;(D) 錯誤:開路特性曲線在激磁較大時會因鐵心磁飽和而彎曲,並非全程近似直線(近似直線者為短路特性曲線)。故選 (B)。",
+      "images": [
+        {
+          "id": "ee-elec-prof-2-111-46-fig1",
+          "role": "stem",
+          "path": "assets/images/ee-elec-prof-2/111/ee-elec-prof-2-111-46-fig1.webp",
+          "sha256": "e5a74ff0aca697d17707c7b72d57d3f72a05c0d93715b77ac6eb63037ba721ee",
+          "width": 1259,
+          "height": 740,
+          "caption": "圖(九) 三相同步發電機開路與短路測試接線",
+          "required": true
+        }
+      ],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-47",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 47,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-4",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-4:kp-2"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-D-b"
+      ],
+      "stemMd": "二具相同規格之 \\(150\\text{ kVA}\\) 單相變壓器,作 \\(V\\text{-}V\\) 連接時,其可供應三相平衡負載之最大容量為何?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(300\\text{ kVA}\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(278.4\\text{ kVA}\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(259.8\\text{ kVA}\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(173.2\\text{ kVA}\\)",
+          "images": []
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "**解析:** 二具單相變壓器作 \\(V\\text{-}V\\)(開三角)連接時,供應三相平衡負載之最大容量為單台額定容量之 \\(\\sqrt{3}\\) 倍:\\[S_{V\\text{-}V} = \\sqrt{3} \\times 150 \\approx 259.8\\text{ kVA}\\]故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-48",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 48,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-9",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-9:kp-3"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-I-c"
+      ],
+      "stemMd": "有關現今一般電動機之應用,下列敘述何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "磁浮火車之驅動原理與直流線性電動機相似",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "直流無刷電動機多數為轉磁式三相電動機",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "直流電動機之磁場繞組一般設置於轉子",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "工業機器手臂所使用之驅動電動機為單相感應電動機",
+          "images": []
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**解析:** (A) 錯誤:磁浮火車多採用氣心式線性同步電動機,三相電樞繞組以交流電源驅動控制,與直流線性電動機不同。(B) 正確:直流無刷電動機(BLDC)結構多數為永久磁鐵在轉子、三相電樞繞組在定子之轉磁式三相電動機。(C) 錯誤:傳統直流電動機之磁場繞組設置於定子,電樞繞組設置於轉子。(D) 錯誤:工業機器手臂多使用交流伺服電動機或無刷直流伺服電動機以達高精度控制。故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-49-s1",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 49,
+      "groupId": "ee-elec-prof-2-111-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-7",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-G-a"
+      ],
+      "stemMd": "三相同步發電機短節距分佈電樞繞組之參數,下列何者正確?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\alpha = 15^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\alpha = 60^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\beta\\pi = 120^\\circ\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\beta\\pi = 150^\\circ\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 該機極數 \\(P = 2\\)、槽數 \\(S = 12\\),相鄰兩槽間之電機角度為:\\[\\alpha = \\frac{P \\times 180^\\circ}{S} = \\frac{2 \\times 180^\\circ}{12} = 30^\\circ\\]線圈兩邊相隔 5 槽,故線圈節距電機角度為:\\[\\beta\\pi = 5 \\times \\alpha = 5 \\times 30^\\circ = 150^\\circ\\]故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    },
+    {
+      "id": "ee-elec-prof-2-111-50-s2",
+      "subject": "ee-elec-prof-2",
+      "year": 111,
+      "questionNumber": 50,
+      "groupId": "ee-elec-prof-2-111-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "ee-elec-prof-2:elec-mach-7",
+      "topicTags": [
+        "ee-elec-prof-2:elec-mach-7:kp-1"
+      ],
+      "tcteLearningCodes": [
+        "電機-專-電工-G-a"
+      ],
+      "stemMd": "三相同步發電機,每相電樞串聯匝數為 42 匝,每極磁通量為 \\(0.025\\) 韋伯(\\(\\text{Wb}\\)),轉速為 \\(3600\\text{ rpm}\\),下列何者正確?\n(\\(\\cos 53^\\circ \\approx 0.601\\)、\\(\\sin 37^\\circ \\approx 0.601\\)、\\(\\sin 75^\\circ \\approx 0.966\\)、\\(\\sin 30^\\circ = 0.5\\)、\\(\\sin 15^\\circ \\approx 0.2588\\))",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(K_p \\approx 0.956\\)",
+          "images": []
+        },
+        {
+          "key": "B",
+          "textMd": "\\(K_d \\approx 0.866\\)",
+          "images": []
+        },
+        {
+          "key": "C",
+          "textMd": "\\(K_w \\approx 0.966\\)",
+          "images": []
+        },
+        {
+          "key": "D",
+          "textMd": "\\(E_{rms} \\approx 261\\text{ V}\\)",
+          "images": []
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "**解析:** 由第 49 題得 \\(\\alpha = 30^\\circ\\)、\\(\\beta\\pi = 150^\\circ\\)。\n1. 節距因數:\\[K_p = \\sin\\frac{\\beta\\pi}{2} = \\sin 75^\\circ \\approx 0.966\\]\n2. 每相每極槽數 \\(m = \\frac{S}{qP} = \\frac{12}{3 \\times 2} = 2\\),分佈因數:\\[K_d = \\frac{1}{2m\\sin\\frac{\\alpha}{2}} = \\frac{1}{4\\sin 15^\\circ} \\approx \\frac{1}{4 \\times 0.2588} \\approx 0.966\\]\n3. 繞組因數:\\[K_w = K_p K_d = 0.966 \\times 0.966 \\approx 0.933\\]\n4. 頻率 \\(f = \\frac{Pn}{120} = \\frac{2 \\times 3600}{120} = 60\\text{ Hz}\\),每相感應電勢有效值:\\[E_{rms} = 4.44 N \\phi f K_w = 4.44 \\times 42 \\times 0.025 \\times 60 \\times 0.933 \\approx 261\\text{ V}\\]故選 (D)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1,
+      "errataNote": null
+    }
+  ]
+}
