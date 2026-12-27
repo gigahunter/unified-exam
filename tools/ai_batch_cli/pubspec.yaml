@@ -8,7 +8,7 @@ environment:
 
 dependencies:
   ai_question_validation:
-    path: ../../../UnifiedExam/packages/ai_question_validation
+    path: ../../../exam-packages/packages/ai_question_validation
 
 dev_dependencies:
   lints: ^6.0.0

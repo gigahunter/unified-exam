@@ -12,7 +12,7 @@ packages:
   ai_question_validation:
     dependency: "direct main"
     description:
-      path: "../../../UnifiedExam/packages/ai_question_validation"
+      path: "../../../exam-packages/packages/ai_question_validation"
       relative: true
     source: path
     version: "1.0.0"
