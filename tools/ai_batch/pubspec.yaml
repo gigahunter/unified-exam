@@ -1,0 +1,13 @@
+name: unified_exam_ai_batch
+description: "統測內容 repo 批次 AI 補充題產線 thin runner"
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  ai_question_validation:
+    path: ../../../exam-packages/packages/ai_question_validation
+  exam_content_tools:
+    path: ../../../exam-packages/packages/exam_content_tools

@@ -38,6 +38,10 @@ Thumbs.db
 *.swp
 
 # AI 批次出題產線本機執行暫存與未過驗證檔（D-20）
+tools/ai_batch/.dart_tool/
+tools/ai_batch/.runs/
+tools/ai_batch/pubspec_overrides.yaml
+tools/ai_batch/*.local.ps1
 tools/ai_batch_cli/.dart_tool/
 tools/ai_batch_cli/.runs/
 *.jsonl
