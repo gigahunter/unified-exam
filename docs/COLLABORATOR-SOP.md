@@ -19,7 +19,7 @@
    - 本機 SHA-256 雜湊值須登記至 `tools/key_audit_log.csv`；未經獨立人工隨機抽查 5 題前，`result` 與 `auditor` 必須誠實標記 `pending_human_audit` / `pending`。
 2. **API Key 絕不寫進任何檔案與 Commit：**
    - 禁止將真實金鑰寫入程式碼、設定檔、日誌、報告、PR 描述或對話紀錄。
-   - 本機環境變數設定檔（如 `tools/ai_batch_cli/ai_env.local.ps1`）已納入 `.gitignore`，僅供本機執行使用；切勿以 `git add -f` 強制暫存。
+   - 本機環境變數設定檔（如 `tools/ai_batch/ai_env.local.ps1`）已納入 `.gitignore`，僅供本機執行使用；切勿以 `git add -f` 強制暫存。
 3. **轉載標示原則與下架管道（見 [`NOTICE`](../NOTICE)）：**
    - 術科評閱指標、佳作圖錄與國文寫作佳作等非試題免責內容，著作權歸原權利人所有，必須完整標示年度、`sourceLabel`/`copyrightNote` 與 `sourceUrl`。
    - 若接獲權利人透過 GitHub Issue `[Takedown / 下架通知]` 通報，須依 `NOTICE` 儘速移除受影響檔案並重算 `manifest.json`。
@@ -63,13 +63,13 @@ unified-exam/
 │   ├── key_audit_log.csv           # 標準答案 SHA-256 與 5 題人工抽查紀錄
 │   ├── poc_metrics.csv             # 單卷轉錄工時與體積紀錄
 │   ├── tests/                      # Python 品質閘單元測試（unittest）
-│   └── ai_batch_cli/               # Dart CLI 批次 AI 補充題產線（dev-only）
+│   └── ai_batch/                   # Dart thin runner 批次 AI 補充題產線（消費 exam-packages）
 ├── manifest.json                   # App 增量下載與 SHA-256 清單
 ├── NOTICE                          # 著作權、轉載原則與下架通知管道
 └── CHANGELOG.md                    # 版本發布與勘誤明細
 ```
 
-> **工作區紀律：** 切勿將本機 `.planning/`、`clean.bat`、未追蹤 `tools/.cache_pdfs/` 或 `tools/ai_batch_cli/ai_env.local.ps1` 提交至 `main`。
+> **工作區紀律：** 切勿將本機 `.planning/`、`clean.bat`、未追蹤 `tools/.cache_pdfs/` 或 `tools/ai_batch/ai_env.local.ps1` 提交至 `main`。
 
 ---
 
@@ -82,7 +82,7 @@ unified-exam/
 需求：Python **3.9+**（本機開發實測 `3.9.13`）或 **3.12**（CI 環境）。所有 `.py` 腳本須保留 `from __future__ import annotations` 並維持 Python 3.9 相容語法。
 
 ```powershell
-# 1. Clone 內容倉庫（若需使用 ai_batch_cli，請一併將主 App 倉庫 clone 於同層目錄）
+# 1. Clone 內容倉庫（tools/ai_batch 直接消費公開套件 exam-packages，不需再 clone 主 App 倉庫）
 git clone https://github.com/gigahunter/unified-exam.git
 cd unified-exam
 
@@ -111,18 +111,18 @@ python tools/validate_qbank.py --strict --coverage-report
 
 ### 2.3 設定 Dart SDK 與 AI 批次出題工具（僅產製 AI 補充題需要）
 
-需求：Dart SDK **`^3.13.0`**（對應 `tools/ai_batch_cli/pubspec.yaml`）。若僅進行官方歷屆試題轉錄，可跳過本節。
+需求：Dart SDK **`^3.13.0`**（對應 `tools/ai_batch/pubspec.yaml`）。若僅進行官方歷屆試題轉錄，可跳過本節。
 
 ```powershell
 # 1. 確認 Dart 版本
 dart --version
 
-# 2. 進入 AI CLI 目錄並取得相依套件
-#    注意：pubspec.yaml 以 path: ../../../UnifiedExam/packages/ai_question_validation 參照 App 倉庫
-cd tools/ai_batch_cli
+# 2. 進入 AI thin runner 目錄並取得相依套件
+#    （正式版消費公開 repo exam-packages 的 git+tag；本地聯調時可於同層並排 R:/exam-packages 搭配 pubspec_overrides.yaml）
+cd tools/ai_batch
 dart pub get
 
-# 3. 複製環境變數範本為 gitignored 的本機檔（切勿提交 ai_env.local.ps1）
+# 3. 複製環境變數範本（或參考 exam-packages/packages/exam_content_tools/example/ai_env.example.ps1）為 gitignored 本機檔（切勿提交 ai_env.local.ps1）
 Copy-Item ai_env.example.ps1 ai_env.local.ps1
 
 # 4. 依提示安全輸入金鑰（預設 Scope 為 User，或加 -Scope Process 僅限當前工作階段）
@@ -135,7 +135,16 @@ dart run bin/ai_batch.dart --help
 cd ..\..
 ```
 
-> **安全性確認：** `tools/ai_batch_cli/ai_env.local.ps1` 已被 `.gitignore` 忽略（規則 `tools/ai_batch_cli/*.local.ps1`）。若要驗證：`git check-ignore tools/ai_batch_cli/ai_env.local.ps1`。
+> **安全性確認：** `tools/ai_batch/ai_env.local.ps1` 已被 `.gitignore` 忽略（規則 `tools/ai_batch/*.local.ps1`）。若要驗證：`git check-ignore tools/ai_batch/ai_env.local.ps1`。
+
+> **三倉庫並排本地開發約定：** 若需同時修改共用套件、App 與內容倉庫，建議於同一上層目錄並排 clone：
+>
+> ```text
+> R:/
+> ├── exam-packages/    # 公開純 Dart workspace（exam_core / exam_data / exam_content_tools / ai_question_validation）
+> ├── UnifiedExam/      # 主 App 倉庫（本地開發可用 pubspec_overrides.yaml 指向 ../exam-packages/...）
+> └── unified-exam/     # 內容倉庫（tools/ai_batch 透過 pubspec_overrides.yaml 指向 ../../../exam-packages/...）
+> ```
 
 ---
 
@@ -362,13 +371,13 @@ cd ..\..
 
 ## 5. AI 補充題產線（`ai-pipeline`）
 
-本產線位於 `tools/ai_batch_cli/`（dev-only Dart CLI），專責產製 `source: "ai_generated"`、`year = 900` 之覆蓋缺口補充單選題。官方歷屆試題仍須走 PDF 轉錄＋裁圖＋人工抽查流程。
+本產線位於 `tools/ai_batch/`（消費 `exam-packages/packages/exam_content_tools` 之 Dart thin runner，統測專屬設定置於 `tools/ai_batch/config/{code_exclusions,batch_prompt_config}.json`），專責產製 `source: "ai_generated"`、`year = 900` 之覆蓋缺口補充單選題。官方歷屆試題仍須走 PDF 轉錄＋裁圖＋人工抽查流程。
 
 ### 5.1 標準操作流程
 
 ```powershell
 # 先確認已載入 gitignored 的 ai_env.local.ps1（AI_BATCH_API_KEY / AI_BATCH_BASE_URL / AI_BATCH_MODEL）
-cd tools/ai_batch_cli
+cd tools/ai_batch
 
 # 1. 缺口排程（產出待補知識點計畫，可加 --json 輸出）
 dart run bin/ai_batch.dart plan --subject english --help
@@ -394,6 +403,20 @@ dart run bin/ai_batch.dart ci-verify --help
 - **人審抽查與禁止自動修補：**
   - 合併前須檢視 `data/ai-batches/{batchId}/review.md` 與 `report.json`；若批次可疑率高於紅線（Pilot 定版 `25.0%`），須先停下檢討 prompt 或課綱材料。
   - **嚴禁**對被閘門攔截（`flagged`）或失敗（`error`）的 AI 題目以腳本自動改答案、繞過 `StructuralGate` 或強行放行。
+
+### 5.3 共用套件版本升版流程（`ref: vX.Y.Z` 手動 bump）
+
+- **升版責任：** `tools/ai_batch/pubspec.yaml` 之 `ref: vX.Y.Z` 由**建檔協作者手動升版**；主 App 端（`UnifiedExam`）之 `ref` 由 App 維護者手動升版。兩端獨立釘版、不強制同步對齊（以內容產線穩定為優先）。
+- **操作步驟：**
+  1. 確認 `exam-packages` 已發布新版本 tag（例如 `v1.1.0`）且其 CI 通過。
+  2. 同步更新 `tools/ai_batch/pubspec.yaml` 中 `exam_content_tools` 與 `ai_question_validation` 的 `ref:` 為目標 tag（兩者維持同一 tag 版本）。
+  3. 執行以下指令驗證並連同更新後的 `tools/ai_batch/pubspec.lock` 一併提交：
+     ```powershell
+     cd tools/ai_batch
+     dart pub get
+     dart run bin/ai_batch.dart ci-verify --repo-root ../..
+     ```
+  4. 本機若仍保留 `tools/ai_batch/pubspec_overrides.yaml`，驗證正式釘版解析前請先暫移或刪除，避免覆蓋 `git`+`tag` 解析結果。
 
 ---
 

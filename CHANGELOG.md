@@ -12,6 +12,18 @@
 
 ---
 
+## [Unreleased] - 2026-12-27
+
+### Changed
+
+- **批次 AI 補充題 CLI 上移至共用套件倉庫（`moved to exam-packages v1.0.0`，D-26-12 / D-26-20）**：原 `tools/ai_batch_cli/`（19 個已追蹤檔，含 `pubspec.lock`）已整目錄移除，程式碼上移至公開純 Dart workspace `exam-packages/packages/exam_content_tools/`，並以 `BatchPromptConfig` 完成命題模板全面參數化（統測專屬設定留存於本倉庫 `tools/ai_batch/config/`）。
+- **新增 `tools/ai_batch/` thin runner**：內容倉庫改以輕量 runner（`bin/ai_batch.dart`）載入本地 `config/code_exclusions.json` 與 `config/batch_prompt_config.json`，轉呼 `exam_content_tools` 之 `runAiBatchCli`（過渡期以本地 `path` 依賴驗證，待 `exam-packages` 發布 `v1.0.0` 後切換為 git+tag 釘版消費）。
+- **CI 與協作者 SOP 更新**：`.github/workflows/validate.yml` 新增免 Flutter 之 Dart `ci-verify --repo-root ../..` 品質閘步驟（與既有 Python 驗證並列）；`docs/COLLABORATOR-SOP.md` 更新 `tools/ai_batch` 路徑、`ref: vX.Y.Z` 手動升版流程與三倉庫並排開發約定。
+
+### Notes
+
+- 協作者本機若保有未追蹤之 `tools/ai_batch_cli/ai_env.local.ps1`，請手動搬移至 `tools/ai_batch/ai_env.local.ps1`（切勿提交至版本控制）。
+
 ## [v2026.12.13.3] - 2026-12-13
 
 ### Fixed
