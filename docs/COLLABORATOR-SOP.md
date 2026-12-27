@@ -82,7 +82,7 @@ unified-exam/
 需求：Python **3.9+**（本機開發實測 `3.9.13`）或 **3.12**（CI 環境）。所有 `.py` 腳本須保留 `from __future__ import annotations` 並維持 Python 3.9 相容語法。
 
 ```powershell
-# 1. Clone 內容倉庫（tools/ai_batch 直接消費公開套件 exam-packages，不需再 clone 主 App 倉庫）
+# 1. Clone 內容倉庫（若需執行 tools/ai_batch，請一併於同層並排放置 exam-packages）
 git clone https://github.com/gigahunter/unified-exam.git
 cd unified-exam
 
@@ -118,7 +118,7 @@ python tools/validate_qbank.py --strict --coverage-report
 dart --version
 
 # 2. 進入 AI thin runner 目錄並取得相依套件
-#    （正式版消費公開 repo exam-packages 的 git+tag；本地聯調時可於同層並排 R:/exam-packages 搭配 pubspec_overrides.yaml）
+#    （目前採並排本地路徑 ../../../exam-packages/packages/...；未來發布 private repo 後改用 git+tag）
 cd tools/ai_batch
 dart pub get
 
@@ -141,7 +141,7 @@ cd ..\..
 >
 > ```text
 > R:/
-> ├── exam-packages/    # 公開純 Dart workspace（exam_core / exam_data / exam_content_tools / ai_question_validation）
+> ├── exam-packages/    # 純 Dart workspace（exam_core / exam_data / exam_content_tools / ai_question_validation，目前本地模式／未來 private repo）
 > ├── UnifiedExam/      # 主 App 倉庫（本地開發可用 pubspec_overrides.yaml 指向 ../exam-packages/...）
 > └── unified-exam/     # 內容倉庫（tools/ai_batch 透過 pubspec_overrides.yaml 指向 ../../../exam-packages/...）
 > ```
@@ -392,7 +392,7 @@ dart run bin/ai_batch.dart generate --batch-id batch-YYYYMMDD-01 --subject engli
 # 4. 檢視批次報告與產出人審檔 data/ai-batches/<batchId>/{report.json,review.md}
 dart run bin/ai_batch.dart report --batch-id batch-YYYYMMDD-01
 
-# 5. 執行產線端 CI 驗證（AI-08 雙層品質閘）
+# 5. 執行產線端 AI-08 雙層品質閘驗證（目前採本地執行，未於公開 CI 呼叫 private/local exam-packages）
 dart run bin/ai_batch.dart ci-verify --help
 ```
 

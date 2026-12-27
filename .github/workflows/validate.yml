@@ -31,17 +31,6 @@ jobs:
       - name: Generate coverage report
         run: python tools/validate_qbank.py --strict --coverage-report
 
-      - name: Set up Dart
-        uses: dart-lang/setup-dart@v1
-        with:
-          sdk: stable
-
-      - name: Run Dart AI batch ci-verify gate
-        working-directory: tools/ai_batch
-        run: |
-          dart pub get
-          dart run bin/ai_batch.dart ci-verify --repo-root ../..
-
   publish-bundles:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: validate
