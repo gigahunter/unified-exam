@@ -582,9 +582,9 @@
               "id": "arts-prof-2-112-11-opt-a",
               "role": "option",
               "path": "assets/images/arts-prof-2/112/arts-prof-2-112-11-opt-a.webp",
-              "sha256": "2b5b0b04bd8bd271813b7bedd3d919b906305897f2308ae9e181499113f1cd93",
-              "width": 326,
-              "height": 314,
+              "sha256": "c6fc940246c240a22bde4a8ee91650076c3c55d8b059481c178706be58ffbda9",
+              "width": 330,
+              "height": 329,
               "caption": "選項 (A) 無障礙標誌",
               "required": true,
               "optionKey": "A"
@@ -599,9 +599,9 @@
               "id": "arts-prof-2-112-11-opt-b",
               "role": "option",
               "path": "assets/images/arts-prof-2/112/arts-prof-2-112-11-opt-b.webp",
-              "sha256": "dc7a9e6e06ce8514ca24bf1d7688e238b58484764b985bf338a46a07d365633e",
-              "width": 324,
-              "height": 314,
+              "sha256": "32669832233309d35efe40d77c0fe81ba90a90e995f3b4cdb7c2d5872c8b4d6b",
+              "width": 330,
+              "height": 329,
               "caption": "選項 (B) 無障礙標誌",
               "required": true,
               "optionKey": "B"
@@ -616,9 +616,9 @@
               "id": "arts-prof-2-112-11-opt-c",
               "role": "option",
               "path": "assets/images/arts-prof-2/112/arts-prof-2-112-11-opt-c.webp",
-              "sha256": "08fef0be7b102a187e217c370a8ba86a489b30ea7d611a9363200865b3f7dee0",
+              "sha256": "2e362b7bb29a92e2ce375a648c80c8eee810e1361d0f2aa7982fa2288c8c8029",
               "width": 330,
-              "height": 252,
+              "height": 329,
               "caption": "選項 (C) 無障礙標誌",
               "required": true,
               "optionKey": "C"
@@ -633,9 +633,9 @@
               "id": "arts-prof-2-112-11-opt-d",
               "role": "option",
               "path": "assets/images/arts-prof-2/112/arts-prof-2-112-11-opt-d.webp",
-              "sha256": "96a3a573607ab439abb5f02bf20256122c5a708bc69c686dd751793baea04b96",
-              "width": 346,
-              "height": 252,
+              "sha256": "352bc9efcf11754f3690669d9121f41414a79899efdc8c636838a11ffeff8fcd",
+              "width": 329,
+              "height": 329,
               "caption": "選項 (D) 無障礙標誌",
               "required": true,
               "optionKey": "D"
@@ -647,8 +647,8 @@
       "explanationMd": "**解析：** 「AD」（Audio Description）搭配音波符號為國際通用暨國家表演藝術中心採用之「口述影像」無障礙服務標誌，協助視障觀眾透過口語描述理解舞臺與畫面內容。故選 (A)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：四個選項圖檔內容整體錯位一欄（opt-a 誤為 (D) 耳朵圖、opt-b 誤為 (A) AD 標誌、opt-c 誤為 (B)、opt-d 誤為 (C)），且原裁切框（y 105–175pt）截失圖形上下緣、opt-a 左緣混入「(A)」標籤殘跡。已依官方卷 PDF 第 4 頁重新量測逐欄重裁，使 opt-a..d 對應 (A) AD 口述影像標誌、(B) OK 手勢、(C) 閱讀打勾、(D) 耳朵圖示，圓形完整。題幹、選項順序與答案（A）不變。"
     },
     {
       "id": "arts-prof-2-112-12",
