@@ -20,9 +20,14 @@
 - **新增 `tools/ai_batch/` thin runner**：內容倉庫改以輕量 runner（`bin/ai_batch.dart`）載入本地 `config/code_exclusions.json` 與 `config/batch_prompt_config.json`，轉呼 `exam_content_tools` 之 `runAiBatchCli`（過渡期以本地 `path` 依賴驗證，待 `exam-packages` 發布 `v1.0.0` 後切換為 git+tag 釘版消費）。
 - **CI 與協作者 SOP 更新**：`.github/workflows/validate.yml` 新增免 Flutter 之 Dart `ci-verify --repo-root ../..` 品質閘步驟（與既有 Python 驗證並列）；`docs/COLLABORATOR-SOP.md` 更新 `tools/ai_batch` 路徑、`ref: vX.Y.Z` 手動升版流程與三倉庫並排開發約定。
 
+### Fixed
+
+- **農業生物專一 114 第 18 題圖(四)重裁勘誤（`agri-bio-prof-1-114-18`，`revision` 1 → 2）**：原裁切框上緣（PDF y0=555pt）截失世代交替圖頂「配子體 n」大圓之上弧與標號 ③（圖中 ①②④⑤ 完整而 ③ 缺損）。將裁切框上緣上移至 y0=544pt（圖內容頂緣 y=549.2pt、題幹文字底緣 y=533.9pt，兩側間距充足）以 300 DPI 重新裁切，輸出 1440×534（原 1440×496），③ 標號與配子體圓頂已補全。題幹、選項、答案（A）與解析均不變。
+
 ### Notes
 
 - 協作者本機若保有未追蹤之 `tools/ai_batch_cli/ai_env.local.ps1`，請手動搬移至 `tools/ai_batch/ai_env.local.ps1`（切勿提交至版本控制）。
+- `bundleVersion` 2026.12.24.w5 → **2026.12.29.w1**；`minAppSchemaVersion` **維持 10**。
 
 ## [v2026.12.13.3] - 2026-12-13
 
