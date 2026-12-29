@@ -20,9 +20,9 @@
           "id": "mach-prof-1-113-g17-fig1",
           "role": "context",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-g17-fig1.webp",
-          "sha256": "7826e5667c8eabaa793e2745f963113233948e2aad4e827c4baafe1f072876cb",
+          "sha256": "56bff54abb1fe90ac7133ad79aa1ec7e0a402b2768c0ceae23773e2b76369113",
           "width": 1440,
-          "height": 574,
+          "height": 585,
           "caption": "圖(七)之(a) 夏依式蒸汽火車頭側面構造圖",
           "required": true
         },
@@ -620,16 +620,16 @@
           "id": "mach-prof-1-113-11-fig1",
           "role": "stem",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-11-fig1.webp",
-          "sha256": "cc267a30d5988b668912c78254da0eea4e1ff29c9ae600acd865a4f9769ef38c",
+          "sha256": "df4e378a8996ccbfd842aa0ffce14f612e412204b76fcef060e0fc88c44e586d",
           "width": 1277,
-          "height": 757,
+          "height": 767,
           "caption": "圖(三) 塊狀制動機構示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "mach-prof-1-113-12",
@@ -824,16 +824,16 @@
           "id": "mach-prof-1-113-15-fig1",
           "role": "stem",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-15-fig1.webp",
-          "sha256": "336f8321b56a63c73e8d10cf5414784b8fca851a8c9ba536e7ad9872db1be282",
-          "width": 492,
-          "height": 835,
+          "sha256": "524f8961f686d90433e3ccc9931346c563dba5f5985ea2b5aea1e478531c2887",
+          "width": 442,
+          "height": 800,
           "caption": "圖(五) 帆滑車機構示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "mach-prof-1-113-16",
@@ -880,16 +880,16 @@
           "id": "mach-prof-1-113-16-fig1",
           "role": "stem",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-16-fig1.webp",
-          "sha256": "b104428d93867ed23bd6772dbb111ef8db1b4cec7433c6658161ddb3eb7cd02f",
+          "sha256": "3e0bbcfacf6be5e692c7b857a4e922912724ec352524c06444fb09f0df2cfc7c",
           "width": 1197,
-          "height": 679,
+          "height": 705,
           "caption": "圖(六) 間歇正齒輪機構示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "mach-prof-1-113-17-s1",
@@ -935,8 +935,8 @@
       "explanationMd": "**關鍵觀念:** 線速度與轉速換算 \\(v = \\pi D N\\) 及齒輪速比。\n\n1. 車輪直徑 \\(D = 1\\,\\text{m}\\),行車線速度 \\(v = 200\\,\\text{m/min}\\),故車輪(亦即大傘齒輪)轉速:\n   \\[N_{\\text{大}} = \\frac{v}{\\pi D} = \\frac{200}{\\pi \\times 1} = \\frac{200}{\\pi}\\,\\text{rpm}\\]\n2. 小、大傘齒輪齒數比為 \\(1:3\\),故小傘齒輪轉速:\n   \\[N_{\\text{小}} = N_{\\text{大}} \\times \\frac{3}{1} = \\frac{600}{\\pi}\\,\\text{rpm}\\]\n3. 故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "mach-prof-1-113-18-s2",
@@ -980,8 +980,8 @@
       "explanationMd": "**關鍵觀念:** 多缸蒸汽機消除死點與減速增扭原理。\n\n- (A) 正確:蒸汽引擎中活塞(滑塊)受高壓蒸氣推動為主動件。\n- (B) 正確:鍋爐產生水蒸氣推動活塞作功。\n- (C) 錯誤:夏依式火車頭配置**多組汽缸**(兩側各直立三組,曲柄相位錯開),即使其中某一個活塞正位於死點,其他汽缸仍可提供啟動扭力,不會導致火車無法啟動。\n- (D) 正確:小傘齒輪帶動大傘齒輪為減速傳動,可增加輸出扭力以利爬坡。\n- 故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "mach-prof-1-113-19-s1",
@@ -1708,16 +1708,16 @@
           "id": "mach-prof-1-113-32-fig1",
           "role": "stem",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-32-fig1.webp",
-          "sha256": "a40b1645368fcd4f3fc28106308ed204f8ab696ea2b4465d41a734b3ee2fb98c",
+          "sha256": "8a50b3eab6d43772b7b3964c1846fdc8b71313cd684fd258aaba019d2662496e",
           "width": 1088,
-          "height": 351,
+          "height": 403,
           "caption": "圖(十六) 質量塊撞擊水平彈簧示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "mach-prof-1-113-33",
@@ -1963,7 +1963,7 @@
           "id": "mach-prof-1-113-37-fig1",
           "role": "stem",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-37-fig1.webp",
-          "sha256": "cb02e749db1af71a3ba0f9e0fb0b2e8b9981c34b15f64704057cf413e867e959",
+          "sha256": "0beba5b01746d55e105d6f98d56c42a0bfeb97dcf0265617d7117b6c83ed75a9",
           "width": 1440,
           "height": 663,
           "caption": "圖(十九) A、B 兩工字形截面尺寸比較圖",
@@ -1971,8 +1971,8 @@
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "mach-prof-1-113-38",
@@ -2181,16 +2181,16 @@
           "id": "mach-prof-1-113-40-fig1",
           "role": "stem",
           "path": "assets/images/mach-prof-1/113/mach-prof-1-113-40-fig1.webp",
-          "sha256": "37202c09a2fbcc5a64d8ecb04fdd804dbf06a8b9c672ea304d17bf7225bad878",
-          "width": 1440,
-          "height": 377,
+          "sha256": "7350d0609240c685cb3555303d141509e5d60535c5755eaebd0fa108a89e6c76",
+          "width": 835,
+          "height": 350,
           "caption": "圖(二十二) 實心軸與半實半空心軸扭轉比較圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     }
   ]
 }

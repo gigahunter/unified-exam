@@ -588,9 +588,9 @@
               "id": "living-prof-2-112-11-opt-a",
               "role": "option",
               "path": "assets/images/living-prof-2/112/living-prof-2-112-11-opt-a.webp",
-              "sha256": "ded42800ab02165383697c963066b96df4dad7efc2ad2cc2312fa6757d946d28",
-              "width": 313,
-              "height": 337,
+              "sha256": "5ce4384efbd10759d359979e98378601bf8178bfbbd47b3f8198f718207c2b4c",
+              "width": 246,
+              "height": 333,
               "caption": "選項 (A)",
               "required": true,
               "optionKey": "A"
@@ -664,8 +664,8 @@
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "living-prof-2-112-12",

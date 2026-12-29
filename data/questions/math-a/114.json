@@ -820,9 +820,9 @@
               "role": "option",
               "optionKey": "A",
               "path": "assets/images/math-a/114/math-a-114-18-opt-a.webp",
-              "sha256": "fb0573968999bccff0d173fa0bb8d523f57e061ad464121a97877ec0676773a9",
-              "width": 825,
-              "height": 376,
+              "sha256": "2e65550907bceb9047568f2bcab30c474e361ac3a7ea3f7ccf9feb34246dc43b",
+              "width": 806,
+              "height": 370,
               "caption": "選項(A)圖形",
               "required": true
             }
@@ -837,9 +837,9 @@
               "role": "option",
               "optionKey": "B",
               "path": "assets/images/math-a/114/math-a-114-18-opt-b.webp",
-              "sha256": "4a1464f1a2ec89fd3057b8e2d3fcbf666d70fb91562560933b00e39a9dddfd16",
-              "width": 822,
-              "height": 376,
+              "sha256": "cc468879c49d94451fd952944abee560d3821608749917b9e798b7989b19dded",
+              "width": 806,
+              "height": 370,
               "caption": "選項(B)圖形",
               "required": true
             }
@@ -854,9 +854,9 @@
               "role": "option",
               "optionKey": "C",
               "path": "assets/images/math-a/114/math-a-114-18-opt-c.webp",
-              "sha256": "806159b1209a87aadf9f674bd9bc96d7687b841aebf28bc696d59d59bc364308",
-              "width": 827,
-              "height": 377,
+              "sha256": "08014e28112892b3e7752e284173883b1c0beeec32ffb293a95d6a5c0871d36b",
+              "width": 806,
+              "height": 370,
               "caption": "選項(C)圖形",
               "required": true
             }
@@ -871,9 +871,9 @@
               "role": "option",
               "optionKey": "D",
               "path": "assets/images/math-a/114/math-a-114-18-opt-d.webp",
-              "sha256": "39dee3912d2ac99df72472176d765567ec8bfc24de20044b1711831276ed7945",
-              "width": 820,
-              "height": 377,
+              "sha256": "0e0851c3d63bf7bc2e5a11438a126c226088e48516ca3e6e7124681036c4d5a8",
+              "width": 806,
+              "height": 370,
               "caption": "選項(D)圖形",
               "required": true
             }
@@ -884,8 +884,8 @@
       "explanationMd": "**關鍵觀念：** 正弦函數 \\(y=A\\sin(\\omega x)+k\\) 的週期、振幅與鉛直平移。\n\n1. 週期 \\(T=\\dfrac{2\\pi}{1}=2\\pi\\)（排除週期為 \\(\\pi\\) 的 (B)）。\n2. 振幅 \\(A=2\\)、中心線 \\(y=1\\)，故值域為 \\([-1,3]\\)。\n3. \\(x=0\\) 時 \\(f(0)=2\\sin 0+1=1\\)，圖形通過 \\((0,1)\\)，且 \\(x=\\dfrac{\\pi}{2}\\) 達最大值 \\(3\\)，\\(x=\\dfrac{3\\pi}{2}\\) 達最小值 \\(-1\\)（排除 (C) 與 (D) 的 \\(f(0)=2\\) 且最小值非 \\(-1\\)）。\n4. 僅圖 (A) 符合，故選 (A)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-a-114-19",
@@ -977,16 +977,16 @@
           "id": "math-a-114-20-fig1",
           "role": "stem",
           "path": "assets/images/math-a/114/math-a-114-20-fig1.webp",
-          "sha256": "9d35b5a8d6c837722ae0d045432aa2b68cc98c6c04a71fa9af8e209b979bfe79",
-          "width": 574,
-          "height": 912,
+          "sha256": "dd4fc732ca58a51a073642a154a8d3e5317ca896bf84efce75cfafb640affdc0",
+          "width": 604,
+          "height": 872,
           "caption": "圖(二) 可行解區域頂點示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-a-114-21",
@@ -1217,16 +1217,16 @@
           "id": "math-a-114-25-fig1",
           "role": "stem",
           "path": "assets/images/math-a/114/math-a-114-25-fig1.webp",
-          "sha256": "2e132051a05ec83a3a5d65c42364f0c46a94d07259b8829adbb4272074d934fb",
-          "width": 1124,
-          "height": 604,
+          "sha256": "1caa7ba306c895df5783eda2bf23778c33d25659f064b9ef111bee9a5a2458f9",
+          "width": 1070,
+          "height": 569,
           "caption": "圖(三) 三角形展廳與圓形展台示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     }
   ]
 }

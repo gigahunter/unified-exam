@@ -44,9 +44,9 @@
           "id": "mach-prof-1-111-g28-fig1",
           "role": "context",
           "path": "assets/images/mach-prof-1/111/mach-prof-1-111-g28-fig1.webp",
-          "sha256": "b9bf7a88020cb4a6e46566741f990e7cb3383c5afbcddcbde50db7e424b87d47",
-          "width": 1252,
-          "height": 601,
+          "sha256": "0e83dc95354241f2e79483c378919c2cb0f426248ab746c1327513f7b4791cb4",
+          "width": 1249,
+          "height": 603,
           "caption": "圖(十四) 高鐵列車速度與時間關係圖",
           "required": true
         }
@@ -1493,8 +1493,8 @@
       "explanationMd": "**關鍵觀念：** \\(V\\text{-}t\\) 圖面積代表位移（距離）。\n\n1. 由圖(十四)，桃園站至台中站為 \\(t = 20\\) 分鐘至 \\(t = 55\\) 分鐘（梯形）：\n   - 上底（等速段）：\\(50 - 25 = 25\\,\\text{min}\\)\n   - 下底（總行駛時間）：\\(55 - 20 = 35\\,\\text{min}\\)\n   - 高（最高速度）：\\(4250\\,\\text{m/min} = 4.25\\,\\text{km/min}\\)\n2. 距離：\\(S = \\dfrac{(25 + 35) \\times 4.25}{2} = 30 \\times 4.25 = 127.5\\,\\text{km}\\)。\n3. 故選 (B)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "mach-prof-1-111-29-s2",
@@ -1538,8 +1538,8 @@
       "explanationMd": "**關鍵觀念：** 平均速度 \\(= \\dfrac{\\text{總距離}}{\\text{總時間}}\\)。\n\n1. 台北站至桃園站（\\(t = 0\\) 至 \\(18\\,\\text{min}\\)）：\n   - 上底：\\(12 - 6 = 6\\,\\text{min}\\)，下底：\\(18\\,\\text{min}\\)，高：\\(3\\,\\text{km/min}\\)\n   - \\(S_1 = \\dfrac{(6 + 18) \\times 3}{2} = 36\\,\\text{km}\\)\n2. 桃園站至台中站（上題）：\\(S_2 = 127.5\\,\\text{km}\\)。\n3. 總距離 \\(S = 36 + 127.5 = 163.5\\,\\text{km}\\)，總時間 \\(t = 55\\,\\text{min} = \\frac{55}{60}\\,\\text{hr}\\)。\n4. 平均時速：\\(V_{\\text{avg}} = \\dfrac{163.5}{55/60} \\approx 178.4\\,\\text{km/hr}\\)。\n5. 故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "mach-prof-1-111-30",

@@ -805,9 +805,9 @@
               "role": "option",
               "optionKey": "B",
               "path": "assets/images/math-c/113/math-c-113-17-opt-b.webp",
-              "sha256": "d0da3ee49f287012423607caa2d7ba6089ec50bcd49449055ea3b20ee36fff43",
-              "width": 866,
-              "height": 445,
+              "sha256": "3fad002ed285009c9f0091ecdfcff40803be77195d51166d7a58a94f437c5462",
+              "width": 862,
+              "height": 433,
               "caption": "選項(B)圖形",
               "required": true
             }
@@ -822,9 +822,9 @@
               "role": "option",
               "optionKey": "C",
               "path": "assets/images/math-c/113/math-c-113-17-opt-c.webp",
-              "sha256": "c9f1f03e30a582c857a0a26097d7b8c02d59bbbc6b408f45894d224e84827b29",
-              "width": 870,
-              "height": 449,
+              "sha256": "182ef32034360bccc69e0ff0cc1c4ee4f3429121776b8dbc679fa0ba9cd9dea9",
+              "width": 862,
+              "height": 433,
               "caption": "選項(C)圖形",
               "required": true
             }
@@ -863,8 +863,8 @@
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-c-113-18",

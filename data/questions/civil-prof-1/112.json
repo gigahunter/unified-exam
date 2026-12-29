@@ -222,19 +222,20 @@
       ],
       "answer": "B",
       "explanationMd": "由圖讀出 \\(\\sigma_{\\max} = 28\\,\\text{MPa}\\)、\\(\\sigma_{\\min} = -7\\,\\text{MPa}\\)，圓心座標 \\(C = \\left(\\frac{28+(-7)}{2}, 0\\right) = (10.5, 0)\\)，半徑（最大剪應力）\\(R = \\frac{28-(-7)}{2} = 17.5\\,\\text{MPa}\\)。因此 (B) \\(C(10, 0)\\) 不正確。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-4-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-4-fig1.webp",
-          "sha256": "31ef30854fb89b02a549f2f1487778c013e9edbb78be1cedff97e56f56d259a8",
-          "width": 758,
+          "sha256": "d9962fa3dce56b600c1fb223423677f070181f16134f4cd83723b800d5041fa1",
+          "width": 689,
           "height": 675,
           "caption": "圖(三) 平面應力莫爾圓",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-5",
@@ -274,19 +275,20 @@
       ],
       "answer": "B",
       "explanationMd": "剪應力 \\(\\tau = \\frac{6\\times 10^3}{100\\times 10^{-4}} = 0.6\\,\\text{MPa}\\)，剪應變 \\(\\gamma = \\frac{10^{-5}}{2} = 5\\times 10^{-6}\\)，故剛性模數 \\(G = \\frac{\\tau}{\\gamma} = 120\\,\\text{GPa}\\)。再由 \\(E = 2G(1+\\nu) = 2\\times 120\\times 1.25 = 300\\,\\text{GPa}\\)。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-5-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-5-fig1.webp",
-          "sha256": "9046c646b62baeb09660a7daadc0b25a65bc9bf0f3289d8ac9a5fe7055b68d1d",
+          "sha256": "4abeb9df00d39424715272f4fd846439c9153c405803d59cf0f3aed5a8cd02a3",
           "width": 1440,
-          "height": 433,
+          "height": 441,
           "caption": "圖(四) 板塊受力前後剪切變形",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-6",
@@ -612,19 +614,20 @@
       ],
       "answer": "C",
       "explanationMd": "圖中 \\(c\\) 點為內鉸接點，不可傳遞彎矩；上梁 \\(bd\\) 段受均佈載重 \\(w\\) 且 \\(d\\) 點為獨立鉸支承，右段下梁 \\(ce\\) 上無外力作用，對 \\(c\\) 點取力矩平衡得 \\(R_e\\times 2L = 0 \\Rightarrow R_e = 0\\)。（且 \\(a\\) 點垂直反力為 \\(wL\\) 向上、彎矩反力為 \\(wL^2\\) 逆時針。）故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-12-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-12-fig1.webp",
-          "sha256": "be17117c733a4b05b464d757e1a7397c26bfa6bdbe9702d004383561a100fc8e",
-          "width": 1041,
-          "height": 366,
+          "sha256": "671e5d44d50b3d6a82b970a0e3cf2280be8022998c91b1c2cb492f33cbdef9c7",
+          "width": 966,
+          "height": 371,
           "caption": "圖(九) 上下疊梁結構示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-13",
@@ -705,9 +708,9 @@
               "id": "civil-prof-1-112-14-opt-a",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-14-opt-a.webp",
-              "sha256": "4b45c4c29141a6c0301649f2046e1257eddb18d07b0c0315ebcdf40e50953aa9",
-              "width": 500,
-              "height": 441,
+              "sha256": "0a53d63cb1991d4361d00a21b1639f5e7eca97c82aa96db516c71cd45e3f3ec8",
+              "width": 421,
+              "height": 401,
               "caption": "選項 (A) 平面應力元素圖",
               "required": true,
               "optionKey": "A"
@@ -722,9 +725,9 @@
               "id": "civil-prof-1-112-14-opt-b",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-14-opt-b.webp",
-              "sha256": "2bdf758b374f0d26a78377e810ab7ce0701be90401c61a86a9b207b5afe1d504",
-              "width": 483,
-              "height": 441,
+              "sha256": "1074f54b01dd8442f337df3ea19f974a9f802c192274c0f2ae51b8b93a0ffbe1",
+              "width": 421,
+              "height": 415,
               "caption": "選項 (B) 平面應力元素圖",
               "required": true,
               "optionKey": "B"
@@ -768,7 +771,8 @@
       ],
       "answer": "A",
       "explanationMd": "最大主應力 \\(\\sigma_1 = \\frac{\\sigma_x+\\sigma_y}{2} + \\sqrt{\\left(\\frac{\\sigma_x-\\sigma_y}{2}\\right)^2 + \\tau_{xy}^2}\\)。欲使 \\(\\sigma_1\\) 最大，\\(\\sigma_x\\) 與 \\(\\sigma_y\\) 皆應為拉應力（正值），選項 (A) 中 \\(\\sigma_x = +50\\,\\text{MPa}\\)、\\(\\sigma_y = +30\\,\\text{MPa}\\) 皆向外拉，可得 \\(\\sigma_1 = 40 + \\sqrt{10^2+20^2} \\approx 62.36\\,\\text{MPa}\\) 為四者最大。故選 (A)。",
-      "revision": 1
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-15",
@@ -795,9 +799,9 @@
               "id": "civil-prof-1-112-15-opt-a",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-15-opt-a.webp",
-              "sha256": "7550b7d4ee6e826d88d44695009b2de8b86fc7c79111cceec8543dada99b813f",
-              "width": 891,
-              "height": 374,
+              "sha256": "608362a625c3c25a76d5c1028283dff76644b7b5892ca34014c7353e30df1b13",
+              "width": 799,
+              "height": 328,
               "caption": "選項 (A) 彎矩圖",
               "required": true,
               "optionKey": "A"
@@ -846,9 +850,9 @@
               "id": "civil-prof-1-112-15-opt-d",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-15-opt-d.webp",
-              "sha256": "f46b017afbc975e86bad7f94b24e462e9ad2ba27f0945c334c630b95b3f87f1c",
-              "width": 908,
-              "height": 357,
+              "sha256": "bac7384142769cb563b89d1f85fb6411b0524faa155ba6f104e1411de2eeb16e",
+              "width": 785,
+              "height": 293,
               "caption": "選項 (D) 彎矩圖",
               "required": true,
               "optionKey": "D"
@@ -858,7 +862,7 @@
       ],
       "answer": "C",
       "explanationMd": "由垂直平衡求底部均佈土壤反力 \\(q = \\frac{40\\times 1 + 100 + 40\\times 1}{4} = 45\\,\\text{kN/m}\\)（向上）。對稱地梁兩端 \\(a,e\\) 彎矩為 0，淨向上均佈力使 \\(ab,de\\) 段呈二次曲線上升：\\(M_b = M_d = \\frac{1}{2}(45-40)(1)^2 = 2.5\\,\\text{kN}\\cdot\\text{m}\\)；中點 \\(c\\) 彎矩 \\(M_c = \\frac{1}{2}(45)(2)^2 - 40(1)(1.5) = 30\\,\\text{kN}\\cdot\\text{m}\\)，對應圖 (C)。故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-15-fig1",
@@ -870,7 +874,8 @@
           "caption": "圖(十一) 地梁受力與反力示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-16-s1",
@@ -1023,9 +1028,9 @@
               "id": "civil-prof-1-112-19-opt-a",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-19-opt-a.webp",
-              "sha256": "6b5c40d6057b83074ba9130f266175b79db24297dd2f185151a2feb84e6eaeeb",
-              "width": 382,
-              "height": 291,
+              "sha256": "8dd51313f4b233f479542a47c0358655909176db98671db80ad339bec7f7fa7b",
+              "width": 323,
+              "height": 298,
               "caption": "選項 (A) 應力元素圖",
               "required": true,
               "optionKey": "A"
@@ -1057,9 +1062,9 @@
               "id": "civil-prof-1-112-19-opt-c",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-19-opt-c.webp",
-              "sha256": "f63e18a12cf0a2eb8bdbc3a72864e5cebb33b6f680cdafcfdb30f045f4e59d42",
-              "width": 358,
-              "height": 250,
+              "sha256": "dcc909b428deaa3c117473b803da10abe99e51c2a76d99146e9c191241d4ed15",
+              "width": 316,
+              "height": 204,
               "caption": "選項 (C) 應力元素圖",
               "required": true,
               "optionKey": "C"
@@ -1086,19 +1091,20 @@
       ],
       "answer": "B",
       "explanationMd": "求支承反力（順時針為正）：對 \\(B\\) 取矩 \\(R_A(1) - 10(0.5) + 10 = 0 \\Rightarrow R_A = -5\\,\\text{kN}\\)（向下 \\(5\\,\\text{kN}\\)）。故左半段剪力 \\(V = -5\\,\\text{kN}\\)（負剪力：元素右側面向下、左側面上、頂面向左、底面向右）；距離 \\(A\\) 點 \\(0.25\\,\\text{m}\\) 處彎矩 \\(M = -5\\times 0.25 = -1.25\\,\\text{kN}\\cdot\\text{m}\\)（負彎矩使中性軸以上之 \\(D\\) 點受拉，\\(\\sigma_x > 0\\)），與圖 (B) 完全相符。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-19-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-19-fig1.webp",
-          "sha256": "e88c32528a7e0a224477ddef1546076b8040855fc2058dcaa50d50a1da987a56",
-          "width": 1016,
-          "height": 608,
+          "sha256": "25e629ff7f6f47a206e6f0f0cf28094183adb43eb582da80738bcb71e6cd6d56",
+          "width": 961,
+          "height": 570,
           "caption": "圖(十三) 簡支梁 D 點位置圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-20",
@@ -1658,19 +1664,20 @@
       ],
       "answer": "D",
       "explanationMd": "常態分佈以平均值 \\(\\mu\\) 為中心對稱（(A) 錯），\\(\\mu\\pm\\sigma\\) 約含 \\(68.3\\%\\)、\\(\\mu\\pm 2\\sigma\\) 約含 \\(95.4\\%\\)、\\(\\mu\\pm 3\\sigma\\) 約含 \\(99.7\\%\\)。故選 (D)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-33-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-33-fig1.webp",
-          "sha256": "a119284787b57340888d04523e6e9b6fd8a6587322b20568db967db04bcc3f0a",
-          "width": 1216,
-          "height": 708,
+          "sha256": "729b9fced9379a367c0512137f9718304cf8749d068769b861ca6da325aa03e9",
+          "width": 1148,
+          "height": 698,
           "caption": "圖(十六) 常態分佈與標準差區間",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-112-34",

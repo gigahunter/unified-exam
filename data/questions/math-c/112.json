@@ -890,9 +890,9 @@
               "role": "option",
               "optionKey": "A",
               "path": "assets/images/math-c/112/math-c-112-19-opt-a.webp",
-              "sha256": "6e43f0b54b22c04e2d89055f91f62abf59299a9219f768407176830f6ced9c7c",
-              "width": 396,
-              "height": 375,
+              "sha256": "eec7d8ab727bff869868e3e1c707ba0288b5e54579c825ea82b1d73c8a105e1a",
+              "width": 367,
+              "height": 355,
               "caption": "選項(A)圖形",
               "required": true
             }
@@ -954,8 +954,8 @@
       "explanationMd": "**關鍵觀念：** 將對數關係式改寫為指數函數並辨識圖形。\n\n1. 由 \\(\\log E=11.8+1.5M\\) 改寫得 \\(E=10^{11.8+1.5M}=10^{11.8}\\cdot (10^{1.5})^M\\)。\n2. 由於底數 \\(10^{1.5}>1\\) 且係數 \\(10^{11.8}>0\\)，\\(E\\) 為 \\(M\\) 的嚴格遞增且凹口向上的指數函數，恆大於 \\(0\\)。\n3. 四個選項中僅圖 (A) 符合遞增指數曲線。\n4. 故選 (A)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-c-112-20",
@@ -1105,16 +1105,16 @@
           "role": "stem",
           "optionKey": null,
           "path": "assets/images/math-c/112/math-c-112-22-fig1.webp",
-          "sha256": "dd97f7fb2c5ba4d043c568eb1d8a66383213089f16cd48576e7c843f586fde01",
-          "width": 479,
-          "height": 504,
+          "sha256": "6ef69824810fff52f6600109734e5f80cac6e79341b11859e31c2f152a0da309",
+          "width": 448,
+          "height": 471,
           "caption": "圖(五)",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-c-112-23",

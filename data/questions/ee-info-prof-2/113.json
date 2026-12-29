@@ -83,8 +83,8 @@
           "id": "ee-info-prof-2-113-g49-fig10",
           "role": "context",
           "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-g49-fig10.webp",
-          "sha256": "265febd071faa279d706f73f320837bcd7a6abbfa1c2904b33e11440f4637fd5",
-          "width": 833,
+          "sha256": "fb3171f4812dae5846020adc1dec5d7ca6e3c49aee92662f2f23381d349dcf98",
+          "width": 821,
           "height": 1257,
           "caption": "圖(十) 字串倒序輸出流程圖",
           "required": true
@@ -1627,9 +1627,9 @@
               "id": "ee-info-prof-2-113-32-opt-a",
               "role": "option",
               "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-opt-a.webp",
-              "sha256": "7f0fecdf7f4e60217c79988eef321e8946b2f53e254a54bc740fa17ef58720f6",
-              "width": 400,
-              "height": 384,
+              "sha256": "b8f1f032014c375108a2634da8792c60b190d84ea57e5b13fe8ba70574c37ddc",
+              "width": 353,
+              "height": 319,
               "caption": "波形選項 (A)",
               "required": true,
               "optionKey": "A"
@@ -1644,9 +1644,9 @@
               "id": "ee-info-prof-2-113-32-opt-b",
               "role": "option",
               "path": "assets/images/ee-info-prof-2/113/ee-info-prof-2-113-32-opt-b.webp",
-              "sha256": "46b26d58db29e4a238f9db867964087dc434be90c1d059cd45c0ee0ec7ea0cbe",
-              "width": 400,
-              "height": 384,
+              "sha256": "9cde26df84a15e6ed34119c580c3d0679f302100e299277308c2ca61fa1d91b5",
+              "width": 353,
+              "height": 319,
               "caption": "波形選項 (B)",
               "required": true,
               "optionKey": "B"
@@ -1703,8 +1703,8 @@
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "ee-info-prof-2-113-33-s1",
@@ -2492,8 +2492,8 @@
       "explanationMd": "**解析:** 由圖(十)虛線框「輸入字數」流程圖可知:先判斷「字數是否大於等於陣列長度」,若「是」則重複要求輸入字數並回到判斷條件,若「否」才離開迴圈。因此行號 5 應改為 `while(StringLength>=ArrayLength)`。故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "ee-info-prof-2-113-50-s2",
@@ -2539,8 +2539,8 @@
       "explanationMd": "**解析:** 當輸入 `StringLength = 6` 時,要倒序存入 `StringIn[5]`、`[4]`、`[3]`、`[2]`、`[1]`、`[0]` 並保留 `StringIn[6]` 為 `'\\0'` 字串結尾。原程式 `StringIn[StringLength--]` 為後置遞減,會存入 `StringIn[6]` 並留下 `StringIn[0] = '\\0'` 導致輸出空字串。改為前置遞減 `StringIn[--StringLength]`,即可依序填入索引 5 到 0,實測輸入 `6` 與 `a b c d e f` 輸出 `fedcba`。故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     }
   ]
 }

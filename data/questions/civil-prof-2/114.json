@@ -101,9 +101,9 @@
           "id": "civil-prof-2-114-g37-img1",
           "role": "context",
           "path": "assets/images/civil-prof-2/114/g37_ctx.webp",
-          "sha256": "7b95dc645a36d354c310b460495309a8a5f74409fe4773e2dee8d0709156bb87",
-          "width": 1224,
-          "height": 1170
+          "sha256": "a9042d5c1494e951db3ed8bf6debdfce257963b822c39474b067b85c9130a55b",
+          "width": 1196,
+          "height": 1157
         }
       ]
     }
@@ -259,9 +259,9 @@
               "id": "civil-prof-2-114-3-s2-opt-D",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q03_optd.webp",
-              "sha256": "a74df0460bab7ded6b8f0c29a5fe06d02fc3878f2991bbf8a278df96ecc0ebb8",
-              "width": 1314,
-              "height": 136,
+              "sha256": "b077d93d02924f1aa023367a41887a05e9797d1f5f8d6cf9d509bf19ab62dda5",
+              "width": 1310,
+              "height": 137,
               "optionKey": "D"
             }
           ]
@@ -269,7 +269,9 @@
       ],
       "answer": "D",
       "explanationMd": "極坐標轉直角坐標使用 `P→R` 功能鍵（圖(一)中為 `SHIFT` + `-`），輸入 `10`、`SHIFT`、`P→R`、`45`、`=` 後螢幕先顯示 `X` 值，再按 `SHIFT` + `X↔Y` 鍵即可顯示 `Y` 值。對照各選項按鍵序列，(D) 正確。故選 (D)。",
-      "images": []
+      "images": [],
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-2-114-4",
@@ -1217,9 +1219,9 @@
               "id": "civil-prof-2-114-27-opt-A",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q27_opta.webp",
-              "sha256": "5bd6f75cf13d64cc25be1692c5ebb4563e17853c8f874404c68b7e742e3b33c7",
-              "width": 768,
-              "height": 374,
+              "sha256": "a64e05b7c1de9bfb249ec438a632d9d13ae06ffdbc02db130c5fdbc7b66ac6c2",
+              "width": 743,
+              "height": 367,
               "optionKey": "A"
             }
           ]
@@ -1232,9 +1234,9 @@
               "id": "civil-prof-2-114-27-opt-B",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q27_optb.webp",
-              "sha256": "0d8a78ad825c3b7207db58b4f0e1ec95466a947b30f6cbced73a7b1b90b748ca",
-              "width": 463,
-              "height": 374,
+              "sha256": "8855ce58cbbc34e497190d6183b26ec6ce2c94aa99dcae581de00803b19aed8c",
+              "width": 459,
+              "height": 362,
               "optionKey": "B"
             }
           ]
@@ -1247,9 +1249,9 @@
               "id": "civil-prof-2-114-27-opt-C",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q27_optc.webp",
-              "sha256": "de1b03115eab0b3bd5af3e1bdfbac6654f1bcbe403113c96ac58f8f4ac2161a2",
-              "width": 766,
-              "height": 382,
+              "sha256": "e47b9d24bfe9ab2f5c1fb88dd3c4a8f3ed54c92e95d8c083acd376bccacbc623",
+              "width": 738,
+              "height": 371,
               "optionKey": "C"
             }
           ]
@@ -1262,9 +1264,9 @@
               "id": "civil-prof-2-114-27-opt-D",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q27_optd.webp",
-              "sha256": "8f8a9015e97d82c10771d87f2bc456a742fa73e9a9cbc09aa83da7c071c24932",
-              "width": 463,
-              "height": 377,
+              "sha256": "aa00de6f887d55a5c23c1a59dd73ba30c467490958ee6a71c96e058b307b6c9e",
+              "width": 459,
+              "height": 417,
               "optionKey": "D"
             }
           ]
@@ -1277,11 +1279,13 @@
           "id": "civil-prof-2-114-27-img1",
           "role": "stem",
           "path": "assets/images/civil-prof-2/114/q27_stem.webp",
-          "sha256": "bbe790531a833606dc6a10eb6eb9c9274fca2165828066cdc3b3f76726df5bfe",
-          "width": 1242,
-          "height": 700
+          "sha256": "08e565b87bd82380bc9262bf74d51538744f7f7233cd96ee10c8ecb1a369266b",
+          "width": 1238,
+          "height": 692
         }
-      ]
+      ],
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-2-114-28",
@@ -1615,9 +1619,9 @@
               "id": "civil-prof-2-114-33-opt-A",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q33_opta.webp",
-              "sha256": "b745e645c1672e996d246a373b92074663ad44ed5399c3b18259ed19a8251d6f",
-              "width": 472,
-              "height": 316,
+              "sha256": "46ec626c4e37d9cb8f8b016a2a00cecac3ba5535f516ec5c8f53fa2ffaace73d",
+              "width": 46,
+              "height": 97,
               "optionKey": "A"
             }
           ]
@@ -1630,8 +1634,8 @@
               "id": "civil-prof-2-114-33-opt-B",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q33_optb.webp",
-              "sha256": "3432f703849471d3115c734d30e38a0911a4210c79383870dc937bf450c650d2",
-              "width": 570,
+              "sha256": "b6f24d35caec6a31e10dc29b74f866899234505b4c5467f0df85a579a4ee1212",
+              "width": 584,
               "height": 298,
               "optionKey": "B"
             }
@@ -1660,9 +1664,9 @@
               "id": "civil-prof-2-114-33-opt-D",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q33_optd.webp",
-              "sha256": "8c4e7b376b355d8425ce106d35cd1b5c39839028db2b89ea4f220b76dd0c9cf6",
-              "width": 559,
-              "height": 301,
+              "sha256": "b50f323007db799f1d189db163655c871c6d107edf6cd0c2b7e12b59554cf8ab",
+              "width": 570,
+              "height": 297,
               "optionKey": "D"
             }
           ]
@@ -1670,7 +1674,9 @@
       ],
       "answer": "D",
       "explanationMd": "逐一核對等角圖與塗黑剖面輪廓：每格 5 cm 進行垂直／水平平直剖切，(A)(B)(C) 皆可找到對應位置之平直剖切面，唯 (D) 剖面形狀與等角圖之方塊層次結構不相符。故選 (D)。",
-      "images": []
+      "images": [],
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-2-114-34",
@@ -1712,9 +1718,9 @@
               "id": "civil-prof-2-114-34-opt-B",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q34_optb.webp",
-              "sha256": "5e61376ec399cc36cc2eeb168c8dd6dd01a12ee0d6ed485212024ae796fa3e39",
-              "width": 354,
-              "height": 205,
+              "sha256": "ef505dfa6a27b97250032e217b21413b3c14407b91cb4b8f30f273473314dbd2",
+              "width": 350,
+              "height": 209,
               "optionKey": "B"
             }
           ]
@@ -1742,9 +1748,9 @@
               "id": "civil-prof-2-114-34-opt-D",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q34_optd.webp",
-              "sha256": "fda6746903890f58172dc489b913de6acb5c2d68a87e45339e44ee93696e9266",
-              "width": 359,
-              "height": 200,
+              "sha256": "6230800e6d6dd6469b50befb8f7061ad44767910b2cc881537943e91e27c10b8",
+              "width": 369,
+              "height": 202,
               "optionKey": "D"
             }
           ]
@@ -1752,7 +1758,9 @@
       ],
       "answer": "A",
       "explanationMd": "第三角法「仰視圖」是由物體正下方向上看，故上方凹凸柱體之邊界線均應繪成隱藏線（虛線），但前緣外框必為實線；仔細比對各選項前後左右翻轉與虛實線，選項 (A) 之仰視方向與虛線位置錯誤。故選 (A)。",
-      "images": []
+      "images": [],
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-2-114-35-s1",
@@ -1866,7 +1874,9 @@
       ],
       "answer": "C",
       "explanationMd": "依建築技術規則與官方確認說明：② 建築物高度（GL 至主屋頂頂端 RFL，不含屋頂突出物）\\(= 60 + 340 + 340 + 340 = 1080\\text{ cm}\\)（對）；④ 地板面高度為 60 cm（錯）；⑤ 一樓樓層高為 340 cm（錯）；⑥ 建築物層數為 3 層（屋頂突出物不計入層數，對）；⑧ A 處簷高 \\(= 60 + 600 = 660\\text{ cm}\\)（對）。故正確組合為 ②⑥⑧。故選 (C)。",
-      "images": []
+      "images": [],
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "civil-prof-2-114-38-s2",
@@ -1893,9 +1903,9 @@
               "id": "civil-prof-2-114-38-s2-opt-A",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q38_opta.webp",
-              "sha256": "f6dbc0d89530ee81bdec8dd3e3f599a1cd5caa82c0700cc25c7dfc61b52dc833",
-              "width": 618,
-              "height": 566,
+              "sha256": "d0416b764d3b137418b1bc52663c265d938e9bb03829ba476df6bd7f4a669f6c",
+              "width": 580,
+              "height": 547,
               "optionKey": "A"
             }
           ]
@@ -1908,9 +1918,9 @@
               "id": "civil-prof-2-114-38-s2-opt-B",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q38_optb.webp",
-              "sha256": "84f6aba87e9320e85872231bc57136a5a94284220153da272d27d2ec98cb3058",
-              "width": 571,
-              "height": 566,
+              "sha256": "d405a2085c8bf0c66a34bc3937a20b922c137b0914e1d5154ad558ac47b193f3",
+              "width": 585,
+              "height": 552,
               "optionKey": "B"
             }
           ]
@@ -1923,9 +1933,9 @@
               "id": "civil-prof-2-114-38-s2-opt-C",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q38_optc.webp",
-              "sha256": "598b842a3086c85aa8d7b20ded095c4275f8d2e86e1c43d915537213684251c0",
-              "width": 573,
-              "height": 568,
+              "sha256": "cca1b82a7c6cac2e257c811895f66831b30bf95cf47ad958ab1f6c27cc8b177f",
+              "width": 583,
+              "height": 550,
               "optionKey": "C"
             }
           ]
@@ -1938,9 +1948,9 @@
               "id": "civil-prof-2-114-38-s2-opt-D",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q38_optd.webp",
-              "sha256": "722e7ee2e46ce9f9404e67a9d2791689ef96380ef6ab192755038ab2faecabf6",
-              "width": 571,
-              "height": 568,
+              "sha256": "36ace1c1aa4da16284aa853ff70e880748ab23c2345ee8704eebaee70b0caeb7",
+              "width": 582,
+              "height": 550,
               "optionKey": "D"
             }
           ]
@@ -1948,7 +1958,9 @@
       ],
       "answer": "A",
       "explanationMd": "此建築為地上三層樓，二樓樓梯應同時具備往下（DN17 至 +360/一樓）與往上（UP17 至三樓）之梯段標示，且平台高程、挑空/開窗方向須與圖(十)立面一致。選項 (A) 完整標註 UP17、DN17 與 +400/+360 高程及正確梯段折線。故選 (A)。",
-      "images": []
+      "images": [],
+      "revision": 4,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "civil-prof-2-114-39",
@@ -2024,9 +2036,9 @@
               "id": "civil-prof-2-114-40-opt-A",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q40_opta.webp",
-              "sha256": "50fab6757674af235b3f4643064c8b78052c9618ea72fdd77d2a788ca4cf996f",
-              "width": 545,
-              "height": 303,
+              "sha256": "de022cb8f6cb5ab92dbf7443efe6b232e8ddefae04d1e2c74a00a0058a6aa658",
+              "width": 552,
+              "height": 299,
               "optionKey": "A"
             }
           ]
@@ -2039,9 +2051,9 @@
               "id": "civil-prof-2-114-40-opt-B",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q40_optb.webp",
-              "sha256": "fc9a5f3a1b2ad7f906b55c13f8339899b96359482df9194f0684f28e309ab670",
-              "width": 539,
-              "height": 302,
+              "sha256": "0bb03902fdeb8944d07664bcf11b9602ebd9bca94b3a09d76ab881d9b4e3245c",
+              "width": 552,
+              "height": 299,
               "optionKey": "B"
             }
           ]
@@ -2054,9 +2066,9 @@
               "id": "civil-prof-2-114-40-opt-C",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q40_optc.webp",
-              "sha256": "a0963f654cdfb11abb56086f05ee17b0bb3e198cdc0c80130883a39085d0f2d9",
-              "width": 542,
-              "height": 301,
+              "sha256": "57d9e2960ee9b2fdd244810d9e2349ceb2bbd86625071adbba79a3ab026f8649",
+              "width": 552,
+              "height": 299,
               "optionKey": "C"
             }
           ]
@@ -2069,9 +2081,9 @@
               "id": "civil-prof-2-114-40-opt-D",
               "role": "option",
               "path": "assets/images/civil-prof-2/114/q40_optd.webp",
-              "sha256": "20dcb6e711b39dda411e5243a8ec9378fe698249f768c6d9a9b7d1902e89e691",
-              "width": 542,
-              "height": 301,
+              "sha256": "8b57cdde98686d79674100a50940bdaacf0ce704b4a879eacffc22939ed736f3",
+              "width": 552,
+              "height": 299,
               "optionKey": "D"
             }
           ]
@@ -2089,7 +2101,8 @@
           "height": 756
         }
       ],
-      "errataNote": "官方公告答案變更為送分"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變。",
+      "revision": 2
     }
   ]
 }

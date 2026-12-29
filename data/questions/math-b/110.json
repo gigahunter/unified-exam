@@ -41,8 +41,8 @@
               "role": "option",
               "optionKey": "A",
               "path": "assets/images/math-b/110/math-b-110-1-opt-a.webp",
-              "sha256": "a991dbf3b58d608dc5e9b922b6b8cf0385098c0876fb78958f0c49996457a740",
-              "width": 312,
+              "sha256": "910f4a7f694b9b653b079894f4eee8c9f91b7aff1521d8ae003fa208bd783013",
+              "width": 346,
               "height": 347,
               "caption": "選項(A)圖形",
               "required": true
@@ -58,8 +58,8 @@
               "role": "option",
               "optionKey": "B",
               "path": "assets/images/math-b/110/math-b-110-1-opt-b.webp",
-              "sha256": "09aaaed6332381318ed6574bdf5913e79382c812fb9799090dd4cee291dcb7fb",
-              "width": 319,
+              "sha256": "ed03b70e97550447dab565b40b7c58d96ce0ceaf538b1a6aa8c74f975c89d9c9",
+              "width": 349,
               "height": 346,
               "caption": "選項(B)圖形",
               "required": true
@@ -75,8 +75,8 @@
               "role": "option",
               "optionKey": "C",
               "path": "assets/images/math-b/110/math-b-110-1-opt-c.webp",
-              "sha256": "b6661c1abdf6bb96419870a30651540049ed2e9a7482b15c41905d3cd43e0830",
-              "width": 366,
+              "sha256": "f69854804e0a50f27b1890fd99e24fe7a89004739625cc8d220f7f4a58604d96",
+              "width": 349,
               "height": 351,
               "caption": "選項(C)圖形",
               "required": true
@@ -105,8 +105,8 @@
       "explanationMd": "**關鍵觀念：** 指數函數 \\(f(x)=a^x\\)（\\(0<a<1\\)）為遞減曲線，且必過定點 \\((0,1)\\)。\n\n底數 \\(\\dfrac{\\pi}{4}\\approx 0.785\\) 介於 0 與 1 之間，圖形為**遞減**指數曲線，並通過 \\((0,1)\\)：(A) 遞減但標點在 \\((1,0)\\)、(B) 遞增、(C) 遞增且過 \\((0,1)\\)，皆不符；故選 (D)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-b-110-2",

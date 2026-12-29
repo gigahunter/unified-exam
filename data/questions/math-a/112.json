@@ -880,16 +880,16 @@
           "role": "stem",
           "optionKey": null,
           "path": "assets/images/math-a/112/math-a-112-19-fig1.webp",
-          "sha256": "05a25cf800cc6690b108c94e9033e9ce22ceab388adf83e2ede48cee860cfb5b",
-          "width": 562,
-          "height": 482,
+          "sha256": "ab75671300bc6e3425572eb3495cccb4ee436295e9862b4c3ee9d6892e650087",
+          "width": 545,
+          "height": 450,
           "caption": "圖（二）",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-a-112-20",

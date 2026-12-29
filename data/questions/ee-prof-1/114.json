@@ -116,8 +116,8 @@
           "id": "ee-prof-1-114-g38-fig1",
           "role": "context",
           "path": "assets/images/ee-prof-1/114/ee-prof-1-114-g38-fig1.webp",
-          "sha256": "3b470e9c52932d5a799b35249180ad049968ead5b3be4ea4517a67bdda87bed9",
-          "width": 604,
+          "sha256": "05c1adefda1b8b4ee34922af8cf8c31b2dc9d433a0ece96e85f7b1afa220a55a",
+          "width": 622,
           "height": 704,
           "caption": "圖(二十三) 運算放大器柯爾必茲振盪電路",
           "required": true
@@ -296,16 +296,16 @@
           "id": "ee-prof-1-114-3-fig1",
           "role": "stem",
           "path": "assets/images/ee-prof-1/114/ee-prof-1-114-3-fig1.webp",
-          "sha256": "7f4aaf31e213bf7c726e7e9a574633d726745cee5bc9e56378526369b9bbb96b",
+          "sha256": "105735f90e304f71f456edf95dc30e4d3fce8d8b558c1dc87081a39c353580a0",
           "width": 604,
-          "height": 387,
+          "height": 393,
           "caption": "圖(一) 串並聯直流電路",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "ee-prof-1-114-4",
@@ -1462,16 +1462,16 @@
           "id": "ee-prof-1-114-23-fig1",
           "role": "stem",
           "path": "assets/images/ee-prof-1/114/ee-prof-1-114-23-fig1.webp",
-          "sha256": "c41c75c629698b40fe50c3079b2f02aac71611429bb0650fc952bc956cc80701",
+          "sha256": "bd6ed0460e0671a83e099a9e8aa491bf48afeaad4a2000f04100483a2846e896",
           "width": 667,
-          "height": 445,
+          "height": 430,
           "caption": "圖(十五) RL 直流暫態充電電路",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "ee-prof-1-114-24",
@@ -2185,16 +2185,16 @@
           "id": "ee-prof-1-114-37-fig1",
           "role": "stem",
           "path": "assets/images/ee-prof-1/114/ee-prof-1-114-37-fig1.webp",
-          "sha256": "65096c1d4809380c0ada9ac73355dd7d051bdcbaef82100208028a750fb70e80",
+          "sha256": "3822db94243430e187acfa0016704e068a8391d02fc8a43beb868a317587392a",
           "width": 687,
-          "height": 903,
+          "height": 885,
           "caption": "圖(二十二) CMOS 複合邏輯閘電路",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "ee-prof-1-114-38-s1",
@@ -2238,8 +2238,8 @@
       "explanationMd": "**解析:** 圖(二十三)為運算放大器反相組態柯爾必茲(Colpitts)振盪電路,回授網路衰減率 \\(\\beta = \\frac{C_2}{C_1}\\)。由巴克豪森準則 \\(|A\\beta| = 1\\):\\[\\frac{R_f}{R_i} = \\frac{C_1}{C_2} = \\frac{300\\text{ pF}}{150\\text{ pF}} = 2 \\Rightarrow R_f = 2 R_i = 2 \\times 50\\text{ k}\\Omega = 100\\text{ k}\\Omega\\]故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "ee-prof-1-114-39-s2",
@@ -2283,8 +2283,8 @@
       "explanationMd": "**解析:** 兩電容串聯等效電容:\\[C_{eq} = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{300 \\times 150}{300 + 150} = 100\\text{ pF}\\]振盪頻率:\\[f_o = \\frac{1}{2\\pi\\sqrt{L C_{eq}}} = \\frac{1}{2\\pi\\sqrt{100 \\times 10^{-6} \\times 100 \\times 10^{-12}}} = \\frac{1}{2\\pi \\times 10^{-7}} \\approx 1.59\\text{ MHz}\\]故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
       "id": "ee-prof-1-114-40",
@@ -2335,16 +2335,16 @@
           "id": "ee-prof-1-114-40-fig1",
           "role": "stem",
           "path": "assets/images/ee-prof-1/114/ee-prof-1-114-40-fig1.webp",
-          "sha256": "8371146ebf53f792f3b2f4cd4ffd625d36d5c57d3731dda485815c23a19b65d4",
-          "width": 442,
-          "height": 452,
+          "sha256": "b9cbcc5286862d67d298d38666b20eea76b632942105fc0ec4b1475f04edfd8a",
+          "width": 458,
+          "height": 374,
           "caption": "圖(二十四) 示波器量測之弦波波形",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "ee-prof-1-114-41",
@@ -2855,16 +2855,16 @@
           "id": "ee-prof-1-114-48-fig1",
           "role": "stem",
           "path": "assets/images/ee-prof-1/114/ee-prof-1-114-48-fig1.webp",
-          "sha256": "03cbc26130b205cf15ff250d549e9de31c62d89c284725a9b28969e7e12bd7e0",
-          "width": 1243,
-          "height": 456,
+          "sha256": "440a03b2ee5548aa19731602414630f94fafdc72f08eb1bb72be035d8035c8a8",
+          "width": 1259,
+          "height": 487,
           "caption": "圖(三十一) OPA 三角波與方波產生電路",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "ee-prof-1-114-49",

@@ -2178,9 +2178,9 @@
               "role": "option",
               "optionKey": "D",
               "path": "assets/images/mach-prof-2/111/mach-prof-2-111-41-opt-d.webp",
-              "sha256": "6d293a5258fb3ea3785789b500a2fe90e9ef3030cda05948a42d2d137c794139",
-              "width": 443,
-              "height": 296,
+              "sha256": "ec4e95c6e00c3a90f27499417661ddc5f7bb95cb971570c170fee7c4faeee2dd",
+              "width": 430,
+              "height": 283,
               "caption": "選項 (D) 前視圖",
               "required": true
             }
@@ -2202,8 +2202,8 @@
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "mach-prof-2-111-42",

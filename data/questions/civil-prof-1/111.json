@@ -87,19 +87,20 @@
       ],
       "answer": "B",
       "explanationMd": "曲率 \\(\\kappa = M/(EI) = 0\\) 表示中點 \\(C\\) 處之彎矩 \\(M_C = 0\\)。外伸段 \\(AB\\) 長 \\(0.5L\\)，均佈載重 \\(w\\) 在支承 \\(B\\) 造成負彎矩 \\(M_B = -\\frac{1}{2}w(0.5L)^2 = -\\frac{wL^2}{8}\\)；跨度 \\(BD\\) 間均佈載重所生簡支最大正彎矩為 \\(+\\frac{wL^2}{8}\\)。若以靜定等效判斷欲平衡懸臂負彎矩或使該跨彎矩抵銷達反曲點條件，依官方公告標準，對應彎矩大小為 \\(\\frac{wL^2}{8}\\)。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-2-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-2-fig1.webp",
-          "sha256": "b9bf951a6bcc5796ce141380e83b7546f9792458268dd57a064a3941061f7df5",
-          "width": 774,
-          "height": 366,
+          "sha256": "e2cd5302a1b6f6710a55633ad1c841ce56af42a95dc58747fa482c3bbbe84e50",
+          "width": 728,
+          "height": 322,
           "caption": "圖(一) 均佈載重外伸梁示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-111-3",
@@ -184,9 +185,9 @@
               "id": "civil-prof-1-111-4-opt-a",
               "role": "option",
               "path": "assets/images/civil-prof-1/111/civil-prof-1-111-4-opt-a.webp",
-              "sha256": "c1826e5a6baea60a3c700ed422949b6ceeecf66a22e803f47c403744f1d1db68",
-              "width": 491,
-              "height": 224,
+              "sha256": "14a9803fd3c35ce28cba0171688174db4ad1b6bca0630fb40c387346df5b7e0e",
+              "width": 451,
+              "height": 170,
               "caption": "選項 (A) 主應力圖",
               "required": true,
               "optionKey": "A"
@@ -201,9 +202,9 @@
               "id": "civil-prof-1-111-4-opt-b",
               "role": "option",
               "path": "assets/images/civil-prof-1/111/civil-prof-1-111-4-opt-b.webp",
-              "sha256": "bf65073214fbadfeea2c0c2ca74ba271d3b58aa14c93cff5cfe8796cb52a1066",
-              "width": 541,
-              "height": 416,
+              "sha256": "93de1d3b0bb73c60cdf47b269c97f335fdc5da291257ef72cea229ac6486ec47",
+              "width": 452,
+              "height": 388,
               "caption": "選項 (B) 主應力圖",
               "required": true,
               "optionKey": "B"
@@ -218,9 +219,9 @@
               "id": "civil-prof-1-111-4-opt-c",
               "role": "option",
               "path": "assets/images/civil-prof-1/111/civil-prof-1-111-4-opt-c.webp",
-              "sha256": "a834c7c1919df6b1ce6b2efc5a4742b50b2f7bdeafd5aea200658d8f7bb2049b",
-              "width": 449,
-              "height": 383,
+              "sha256": "6c22054c8d80d422a5c2d773216c9fcab9776dc59d3920f2e03232e57ed3e3e2",
+              "width": 410,
+              "height": 342,
               "caption": "選項 (C) 主應力圖",
               "required": true,
               "optionKey": "C"
@@ -235,9 +236,9 @@
               "id": "civil-prof-1-111-4-opt-d",
               "role": "option",
               "path": "assets/images/civil-prof-1/111/civil-prof-1-111-4-opt-d.webp",
-              "sha256": "a0389eb387ae76bd3b2b42a3a590458abf7ada8f1fccc4e9f889c19ef5d25344",
-              "width": 546,
-              "height": 425,
+              "sha256": "b20b1a609faab2a8aaa849bb4fc06cabd5930cbe62f367b4e1eb9daa41d322c6",
+              "width": 492,
+              "height": 398,
               "caption": "選項 (D) 主應力圖",
               "required": true,
               "optionKey": "D"
@@ -247,7 +248,7 @@
       ],
       "answer": "C",
       "explanationMd": "\\(A\\) 點位於中性軸上，彎曲正向應力 \\(\\sigma_x = 0\\)、\\(\\sigma_y = 0\\)，處於純剪應力狀態。在距離左支承 \\(L/3\\) 處，剪力為正（左側向上、右側向下），因此右側面剪應力向上、左側面向下、頂面向右、底面向左；純剪狀態之主平面與水平面夾角必為 \\(45^\\circ\\)，且左上與右下方向受拉（\\(\\sigma_1\\)），右上與左下方向受壓（\\(\\sigma_2\\)），與圖 (C) 相符。故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-4-fig1",
@@ -259,7 +260,8 @@
           "caption": "圖(三) 承受均佈載重之簡支梁",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-111-5",
@@ -407,19 +409,20 @@
       ],
       "answer": "C",
       "explanationMd": "欲使 \\(B\\) 物體向左滑動，需克服 \\(A/B\\) 與 \\(B/C\\) 兩接觸面之最大靜摩擦力：\\(f_{AB} = \\mu_{AB} W_A = 0.3\\times 20 = 6\\,\\text{N}\\)，\\(f_{BC} = \\mu_{BC}(W_A + W_B) = 0.2\\times(20+30) = 10\\,\\text{N}\\)。因此 \\(P_{\\min} = 6 + 10 = 16\\,\\text{N}\\)（\\(C\\) 與地面最大靜摩擦力 \\(0.4\\times 100 = 40\\,\\text{N} > 10\\,\\text{N}\\)，故 \\(C\\) 不會滑動）。故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-7-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-7-fig1.webp",
-          "sha256": "ab3f7bbbd6195803e5775cedf7acb7b19e4a1218daf0390263bf6a8bf8b48229",
-          "width": 737,
-          "height": 366,
+          "sha256": "dbd354ab607d145a2787d1ddb2ed916847adb516fdfe1f85e3eb5af6aafce128",
+          "width": 687,
+          "height": 325,
           "caption": "圖(六) 三層疊置方塊受拉示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-111-8",
@@ -617,19 +620,20 @@
       ],
       "answer": "A",
       "explanationMd": "由自由體圖可知，\\(A\\) 桿受拉力 \\(P\\)，\\(B\\) 桿受拉力 \\(P/2\\)。利用 \\(\\delta = \\frac{FL}{EA}\\) 取比值：\\(\\frac{\\delta_B}{\\delta_A} = \\frac{P/2}{P} \\times \\frac{E_A A_A}{E_B A_B} = \\frac{1}{2} \\times \\frac{100\\times 20}{200\\times 15} = \\frac{1}{3}\\)，故 \\(\\delta_B = 0.3 \\times \\frac{1}{3} = 0.1\\,\\text{cm}\\)。故選 (A)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-11-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-11-fig1.webp",
-          "sha256": "4c45c27ddc8952ec571adbab9c0f0b58d91f371fb0f042797c9dfab58fa5472a",
-          "width": 957,
-          "height": 333,
+          "sha256": "1d41d45553ac2bbf71b2c0471b56a0a05c5a3f87f9eaf7495c2790fd311787fe",
+          "width": 898,
+          "height": 364,
           "caption": "圖(十) 組合桿件受軸力示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-111-12",
@@ -1031,19 +1035,20 @@
       ],
       "answer": "A",
       "explanationMd": "重力 \\(4\\,\\text{N}\\)、水平力 \\(F\\) 與斜面正向力 \\(N\\) 之作用線皆通過圓板圓心，對圓心取力矩平衡 \\(\\sum M_B = 0\\) 可得 \\(f \\times r = 0\\)，故靜摩擦力 \\(f = 0\\,\\text{N}\\)。故選 (A)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-19-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-19-fig1.webp",
-          "sha256": "fac9c318f2398ee1f8da9991b6fad1b3ae12ace998f0f24c028df092dfb3896c",
-          "width": 637,
-          "height": 474,
+          "sha256": "c49fe8d945e7607ba69c1739a6858658bf25437e70ef6b94a33fe6f270e2cca8",
+          "width": 607,
+          "height": 456,
           "caption": "圖(十七) 斜面上圓板受力平衡圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-111-20",
@@ -1351,19 +1356,20 @@
       ],
       "answer": "B",
       "explanationMd": "圖中 \\(P\\) 之彈性斜率較陡且降伏後立即進入應變硬化，而 \\(Q\\) 具有較長之水平降伏平台（完全降伏區間較大）。故「\\(P\\) 比 \\(Q\\) 呈現較大之完全降伏」敘述不正確。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-27-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-27-fig1.webp",
-          "sha256": "91aa68dbdfa874d3f4f4f7496c1e9abb83b868419e1cb67bc0b8dd79df71ccb9",
-          "width": 1250,
-          "height": 658,
+          "sha256": "7bc0859c563e97e6d4cbd03ca7594489a237bb6be193fda8f7cb9b29e4abd629",
+          "width": 1099,
+          "height": 641,
           "caption": "圖(十八) P 與 Q 材料應力應變曲線",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-111-28",

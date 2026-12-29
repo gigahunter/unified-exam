@@ -1105,9 +1105,9 @@
      "id": "chinese-112-21-fig1",
      "role": "stem",
      "path": "assets/images/chinese/112/chinese-112-21-fig1.webp",
-     "sha256": "b3054d0c9c0d17bcb7dd61af0e962acb5d59165bbf983d6cec33465e433cc809",
-     "width": 758,
-     "height": 1170,
+     "sha256": "f66be676a22c7fde2aedb58e63cccd889f811bd7fe505845df4b391cc0e6fd1a",
+     "width": 766,
+     "height": 1149,
      "optionKey": null,
      "required": true
     },
@@ -1123,8 +1123,8 @@
     }
    ],
    "isDeprecated": false,
-   "revision": 1,
-   "errataNote": null,
+   "revision": 2,
+   "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變。",
    "groupId": "chinese-112-g18",
    "groupOrder": 4
   },

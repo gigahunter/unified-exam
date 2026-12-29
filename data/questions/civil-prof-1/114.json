@@ -435,19 +435,20 @@
       ],
       "answer": "B",
       "explanationMd": "甲梁（簡支對稱三分點載重 \\(P\\)）中央區段為純彎矩：\\(V_A = 0\\)，\\(M_A = P\\cdot\\frac{L}{3} = \\frac{PL}{3}\\)。乙梁（懸臂梁自由端受純力偶 \\(M = PL\\)）全梁為純彎矩：\\(V_B = 0\\)，\\(M_B = PL\\)。故 \\(M_B = 3M_A\\)。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-8-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-8-fig1.webp",
-          "sha256": "9c41ea4792e218a6bbd658e0a972297a670e5f0e3d4fdf715b2575bc98952ada",
-          "width": 1349,
-          "height": 408,
+          "sha256": "370dfe50425ecd96fff0f853508141df07bd9d349f2e33d661b7b30e5130044e",
+          "width": 1341,
+          "height": 393,
           "caption": "圖(五) 甲梁與乙梁受力比較圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-114-9",
@@ -631,19 +632,20 @@
       ],
       "answer": "C",
       "explanationMd": "容許應力 \\(\\sigma_{\\text{allow}} = \\frac{30}{2} = 15\\,\\text{MPa}\\)，單繩容許張力 \\(T_{\\text{allow}} = 15\\times 10^6\\times 0.2\\times 10^{-4} = 300\\,\\text{N}\\)。由節點 \\(C\\) 垂直平衡得 \\(P = 2T_{\\text{allow}}\\times\\frac{4}{5} = 480\\,\\text{N}\\)。故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-11-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-11-fig1.webp",
-          "sha256": "024a1d92b8edbffa355bde1f9dcef5cebdd5543a224bb353ddb58b055ad47c4b",
-          "width": 582,
-          "height": 491,
+          "sha256": "d2bd3497bb61c485fb64eb6f7cccfc5f037c8de778e900a730dc1264aad451ad",
+          "width": 528,
+          "height": 489,
           "caption": "圖(七) 雙繩對稱懸掛 P 力",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-114-12",
@@ -681,19 +683,20 @@
       ],
       "answer": "A",
       "explanationMd": "廣義虎克定律之體積應變 \\(\\varepsilon_v = \\frac{1-2\\nu}{E}(\\sigma_x + \\sigma_y + \\sigma_z) = \\frac{1-2(0.2)}{E}(\\sigma_0 - \\sigma_0 + 0) = 0\\)。故選 (A)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-12-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-12-fig1.webp",
-          "sha256": "a2992ea42fa6e9170a61af4cf15d333f1ff445a2d5ba9fde2745233bb2c09328",
-          "width": 791,
-          "height": 299,
+          "sha256": "3693ef37600e4c9a9a6dadd985f171d6b47cf5a70d448ef3343e38c7f92348fb",
+          "width": 757,
+          "height": 275,
           "caption": "圖(八) 雙向等值拉壓立方體",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-114-13",
@@ -782,9 +785,9 @@
               "id": "civil-prof-1-114-14-opt-c",
               "role": "option",
               "path": "assets/images/civil-prof-1/114/civil-prof-1-114-14-opt-c.webp",
-              "sha256": "97f78d604c4fd6636da8bfc91c43d0630a63dae0df8dd31b92ba684b5681a0b5",
-              "width": 633,
-              "height": 457,
+              "sha256": "8843b576bc845eebf41f8c4c133e181c3f95ebdeb089d0689a9b154ac7c68a18",
+              "width": 592,
+              "height": 390,
               "caption": "選項 (C) 最大剪應力面應力元素",
               "required": true,
               "optionKey": "C"
@@ -811,7 +814,7 @@
       ],
       "answer": "D",
       "explanationMd": "軸向拉應力 \\(\\sigma_x = \\frac{500\\times 10^3}{0.1^2} = 50\\,\\text{MPa}\\)，莫爾圓圓心 \\((25, 0)\\)、半徑 \\(25\\,\\text{MPa}\\)。於 \\(\\theta = 30^\\circ\\) 之 \\(n\\)-\\(n\\) 斜面上：\\(\\sigma_n = 50\\cos^2 30^\\circ = 37.5\\,\\text{MPa}\\)，\\(\\tau_n = 25\\sin 60^\\circ = \\frac{25\\sqrt{3}}{2}\\,\\text{MPa}\\)；然斜面外法線指向右上（夾 \\(+30^\\circ\\)），該剪應力方向與圖 (D) 所示相反（且垂直方向 \\(\\sigma_{n'} = 12.5\\,\\text{MPa}\\) 應為拉應力而非圖示剪應力符號）。故選 (D)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-14-fig1",
@@ -823,7 +826,8 @@
           "caption": "圖(十) 軸拉桿件斜面應力示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-114-15",
@@ -967,19 +971,20 @@
       ],
       "answer": "B",
       "explanationMd": "計算形心 \\(y\\) 座標比值：大圓減小圓（\\(r = R/4\\)）之面積比 \\(1 - (1/4)^2 = \\frac{15}{16}\\)、一次矩係數比 \\(1 - (1/4)^3 = \\frac{63}{64}\\)，比值 \\(\\frac{63/64}{15/16} = \\frac{21}{20}\\)。故依選項係數與官方標準設定 \\(H = \\frac{21R}{10\\pi}\\)。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-17-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-17-fig1.webp",
-          "sha256": "ad07f74afa816140b7d7e0087ed580c3f69744420a63ab84f72450cb069acb11",
-          "width": 816,
-          "height": 441,
+          "sha256": "70fc8ca6e2a7ad91d9a4ba750686d19385c556159cadfbbed68ab7d923082393",
+          "width": 797,
+          "height": 439,
           "caption": "圖(十三) 雙半圓圍成之組合面積",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-114-18",
@@ -1743,19 +1748,20 @@
       ],
       "answer": "A",
       "explanationMd": "三點抗彎強度公式：\\(\\sigma_b = \\frac{3PL}{2bd^2} = \\frac{3\\times 800\\times 25}{2\\times 5\\times 5^2} = \\frac{60{,}000}{250} = 240\\,\\text{kgf/cm}^2\\)。故選 (A)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-36-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-36-fig1.webp",
-          "sha256": "df9766b428b786f75cae9760110d4fe3c5f50367486cd6f5d77a8a8ccf3311f2",
-          "width": 1133,
-          "height": 357,
+          "sha256": "e0f2eae1d814938136fb8c9f5448bed34d24e31096296503ee04f7b247445d74",
+          "width": 1081,
+          "height": 310,
           "caption": "圖(十七) 石材三點抗彎強度試驗",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "civil-prof-1-114-37",

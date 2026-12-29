@@ -117,9 +117,9 @@
               "role": "option",
               "optionKey": "C",
               "path": "assets/images/math-a/111/math-a-111-2-opt-c.webp",
-              "sha256": "a5a2fa64d4b7758c17c35c8dedcdaffc5cb87b97f066c27a2da71988e6c3593a",
-              "width": 379,
-              "height": 474,
+              "sha256": "bd63de265588b4403eb27417e36ac3e501b5bdf71f35f6f2971ca62eb1e5e1eb",
+              "width": 380,
+              "height": 441,
               "caption": "選項(C)圖形",
               "required": true
             }
@@ -147,8 +147,8 @@
       "explanationMd": "**關鍵觀念：** 以邊界直線與測試點判定聯立不等式之半平面交集。\n\n1. 邊界線 \\(L_1: x+y=2\\) 通過 \\((2,0)\\) 與 \\((0,2)\\)；\\(x+y\\le 2\\) 表示 \\(L_1\\) 左下方。\n2. 邊界線 \\(L_2: 3x+y=3\\) 通過 \\((1,0)\\) 與 \\((0,3)\\)；\\(3x+y\\ge 3\\) 表示 \\(L_2\\) 右上方。\n3. 代入點 \\((1,0)\\)：\\(1+0\\le 2\\) 且 \\(3(1)+0\\ge 3\\) 皆成立；代入 \\((0,1)\\)：\\(3(0)+1=1<3\\) 不成立。\n4. 交集為兩線交點 \\(\\left(\\dfrac{1}{2},\\dfrac{3}{2}\\right)\\) 右下方、包含 \\((1,0)\\) 的陰影區域，對應圖 (D)。\n5. 故選 (D)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "math-a-111-3",

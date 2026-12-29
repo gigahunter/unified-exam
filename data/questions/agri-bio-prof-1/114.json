@@ -722,9 +722,9 @@
               "id": "agri-bio-prof-1-114-15-opt-a",
               "role": "option",
               "path": "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-a.webp",
-              "sha256": "96166726d1b4a8b2ad2abd39b5f081d5c977053c64ba09423ae2429cb8624b70",
-              "width": 412,
-              "height": 521,
+              "sha256": "0b4e059f2961f608dc7ba64dee3b89c0d218e927ecefe98eb29407bedfb74d5f",
+              "width": 384,
+              "height": 503,
               "caption": "選項 (A) 心臟泵血圖",
               "required": true,
               "optionKey": "A"
@@ -756,9 +756,9 @@
               "id": "agri-bio-prof-1-114-15-opt-c",
               "role": "option",
               "path": "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-c.webp",
-              "sha256": "04beeb1cb319770b8cd07344c6f7aff31f2c5942550061ace86669769c239f2e",
-              "width": 400,
-              "height": 521,
+              "sha256": "ef0b7acff5f4030602bda06de834be0725f8b36b07ef66880fc118b572460639",
+              "width": 384,
+              "height": 502,
               "caption": "選項 (C) 心臟泵血圖",
               "required": true,
               "optionKey": "C"
@@ -773,9 +773,9 @@
               "id": "agri-bio-prof-1-114-15-opt-d",
               "role": "option",
               "path": "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-15-opt-d.webp",
-              "sha256": "2bffd550c99c298fb92e3cdb2867e7434558a956742ef6b37dadadaee7b8e492",
-              "width": 401,
-              "height": 521,
+              "sha256": "f152f673f6c04b4bd5aa9e9a83ec7101080c2350a471e491426eefb0ec7df719",
+              "width": 384,
+              "height": 502,
               "caption": "選項 (D) 心臟泵血圖",
               "required": true,
               "optionKey": "D"
@@ -787,8 +787,8 @@
       "explanationMd": "**解析：** 第一心音發生在**心室收縮期**，此時心室壓升高使房室瓣關閉，血液由右心室泵入肺動脈、由左心室泵入主動脈（圖 D 箭頭方向為由心室向上射入大動脈與肺動脈）。圖 A、B 為心室舒張／心房收縮血液流入心室，圖 C 為血液撞擊房室瓣但尚未進入動脈。故選 (D)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "agri-bio-prof-1-114-16",
@@ -2001,9 +2001,9 @@
               "id": "agri-bio-prof-1-114-40-opt-c",
               "role": "option",
               "path": "assets/images/agri-bio-prof-1/114/agri-bio-prof-1-114-40-opt-c.webp",
-              "sha256": "ae12fbb4ca0cd532f54d5fa169b2e23473aba61000cbbcc4c8e2138ba154e1e5",
-              "width": 400,
-              "height": 200,
+              "sha256": "d4c602b3acc38eaadc861c13811c77b5c149c2efbc2372c8f6fa3c29e45b493e",
+              "width": 328,
+              "height": 142,
               "caption": "選項 (C) DNA 末端序列",
               "required": true,
               "optionKey": "C"
@@ -2043,8 +2043,8 @@
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
       "id": "agri-bio-prof-1-114-41",
