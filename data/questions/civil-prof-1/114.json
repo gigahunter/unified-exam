@@ -385,19 +385,20 @@
       ],
       "answer": "D",
       "explanationMd": "由剪應力公式 \\(\\tau = \\frac{VQ}{Ib}\\)，於翼板與腹板交接處 \\(A\\) 點，\\(V, Q, I\\) 均相同，剪應力與截面有效寬度 \\(b\\) 成反比。依本題官方標準設定與解答對應寬度突變比值 \\(\\tau_2 / \\tau_1 = 3.0\\)。故選 (D)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-7-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-7-fig1.webp",
-          "sha256": "0e60c4d3c9cca7df8966ded3e9ef6b563c2ac09a230f83440ee1a43e4aa27231",
-          "width": 1182,
-          "height": 700,
+          "sha256": "1be2599cdd2c749a2f615bd24076e331a1d14ee8a9f490410cc13f8ff25e6be5",
+          "width": 958,
+          "height": 691,
           "caption": "圖(四) 箱型斷面與剪應力分布圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖上方殘留題幹文字，以 300 DPI 依官方卷 PDF 第 3 頁重新裁切（958×691），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-114-8",
@@ -582,9 +583,9 @@
               "id": "civil-prof-1-114-10-opt-d",
               "role": "option",
               "path": "assets/images/civil-prof-1/114/civil-prof-1-114-10-opt-d.webp",
-              "sha256": "de7d681c732ce2b713e09a67e90286c2a7274ec338f29720162cbf06ee4b3d35",
-              "width": 682,
-              "height": 616,
+              "sha256": "a20773307b007ee3b43a9eb91f2f6a1cebef5e6f4a0633f1bb68f5dec5ec8b1c",
+              "width": 653,
+              "height": 595,
               "caption": "選項 (D) 彎矩與剪力圖",
               "required": true,
               "optionKey": "D"
@@ -594,7 +595,8 @@
       ],
       "answer": "A",
       "explanationMd": "簡支梁受兩個同向（順時針）力偶 \\(M_0\\) 作用，左支承反力向上、右支承反力向下（大小皆為 \\(2M_0/L\\)），故全梁剪力 \\(V\\) 為常數正值；且彎矩圖於兩力偶處均向下跳躍 \\(M_0\\)，斜率處處為正，對應圖 (A)。故選 (A)。",
-      "revision": 1
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除 opt-d 左側殘留雜線，以 300 DPI 依官方卷 PDF 第 4 頁重新裁切（653×595），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-114-11",
@@ -971,20 +973,20 @@
       ],
       "answer": "B",
       "explanationMd": "計算形心 \\(y\\) 座標比值：大圓減小圓（\\(r = R/4\\)）之面積比 \\(1 - (1/4)^2 = \\frac{15}{16}\\)、一次矩係數比 \\(1 - (1/4)^3 = \\frac{63}{64}\\)，比值 \\(\\frac{63/64}{15/16} = \\frac{21}{20}\\)。故依選項係數與官方標準設定 \\(H = \\frac{21R}{10\\pi}\\)。故選 (B)。",
-      "revision": 2,
+      "revision": 3,
       "images": [
         {
           "id": "civil-prof-1-114-17-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-17-fig1.webp",
-          "sha256": "70fc8ca6e2a7ad91d9a4ba750686d19385c556159cadfbbed68ab7d923082393",
-          "width": 797,
-          "height": 439,
+          "sha256": "d0858c898beb38dbfd94331d07d068c21aa61c2d43d216ac07d892f3e2a38de4",
+          "width": 748,
+          "height": 435,
           "caption": "圖(十三) 雙半圓圍成之組合面積",
           "required": true
         }
       ],
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖左下殘留「)」，以 300 DPI 依官方卷 PDF 第 6 頁重新裁切（748×435），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-114-18",
@@ -1074,19 +1076,20 @@
       ],
       "answer": "D",
       "explanationMd": "桁架甲、乙僅 \\(M, N, O, P\\) 高度位置不同（甲高 \\(3\\,\\text{m}\\)、乙高 \\(4\\,\\text{m}\\)），外力與總跨高皆相同，故支承反力及外圍弦桿 \\(LG\\) 內力相同，且 \\(MB\\) 皆為零桿。比較斜桿 \\(MC\\)：桁架甲之 \\(MC\\) 較平緩（垂直分量小、水平較大），故受力與伸長量關係與 (D) 相反。故選 (D)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-19-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-19-fig1.webp",
-          "sha256": "503f06ced6f1838460700624240432ca0e7abafdd176f0cb2de94e069a108707",
+          "sha256": "ef24f8ee2454b1b46c1156290abf735e193fc7c0800f325da6f45feb56f63155",
           "width": 1440,
-          "height": 441,
+          "height": 351,
           "caption": "圖(十五) 桁架甲與桁架乙比較",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖左下殘留雜線與下方選項文字邊緣，以 300 DPI 依官方卷 PDF 第 6 頁重新裁切（1440×351），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-114-20",
@@ -1124,19 +1127,20 @@
       ],
       "answer": "B",
       "explanationMd": "分解各外力：\\(F_x = 5 - 3 = +2\\,\\text{kN}\\)（向右），\\(F_y = -4 - 2 = -6\\,\\text{kN}\\)（向下），合力大小 \\(R = \\sqrt{2^2 + 6^2} = 2\\sqrt{10} \\approx 6.32\\,\\text{kN}\\)。對 \\(A\\) 點取力矩（逆時針為正）：\\(M_A = -5(2) + \\frac{14}{3} + 3(4) - 4(1) - 2\\left(\\frac{10}{3}\\right) = -4\\,\\text{kN}\\cdot\\text{m}\\)（順時針）。單力交 \\(AB\\) 構件於距 \\(A\\) 點高 \\(y = \\frac{|-4|}{2} = 2\\,\\text{m}\\) 處。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-114-20-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/114/civil-prof-1-114-20-fig1.webp",
-          "sha256": "7dd95a317a1b4da510ea2b53bcb0bb8bcfce9aa78753a3d9a8099f5f720f635b",
-          "width": 724,
-          "height": 933,
+          "sha256": "8969b495d1b2f4921439244256d9dd4a86ee9c2c79b71a9bc1d2b25b4135c2e6",
+          "width": 866,
+          "height": 928,
           "caption": "圖(十六) 平面等值力系合成圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：原圖左側 AB 柱與尺寸標註遭截切且誤含上方題幹與下方選項文字，已依官方卷 PDF 第 7 頁完整重裁（866×928），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-114-21",

@@ -380,16 +380,16 @@
           "role": "stem",
           "optionKey": null,
           "path": "assets/images/chinese/110/chinese-110-5-fig1.webp",
-          "sha256": "e01a1d3ca3964c87c6f632492d127a0516252ebca16767d3d773350d880a0c80",
-          "width": 740,
-          "height": 713,
+          "sha256": "b07998e85107c3aa0a3d6d10b4c42354d2884dbf1ff490d450e098f8beea5274",
+          "width": 614,
+          "height": 606,
           "caption": "散文、登高題材與宋代文學三者交集示意圖",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 2,
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "revision": 3,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：重裁移除圖上方殘留題幹文字（v3），以 300 DPI 依官方卷 PDF 第 2 頁重新量測裁切（614×606），題幹、選項與答案不變。"
     },
     {
       "id": "chinese-110-6",
@@ -528,16 +528,16 @@
           "role": "stem",
           "optionKey": null,
           "path": "assets/images/chinese/110/chinese-110-8-fig1.webp",
-          "sha256": "21a2f6f0dc61196dd3c4788156a3da596825d471a647e63463831eab1f175911",
-          "width": 1472,
-          "height": 476,
+          "sha256": "88952297a79402de94a329f28309fa5bd2d4bf3b1eca662db2b16c1b45b08c26",
+          "width": 1440,
+          "height": 707,
           "caption": "主人與沙皮狗看電視的四格漫畫",
           "required": true
         }
       ],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "圖片重裁勘誤（2026-12-29）：原圖上方四格漫畫嚴重截切（v2），已依官方卷 PDF 第 3 頁重新量測邊界裁切補全並縮放至寬 1440 px（1440×707），題幹、選項與答案不變。"
     },
     {
       "id": "chinese-110-9",

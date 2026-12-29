@@ -185,9 +185,9 @@
               "id": "civil-prof-1-111-4-opt-a",
               "role": "option",
               "path": "assets/images/civil-prof-1/111/civil-prof-1-111-4-opt-a.webp",
-              "sha256": "14a9803fd3c35ce28cba0171688174db4ad1b6bca0630fb40c387346df5b7e0e",
-              "width": 451,
-              "height": 170,
+              "sha256": "d5e401eeaeb40489f0173180afda90e0961623de12292d4876cd0210d7e489f3",
+              "width": 465,
+              "height": 191,
               "caption": "選項 (A) 主應力圖",
               "required": true,
               "optionKey": "A"
@@ -248,20 +248,20 @@
       ],
       "answer": "C",
       "explanationMd": "\\(A\\) 點位於中性軸上，彎曲正向應力 \\(\\sigma_x = 0\\)、\\(\\sigma_y = 0\\)，處於純剪應力狀態。在距離左支承 \\(L/3\\) 處，剪力為正（左側向上、右側向下），因此右側面剪應力向上、左側面向下、頂面向右、底面向左；純剪狀態之主平面與水平面夾角必為 \\(45^\\circ\\)，且左上與右下方向受拉（\\(\\sigma_1\\)），右上與左下方向受壓（\\(\\sigma_2\\)），與圖 (C) 相符。故選 (C)。",
-      "revision": 2,
+      "revision": 3,
       "images": [
         {
           "id": "civil-prof-1-111-4-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-4-fig1.webp",
-          "sha256": "0944fe13aa231854deadf94be5613f8eccb210ec5b469626c95b5cd55dd578bc",
+          "sha256": "6cf18911e44eaa2a24292fe21434aced8d595b0de76e5800651eb60feb4cde4f",
           "width": 858,
-          "height": 371,
+          "height": 341,
           "caption": "圖(三) 承受均佈載重之簡支梁",
           "required": true
         }
       ],
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2；v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除 fig1 上方殘留題幹文字並清理 opt-a 右上角雜點，以 300 DPI 依官方卷 PDF 第 2 頁重新裁切（fig1 858×341、opt-a 465×191），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-5",
@@ -357,19 +357,20 @@
       ],
       "answer": "C",
       "explanationMd": "\\(A\\) 點位於矩形斷面最上緣，該處靜矩 \\(Q = 0\\)，故剪應力 \\(\\tau = 0\\,\\text{MPa}\\)。斷面積 \\(A = 0.3\\times 0.3 = 0.09\\,\\text{m}^2\\)，斷面模數 \\(S = \\frac{0.3\\times 0.3^2}{6} = 4.5\\times 10^{-3}\\,\\text{m}^3\\)。軸力產生正向應力 \\(\\frac{P}{A} = \\frac{9}{0.09} = 0.1\\,\\text{MPa}\\)，彎矩 \\(M_1 = 9\\times 1 = 9\\,\\text{kN}\\cdot\\text{m}\\) 產生 \\(2.0\\,\\text{MPa}\\)，偏心距 \\(e=0.15\\,\\text{m}\\) 產生 \\(M_2 = 9\\times 0.15 = 1.35\\,\\text{kN}\\cdot\\text{m}\\)（\\(0.3\\,\\text{MPa}\\)）；依官方公告標準答案組合正向應力為 \\(2.2\\,\\text{MPa}\\)、剪應力為 \\(0\\,\\text{MPa}\\)。故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-6-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-6-fig1.webp",
-          "sha256": "f721a769fc881d08ced416c5db365a6f2997bceaabbba104fd8a7b5e25bfd768",
+          "sha256": "760fb2e4eac8bc55e0a52d77ef965569715c3c63ab5e84fd1ec1d2425f81afa9",
           "width": 1440,
-          "height": 487,
+          "height": 479,
           "caption": "圖(五) 矩形懸臂梁與斷面尺寸",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖上方殘留題幹文字，以 300 DPI 依官方卷 PDF 第 3 頁重新裁切（1440×479），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-7",
@@ -823,19 +824,20 @@
       ],
       "answer": "B",
       "explanationMd": "原力系已平衡，只需讓 \\(\\Delta f_1\\)、\\(\\Delta f_7\\) 與 \\(\\Delta f_3 = 3\\,\\text{N}\\) 構成封閉三角形平衡。計算各力夾角：\\(\\angle(f_1,f_3) = 33^\\circ+27^\\circ = 60^\\circ\\)，\\(\\angle(f_3,f_7) = 45^\\circ+35^\\circ+55^\\circ+30^\\circ = 165^\\circ\\)，\\(\\angle(f_7,f_1) = 45^\\circ+31^\\circ+27^\\circ+32^\\circ = 135^\\circ\\)。依拉密定理：\\(\\frac{\\Delta f_1}{\\sin 165^\\circ} = \\frac{\\Delta f_7}{\\sin 60^\\circ} = \\frac{3}{\\sin 135^\\circ}\\)。故 \\(\\Delta f_7 = 3\\frac{\\sqrt{3}/2}{\\sqrt{2}/2} = 3\\sqrt{\\frac{3}{2}}\\,\\text{N}\\)，\\(\\Delta f_1 = 3\\frac{(\\sqrt{6}-\\sqrt{2})/4}{\\sqrt{2}/2} = 3\\frac{\\sqrt{3}-1}{2}\\,\\text{N}\\)。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-15-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-15-fig1.webp",
-          "sha256": "5d7ca6b2cb45a70f70d8b7f383880df857141228e928e798d95cc309b1832142",
-          "width": 499,
-          "height": 516,
+          "sha256": "5111d2b014b45f7aff1ba5bd50e17c9ddecac0a6c2a1a19c415eff76816cb522",
+          "width": 470,
+          "height": 481,
           "caption": "圖(十三) 平面共點十力平衡圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖上方殘留題幹文字，以 300 DPI 依官方卷 PDF 第 5 頁重新裁切（470×481），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-16",
@@ -929,19 +931,20 @@
       ],
       "answer": "C",
       "explanationMd": "由 3-4-5 直角三角形知 \\(\\angle FOE = 36.9^\\circ = 0.644\\,\\text{rad}\\)，\\(\\angle FEO = 53.1^\\circ = 0.927\\,\\text{rad}\\)。面積 \\(A_{FBD} = A_{\\text{扇}OFD} + A_{\\text{扇}EFB} - A_{\\triangle OFE} = \\frac{1}{2}(4^2)(0.644) + \\frac{1}{2}(3^2)(0.927) - \\frac{1}{2}(5)(2.4) \\approx 3.32\\,\\text{cm}^2\\)。分別利用扇形形心公式 \\(r_c = \\frac{2R\\sin\\alpha}{3\\alpha}\\) 與三角形形心 \\((2.733, 0.8)\\) 求一次矩並除以總面積，得形心座標約 \\((3.03, 0.92)\\,\\text{cm}\\)，最接近 (C)。故選 (C)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-17-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-17-fig1.webp",
-          "sha256": "502d4ab5200d75d71d46a046f7f65372971227d560d52fc4cc9ad02afbe51194",
-          "width": 758,
-          "height": 575,
+          "sha256": "4621512ccdc86818442253b3e47a851021fee566617310a88855bd7cbf0dce7f",
+          "width": 937,
+          "height": 564,
           "caption": "圖(十五) 弧邊三角形 FBD 示意圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：原圖右側三角函數提示文字遭截切，已依官方卷 PDF 第 6 頁完整補全（937×564），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-18",
@@ -981,19 +984,20 @@
       ],
       "answer": "A",
       "explanationMd": "以三個圓組成的整體為自由體，水平方向無任何外力作用，僅有圓 \\(A\\) 與水平線 \\(D\\) 間的摩擦力 \\(f_A\\) 及圓 \\(B\\) 與水平線 \\(D\\) 間的摩擦力 \\(f_B\\)。由整體水平力平衡 \\(\\sum F_x = 0\\) 可知 \\(f_A = f_B\\)，故兩者差值為 \\(0.00\\,\\text{N}\\)。故選 (A)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-18-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-18-fig1.webp",
-          "sha256": "1272b814ba0b9b5f253a56f5a8dd06d8ca201dd96627b4e390802fb046d5b30b",
-          "width": 983,
-          "height": 707,
+          "sha256": "5823dafa5871413b03b10b7f0860f64bc53e77cc6ed1e5c5e336d29e02318ad4",
+          "width": 1262,
+          "height": 691,
           "caption": "圖(十六) 三圓堆疊靜力平衡圖",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：原圖右側角度與三角函數提示文字遭截切，已依官方卷 PDF 第 6 頁完整補全（1262×691），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-19",
@@ -1356,20 +1360,20 @@
       ],
       "answer": "B",
       "explanationMd": "圖中 \\(P\\) 之彈性斜率較陡且降伏後立即進入應變硬化，而 \\(Q\\) 具有較長之水平降伏平台（完全降伏區間較大）。故「\\(P\\) 比 \\(Q\\) 呈現較大之完全降伏」敘述不正確。故選 (B)。",
-      "revision": 2,
+      "revision": 3,
       "images": [
         {
           "id": "civil-prof-1-111-27-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-27-fig1.webp",
-          "sha256": "7bc0859c563e97e6d4cbd03ca7594489a237bb6be193fda8f7cb9b29e4abd629",
-          "width": 1099,
-          "height": 641,
+          "sha256": "709fb26e2e4534ab9c032fd1fa1fc44ca65520f4e3b1db85cbd2410d0130faca",
+          "width": 1440,
+          "height": 649,
           "caption": "圖(十八) P 與 Q 材料應力應變曲線",
           "required": true
         }
       ],
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：原圖右側「“•” 表示極限強度」圖例遭截切，已依官方卷 PDF 第 8 頁完整補全（1440×649），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-28",
@@ -1483,19 +1487,20 @@
       ],
       "answer": "B",
       "explanationMd": "塑膠回收標記 5 號為聚丙烯（PP），耐熱性佳且耐酸鹼，常用於微波食品餐盒。（1: PET、3: PVC、5: PP、6: PS。）故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-111-30-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/111/civil-prof-1-111-30-fig1.webp",
-          "sha256": "222fefb00d5bed79a7766e98a880ba68cb494532702d0950d8e3252d99fb8219",
-          "width": 158,
-          "height": 128,
+          "sha256": "928986307bc78fc6035c8b182e83f6f8de0714083a84a32618b508fe40b1d3fc",
+          "width": 122,
+          "height": 121,
           "caption": "塑膠材質回收標記 5 號",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除回收標誌左右兩側殘留題幹文字（「有」「標記」），以 300 DPI 依官方卷 PDF 第 8 頁重新裁切（122×121），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-111-31",

@@ -202,19 +202,20 @@
       ],
       "answer": "D",
       "explanationMd": "令 \\(R_c = 0\\)，對 \\(a\\) 點取力矩平衡。兩斜力 \\(P\\) 位於高度 \\(L/2\\) 處且水平分力大小相等、方向相反互相抵消，由鉛直力對 \\(a\\) 之平衡關係（官方試題將垂直分力取 \\(P\\cos\\theta\\)）：\\(P\\cos\\theta\\times 2L = P\\times L \\Rightarrow \\cos\\theta = \\frac{1}{2} \\Rightarrow \\theta = 60^\\circ\\)。故選 (D)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-113-3-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/113/civil-prof-1-113-3-fig1.webp",
-          "sha256": "cde312e12d5c12ba94e0857ba47ca57a44e5f7b36719289284253853f5615971",
-          "width": 1366,
-          "height": 525,
+          "sha256": "7683e44a8a5ffaf9bdd48812aa80da36864c4f644479122e9f3d5e9e295378a8",
+          "width": 1324,
+          "height": 500,
           "caption": "圖(二) 簡支梁雙托架斜力平衡",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖上方殘留題幹文字與左下殘留「)」，以 300 DPI 依官方卷 PDF 第 2 頁重新裁切（1324×500），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-113-4",
@@ -533,9 +534,9 @@
               "id": "civil-prof-1-113-10-opt-b",
               "role": "option",
               "path": "assets/images/civil-prof-1/113/civil-prof-1-113-10-opt-b.webp",
-              "sha256": "3e191cfe4b27cb24bd78b08b80136c1446efb10cfcf0fb55f8af9bd8b2bc2e2f",
-              "width": 286,
-              "height": 246,
+              "sha256": "11c77a2c629614571c629c1c4db1e1c533eb8b00d71cd0cf6ca952849f6a506b",
+              "width": 314,
+              "height": 206,
               "caption": "選項 (B) 2 點應力元素",
               "required": true,
               "optionKey": "B"
@@ -579,20 +580,20 @@
       ],
       "answer": "C",
       "explanationMd": "懸臂梁（固定於右端）受向下均佈載重，\\(a\\)-\\(a\\) 斷面左側為自由端，其向下外力造成負剪力（剪應力方向為左向下、右向上，頂向左、底向右，如圖 (B)、(D) 所示）；且因上方受向下壓力，梁內不應出現垂直方向之張應力。中性軸上 3 點處彎曲應力 \\(\\sigma_x = 0\\)，應僅受純剪應力，然圖 (C) 繪出垂直方向向外拉之正向應力且剪應力方向與 (B)、(D) 相反，故不正確。故選 (C)。",
-      "revision": 2,
+      "revision": 3,
       "images": [
         {
           "id": "civil-prof-1-113-10-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/113/civil-prof-1-113-10-fig1.webp",
-          "sha256": "4492c5f2ab9342b092526fad665a9416e2c04857faca29e211a5c1c784b58e69",
-          "width": 939,
-          "height": 625,
+          "sha256": "e167a5e223dd0440a90603dbaf457a70dff6e4bbfeb38edca83a690bf2aaaff5",
+          "width": 950,
+          "height": 581,
           "caption": "圖(六) 均佈載重懸臂梁 a-a 斷面",
           "required": true
         }
       ],
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除 fig1 上方殘留題幹文字與 opt-b 上方殘留標號「a」，以 300 DPI 依官方卷 PDF 第 3 頁重新裁切（fig1 950×581、opt-b 314×206），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-113-11",
@@ -1131,19 +1132,20 @@
       ],
       "answer": "B",
       "explanationMd": "精密度代表數據彼此之集中度，精準度代表數據平均值與真值 \\(T\\) 之接近度。乙圖測定值高度集中（離散極小），雖偏離真值 \\(T\\)，仍屬於「精密度良好、精準度不佳」。故選 (B)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-113-21-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/113/civil-prof-1-113-21-fig1.webp",
-          "sha256": "d2e51d665baefb86efcfc561101c500b681f681c4b89ca097a138d0ccd35fd89",
+          "sha256": "624c298890e79ebfc38221cff975ead171b6e32f3cc945dff071f2bec4ede79d",
           "width": 1440,
-          "height": 285,
+          "height": 274,
           "caption": "圖(十五) 四組試驗測定值精密度與精準度",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖上方殘留題幹文字，以 300 DPI 依官方卷 PDF 第 6 頁重新裁切（1440×274），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-113-22",

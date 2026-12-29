@@ -20,9 +20,9 @@
           "id": "civil-prof-1-112-g16-fig1",
           "role": "context",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-g16-fig1.webp",
-          "sha256": "34863f0938055af60aaa5df5aac940a008b37b1cc16af31545c7c81a3ee4d077",
+          "sha256": "6c2b45c9c0dd5a880943517dba01ef4f814c3becdbe46ae9ea5c8fbc7bce6243",
           "width": 1440,
-          "height": 1089,
+          "height": 1094,
           "caption": "圖(十二) 桁架 A、桁架 B 與材料應力應變曲線圖",
           "required": true
         }
@@ -32,7 +32,7 @@
         "civil-prof-1-112-17-s2",
         "civil-prof-1-112-18-s3"
       ],
-      "revision": 1
+      "revision": 2
     }
   ],
   "questions": [
@@ -222,20 +222,20 @@
       ],
       "answer": "B",
       "explanationMd": "由圖讀出 \\(\\sigma_{\\max} = 28\\,\\text{MPa}\\)、\\(\\sigma_{\\min} = -7\\,\\text{MPa}\\)，圓心座標 \\(C = \\left(\\frac{28+(-7)}{2}, 0\\right) = (10.5, 0)\\)，半徑（最大剪應力）\\(R = \\frac{28-(-7)}{2} = 17.5\\,\\text{MPa}\\)。因此 (B) \\(C(10, 0)\\) 不正確。故選 (B)。",
-      "revision": 2,
+      "revision": 3,
       "images": [
         {
           "id": "civil-prof-1-112-4-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-4-fig1.webp",
-          "sha256": "d9962fa3dce56b600c1fb223423677f070181f16134f4cd83723b800d5041fa1",
-          "width": 689,
-          "height": 675,
+          "sha256": "ce097281954792586b67116d86e0adc692d99a647cdc956a8f0f1f202874903f",
+          "width": 707,
+          "height": 654,
           "caption": "圖(三) 平面應力莫爾圓",
           "required": true
         }
       ],
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除圖左上殘留文字「者不正確？」，以 300 DPI 依官方卷 PDF 第 2 頁重新裁切（707×654），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-112-5",
@@ -472,19 +472,20 @@
       ],
       "answer": "D",
       "explanationMd": "設 \\(T_{AB} = T_{BC} = T\\)。由垂直平衡：\\(T\\times\\frac{4}{5} + T\\times\\frac{3}{5} = 70 \\Rightarrow \\frac{7}{5}T = 70 \\Rightarrow T = 50\\,\\text{N}\\)。再由水平平衡：\\(T\\times\\frac{4}{5} - T\\times\\frac{3}{5} - P = 0 \\Rightarrow P = \\frac{T}{5} = 10\\,\\text{N}\\)。故選 (D)。",
-      "revision": 1,
+      "revision": 2,
       "images": [
         {
           "id": "civil-prof-1-112-9-fig1",
           "role": "stem",
           "path": "assets/images/civil-prof-1/112/civil-prof-1-112-9-fig1.webp",
-          "sha256": "ed87de16c12fa24aa1195e51a874b520d13cee9e6b733825d06c9bc8a67fca89",
-          "width": 600,
-          "height": 574,
+          "sha256": "fb5f8050dbe3b320fa31ba423ffd0d044bda9791538797053334d2f7065af776",
+          "width": 631,
+          "height": 570,
           "caption": "圖(七) 雙繩懸掛物體平衡",
           "required": true
         }
-      ]
+      ],
+      "errataNote": "圖片重裁勘誤（2026-12-29）：原圖右側標號「C」遭截切僅剩豎線，已依官方卷 PDF 第 4 頁完整補全（631×570），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-112-10",
@@ -833,9 +834,9 @@
               "id": "civil-prof-1-112-15-opt-c",
               "role": "option",
               "path": "assets/images/civil-prof-1/112/civil-prof-1-112-15-opt-c.webp",
-              "sha256": "f1339a8a98bda50388d5068001f02b608fd20c57c091251c449bd6354c8c1bc4",
-              "width": 883,
-              "height": 357,
+              "sha256": "5667466d5b07c48ec78111e694abe812a89646d88d7770128e19cb5b1abe7a22",
+              "width": 808,
+              "height": 317,
               "caption": "選項 (C) 彎矩圖",
               "required": true,
               "optionKey": "C"
@@ -862,7 +863,7 @@
       ],
       "answer": "C",
       "explanationMd": "由垂直平衡求底部均佈土壤反力 \\(q = \\frac{40\\times 1 + 100 + 40\\times 1}{4} = 45\\,\\text{kN/m}\\)（向上）。對稱地梁兩端 \\(a,e\\) 彎矩為 0，淨向上均佈力使 \\(ab,de\\) 段呈二次曲線上升：\\(M_b = M_d = \\frac{1}{2}(45-40)(1)^2 = 2.5\\,\\text{kN}\\cdot\\text{m}\\)；中點 \\(c\\) 彎矩 \\(M_c = \\frac{1}{2}(45)(2)^2 - 40(1)(1.5) = 30\\,\\text{kN}\\cdot\\text{m}\\)，對應圖 (C)。故選 (C)。",
-      "revision": 2,
+      "revision": 3,
       "images": [
         {
           "id": "civil-prof-1-112-15-fig1",
@@ -875,7 +876,7 @@
           "required": true
         }
       ],
-      "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2；v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
+      "errataNote": "圖片重裁勘誤（2026-12-29）：移除 opt-c 左側殘留選項括號「)」，以 300 DPI 依官方卷 PDF 第 5 頁重新裁切（808×317），題幹、選項與答案不變。"
     },
     {
       "id": "civil-prof-1-112-16-s1",
