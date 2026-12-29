@@ -404,9 +404,9 @@
               "id": "arts-prof-2-111-8-opt-b",
               "role": "option",
               "path": "assets/images/arts-prof-2/111/arts-prof-2-111-8-opt-b.webp",
-              "sha256": "7ca35b4ce7f8ab764363285f0b1bdff519d4bb7fb13f9b47651a9697fac82b30",
-              "width": 219,
-              "height": 346,
+              "sha256": "286165ec2a3f2b6f13801a8edc37cb59a33f022902b611580b1682b5c68d15c1",
+              "width": 319,
+              "height": 309,
               "caption": "選項 (B) 燈具",
               "required": true,
               "optionKey": "B"
@@ -421,9 +421,9 @@
               "id": "arts-prof-2-111-8-opt-c",
               "role": "option",
               "path": "assets/images/arts-prof-2/111/arts-prof-2-111-8-opt-c.webp",
-              "sha256": "286165ec2a3f2b6f13801a8edc37cb59a33f022902b611580b1682b5c68d15c1",
-              "width": 319,
-              "height": 309,
+              "sha256": "7ca35b4ce7f8ab764363285f0b1bdff519d4bb7fb13f9b47651a9697fac82b30",
+              "width": 219,
+              "height": 346,
               "caption": "選項 (C) 燈具",
               "required": true,
               "optionKey": "C"
@@ -452,8 +452,8 @@
       "explanationMd": "**解析：** 專門用來均勻照射大面積天幕背景幕布的燈具為天幕燈（Cyclorama Light／Cyc Light），通常為寬幅反射槽狀設計（如選項 (D) 所示），可產生大範圍且均勻的柔光洗牆效果。故選 (D)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
-      "errataNote": null
+      "revision": 2,
+      "errataNote": "選項圖互換勘誤（2026-12-29）：opt-b 與 opt-c 檔案內容互換（opt-b 誤置 (C) 燈具照、opt-c 誤置 (B) 燈具照），依官方卷 PDF 第 3 頁四張燈具照之 x 順序重裁對位，像素驗證 MAD=0。題幹、選項順序與答案不變。"
     },
     {
       "id": "arts-prof-2-111-9",
