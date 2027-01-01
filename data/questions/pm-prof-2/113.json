@@ -2106,10 +2106,10 @@
       "groupId": "pm-prof-2-113-g39",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "pm-prof-2:ee-prac-3",
+      "chapterId": "pm-prof-2:ee-prac-2",
       "topicTags": [
-        "pm-prof-2:ee-prac-3:kp-1",
         "pm-prof-2:ee-prac-2:kp-1",
+        "pm-prof-2:ee-prac-3:kp-1",
         "pm-prof-2:ee-prac-5:kp-2"
       ],
       "tcteLearningCodes": [
@@ -2144,7 +2144,7 @@
       "explanationMd": "**解析：** 由圖 (二十三) 檢視麵包板接線，電源正極（+）已接至 \\(R_1\\) 左端（第 12 欄），但 \\(R_2\\)、\\(R_3\\) 右端（第 25 欄）並**未接線至電源負極（–）**，整個電路形成**斷路（無迴路電流）**，故 \\(R_1\\) 兩端壓降為 \\(0\\,\\text{V}\\)。電錶量測 \\(R_1\\) 兩端，故顯示 **0 V**。故選 (B)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     }
   ]

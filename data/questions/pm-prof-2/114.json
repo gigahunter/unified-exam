@@ -1474,10 +1474,10 @@
       "groupId": "pm-prof-2-114-g25",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "pm-prof-2:cha-prac-1",
+      "chapterId": "pm-prof-2:cha-prac-6",
       "topicTags": [
-        "pm-prof-2:cha-prac-1:kp-2",
-        "pm-prof-2:cha-prac-6:kp-2"
+        "pm-prof-2:cha-prac-6:kp-2",
+        "pm-prof-2:cha-prac-1:kp-2"
       ],
       "tcteLearningCodes": [
         "動機-實-底盤實-A-b",
@@ -1558,7 +1558,7 @@
       "explanationMd": "**解析：** ④ 號零件為防塵套**束環（鐵束帶）**，安裝並拉緊束環時應使用專用的**防塵套束環夾緊鉗**（選項 (D)）；(A) 為尖嘴鉗、(B) 為油管／卡箍鉗、(C) 為扣環鉗。故選 (D)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 2,
+      "revision": 3,
       "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現原裁切框截失圖形邊緣（v2），已重新量測邊界以 300 DPI 重裁補全，題幹、選項與答案不變；另"
     },
     {
@@ -2273,10 +2273,10 @@
       "groupId": "pm-prof-2-114-g39",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "pm-prof-2:ee-prac-3",
+      "chapterId": "pm-prof-2:ee-prac-5",
       "topicTags": [
-        "pm-prof-2:ee-prac-3:kp-1",
-        "pm-prof-2:ee-prac-5:kp-2"
+        "pm-prof-2:ee-prac-5:kp-2",
+        "pm-prof-2:ee-prac-3:kp-1"
       ],
       "tcteLearningCodes": [
         "動機-實-電電實-C-a",
@@ -2309,7 +2309,7 @@
       "explanationMd": "**解析：** 小燈泡規格為 5 W / 12 V，其電阻 \\(R_{\\text{bulb}} = \\frac{V^2}{P} = \\frac{12^2}{5} = 28.8\\,\\Omega\\)。圖 (二十八) 將燈泡與上題五電阻網路（\\(625\\,\\Omega\\)）串聯後接至 DC 10 V 電源，總電阻 \\(R_T = 625 + 28.8 = 653.8\\,\\Omega\\)。故電流錶讀值 \\(I = \\frac{10\\,\\text{V}}{653.8\\,\\Omega} \\approx 0.0153\\,\\text{A} = 15.3\\,\\text{mA}\\)。故選 (A)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     }
   ]

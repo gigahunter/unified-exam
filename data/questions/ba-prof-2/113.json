@@ -2311,8 +2311,9 @@
       "groupId": "ba-prof-2-113-g49",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "ba-prof-2:econ-03",
+      "chapterId": "ba-prof-2:acct-04",
       "topicTags": [
+        "ba-prof-2:acct-04:inventory-cost-and-lcm",
         "ba-prof-2:econ-03:perfect-competition-and-monopoly"
       ],
       "tcteLearningCodes": [
@@ -2346,7 +2347,7 @@
       "explanationMd": "**關鍵觀念：** 跨科整合第 49 題存貨評價（NRV 單位金額）求出 A 市場訂價，再以需求弧彈性與第三級差別訂價均衡 \\(MR_A = MR_B\\) 求解 B 市場售價。\n\n1. 由第 49 題得期末存貨帳面評價金額為 $ 9,900（共 90 單位），每單位評價金額 \\(= \\frac{9,900}{90} = 110\\)，加計毛利 $ 30 得 \\(P_A = 140\\)。\n2. 計算兩市場需求弧彈性：\\(|E_{dA}| = \\frac{27 - 19}{(27 + 19)/2} \\div \\frac{120 - 110}{(110 + 120)/2} = \\frac{8}{23} \\times \\frac{115}{10} = 4\\)；\\(|E_{dB}| = \\frac{29 - 17}{(29 + 17)/2} \\div \\frac{120 - 110}{(110 + 120)/2} = \\frac{12}{23} \\times \\frac{115}{10} = 6\\)。\n3. 依第三級差別訂價均衡條件 \\(P_A\\left(1 - \\frac{1}{|E_{dA}|}\\right) = P_B\\left(1 - \\frac{1}{|E_{dB}|}\\right)\\)：\\(140 \\times \\left(1 - \\frac{1}{4}\\right) = P_B \\times \\left(1 - \\frac{1}{6}\\right) \\Rightarrow 105 = \\frac{5}{6}P_B \\Rightarrow P_B = 126\\)，選 (B)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     }
   ],

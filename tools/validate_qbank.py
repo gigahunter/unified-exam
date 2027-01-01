@@ -852,6 +852,7 @@ def validate_questions(
         seen_qids: set[str] = set()
         seen_ai_qnums: set[int] = set()
         nc_numbers_by_section: dict[int, list[int]] = {}
+        group_chapters: dict[str, set[str]] = {}
         for q in doc.get("questions", []):
             qid = q.get("id", "")
             if qid in seen_qids:
@@ -930,10 +931,17 @@ def validate_questions(
             ch_id = q.get("chapterId", "")
             if known_chapters is not None and ch_id not in known_chapters:
                 errors.append(f"[{rel}] 題目 {qid} 引用孤兒 chapterId：{ch_id}")
+            q_tags = q.get("topicTags", []) or []
             if known_kps is not None:
-                for tag in q.get("topicTags", []):
+                for tag in q_tags:
                     if tag not in known_kps:
                         errors.append(f"[{rel}] 題目 {qid} 引用孤兒 topicTag：{tag}")
+            if not q.get("isDeprecated", False):
+                if ch_id and q_tags and not any(t.startswith(f"{ch_id}:") for t in q_tags):
+                    errors.append(f"[{rel}] 題目 {qid} 的 topicTags 未包含所屬章節 {ch_id} 的知識點")
+                gid_for_ch = q.get("groupId")
+                if gid_for_ch is not None and ch_id:
+                    group_chapters.setdefault(gid_for_ch, set()).add(ch_id)
             q_codes.update(q.get("tcteLearningCodes", []) or [])
 
             q_type = q.get("type", "single_choice")
@@ -957,6 +965,12 @@ def validate_questions(
             if sorted(nums) != list(range(1, len(nums) + 1)):
                 errors.append(
                     f"[{rel}] 非選題大題 {sec_num} 子號不連續（須 1-based 連續）：{sorted(nums)}"
+                )
+
+        for gid_for_ch, ch_set in sorted(group_chapters.items()):
+            if len(ch_set) > 1:
+                errors.append(
+                    f"[{rel}] 題組 {gid_for_ch} 子題跨越多個 chapterId：{sorted(ch_set)}"
                 )
 
         tcte_codes_by_rel[rel] = q_codes

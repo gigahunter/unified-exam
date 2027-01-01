@@ -1305,8 +1305,9 @@
       "groupId": "ee-prof-1-112-g24",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "ee-prof-1:basic-elec-4",
+      "chapterId": "ee-prof-1:basic-elec-3",
       "topicTags": [
+        "ee-prof-1:basic-elec-3:kp-4",
         "ee-prof-1:basic-elec-4:kp-4"
       ],
       "tcteLearningCodes": [
@@ -1339,7 +1340,7 @@
       "explanationMd": "**解析:** 由 \\(R_L\\) 端向左看求戴維寧等效電路:\n1. 將 \\(I_S\\) 開路,等效電阻:\n   \\[R_{th} = (R_1 \\parallel R_2) + R_3 = (6 \\parallel 12) + 4 = 4 + 4 = 8\\,\\Omega\\]\n2. 將 \\(R_L\\) 開路,開路電壓(無電流流經 \\(R_3\\)):\n   \\[V_{th} = I_S (R_1 \\parallel R_2) = 60 \\times 4 = 240\\text{ V}\\]\n3. 最大功率轉移條件為 \\(R_L = R_{th} = 8\\,\\Omega\\),最大功率為:\n   \\[P_{\\max} = \\frac{V_{th}^2}{4 R_{th}} = \\frac{240^2}{4 \\times 8} = 1800\\text{ W}\\]\n故選 (B)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     },
     {

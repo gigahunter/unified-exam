@@ -1062,11 +1062,11 @@
       "groupId": "civil-prof-1-113-g18",
       "groupOrder": 3,
       "type": "single_choice",
-      "chapterId": "civil-prof-1:mech-9",
+      "chapterId": "civil-prof-1:mech-6",
       "topicTags": [
-        "civil-prof-1:mech-9:kp-4",
         "civil-prof-1:mech-6:kp-1",
-        "civil-prof-1:mech-6:kp-2"
+        "civil-prof-1:mech-6:kp-2",
+        "civil-prof-1:mech-9:kp-4"
       ],
       "tcteLearningCodes": [
         "土建-專-力學-I-d",
@@ -1094,7 +1094,7 @@
       ],
       "answer": "D",
       "explanationMd": "斷面甲滿足 \\(|\\varepsilon| < 0.001\\) 之軸力上限 \\(|F| < EA|\\varepsilon| = 70\\times 10^9\\times 10^{-3}\\times 0.001 = 70\\,\\text{kN}\\)。逐點解出全數 12 桿內力（\\(\\text{kN}\\)）：\\(fg=-50,\\,gh=0,\\,cf=-100,\\,eh=-100,\\,cg=+31.25,\\,eg=-31.25,\\,cd=-75,\\,de=+25,\\,ac=-81.25,\\,be=-118.75,\\,ad=+62.5,\\,bd=-62.5\\)。超過 \\(70\\,\\text{kN}\\) 者有 \\(cf, eh, cd, ac, be\\) 共 5 根，須選用斷面乙。故選 (D)。",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "civil-prof-1-113-21",
@@ -1670,8 +1670,9 @@
       "groupId": "civil-prof-1-113-g33",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "civil-prof-1:mat-7",
+      "chapterId": "civil-prof-1:mat-4",
       "topicTags": [
+        "civil-prof-1:mat-4:kp-1",
         "civil-prof-1:mat-7:kp-4"
       ],
       "tcteLearningCodes": [
@@ -1698,7 +1699,7 @@
       ],
       "answer": "A",
       "explanationMd": "CNS 13812 規定 SN 系列耐震鋼材（如 SN400B、SN490B）之降伏比不得超過 \\(0.80\\)（即 80%），以確保降伏後仍具備充足之塑性變形與消能能力。故選 (A)。",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "civil-prof-1-113-35-s3",
@@ -1708,8 +1709,9 @@
       "groupId": "civil-prof-1-113-g33",
       "groupOrder": 3,
       "type": "single_choice",
-      "chapterId": "civil-prof-1:mat-7",
+      "chapterId": "civil-prof-1:mat-4",
       "topicTags": [
+        "civil-prof-1:mat-4:kp-1",
         "civil-prof-1:mat-7:kp-4"
       ],
       "tcteLearningCodes": [
@@ -1736,7 +1738,7 @@
       ],
       "answer": "D",
       "explanationMd": "② 不銹鋼中鉻（Cr）含量至少須達 \\(11\\%\\sim 12\\%\\) 以上；④ 不銹鋼係在表面形成緻密之「氧化鉻（\\(\\text{Cr}_2\\text{O}_3\\)）」鈍態保護膜，而非氧化鐵。故 ①③ 正確。故選 (D)。",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "civil-prof-1-113-36-s4",
@@ -1746,8 +1748,9 @@
       "groupId": "civil-prof-1-113-g33",
       "groupOrder": 4,
       "type": "single_choice",
-      "chapterId": "civil-prof-1:mat-8",
+      "chapterId": "civil-prof-1:mat-4",
       "topicTags": [
+        "civil-prof-1:mat-4:kp-1",
         "civil-prof-1:mat-8:kp-1"
       ],
       "tcteLearningCodes": [
@@ -1774,7 +1777,7 @@
       ],
       "answer": "A",
       "explanationMd": "環保水泥標章依規定回收料須為國內產出（③），政府公共工程應優先採購（④），且銀級摻配率達 \\(10\\%\\) 以上（①）；② 與 ⑤ 之數值不符合環保水泥標章分級基準。故選 (A)。",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "civil-prof-1-113-37-s5",
@@ -1784,8 +1787,9 @@
       "groupId": "civil-prof-1-113-g33",
       "groupOrder": 5,
       "type": "single_choice",
-      "chapterId": "civil-prof-1:mat-8",
+      "chapterId": "civil-prof-1:mat-4",
       "topicTags": [
+        "civil-prof-1:mat-4:kp-1",
         "civil-prof-1:mat-8:kp-1"
       ],
       "tcteLearningCodes": [
@@ -1812,7 +1816,7 @@
       ],
       "answer": "D",
       "explanationMd": "綠混凝土 G 類（一般型）規定卜作嵐材料（如爐石粉、飛灰等）須佔總膠結材料重量 \\(40\\%\\) 以上。故選 (D)。",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "civil-prof-1-113-38-s6",

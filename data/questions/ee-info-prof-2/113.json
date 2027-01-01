@@ -2223,8 +2223,9 @@
       "groupId": "ee-info-prof-2-113-g43",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "ee-info-prof-2:programming-lab-6",
+      "chapterId": "ee-info-prof-2:programming-lab-9",
       "topicTags": [
+        "ee-info-prof-2:programming-lab-9:kp-1",
         "ee-info-prof-2:programming-lab-6:kp-3"
       ],
       "tcteLearningCodes": [
@@ -2257,7 +2258,7 @@
       "explanationMd": "**解析:** 程式中 `#define N 50`。標準泡沫排序法對 `N` 筆資料需進行兩兩比較總次數為:\n\\[\\frac{N(N-1)}{2} = \\frac{50 \\times 49}{2} = 1225\\]\n故選 (B)。(TCTE 疑義確認維持原答案 B)",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     },
     {
@@ -2409,8 +2410,9 @@
       "groupId": "ee-info-prof-2-113-g47",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "ee-info-prof-2:programming-lab-8",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
       "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-3",
         "ee-info-prof-2:programming-lab-8:kp-2",
         "ee-info-prof-2:programming-lab-7:kp-2"
       ],
@@ -2445,7 +2447,7 @@
       "explanationMd": "**解析:** 副程式 `swap(int a, int b)` 宣告接收兩個 `int` 整數參數(傳值),但行號 16 呼叫 `swap(numbers+i, numbers+min)` 傳入的是位址(`int *` 指標),導致型態不一致錯誤。(B) 指標可以與整數做位址位移運算;(C) 字元常數 `'a'` 與變數名 `a` 不衝突;(D) 行號 13 `for(min=0; ...)` 已初始化 `min`。故選 (A)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     },
     {
@@ -2503,8 +2505,9 @@
       "groupId": "ee-info-prof-2-113-g49",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "ee-info-prof-2:programming-lab-7",
+      "chapterId": "ee-info-prof-2:programming-lab-6",
       "topicTags": [
+        "ee-info-prof-2:programming-lab-6:kp-2",
         "ee-info-prof-2:programming-lab-7:kp-1",
         "ee-info-prof-2:programming-lab-5:kp-2"
       ],
@@ -2539,7 +2542,7 @@
       "explanationMd": "**解析:** 當輸入 `StringLength = 6` 時,要倒序存入 `StringIn[5]`、`[4]`、`[3]`、`[2]`、`[1]`、`[0]` 並保留 `StringIn[6]` 為 `'\\0'` 字串結尾。原程式 `StringIn[StringLength--]` 為後置遞減,會存入 `StringIn[6]` 並留下 `StringIn[0] = '\\0'` 導致輸出空字串。改為前置遞減 `StringIn[--StringLength]`,即可依序填入索引 5 到 0,實測輸入 `6` 與 `a b c d e f` 輸出 `fedcba`。故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 3,
+      "revision": 4,
       "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     }
   ]

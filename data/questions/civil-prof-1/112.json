@@ -886,8 +886,9 @@
       "groupId": "civil-prof-1-112-g16",
       "groupOrder": 1,
       "type": "single_choice",
-      "chapterId": "civil-prof-1:mech-6",
+      "chapterId": "civil-prof-1:mech-9",
       "topicTags": [
+        "civil-prof-1:mech-9:kp-1",
         "civil-prof-1:mech-6:kp-1",
         "civil-prof-1:mech-6:kp-2"
       ],
@@ -916,7 +917,7 @@
       ],
       "answer": "A",
       "explanationMd": "逐點檢查零桿件：桁架 \\(A\\) 中 \\(e\\)（兩共線外力為零：\\(de, ej\\)）、\\(j\\)（\\(ij, ej\\)）、\\(d\\) 外力傳給 \\(di\\) 等使 \\(A\\) 擁有比 \\(B\\) 多 1 個零桿件；詳細節點分析可知桁架 \\(A\\) 之 \\(de, ej, ij\\) 等 3 桿為零桿件，桁架 \\(B\\) 為 2 桿（\\(de, ej\\)）。故選 (A)。",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "civil-prof-1-112-17-s2",

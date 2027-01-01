@@ -946,8 +946,9 @@
       "groupId": "mach-prof-1-113-g17",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "mach-prof-1:mech-elements-14",
+      "chapterId": "mach-prof-1:mech-elements-10",
       "topicTags": [
+        "mach-prof-1:mech-elements-10:kp-1",
         "mach-prof-1:mech-elements-14:kp-2"
       ],
       "tcteLearningCodes": [
@@ -980,7 +981,7 @@
       "explanationMd": "**關鍵觀念:** 多缸蒸汽機消除死點與減速增扭原理。\n\n- (A) 正確:蒸汽引擎中活塞(滑塊)受高壓蒸氣推動為主動件。\n- (B) 正確:鍋爐產生水蒸氣推動活塞作功。\n- (C) 錯誤:夏依式火車頭配置**多組汽缸**(兩側各直立三組,曲柄相位錯開),即使其中某一個活塞正位於死點,其他汽缸仍可提供啟動扭力,不會導致火車無法啟動。\n- (D) 正確:小傘齒輪帶動大傘齒輪為減速傳動,可增加輸出扭力以利爬坡。\n- 故選 (C)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 3,
+      "revision": 4,
       "errataNote": "圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變；另圖片重裁勘誤（2026-12-29）：全面體檢發現題組情境圖原裁切框截失邊緣，已重新量測邊界以 300 DPI 重裁補全，內容與答案不變。"
     },
     {
@@ -1038,8 +1039,9 @@
       "groupId": "mach-prof-1-113-g19",
       "groupOrder": 2,
       "type": "single_choice",
-      "chapterId": "mach-prof-1:mech-elements-4",
+      "chapterId": "mach-prof-1:mech-elements-11",
       "topicTags": [
+        "mach-prof-1:mech-elements-11:kp-1",
         "mach-prof-1:mech-elements-4:kp-2"
       ],
       "tcteLearningCodes": [
@@ -1072,7 +1074,7 @@
       "explanationMd": "**關鍵觀念:** 平鍵壓應力與剪應力之比值公式 \\(\\dfrac{\\sigma_c}{\\tau_s} = \\dfrac{2W}{H}\\)。\n\n1. 平鍵規格 \\(W \\times H \\times L = 12 \\times 6 \\times 12\\,\\text{mm}\\)。\n2. 剪應力 \\(\\tau_s = \\dfrac{F}{WL}\\),壓應力 \\(\\sigma_c = \\dfrac{F}{(H/2)L} = \\dfrac{2F}{HL}\\)。\n3. 兩者比值:\n   \\[\\frac{\\sigma_c}{\\tau_s} = \\frac{2F/(HL)}{F/(WL)} = \\frac{2W}{H} = \\frac{2 \\times 12}{6} = 4\\]\n4. 故選 (B)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     },
     {

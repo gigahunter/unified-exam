@@ -1252,8 +1252,9 @@
    "groupId": "hosp-prof-2-113-g22",
    "groupOrder": 2,
    "type": "single_choice",
-   "chapterId": "hosp-prof-2:fbs-equipment",
+   "chapterId": "hosp-prof-2:fbs-basics",
    "topicTags": [
+    "hosp-prof-2:fbs-basics:kp-3",
     "hosp-prof-2:fbs-equipment:kp-3"
    ],
    "tcteLearningCodes": [
@@ -1286,7 +1287,7 @@
    "explanationMd": "題幹指盤點「金屬類餐具」。tea strainer（濾茶器，乙）與 lobster pick（龍蝦叉／挑肉棒，丁）多為不鏽鋼或銀質金屬器具；brandy snifter（白蘭地杯，甲）與 decanter（醒酒壺，丙）屬於玻璃器皿。故選 (C)。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null
   },
   {
@@ -2377,8 +2378,9 @@
    "groupId": "hosp-prof-2-113-g47",
    "groupOrder": 2,
    "type": "single_choice",
-   "chapterId": "hosp-prof-2:bev-tea",
+   "chapterId": "hosp-prof-2:bev-drinks",
    "topicTags": [
+    "hosp-prof-2:bev-drinks:kp-2",
     "hosp-prof-2:bev-tea:kp-4"
    ],
    "tcteLearningCodes": [
@@ -2411,7 +2413,7 @@
    "explanationMd": "總濃茶需求量為 \\(50 \\times 200 = 10{,}000\\text{ ml}\\)。濃茶比例為 1 公克茶葉搭配 25 ml 熱水，因此所需茶葉重量為 \\(10{,}000 \\div 25 = 400\\) 公克，故選 (B)。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null
   },
   {
@@ -2467,8 +2469,9 @@
    "groupId": "hosp-prof-2-113-g49",
    "groupOrder": 2,
    "type": "single_choice",
-   "chapterId": "hosp-prof-2:bev-tools-methods",
+   "chapterId": "hosp-prof-2:bev-mixed-drinks",
    "topicTags": [
+    "hosp-prof-2:bev-mixed-drinks:kp-1",
     "hosp-prof-2:bev-tools-methods:kp-1"
    ],
    "tcteLearningCodes": [
@@ -2512,7 +2515,7 @@
     }
    ],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null
   }
  ]

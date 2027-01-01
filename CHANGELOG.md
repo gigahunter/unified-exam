@@ -12,6 +12,27 @@
 
 ---
 
+## [2027.01.01.1] - 2027-01-01
+
+### Changed
+
+- **全題庫 40 科分類檢核與題組章節統一（`validate_qbank.py --strict` 通過；40 科 `mixed_groups=0`、`chapter_tag_mismatch=0`）**：
+  - **國文（110–114，更新 89 題，`revision` +1）**：43 個閱讀題組全面收斂為單一主文本章節（`paragraph-structure` / `expository` / `narrative` / `argumentative` / `lyric`；純文化題組 `chinese-112-g22`、`chinese-113-g30` 保留於 `cultural-knowledge`），消除閱讀子題混入 `characters`、`words-idioms`、`sentence-patterns`、`rhetoric`、`applied-writing`、`literary-history`、`thought-and-arts` 等專項區之問題（含原本拉入整組長文的 `chinese-112-27-s4`、`chinese-114-27-s4`、`chinese-114-35-s5`）；修正 `chinese/110.json` 3 題 `chapterId` 與 `topicTags` 不一致，修正單題 `chinese-113-8`（`words-idioms → sentence-patterns`）與 `chinese-114-6`（`sentence-patterns → argumentative`），並清理 113–114 閱讀題組整組聯集複製之 `tcteLearningCodes`。原細項考點標籤保留於次要 `topicTags`。
+  - **其餘 23 個含混章節題組之科目（105 組、130 題，60 檔，`revision` +1）**：包含 `fl-eng-prof-2`（18 組 / 28 題）、`ba-prof-1`（12 組 / 15 題）、`home-ec-prof-1`（8 組 / 9 題）、`hosp-prof-1`（7 組 / 9 題）、`hosp-prof-2`（6 組 / 7 題）、`living-prof-2`（5 組 / 9 題）、`mach-prof-1`（5 組 / 5 題）、`ba-prof-2`（4 組 / 4 題，跨科綜合題組 `g49` 會計＋經濟統一歸至會計章節並保留經濟 `topicTags`）、`childcare-prof-2`、`civil-prof-2`、`ee-info-prof-2`、`mach-prof-2` 等；統一為單一主 `chapterId`（多數決，平手取首子題章節），並保留原細項 KP 標籤於次要 `topicTags`。
+- **`tools/validate_qbank.py` 新增兩項防回歸門禁**：
+  1. 同一 `groupId` 之所有有效子題須具有相同 `chapterId`。
+  2. 具 `topicTags` 之有效題目至少須有一個 tag 屬於所屬 `chapterId`。
+
+### Fixed
+
+- **英文 110 學年度（`data/questions/english/110.json` 與 `data/blueprints/english/110.json`）漏包題組修復**：補齊 6 組（20 題）`groups`（克漏字 `g22`、`g27` 與閱讀 `g32`、`g34`、`g36`、`g39`），解決 Q33、Q35、Q38、Q40、Q41 單獨出現時缺少文章之問題；`english-110-36..38`（WFP 閱讀）統一歸入 `english:reading-texts`。**ID 例外異動說明**：依 `validate_qbank.py` 題組子題命名規則，原 `english-110-22`～`english-110-41` 改名為 `english-110-22-s1`～`english-110-41-s3`（`blueprints/english/110.json` 20 個 slot 已同步更新）。
+
+### Notes
+
+- `bundleVersion` 2026.12.29.w7 → **2027.01.01.1**；`minAppSchemaVersion` **維持 10**。
+
+---
+
 ## [Unreleased] - 2026-12-27
 
 ### Changed

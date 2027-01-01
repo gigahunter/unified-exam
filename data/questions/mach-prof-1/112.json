@@ -988,8 +988,9 @@
       "groupId": "mach-prof-1-112-g18",
       "groupOrder": 3,
       "type": "single_choice",
-      "chapterId": "mach-prof-1:mech-elements-8",
+      "chapterId": "mach-prof-1:mech-elements-1",
       "topicTags": [
+        "mach-prof-1:mech-elements-1:kp-4",
         "mach-prof-1:mech-elements-8:kp-1"
       ],
       "tcteLearningCodes": [
@@ -1022,7 +1023,7 @@
       "explanationMd": "**關鍵觀念：** 滾子鏈條長度（鏈節數須進位為偶數）。\n\n1. 鏈節數公式：\n   \\[L_p = \\frac{2C}{p} + \\frac{T_1 + T_2}{2} + \\left(\\frac{T_1 - T_2}{2\\pi}\\right)^2 \\frac{p}{C}\\]\n2. 代入 \\(p = 1.3\\,\\text{cm}\\)、\\(C = 44\\,\\text{cm}\\)、\\(T_1 = 38\\)、\\(T_2 = 19\\)：\n   \\[L_p = \\frac{88}{1.3} + \\frac{57}{2} + \\left(\\frac{19}{2\\pi}\\right)^2 \\frac{1.3}{44} \\approx 67.69 + 28.5 + 0.27 = 96.46\\,\\text{節}\\]\n3. 避免使用偏置半目鏈節，鏈節數須**向上取偶數**：\\(L_p = 98\\,\\text{節}\\)。\n4. 鏈條長度：\\(L = 98 \\times 1.3 = 127.4\\,\\text{cm}\\)。\n5. 故選 (B)。",
       "images": [],
       "isDeprecated": false,
-      "revision": 1,
+      "revision": 2,
       "errataNote": null
     },
     {

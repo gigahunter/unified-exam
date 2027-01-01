@@ -382,13 +382,12 @@
    "year": 114,
    "questionNumber": 6,
    "type": "single_choice",
-   "chapterId": "chinese:sentence-patterns",
+   "chapterId": "chinese:argumentative",
    "topicTags": [
-    "chinese:sentence-patterns:complex-sentences"
+    "chinese:argumentative:evidence-and-methods"
    ],
    "tcteLearningCodes": [
-    "chinese-1-2-1",
-    "chinese-1-2-2"
+    "chinese-2-4-2"
    ],
    "stemMd": "下表四種因果論證圖解，是比爾茲利（Monroe Curtis Beardsley）在 1950 年所提出。表中搭配的例句，何者最適當？\n\n| 論證 | Ⅰ導致了Ⅱ（Ⅰ→Ⅱ） | Ⅰ導致了Ⅱ，Ⅱ導致了Ⅲ（Ⅰ→Ⅱ→Ⅲ） | Ⅰ導致了Ⅱ與Ⅲ（Ⅰ→Ⅱ、Ⅲ） | Ⅰ與Ⅱ導致了Ⅲ（Ⅰ、Ⅱ→Ⅲ） |\n|---|---|---|---|---|\n| 例句 | (A)彼節者有間，而刀刃者無厚 | (B)搭客一等座，洋三角；二等座，洋二角；三等座，洋一角 | (C)餘音嫋嫋，不絕如縷。舞幽壑之潛蛟，泣孤舟之嫠婦 | (D)句讀之不知，惑之不解，或師焉，或不焉 |",
    "options": [
@@ -417,7 +416,7 @@
    "explanationMd": "(C)「餘音嫋嫋，不絕如縷」（Ⅰ：簫聲）導致「舞幽壑之潛蛟」與「泣孤舟之嫠婦」兩種結果（Ⅱ與Ⅲ）——符「Ⅰ導致了Ⅱ與Ⅲ」圖解。(A) 是兩事並列無因果、(B) 為三種票價並列、(D) 為兩類情況分別處置。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null
   },
   {
@@ -618,11 +617,7 @@
     "chinese:narrative:elements-and-voice"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-1-2-1",
-    "chinese-2-1-2",
-    "chinese-2-4-1",
-    "chinese-3-2-1"
+    "chinese-2-1-1"
    ],
    "stemMd": "關於甲文巡警、乙文查大人的逞威尋釁，下列敘述何者正確？",
    "options": [
@@ -651,7 +646,7 @@
    "explanationMd": "乙文查大人「怕被世間誤解，以為受到抗議才釋放他。這很關礙做官的尊嚴……要他供出事實來，就須拉進衙門審問」——為維護官威而須讓兒童接受訊問，(D) 正確。(A) 巡警不滿的是「兩斤就兩斤，何須打扣」的爭辯、(B) 罪名是「不堪用了，拿到警署去」並非捏造毀損公物、(C) 摑掌在先，非因隱瞞事實。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g11",
    "groupOrder": 1
@@ -662,16 +657,14 @@
    "year": 114,
    "questionNumber": 12,
    "type": "single_choice",
-   "chapterId": "chinese:sentence-patterns",
+   "chapterId": "chinese:narrative",
    "topicTags": [
+    "chinese:narrative:elements-and-voice",
     "chinese:sentence-patterns:sentence-elements"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-1-2-1",
-    "chinese-2-1-2",
-    "chinese-2-4-1",
-    "chinese-3-2-1"
+    "chinese-2-1-1",
+    "chinese-1-2-1"
    ],
    "stemMd": "甲、乙文畫底線處的解釋，何者最適當？\n\n（甲文：①「大人要的，不用問價」、②「不，稱稱看！」；乙文：③「啼哭是弱者的呼喊，無用者的祈求，頂卑劣的舉動，有污辱人的資格」、④「被人們的同情心，拖累得更不幸了」）",
    "options": [
@@ -700,7 +693,7 @@
    "explanationMd": "④「本來可以無事的那個兒童，被人們的同情心，拖累得更不幸了」——因路人（似較有膽量者）出面說話，查大人為官威不能隨便了事，反使兒童被拉進衙門審問，(D) 最適當。(A) ①是奉承討好（大人要的不用問價）、(B) ②是巡警的推辭姿態非設圈套、(C) ③查大人視啼哭為卑劣屈辱，非諷刺執法無能。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g11",
    "groupOrder": 2
@@ -716,11 +709,7 @@
     "chinese:narrative:narrative-order"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-1-2-1",
-    "chinese-2-1-2",
-    "chinese-2-4-1",
-    "chinese-3-2-1"
+    "chinese-2-1-2"
    ],
    "stemMd": "關於甲、乙文敘寫手法的說明，何者最適當？",
    "options": [
@@ -749,7 +738,7 @@
    "explanationMd": "甲文多寫巡警「變色」、「赫怒」、「氣憤憤」等外在言行與情緒轉變，乙文則深入查大人「怕被世間誤解」、「關礙做官的尊嚴」等內在想法，(B) 最適當。(A) 乙文非路人視角、(C) 「誠實的參」是敘事者評語非巡警感受、(D) 兩句僅凸顯蠻橫，無受群眾威脅的不安。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g11",
    "groupOrder": 3
@@ -760,16 +749,14 @@
    "year": 114,
    "questionNumber": 14,
    "type": "single_choice",
-   "chapterId": "chinese:paragraph-structure",
+   "chapterId": "chinese:narrative",
    "topicTags": [
+    "chinese:narrative:elements-and-voice",
     "chinese:paragraph-structure:expression-techniques"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-1-2-1",
-    "chinese-2-1-2",
-    "chinese-2-4-1",
-    "chinese-3-2-1"
+    "chinese-2-1-1",
+    "chinese-1-3-3"
    ],
    "stemMd": "依據下框所示的諷刺手法常見特徵，下列乙文中作者使用的兩項諷刺，最可能含有何種特徵？\nⅠ、（查大人）輕輕地打他一掌說：……那兒童立刻止住哭聲，偷偷地用手來摩擦著印有指痕紅腫的嘴巴。\nⅡ、做官的不會錯，現在已經成爲定理。\n\n> **諷刺手法常見特徵**\n> | 特徵 | 例句 |\n> |---|---|\n> | ①故意說偏離常理的反話 | 「他真是料事如神啊！」（事實是猜測錯誤） |\n> | ②話中有互斥的訊息 | 「他真是料事如神，沒一件說中！」 |\n> | ③話中稱頌裡含譏誚 | 「他真是料事如神――不，是比神還要神！」 |\n> | ④話中有虛偽的對比 | 「我那麼笨，哪比得上他料事如神！」 |",
    "options": [
@@ -798,7 +785,7 @@
    "explanationMd": "Ⅰ「輕輕地打」與「指痕紅腫」互斥——話中有互斥的訊息（②）；Ⅱ「做官的不會錯，現在已經成爲定理」故意把荒謬說成定理——偏離常理的反話（①），且語帶稱頌實含譏誚（③）。故Ⅰ為②，Ⅱ為①③。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g11",
    "groupOrder": 4
@@ -809,16 +796,14 @@
    "year": 114,
    "questionNumber": 15,
    "type": "single_choice",
-   "chapterId": "chinese:paragraph-structure",
+   "chapterId": "chinese:narrative",
    "topicTags": [
+    "chinese:narrative:elements-and-voice",
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-1-2-1",
-    "chinese-2-1-2",
-    "chinese-2-4-1",
-    "chinese-3-2-1"
+    "chinese-2-1-1",
+    "chinese-1-3-1"
    ],
    "stemMd": "若要形容「巡警和查大人的心態」、「賴和對巡警和查大人行徑的批評」，最適合的文句分別是：",
    "options": [
@@ -847,7 +832,7 @@
    "explanationMd": "巡警、查大人借小事立威耍橫——「威寡者，則下侵上」（威勢寡少的人反而在下位者面前逞威）；賴和批評其罰不當罪、輕重失據——「刑罰不中，則民無所措手足」。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g11",
    "groupOrder": 5
@@ -863,10 +848,7 @@
     "chinese:expository:reference-materials"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-3-2",
-    "chinese-3-1-1"
+    "chinese-2-3-2"
    ],
    "stemMd": "依據上文，下列構造位於各燈何處？",
    "options": [
@@ -895,7 +877,7 @@
    "explanationMd": "長信宮燈「中空的右臂是導煙管」，其右手提燈罩、油煙順右臂排出——圖示 ㄅ 指向中空右臂（導煙管）；夾燈盞「下層則從側邊小孔注水」——ㄈ 為注水小孔（放水處）；銅牛燈的燈盤盛油脂點燃——ㄉ 為燈盤（放油處），ㄊ 則為腹部裝水處。故 ㄅ／ㄈ／ㄉ。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g16",
    "groupOrder": 1
@@ -911,10 +893,7 @@
     "chinese:expository:methods-and-order"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-3-2",
-    "chinese-3-1-1"
+    "chinese-2-3-1"
    ],
    "stemMd": "依據上文，關於燈具的敘述，何者正確？",
    "options": [
@@ -943,7 +922,7 @@
    "explanationMd": "長信宮燈、銅牛燈的燈盤「都有針錐，以便呈固態的昂貴動物油脂插在上面。植物油為液態，不必注意這點」——燈盤結構考量燃料屬性；夾燈盞「要夏天才有這水準」——省油效能受氣溫影響，(D) 正確。(A) 宋代多陶製、瓷製燈、(B) 夾燈盞一體成型不可拆、(C) 長信宮燈「燈罩的兩片板子可調節光的亮度與方向」可調光。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g16",
    "groupOrder": 2
@@ -954,14 +933,13 @@
    "year": 114,
    "questionNumber": 18,
    "type": "single_choice",
-   "chapterId": "chinese:cultural-knowledge",
+   "chapterId": "chinese:expository",
    "topicTags": [
+    "chinese:expository:methods-and-order",
     "chinese:cultural-knowledge:material-culture"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
     "chinese-2-3-1",
-    "chinese-2-3-2",
     "chinese-3-1-1"
    ],
    "stemMd": "上文三個燈具，在設計上的共同考量要素為何？",
@@ -991,7 +969,7 @@
    "explanationMd": "長信宮燈、銅牛燈的燈盤針錐考量「動物油脂為固態」（燃料種類），長信宮燈、銅牛燈「漢代人席地而坐」而夾燈盞「宋代人是坐椅子上」配合桌高與燈架（起居環境）——共同考量為燃料種類與起居環境。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g16",
    "groupOrder": 3
@@ -1007,10 +985,7 @@
     "chinese:expository:reference-materials"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-3-2",
-    "chinese-3-1-1"
+    "chinese-2-3-2"
    ],
    "stemMd": "依據上文，下列①、②兩項陳述是否適當，正確的研判是：\n①由〈桃花源記〉「自云先世避秦時亂，率妻子、邑人來此絕境，……乃不知有漢，無論魏、晉」來看，桃花源中的居民不知有油燈，也不知桃花源外使用青銅燈。\n②由《天工開物》「草木之實，其中韞藏膏液，而不能自流；假媒水火，憑藉木石，而後傾注而出焉」可知，因油品生產不易，為了省油，夾燈盞越做越大。",
    "options": [
@@ -1039,7 +1014,7 @@
    "explanationMd": "①「乃不知有漢，無論魏、晉」僅指不知朝代更迭，不能推知「不知有油燈、青銅燈」——過度推論；②《天工開物》引文談的是油品的取得方式，與「夾燈盞越做越大」無關，且文中明言「也不是夾層水多就省油效果強，所以燈盞也不用大」——②錯誤。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g16",
    "groupOrder": 4
@@ -1055,11 +1030,7 @@
     "chinese:narrative:elements-and-voice"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-1-1",
-    "chinese-2-1-2",
-    "chinese-2-1-3",
-    "chinese-2-4-1"
+    "chinese-2-1-1"
    ],
    "stemMd": "關於焦奇的人物形象解讀，何者最符合上文所述？",
    "options": [
@@ -1088,7 +1059,7 @@
    "explanationMd": "焦奇日徒步入山格斃猛虎負以歸，富家某欽其勇設筵款之，席上自述縛虎狀——打虎使他就近交遊、開啟社交場合，(C) 最符合。(A) 連斃兩虎與好生之德無涉、(B) 眾皆辟易是懼其神勇非排擠、(D) 「益張大其詞」正見其誇口非思慮縝密。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g20",
    "groupOrder": 1
@@ -1104,11 +1075,7 @@
     "chinese:narrative:sensory-description"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-1-1",
-    "chinese-2-1-2",
-    "chinese-2-1-3",
-    "chinese-2-4-1"
+    "chinese-2-1-3"
    ],
    "stemMd": "關於上文寫作技巧的敘述，何者最適當？",
    "options": [
@@ -1137,7 +1104,7 @@
    "explanationMd": "文中寫貓「登筵攫食」、「躍伏窗隅」、「目耽耽視焦」、「嗥然一聲，曳尾徐步，過鄰牆而去」——以行動、眼神呈現貓在焦奇怒擊下依然敏捷從容，(C) 最適當。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g20",
    "groupOrder": 2
@@ -1148,16 +1115,14 @@
    "year": 114,
    "questionNumber": 22,
    "type": "single_choice",
-   "chapterId": "chinese:paragraph-structure",
+   "chapterId": "chinese:narrative",
    "topicTags": [
+    "chinese:narrative:elements-and-voice",
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
     "chinese-2-1-1",
-    "chinese-2-1-2",
-    "chinese-2-1-3",
-    "chinese-2-4-1"
+    "chinese-1-3-1"
    ],
    "stemMd": "上文作者說完此故事後，認為焦奇並非「大敵勇而小敵怯」，而是「函牛之鼎不可以烹小鮮，千斤之弩不可以中鼷鼠」，這句話的意思與何者最接近？",
    "options": [
@@ -1186,7 +1151,7 @@
    "explanationMd": "「函牛之鼎不可以烹小鮮，千斤之弩不可以中鼷鼠」——大器材具各有其用，不能拿來做不相稱的小事；焦奇能縛虎卻拿他沒輒的正是小貓。(A)「不斫柱以為椽」——不做柱子的椽，同指才具與用途不相稱，最接近。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g20",
    "groupOrder": 3
@@ -1197,16 +1162,14 @@
    "year": 114,
    "questionNumber": 23,
    "type": "single_choice",
-   "chapterId": "chinese:rhetoric",
+   "chapterId": "chinese:narrative",
    "topicTags": [
+    "chinese:narrative:elements-and-voice",
     "chinese:rhetoric:parallel-structures"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
     "chinese-2-1-1",
-    "chinese-2-1-2",
-    "chinese-2-1-3",
-    "chinese-2-4-1"
+    "chinese-1-3-3"
    ],
    "stemMd": "上文描寫焦奇擊貓，使用「焦怒……→焦愈怒……」的遞進手法。下列文句，何者也有類似敘寫方式？",
    "options": [
@@ -1235,7 +1198,7 @@
    "explanationMd": "(D)「旦視而暮撫，已去而復顧。甚者爪其膚……搖其本……」以「甚者」層層推進愛樹過甚的行為，與「焦怒→焦愈怒」的遞進相同；其餘皆無遞進關係。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g20",
    "groupOrder": 4
@@ -1251,11 +1214,7 @@
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-2-1",
-    "chinese-3-2-1",
-    "chinese-3-3-2"
+    "chinese-1-3-1"
    ],
    "stemMd": "依據上列資料，可以確知的是：",
    "options": [
@@ -1284,7 +1243,7 @@
    "explanationMd": "權近、鄭道傳「皆師承高麗王朝大儒李穡」，兩人皆活躍於十四世紀末，故「在李穡引領下，十四世紀末曾有韓國士大夫接受儒家思想」可確知；金九容「未得登臨作勝遊」、姜弘重讀的是漢文非諺文、(D) 與「在此之前，士大夫皆閱讀並書寫漢文」相悖。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g24",
    "groupOrder": 1
@@ -1295,16 +1254,14 @@
    "year": 114,
    "questionNumber": 25,
    "type": "single_choice",
-   "chapterId": "chinese:argumentative",
+   "chapterId": "chinese:paragraph-structure",
    "topicTags": [
+    "chinese:paragraph-structure:main-idea",
     "chinese:argumentative:thesis-and-claims"
    ],
    "tcteLearningCodes": [
     "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-2-1",
-    "chinese-3-2-1",
-    "chinese-3-3-2"
+    "chinese-2-4-1"
    ],
    "stemMd": "若要就上列資料，說明古代韓國士大夫兩種想法：①視岳陽樓為勝景的代表，②視〈岳陽樓記〉作者為理想人格的表徵，分別適合以誰的言論為證？",
    "options": [
@@ -1333,7 +1290,7 @@
    "explanationMd": "①岳陽樓為勝景代表——姜弘重「洞庭之岳陽，雖未曾目見，景致之勝絕，氣勢之雄壯，想未必過於此矣」以岳陽樓為勝景極致；②〈岳陽樓記〉作者為理想人格——鄭道傳引范文正公「先天下之憂而憂，後天下之樂而樂」，「我思古人，實獲我心」，視范仲淹為理想人格典範。故①姜弘重、②鄭道傳。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g24",
    "groupOrder": 2
@@ -1344,16 +1301,14 @@
    "year": 114,
    "questionNumber": 26,
    "type": "single_choice",
-   "chapterId": "chinese:literary-history",
+   "chapterId": "chinese:paragraph-structure",
    "topicTags": [
+    "chinese:paragraph-structure:main-idea",
     "chinese:literary-history:schools-and-writers"
    ],
    "tcteLearningCodes": [
     "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-2-1",
-    "chinese-3-2-1",
-    "chinese-3-3-2"
+    "chinese-3-3-1"
    ],
    "stemMd": "李穡的詩頗多漢文典故。關於右框二詩運用「岳陽樓」、「陶淵明」典故的解說，正確的研判是：\n①〈詠月〉以「岳陽樓」的湖中倒影浮蕩飄忽，寄託童年逝去的感傷。\n②〈對菊有感〉以「偽淵明」自比，表達身在田園但心難悠然的慨嘆。\n\n> **〈詠月〉**：憶年八九學堂遊，似鏡如鉤誦不休。中歲始知真樂處，躍金沉璧岳陽樓。\n> **〈對菊有感〉**：人情那似物無情，觸境年來漸不平。偶向東籬羞滿面，真黃花對僞淵明。",
    "options": [
@@ -1382,7 +1337,7 @@
    "explanationMd": "①「躍金沉璧岳陽樓」化用〈岳陽樓記〉「浮光躍金，靜影沉璧」，寫月映水中的美景為「真樂處」，是欣賞而非感傷童年逝去——①錯誤；②「偶向東籬羞滿面，真黃花對僞淵明」——自居「偽淵明」，對照真實黃花，寫心難如陶淵明悠然的羞愧慨嘆——②正確。故①錯誤，②正確。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g24",
    "groupOrder": 3
@@ -1393,16 +1348,15 @@
    "year": 114,
    "questionNumber": 27,
    "type": "single_choice",
-   "chapterId": "chinese:characters",
+   "chapterId": "chinese:paragraph-structure",
    "topicTags": [
+    "chinese:paragraph-structure:main-idea",
     "chinese:characters:meanings"
    ],
    "tcteLearningCodes": [
     "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-2-1",
-    "chinese-3-2-1",
-    "chinese-3-3-2"
+    "chinese-1-1-1",
+    "chinese-1-1-2"
    ],
    "stemMd": "上列資料中的詞語解釋，何者最適當？",
    "options": [
@@ -1431,7 +1385,7 @@
    "explanationMd": "權近記友人建亭，文中「既得以與人同其樂，且推其憂於息波，是其心之憂樂，皆在於及人而不繫於一己」——稱許友人心繫眾人（及人）的胸懷，(C) 最適當。(A) 「東歸」是由中國返回（金九容時在南京、雲南）、(B) 「二樂」是亭名並指仁者靜、智者動之樂、(D) 「蠻邦鄙野之地」是姜弘重慨嘆日本之地無文人才士品題。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g24",
    "groupOrder": 4
@@ -1447,9 +1401,6 @@
     "chinese:expository:reference-materials"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2",
     "chinese-2-3-2"
    ],
    "stemMd": "若依上文標記右圖，何者正確？",
@@ -1490,7 +1441,7 @@
     }
    ],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g28",
    "groupOrder": 1
@@ -1506,10 +1457,7 @@
     "chinese:expository:methods-and-order"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2",
-    "chinese-2-3-2"
+    "chinese-2-3-1"
    ],
    "stemMd": "依據上文，關於臺灣遠洋漁業的敘述，何者正確？",
    "options": [
@@ -1538,7 +1486,7 @@
    "explanationMd": "魷秋漁船「因魷魚、秋刀魚皆有趨光性，漁具漁法高度相似，故上半年……下半年……」掌握魚種習性，「能立即做秋刀魚分級包裝與冷凍，故比日本近海小型釣船的漁獲物更新鮮，保存期更長」——(C) 正確。(A) 鮪延繩釣遍布三大洋非「離臺灣近」、(B) 文中無改裝之事、(D) 減船計畫是「在維持現有漁撈機會的前提下集中作業能量」非追求漁獲量提升。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g28",
    "groupOrder": 2
@@ -1554,9 +1502,6 @@
     "chinese:expository:reference-materials"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2",
     "chinese-2-3-2"
    ],
    "stemMd": "下列藉甲圖、乙表以佐證上文的想法，何者明顯不適當？\n\n乙：臺灣遠洋漁業產量表（單位：萬公噸）\n\n| 漁業 | 2021 年 | 2022 年 | 2023 年 |\n|---|---|---|---|\n| 鮪延繩釣漁業 | 13.59 | 15.76 | 17.70 |\n| 鰹鮪圍網漁業 | 21.53 | 21.09 | 16.86 |\n| 魷釣漁業 | 14.65 | 6.43 | 3.92 |\n| 秋刀魚棒受網漁業 | 3.40 | 4.21 | 5.02 |",
@@ -1597,7 +1542,7 @@
     }
    ],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g28",
    "groupOrder": 3
@@ -1613,10 +1558,7 @@
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2"
+    "chinese-1-3-1"
    ],
    "stemMd": "依據上文，關於蘭芳公司的敘述，何者正確？",
    "options": [
@@ -1645,7 +1587,7 @@
    "explanationMd": "「按規矩，總廳大哥須是嘉應州人」——總廳大哥資格限定嘉應州（羅芳伯的故鄉）籍，可知推選很注重故鄉地域與宗族背景，(D) 正確。(A) 蘭芳係 1777 年羅芳伯創建（張阿財金礦區是接手經營）、(B) 荷蘭東印度公司當時尚未插足西婆羅洲、(C) 「第一家」無從確知。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g31",
    "groupOrder": 1
@@ -1661,10 +1603,7 @@
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2"
+    "chinese-1-3-1"
    ],
    "stemMd": "依據上文，關於婆羅洲華人公司的敘述，何者正確？",
    "options": [
@@ -1693,7 +1632,7 @@
    "explanationMd": "羅芳伯「兼併茅恩多家華人公司」（兼併擴張）、大港、三條溝等十餘家公司「組成『和順聯盟』」（聯盟發展）——(A) 正確。(B) 文中言其「沿用中國村社選賢舉能、事務共決的體制」、(C) 蘭芳「因妥協而獨立性漸失」非皆抗拒、(D) 蘭芳毀於荷蘭人的進逼，非被吸收。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g31",
    "groupOrder": 2
@@ -1704,14 +1643,13 @@
    "year": 114,
    "questionNumber": 33,
    "type": "single_choice",
-   "chapterId": "chinese:argumentative",
+   "chapterId": "chinese:paragraph-structure",
    "topicTags": [
+    "chinese:paragraph-structure:main-idea",
     "chinese:argumentative:evidence-and-methods"
    ],
    "tcteLearningCodes": [
     "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-4-1",
     "chinese-2-4-2"
    ],
    "stemMd": "蘭芳公司的某些情況，常成為「婆羅洲華人公司是否為共和國」的論證事例。依據上文，不同觀點的言論最可能以①、②、③何者為支持事例？\n①總廳大哥的資格有籍貫限制。\n②總廳大哥須經由推舉程序產生。\n③總廳大哥頭銜改為「蘭芳大總制甲太」。",
@@ -1741,7 +1679,7 @@
    "explanationMd": "主張是共和國者，以「蘭芳各處頭人都是擇賢而立，總廳大哥豈能由我獨斷？」的推舉程序（②）為據；不同意者，以「總廳大哥須是嘉應州人」的籍貫限制（①）指出其村社地緣宗族本質。故②／①。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g31",
    "groupOrder": 3
@@ -1757,10 +1695,7 @@
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2"
+    "chinese-1-3-1"
    ],
    "stemMd": "某篇敘述蘭芳公司歷史的文章說：「羅芳伯未號稱『大唐總長』，也未以『蘭芳』紀元」。依據上文，可推知其採用文獻的作法及理由為何？",
    "options": [
@@ -1789,7 +1724,7 @@
    "explanationMd": "「大唐總長」、「蘭芳紀元」之說出自羅香林 1961 年《西婆羅洲羅芳伯等所建共和國考》（取林鳳超 1912 年《坤甸歷史》之說）；而寫於 1856 年的《蘭芳公司歷代年冊》「對此隻字未提」——該文採信時代更早的年冊，理由是時代早的記載或許較接近當時事實。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g31",
    "groupOrder": 4
@@ -1800,15 +1735,15 @@
    "year": 114,
    "questionNumber": 35,
    "type": "single_choice",
-   "chapterId": "chinese:characters",
+   "chapterId": "chinese:paragraph-structure",
    "topicTags": [
+    "chinese:paragraph-structure:main-idea",
     "chinese:characters:meanings"
    ],
    "tcteLearningCodes": [
     "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-4-1",
-    "chinese-2-4-2"
+    "chinese-1-1-1",
+    "chinese-1-1-2"
    ],
    "stemMd": "《海錄》是嘉應州人謝清高的南洋經歷紀錄，1820 年刊行。下列是書中關於羅芳伯的記載，①～⑤的解釋，何者符合上文？\n\n乾隆中，有粵人羅芳伯者貿易於①此，豪俠善技擊，頗得②眾心。時土番竊發，③商賈不安，芳伯屢率眾平④之。又鱷魚為害，芳伯為壇於海旁，陳列犧牲，取韓昌黎祭文宣讀而焚之，鱷魚遁去。華夷敬畏，尊為⑤客長。\n\n> ①指坤甸、東萬律一帶　　②指客家人　　③指荷蘭東印度公司\n> ④指達雅人　　　　　　⑤指蘭芳大總制",
    "options": [
@@ -1837,7 +1772,7 @@
    "explanationMd": "①「貿易於此」的「此」指羅芳伯活動的坤甸、東萬律一帶——符合；②「頗得眾心」的「眾」指其同鄉客家人（吸引坤甸附近的客家人投靠）——符合；③「商賈不安」係因「土番竊發」，③應指土著（達雅人）之亂而非荷蘭東印度公司——不符；④「率眾平之」的「之」指作亂的土番（達雅人）——符合；⑤「客長」是華夷對其的尊稱首領，「蘭芳大總制」為國號名稱——不符。故①②④。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g31",
    "groupOrder": 5
@@ -1848,14 +1783,14 @@
    "year": 114,
    "questionNumber": 36,
    "type": "single_choice",
-   "chapterId": "chinese:paragraph-structure",
+   "chapterId": "chinese:expository",
    "topicTags": [
+    "chinese:expository:methods-and-order",
     "chinese:paragraph-structure:main-idea"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
     "chinese-2-3-1",
-    "chinese-2-4-1"
+    "chinese-1-3-1"
    ],
    "stemMd": "依據上文，關於全日物流的敘述，何者正確？",
    "options": [
@@ -1884,7 +1819,7 @@
    "explanationMd": "「不但保鮮期短，而且不同蔬果的適合溫度也不同，因此既需要大量車隊頻繁配送，又要顧及各店家的所在地與營業時間」——配送次數密集且須覆蓋各店家，(A) 正確。(B) 全日是供應蔬果給拉亞而非自製銷售、(C) 投入蔬果供應鏈是「利用既有的優勢」突圍非因成本低、(D) 統一、全聯是自建冷鏈成為競爭者。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g36",
    "groupOrder": 1
@@ -1900,9 +1835,7 @@
     "chinese:expository:methods-and-order"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
-    "chinese-2-3-1",
-    "chinese-2-4-1"
+    "chinese-2-3-1"
    ],
    "stemMd": "依據上文，全日物流為了向餐飲業者提供蔬果鏈，在本業外增加的項目為何？",
    "options": [
@@ -1931,7 +1864,7 @@
    "explanationMd": "「繼續納入『第一哩路』，在採收前後與農戶、蔬果裁切包裝業者合作，借重其專業」——在既有的低溫物流（本業）之外，增加「田間管理」（與農戶合作）與「裁切包裝」兩項。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g36",
    "groupOrder": 2
@@ -1942,14 +1875,14 @@
    "year": 114,
    "questionNumber": 38,
    "type": "single_choice",
-   "chapterId": "chinese:paragraph-structure",
+   "chapterId": "chinese:expository",
    "topicTags": [
+    "chinese:expository:methods-and-order",
     "chinese:paragraph-structure:expression-techniques"
    ],
    "tcteLearningCodes": [
-    "chinese-1-3-1",
     "chinese-2-3-1",
-    "chinese-2-4-1"
+    "chinese-1-3-3"
    ],
    "stemMd": "關於上文寫作手法與意義，何者敘述最適當？",
    "options": [
@@ -1978,7 +1911,7 @@
    "explanationMd": "「全日在複雜精密的『最後一哩路』管理外，繼續納入『第一哩路』」——以兩個「哩路」的對舉，說明全日藉原有物流優勢，向上游延伸而發展更完整的蔬果冷鏈服務，(C) 最適當。",
    "images": [],
    "isDeprecated": false,
-   "revision": 1,
+   "revision": 2,
    "errataNote": null,
    "groupId": "chinese-114-g36",
    "groupOrder": 3
